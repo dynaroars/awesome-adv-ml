@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Backdoors &amp; poisoning | Awesome Adv-ML</title>
+	<link rel="icon" href="/awesome-adv-ml/favicon.svg" type="image/svg+xml">
+	<script>try { var t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+	<link rel="stylesheet" type="text/css" href="/awesome-adv-ml/style.css?v=70cf5d9ca2">
+	<meta name="description" content="Backdoors & poisoning: Backdoors and data poisoning of VLA models, embodied agents, driving perception and prediction models, and world models; the target is kept as a tag. 11 papers at top venues.">
+	<link rel="canonical" href="https://roars.dev/awesome-adv-ml/llm-vlm-pai/topics/pai-backdoor/">
+	<meta property="og:site_name" content="Awesome Adv-ML">
+	<meta property="og:title" content="Backdoors &amp; poisoning">
+	<meta property="og:description" content="Backdoors & poisoning: Backdoors and data poisoning of VLA models, embodied agents, driving perception and prediction models, and world models; the target is kept as a tag. 11 papers at top venues.">
+	<meta property="og:url" content="https://roars.dev/awesome-adv-ml/llm-vlm-pai/topics/pai-backdoor/">
+	<meta property="og:type" content="website">
+	<meta name="twitter:card" content="summary">
+	<meta name="robots" content="index, follow">
+</head>
+<body>
+<nav>
+	<span class="lang">
+<span class="area-view" role="group" aria-label="Areas shown"><span class="group-label">Areas:</span><a class="chip" href="/awesome-adv-ml/vlm-pai/topics/pai-backdoor/" aria-pressed="true" title="Hide LLM attacks">LLM</a><a class="chip" href="/awesome-adv-ml/llm-pai/topics/pai-backdoor/" aria-pressed="true" title="Hide VLM attacks">VLM</a><a class="chip" href="/awesome-adv-ml/llm-vlm-drl-pai/topics/pai-backdoor/" aria-pressed="false" title="Show DRL attacks">DRL</a><a class="chip" href="/awesome-adv-ml/llm-vlm-t2i-pai/topics/pai-backdoor/" aria-pressed="false" title="Show T2I attacks">T2I</a><a class="chip" href="/awesome-adv-ml/llm-vlm/topics/" aria-pressed="true" title="Hide PAI attacks">PAI</a><a class="chip" href="/awesome-adv-ml/llm-vlm-pai-fl/topics/pai-backdoor/" aria-pressed="false" title="Show FL attacks">FL</a>
+</span>
+<button class="theme" type="button" title="Switch light and dark mode" aria-label="Switch light and dark mode">🌙</button></span>
+	<a class="site" href="/awesome-adv-ml/llm-vlm-pai/"><img class="site-logo" src="/awesome-adv-ml/favicon.svg" alt="" width="22" height="22">Awesome Adv-ML</a>
+	<span class="links">
+	<a href="/awesome-adv-ml/llm-vlm-pai/">Groups</a>
+	<a href="/awesome-adv-ml/llm-vlm-pai/topics/" class="current">Topics</a>
+	<a href="/awesome-adv-ml/llm-vlm-pai/papers/">Papers</a>
+	<a href="/awesome-adv-ml/llm-vlm-pai/conferences/">Conferences</a>
+	<a href="/awesome-adv-ml/llm-vlm-pai/about/">About</a>
+	</span>
+</nav>
+<main>
+<header><h1>Backdoors &amp; poisoning</h1></header>
+<article>
+
+<p>Backdoors and data poisoning of VLA models, embodied agents, driving perception and prediction models, and world models; the target is kept as a tag.</p>
+<p>11 attack papers in this topic.</p>
+<div class="fig-row clear">
+<figure>
+<svg class="chart" viewBox="0 0 640 400" role="img" aria-label="Backdoors &amp; poisoning: attack papers per year by field"><defs><pattern id="pat-hash" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 3H6M3 0V6" class="pat-line"/></pattern><pattern id="pat-stripe" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V6" class="pat-line"/></pattern></defs><g class="key" data-series="ar-ml pat-hash" tabindex="0"><rect class="key-hit" x="31" y="3" width="36.8" height="18"/><rect class="ar-ml pat-hash" x="34" y="6" width="12" height="12"/><rect class="pat" x="34" y="6" width="12" height="12" fill="url(#pat-hash)"/><text x="52" y="16">ML</text></g><g class="key" data-series="ar-nlp" tabindex="0"><rect class="key-hit" x="73.8" y="3" width="43.2" height="18"/><rect class="ar-nlp" x="76.8" y="6" width="12" height="12"/><text x="94.8" y="16">NLP</text></g><g class="key" data-series="ar-sec" tabindex="0"><rect class="key-hit" x="123.0" y="3" width="43.2" height="18"/><rect class="ar-sec" x="126.0" y="6" width="12" height="12"/><text x="144.0" y="16">Sec</text></g><g class="key" data-series="ar-cv" tabindex="0"><rect class="key-hit" x="172.2" y="3" width="36.8" height="18"/><rect class="ar-cv" x="175.2" y="6" width="12" height="12"/><text x="193.2" y="16">CV</text></g><g class="key" data-series="ar-ai pat-stripe" tabindex="0"><rect class="key-hit" x="215.0" y="3" width="36.8" height="18"/><rect class="ar-ai pat-stripe" x="218.0" y="6" width="12" height="12"/><rect class="pat" x="218.0" y="6" width="12" height="12" fill="url(#pat-stripe)"/><text x="236.0" y="16">AI</text></g><g class="key" data-series="ar-se" tabindex="0"><rect class="key-hit" x="257.8" y="3" width="36.8" height="18"/><rect class="ar-se" x="260.8" y="6" width="12" height="12"/><text x="278.8" y="16">SE</text></g><g class="key" data-series="ar-ro" tabindex="0"><rect class="key-hit" x="300.6" y="3" width="43.2" height="18"/><rect class="ar-ro" x="303.6" y="6" width="12" height="12"/><text x="321.6" y="16">Rob</text></g><line class="axis" x1="34" y1="376.0" x2="630" y2="376.0"/><text x="28" y="380.0" text-anchor="end">0</text><line class="grid" x1="34" y1="262.0" x2="630" y2="262.0"/><text x="28" y="266.0" text-anchor="end">2</text><line class="grid" x1="34" y1="148.0" x2="630" y2="148.0"/><text x="28" y="152.0" text-anchor="end">4</text><line class="grid" x1="34" y1="34.0" x2="630" y2="34.0"/><text x="28" y="38.0" text-anchor="end">6</text><text x="63.8" y="393" text-anchor="middle">2017</text><text x="123.4" y="393" text-anchor="middle">2018</text><text x="183.0" y="393" text-anchor="middle">2019</text><text x="242.6" y="393" text-anchor="middle">2020</text><text x="302.2" y="393" text-anchor="middle">2021</text><text x="361.8" y="393" text-anchor="middle">2022</text><text x="421.4" y="393" text-anchor="middle">2023</text><rect class="ar-ml pat-hash seg" x="466.0" y="319.0" width="30.0" height="57.0"><title>2024, ML: 1 papers</title></rect><rect class="pat" x="466.0" y="319.0" width="30.0" height="57.0" fill="url(#pat-hash)"/><rect class="ar-cv seg" x="466.0" y="262.0" width="30.0" height="57.0"><title>2024, CV: 1 papers</title></rect><rect class="ar-ai pat-stripe seg" x="466.0" y="205.0" width="30.0" height="57.0"><title>2024, AI: 1 papers</title></rect><rect class="pat" x="466.0" y="205.0" width="30.0" height="57.0" fill="url(#pat-stripe)"/><text class="value" x="481.0" y="200.0" text-anchor="middle">3</text><text x="481.0" y="393" text-anchor="middle">2024</text><rect class="ar-ml pat-hash seg" x="525.6" y="262.0" width="30.0" height="114.0"><title>2025, ML: 2 papers</title></rect><rect class="pat" x="525.6" y="262.0" width="30.0" height="114.0" fill="url(#pat-hash)"/><text class="value" x="540.6" y="257.0" text-anchor="middle">2</text><text x="540.6" y="393" text-anchor="middle">2025</text><rect class="ar-ml pat-hash seg" x="585.2" y="262.0" width="30.0" height="114.0"><title>2026, ML: 2 papers</title></rect><rect class="pat" x="585.2" y="262.0" width="30.0" height="114.0" fill="url(#pat-hash)"/><rect class="ar-cv seg" x="585.2" y="148.0" width="30.0" height="114.0"><title>2026, CV: 2 papers</title></rect><rect class="ar-ai pat-stripe seg" x="585.2" y="91.0" width="30.0" height="57.0"><title>2026, AI: 1 papers</title></rect><rect class="pat" x="585.2" y="91.0" width="30.0" height="57.0" fill="url(#pat-stripe)"/><rect class="ar-ro seg" x="585.2" y="34.0" width="30.0" height="57.0"><title>2026, Rob: 1 papers</title></rect><text class="value" x="600.2" y="29.0" text-anchor="middle">6</text><text x="600.2" y="393" text-anchor="middle">2026</text></svg>
+<figcaption>Papers per year, by CSRankings field.</figcaption>
+</figure>
+<figure>
+<svg class="chart pie" viewBox="0 0 640 400" role="img" aria-label="Backdoors &amp; poisoning: attack papers of the leading groups"><a class="pie-item pie-g0" href="../../groups/lan-zhang/" aria-label="Lan Zhang group: 2 papers (15%)"><path class="slice" d="M320,200 L320.0,60.0 A140,140 0 0 1 435.2,120.5 Z"><title>Lan Zhang group: 2 papers (15%)</title></path><polyline class="leader" points="386.0,74.3 480.0,60.1 490.0,60.1"/><rect class="pie-hit" x="494.0" y="52.6" width="200" height="15.0"/><text class="pie-label" text-anchor="start"><tspan x="494.0" y="64.1">Lan Zhang group <tspan class="value">2 (15%)</tspan></tspan></text></a><a class="pie-item pie-g1" href="../../groups/xiaoyong-yuan/" aria-label="Xiaoyong Yuan group: 2 papers (15%)"><path class="slice" d="M320,200 L435.2,120.5 A140,140 0 0 1 450.9,249.6 Z"><title>Xiaoyong Yuan group: 2 papers (15%)</title></path><polyline class="leader" points="461.0,182.9 480.0,181.0 490.0,181.0"/><rect class="pie-hit" x="494.0" y="173.5" width="200" height="15.0"/><text class="pie-label" text-anchor="start"><tspan x="494.0" y="185.0">Xiaoyong Yuan group <tspan class="value">2 (15%)</tspan></tspan></text></a><a class="pie-item pie-rest" href="../" aria-label="Other groups: 9 papers (69%)"><path class="slice" d="M320,200 L450.9,249.6 A140,140 0 1 1 320.0,60.0 Z"><title>Other groups: 9 papers (69%)</title></path><polyline class="leader" points="203.1,280.7 160.0,289.8 150.0,289.8"/><rect class="pie-hit" x="-54.0" y="282.3" width="200" height="15.0"/><text class="pie-label" text-anchor="end"><tspan x="146.0" y="293.8">Other groups <tspan class="value">9 (69%)</tspan></tspan></text></a></svg>
+<figcaption>Papers by leading group, largest first (clockwise from the top).</figcaption>
+</figure>
+</div>
+<div class="fig-row">
+<div>
+<h2>Leading researchers</h2>
+<ol><li><a href="/awesome-adv-ml/llm-vlm-pai/groups/lan-zhang/">Lan Zhang</a> <span class="note">(Lan Zhang group)</span>: 2</li><li><a href="/awesome-adv-ml/llm-vlm-pai/groups/xiaoyong-yuan/">Xiaoyong Yuan</a> <span class="note">(Xiaoyong Yuan group)</span>: 2</li><li><a href="/awesome-adv-ml/llm-vlm-pai/groups/xiaoyong-yuan/">Pan He</a> <span class="note">(Xiaoyong Yuan group)</span>: 2</li></ol>
+</div>
+<div>
+<h2>Leading groups</h2>
+<ol><li><a href="/awesome-adv-ml/llm-vlm-pai/groups/lan-zhang/">Lan Zhang group</a>: 2</li><li><a href="/awesome-adv-ml/llm-vlm-pai/groups/xiaoyong-yuan/">Xiaoyong Yuan group</a>: 2</li></ol>
+</div>
+</div>
+<h2>Papers</h2>
+
+<p class="table-tools"><span class="graph-view aw-view" role="group" aria-label="Papers shown" data-for="paper-ul"><button type="button" data-a="0" aria-pressed="true">All papers (11)</button><button type="button" data-a="1" aria-pressed="false" title="Papers the conference chose for an oral, a spotlight or a highlight">Oral, spotlight or highlight 🎉 (0)</button></span><span class="graph-view sort-view" role="group" aria-label="Order" data-for="paper-ul"><button type="button" data-s="d" aria-pressed="true">Newest</button><button type="button" data-s="c" aria-pressed="false">Most cited</button></span></p>
+<ul class="papers" id="paper-ul">
+	<li id="hu2026stealthy" data-c="4" data-d="202612">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/conferences/neurips/"><span class="tag accepted">NeurIPS 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/pai-backdoor/"><span class="tag other">Backdoors &amp; poisoning</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/pai-world/"><span class="tag own">JEPA &amp; world-model attacks</span></a>
+		<a href="https://openreview.net/forum?id=RSZvGiSW4c">Stealthy World Model Manipulation via Data Poisoning</a> <span class="note">(<a href="https://arxiv.org/abs/2606.18697">arXiv</a>)</span> <span class="note cites">&middot; 4 citations</span>
+		<br><span class="authors">Yibin Hu, Zizhan Zheng</span>
+	</li>
+	<li id="nahian2026mutrap" data-c="6" data-d="202610">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/conferences/iros/"><span class="tag accepted">IROS 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/pai-backdoor/"><span class="tag other">Backdoors &amp; poisoning</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/pai-robot/"><span class="tag own">Attacks on VLA models &amp; robot policies</span></a>
+		<a href="https://doi.org/10.1109/iros61738.2026.11776055">MuTRAP: Multi-trigger Trojans Attacking Robot Task Planning Systems</a> <span class="note cites">&middot; 6 citations</span>
+		<br><span class="authors">Mohaiminul Al Nahian, Zainab Altaweel, David Reitano, Sabbir Ahmed, Shiqi Zhang, Adnan Siraj Rakin</span>
+	</li>
+	<li id="an2026flowhijack" data-c="2" data-d="202606">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/conferences/cvpr/"><span class="tag accepted">CVPR 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/pai-backdoor/"><span class="tag other">Backdoors &amp; poisoning</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/pai-robot/"><span class="tag own">Attacks on VLA models &amp; robot policies</span></a>
+		<a href="https://dblp.org/rec/conf/cvpr/AnLPWRW26">FlowHijack: A Dynamics-Aware Backdoor Attack on Flow-Matching Vision-Language-Action Models</a> <span class="note">(<a href="https://arxiv.org/abs/2604.09651">arXiv</a>)</span> <span class="note cites">&middot; 2 citations</span>
+		<br><span class="authors">Xinyuan An, Tao Luo, Gengyun Peng, Yaobing Wang, <a href="/awesome-adv-ml/llm-vlm-pai/groups/kui-ren/">Kui Ren</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/dongxia-wang/">Dongxia Wang</a></span>
+	</li>
+	<li id="liao2026towards" data-c="8" data-d="202606">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/conferences/cvpr/"><span class="tag accepted">CVPR 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/pai-backdoor/"><span class="tag other">Backdoors &amp; poisoning</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/pai-camera/"><span class="tag own">Camera perception attacks</span></a>
+		<a href="https://dblp.org/rec/conf/cvpr/LiaoCZHXDHD26">Towards Stealthy and Effective Backdoor Attacks on Lane Detection: A Naturalistic Data Poisoning Approach</a> <span class="note">(<a href="https://arxiv.org/abs/2508.15778">arXiv</a>)</span> <span class="note cites">&middot; 8 citations</span>
+		<br><span class="authors">Yifan Liao, <a href="/awesome-adv-ml/llm-vlm-pai/groups/jin-song-dong/">Yuxin Cao</a>, Yedi Zhang, Wentao He, Yan Xiao, Xianglong Du, Zhiyong Huang, <a href="/awesome-adv-ml/llm-vlm-pai/groups/jin-song-dong/">Jin Song Dong</a></span>
+	</li>
+	<li id="zhan2026beat" data-c="17" data-d="202604">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/conferences/iclr/"><span class="tag accepted">ICLR 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/pai-backdoor/"><span class="tag other">Backdoors &amp; poisoning</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/pai-robot/"><span class="tag own">Attacks on VLA models &amp; robot policies</span></a>
+		<a href="https://dblp.org/rec/conf/iclr/ZhanHYXCGWZJK26">BEAT: Visual Backdoor Attacks on VLM-based Embodied Agents via Contrastive Trigger Learning</a> <span class="note">(<a href="https://arxiv.org/abs/2510.27623">arXiv</a>)</span> <span class="note cites">&middot; 17 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-pai/groups/heng-ji/">Qiusi Zhan</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/heng-ji/">Hyeonjeong Ha</a>, Rui Yang, Sirui Xu, Hanyang Chen, Liang-Yan Gui, Yu-Xiong Wang, <a href="/awesome-adv-ml/llm-vlm-pai/groups/huan-zhang/">Huan Zhang</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/heng-ji/">Heng Ji</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/heng-ji/">Daniel Kang</a></span>
+	</li>
+	<li id="chaturvedi2026moba" data-c="3" data-d="202601">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/conferences/aaai/"><span class="tag accepted">AAAI 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/pai-backdoor/"><span class="tag other">Backdoors &amp; poisoning</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/pai-lidar/"><span class="tag own">LiDAR, radar &amp; sensor-fusion attacks</span></a>
+		<a href="https://doi.org/10.1609/aaai.v40i42.40842">MOBA: A Material-Oriented Backdoor Attack Against LiDAR-Based 3D Object Detection Systems</a> <span class="note">(<a href="https://arxiv.org/abs/2511.09999">arXiv</a>)</span> <span class="note cites">&middot; 3 citations</span>
+		<br><span class="authors">Saket Sanjeev Chaturvedi, <a href="/awesome-adv-ml/llm-vlm-pai/groups/lan-zhang/">Gaurav Bagwe</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/lan-zhang/">Lan Zhang</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/xiaoyong-yuan/">Pan He</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/xiaoyong-yuan/">Xiaoyong Yuan</a></span>
+	</li>
+	<li id="zhou2025badvla" data-c="78" data-d="202512">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/conferences/neurips/"><span class="tag accepted">NeurIPS 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/pai-backdoor/"><span class="tag other">Backdoors &amp; poisoning</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/pai-robot/"><span class="tag own">Attacks on VLA models &amp; robot policies</span></a>
+		<a href="https://dblp.org/rec/conf/nips/ZhouTZWZS25">BadVLA: Towards Backdoor Attacks on Vision-Language-Action Models via Objective-Decoupled Optimization</a> <span class="note cites">&middot; 78 citations</span>
+		<br><span class="authors">Xueyang Zhou, <a href="/awesome-adv-ml/llm-vlm-pai/groups/lichao-sun/">Guiyao Tie</a>, Guowen Zhang, Hechang Wang, <a href="/awesome-adv-ml/llm-vlm-pai/groups/pan-zhou/">Pan Zhou</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/lichao-sun/">Lichao Sun</a></span>
+	</li>
+	<li id="jiao2025can" data-c="72" data-d="202505">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/conferences/iclr/"><span class="tag accepted">ICLR 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/pai-backdoor/"><span class="tag other">Backdoors &amp; poisoning</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/pai-robot/"><span class="tag own">Attacks on VLA models &amp; robot policies</span></a>
+		<a href="https://dblp.org/rec/conf/iclr/JiaoXYSWWC025">Can We Trust Embodied Agents? Exploring Backdoor Attacks against Embodied LLM-Based Decision-Making Systems</a> <span class="note">(<a href="https://arxiv.org/abs/2405.20774">arXiv</a>)</span> <span class="note cites">&middot; 72 citations</span>
+		<br><span class="authors">Ruochen Jiao, <a href="/awesome-adv-ml/llm-vlm-pai/groups/qi-alfred-chen/">Shaoyuan Xie</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/qi-alfred-chen/">Justin Yue</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/qi-alfred-chen/">Takami Sato</a>, Lixu Wang, Yixuan Wang, <a href="/awesome-adv-ml/llm-vlm-pai/groups/qi-alfred-chen/">Qi Alfred Chen</a>, Qi Zhu</span>
+	</li>
+	<li id="he2024everyday" data-c="-1" data-d="202412">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/conferences/neurips/"><span class="tag accepted">NeurIPS 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/pai-backdoor/"><span class="tag other">Backdoors &amp; poisoning</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/pai-robot/"><span class="tag own">Attacks on VLA models &amp; robot policies</span></a>
+		<a href="https://dblp.org/rec/conf/nips/HeCBH0X024">Everyday Object Meets Vision-and-Language Navigation Agent via Backdoor</a>
+		<br><span class="authors">Keji He, Kehan Chen, Jiawang Bai, Yan Huang, Qi Wu, <a href="/awesome-adv-ml/llm-vlm-pai/groups/min-zhang/">Shu-Tao Xia</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/liang-wang/">Liang Wang</a></span>
+	</li>
+	<li id="chaturvedi2024badfusion" data-c="15" data-d="202408">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/conferences/ijcai/"><span class="tag accepted">IJCAI 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/pai-backdoor/"><span class="tag other">Backdoors &amp; poisoning</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/pai-camera/"><span class="tag own">Camera perception attacks</span></a>
+		<a href="https://dblp.org/rec/conf/ijcai/Chaturvedi0ZHY24">BadFusion: 2D-Oriented Backdoor Attacks against 3D Object Detection</a> <span class="note cites">&middot; 15 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-pai/groups/lan-zhang/">Saket S. Chaturvedi</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/lan-zhang/">Lan Zhang</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/xiaoyong-yuan/">Wenbin Zhang</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/xiaoyong-yuan/">Pan He</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/xiaoyong-yuan/">Xiaoyong Yuan</a></span>
+	</li>
+	<li id="pourkeshavarz2024adversarial" data-c="39" data-d="202406">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/conferences/cvpr/"><span class="tag accepted">CVPR 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/pai-backdoor/"><span class="tag other">Backdoors &amp; poisoning</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/pai-prediction/"><span class="tag own">Prediction, planning &amp; localization attacks</span></a>
+		<a href="https://doi.org/10.1109/cvpr52733.2024.01410">Adversarial Backdoor Attack by Naturalistic Data Poisoning on Trajectory Prediction in Autonomous Driving</a> <span class="note cites">&middot; 39 citations</span>
+		<br><span class="authors">Mozhgan Pourkeshavarz, Mohammad Sabokrou, Amir Rasouli</span>
+	</li>
+</ul>
+
+</article>
+</main>
+<footer>
+	Data from <a href="https://dblp.org">dblp</a> (CC0), 2017&ndash;2026, built 2026-12-03.
+	<a href="/awesome-adv-ml/llm-vlm-pai/about/">Sources and rules</a> &middot; <a href="https://github.com/dynaroars/awesome-adv-ml">Code and data</a>
+</footer>
+<script src="/awesome-adv-ml/site.js?v=ec36abd782" defer></script>
+</body>
+</html>

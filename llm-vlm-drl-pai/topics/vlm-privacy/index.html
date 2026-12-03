@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Multimodal privacy &amp; extraction | Awesome Adv-ML</title>
+	<link rel="icon" href="/awesome-adv-ml/favicon.svg" type="image/svg+xml">
+	<script>try { var t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+	<link rel="stylesheet" type="text/css" href="/awesome-adv-ml/style.css?v=70cf5d9ca2">
+	<meta name="description" content="Multimodal privacy & extraction: Membership and attribute inference, training-data and prompt extraction, and location or identity leakage from multimodal models. 22 papers at top venues.">
+	<link rel="canonical" href="https://roars.dev/awesome-adv-ml/llm-vlm-drl-pai/topics/vlm-privacy/">
+	<meta property="og:site_name" content="Awesome Adv-ML">
+	<meta property="og:title" content="Multimodal privacy &amp; extraction">
+	<meta property="og:description" content="Multimodal privacy & extraction: Membership and attribute inference, training-data and prompt extraction, and location or identity leakage from multimodal models. 22 papers at top venues.">
+	<meta property="og:url" content="https://roars.dev/awesome-adv-ml/llm-vlm-drl-pai/topics/vlm-privacy/">
+	<meta property="og:type" content="website">
+	<meta name="twitter:card" content="summary">
+	<meta name="robots" content="index, follow">
+</head>
+<body>
+<nav>
+	<span class="lang">
+<span class="area-view" role="group" aria-label="Areas shown"><span class="group-label">Areas:</span><a class="chip" href="/awesome-adv-ml/vlm-drl-pai/topics/vlm-privacy/" aria-pressed="true" title="Hide LLM attacks">LLM</a><a class="chip" href="/awesome-adv-ml/llm-drl-pai/topics/" aria-pressed="true" title="Hide VLM attacks">VLM</a><a class="chip" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-privacy/" aria-pressed="true" title="Hide DRL attacks">DRL</a><a class="chip" href="/awesome-adv-ml/llm-vlm-drl-t2i-pai/topics/vlm-privacy/" aria-pressed="false" title="Show T2I attacks">T2I</a><a class="chip" href="/awesome-adv-ml/llm-vlm-drl/topics/vlm-privacy/" aria-pressed="true" title="Hide PAI attacks">PAI</a><a class="chip" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/vlm-privacy/" aria-pressed="false" title="Show FL attacks">FL</a>
+</span>
+<button class="theme" type="button" title="Switch light and dark mode" aria-label="Switch light and dark mode">🌙</button></span>
+	<a class="site" href="/awesome-adv-ml/llm-vlm-drl-pai/"><img class="site-logo" src="/awesome-adv-ml/favicon.svg" alt="" width="22" height="22">Awesome Adv-ML</a>
+	<span class="links">
+	<a href="/awesome-adv-ml/llm-vlm-drl-pai/">Groups</a>
+	<a href="/awesome-adv-ml/llm-vlm-drl-pai/topics/" class="current">Topics</a>
+	<a href="/awesome-adv-ml/llm-vlm-drl-pai/papers/">Papers</a>
+	<a href="/awesome-adv-ml/llm-vlm-drl-pai/conferences/">Conferences</a>
+	<a href="/awesome-adv-ml/llm-vlm-drl-pai/about/">About</a>
+	</span>
+</nav>
+<main>
+<header><h1>Multimodal privacy &amp; extraction</h1></header>
+<article>
+
+<p>Membership and attribute inference, training-data and prompt extraction, and location or identity leakage from multimodal models.</p>
+<p>22 attack papers in this topic.</p>
+<div class="fig-row clear">
+<figure>
+<svg class="chart" viewBox="0 0 640 400" role="img" aria-label="Multimodal privacy &amp; extraction: attack papers per year by field"><defs><pattern id="pat-hash" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 3H6M3 0V6" class="pat-line"/></pattern><pattern id="pat-stripe" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V6" class="pat-line"/></pattern></defs><g class="key" data-series="ar-ml pat-hash" tabindex="0"><rect class="key-hit" x="31" y="3" width="36.8" height="18"/><rect class="ar-ml pat-hash" x="34" y="6" width="12" height="12"/><rect class="pat" x="34" y="6" width="12" height="12" fill="url(#pat-hash)"/><text x="52" y="16">ML</text></g><g class="key" data-series="ar-nlp" tabindex="0"><rect class="key-hit" x="73.8" y="3" width="43.2" height="18"/><rect class="ar-nlp" x="76.8" y="6" width="12" height="12"/><text x="94.8" y="16">NLP</text></g><g class="key" data-series="ar-sec" tabindex="0"><rect class="key-hit" x="123.0" y="3" width="43.2" height="18"/><rect class="ar-sec" x="126.0" y="6" width="12" height="12"/><text x="144.0" y="16">Sec</text></g><g class="key" data-series="ar-ai pat-stripe" tabindex="0"><rect class="key-hit" x="172.2" y="3" width="36.8" height="18"/><rect class="ar-ai pat-stripe" x="175.2" y="6" width="12" height="12"/><rect class="pat" x="175.2" y="6" width="12" height="12" fill="url(#pat-stripe)"/><text x="193.2" y="16">AI</text></g><g class="key" data-series="ar-cv" tabindex="0"><rect class="key-hit" x="215.0" y="3" width="36.8" height="18"/><rect class="ar-cv" x="218.0" y="6" width="12" height="12"/><text x="236.0" y="16">CV</text></g><g class="key" data-series="ar-se" tabindex="0"><rect class="key-hit" x="257.8" y="3" width="36.8" height="18"/><rect class="ar-se" x="260.8" y="6" width="12" height="12"/><text x="278.8" y="16">SE</text></g><g class="key" data-series="ar-ro" tabindex="0"><rect class="key-hit" x="300.6" y="3" width="43.2" height="18"/><rect class="ar-ro" x="303.6" y="6" width="12" height="12"/><text x="321.6" y="16">Rob</text></g><line class="axis" x1="34" y1="376.0" x2="630" y2="376.0"/><text x="28" y="380.0" text-anchor="end">0</text><line class="grid" x1="34" y1="307.6" x2="630" y2="307.6"/><text x="28" y="311.6" text-anchor="end">2</text><line class="grid" x1="34" y1="239.2" x2="630" y2="239.2"/><text x="28" y="243.2" text-anchor="end">4</text><line class="grid" x1="34" y1="170.8" x2="630" y2="170.8"/><text x="28" y="174.8" text-anchor="end">6</text><line class="grid" x1="34" y1="102.4" x2="630" y2="102.4"/><text x="28" y="106.4" text-anchor="end">8</text><line class="grid" x1="34" y1="34.0" x2="630" y2="34.0"/><text x="28" y="38.0" text-anchor="end">10</text><text x="63.8" y="393" text-anchor="middle">2017</text><text x="123.4" y="393" text-anchor="middle">2018</text><text x="183.0" y="393" text-anchor="middle">2019</text><text x="242.6" y="393" text-anchor="middle">2020</text><text x="302.2" y="393" text-anchor="middle">2021</text><text x="361.8" y="393" text-anchor="middle">2022</text><text x="421.4" y="393" text-anchor="middle">2023</text><rect class="ar-ml pat-hash seg" x="466.0" y="307.6" width="30.0" height="68.4"><title>2024, ML: 2 papers</title></rect><rect class="pat" x="466.0" y="307.6" width="30.0" height="68.4" fill="url(#pat-hash)"/><text class="value" x="481.0" y="302.6" text-anchor="middle">2</text><text x="481.0" y="393" text-anchor="middle">2024</text><rect class="ar-ml pat-hash seg" x="525.6" y="205.0" width="30.0" height="171.0"><title>2025, ML: 5 papers</title></rect><rect class="pat" x="525.6" y="205.0" width="30.0" height="171.0" fill="url(#pat-hash)"/><rect class="ar-nlp seg" x="525.6" y="136.6" width="30.0" height="68.4"><title>2025, NLP: 2 papers</title></rect><rect class="ar-sec seg" x="525.6" y="102.4" width="30.0" height="34.2"><title>2025, Sec: 1 papers</title></rect><rect class="ar-ai pat-stripe seg" x="525.6" y="68.2" width="30.0" height="34.2"><title>2025, AI: 1 papers</title></rect><rect class="pat" x="525.6" y="68.2" width="30.0" height="34.2" fill="url(#pat-stripe)"/><rect class="ar-cv seg" x="525.6" y="34.0" width="30.0" height="34.2"><title>2025, CV: 1 papers</title></rect><text class="value" x="540.6" y="29.0" text-anchor="middle">10</text><text x="540.6" y="393" text-anchor="middle">2025</text><rect class="ar-ml pat-hash seg" x="585.2" y="239.2" width="30.0" height="136.8"><title>2026, ML: 4 papers</title></rect><rect class="pat" x="585.2" y="239.2" width="30.0" height="136.8" fill="url(#pat-hash)"/><rect class="ar-nlp seg" x="585.2" y="205.0" width="30.0" height="34.2"><title>2026, NLP: 1 papers</title></rect><rect class="ar-ai pat-stripe seg" x="585.2" y="102.4" width="30.0" height="102.6"><title>2026, AI: 3 papers</title></rect><rect class="pat" x="585.2" y="102.4" width="30.0" height="102.6" fill="url(#pat-stripe)"/><rect class="ar-cv seg" x="585.2" y="34.0" width="30.0" height="68.4"><title>2026, CV: 2 papers</title></rect><text class="value" x="600.2" y="29.0" text-anchor="middle">10</text><text x="600.2" y="393" text-anchor="middle">2026</text></svg>
+<figcaption>Papers per year, by CSRankings field.</figcaption>
+</figure>
+<figure>
+<svg class="chart pie" viewBox="0 0 640 400" role="img" aria-label="Multimodal privacy &amp; extraction: attack papers of the leading groups"><a class="pie-item pie-g0" href="../../groups/tao-qi/" aria-label="Tao Qi group: 3 papers (14%)"><path class="slice" d="M320,200 L320.0,60.0 A140,140 0 0 1 425.8,108.3 Z"><title>Tao Qi group: 3 papers (14%)</title></path><polyline class="leader" points="379.0,70.8 480.0,56.3 490.0,56.3"/><rect class="pie-hit" x="494.0" y="48.8" width="200" height="15.0"/><text class="pie-label" text-anchor="start"><tspan x="494.0" y="60.3">Tao Qi group <tspan class="value">3 (14%)</tspan></tspan></text></a><a class="pie-item pie-g1" href="../../groups/yang-zhang/" aria-label="TrustAIRLab: 2 papers (9%)"><path class="slice" d="M320,200 L425.8,108.3 A140,140 0 0 1 458.6,180.1 Z"><title>TrustAIRLab: 2 papers (9%)</title></path><polyline class="leader" points="449.2,141.0 480.0,134.4 490.0,134.4"/><rect class="pie-hit" x="494.0" y="126.9" width="200" height="15.0"/><text class="pie-label" text-anchor="start"><tspan x="494.0" y="138.4">TrustAIRLab <tspan class="value">2 (9%)</tspan></tspan></text></a><a class="pie-item pie-g2" href="../../groups/bin-xiao/" aria-label="Bin Xiao group: 2 papers (9%)"><path class="slice" d="M320,200 L458.6,180.1 A140,140 0 0 1 447.3,258.2 Z"><title>Bin Xiao group: 2 papers (9%)</title></path><polyline class="leader" points="460.6,220.2 480.0,222.5 490.0,222.5"/><rect class="pie-hit" x="494.0" y="215.0" width="200" height="15.0"/><text class="pie-label" text-anchor="start"><tspan x="494.0" y="226.5">Bin Xiao group <tspan class="value">2 (9%)</tspan></tspan></text></a><a class="pie-item pie-g3" href="../../groups/yi-chang/" aria-label="Yi Chang group: 2 papers (9%)"><path class="slice" d="M320,200 L447.3,258.2 A140,140 0 0 1 395.7,317.8 Z"><title>Yi Chang group: 2 papers (9%)</title></path><polyline class="leader" points="427.3,293.0 480.0,303.5 490.0,303.5"/><rect class="pie-hit" x="494.0" y="296.0" width="200" height="15.0"/><text class="pie-label" text-anchor="start"><tspan x="494.0" y="307.5">Yi Chang group <tspan class="value">2 (9%)</tspan></tspan></text></a><a class="pie-item pie-rest" href="../" aria-label="Other groups: 13 papers (59%)"><path class="slice" d="M320,200 L395.7,317.8 A140,140 0 1 1 320.0,60.0 Z"><title>Other groups: 13 papers (59%)</title></path><polyline class="leader" points="183.8,240.0 160.0,244.5 150.0,244.5"/><rect class="pie-hit" x="-54.0" y="237.0" width="200" height="15.0"/><text class="pie-label" text-anchor="end"><tspan x="146.0" y="248.5">Other groups <tspan class="value">13 (59%)</tspan></tspan></text></a></svg>
+<figcaption>Papers by leading group, largest first (clockwise from the top).</figcaption>
+</figure>
+</div>
+<div class="fig-row">
+<div>
+<h2>Leading researchers</h2>
+<ol><li><a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/tao-qi/">Tao Qi</a> <span class="note">(Tao Qi group)</span>: 3</li><li><a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/tao-qi/">Huili Wang</a> <span class="note">(Tao Qi group)</span>: 3</li><li><a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/yang-zhang/">Yang Zhang</a> <span class="note">(TrustAIRLab)</span>: 2</li><li><a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/bin-xiao/">Xinqi Lyu</a> <span class="note">(Bin Xiao group)</span>: 2</li><li><a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/tao-qi/">Shangguang Wang</a> <span class="note">(Tao Qi group)</span>: 2</li><li><a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/tao-qi/">Peiru Yang</a> <span class="note">(Tao Qi group)</span>: 2</li><li><a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/tao-qi/">Yongfeng Huang</a> <span class="note">(Tao Qi group)</span>: 2</li><li><a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/yi-chang/">Hui Liu</a> <span class="note">(Yi Chang group)</span>: 2</li><li><a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/yi-chang/">Xianfeng Tang</a> <span class="note">(Yi Chang group)</span>: 2</li><li><a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/tao-qi/">Jinhua Yin</a> <span class="note">(Tao Qi group)</span>: 2</li></ol>
+</div>
+<div>
+<h2>Leading groups</h2>
+<ol><li><a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/tao-qi/">Tao Qi group</a>: 3</li><li><a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/yang-zhang/">TrustAIRLab</a>: 2</li><li><a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/bin-xiao/">Bin Xiao group</a>: 2</li><li><a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/yi-chang/">Yi Chang group</a>: 2</li></ol>
+</div>
+</div>
+<h2>Papers</h2>
+
+<p class="table-tools"><span class="graph-view aw-view" role="group" aria-label="Papers shown" data-for="paper-ul"><button type="button" data-a="0" aria-pressed="true">All papers (22)</button><button type="button" data-a="1" aria-pressed="false" title="Papers the conference chose for an oral, a spotlight or a highlight">Oral, spotlight or highlight 🎉 (0)</button></span><span class="graph-view sort-view" role="group" aria-label="Order" data-for="paper-ul"><button type="button" data-s="d" aria-pressed="true">Newest</button><button type="button" data-s="c" aria-pressed="false">Most cited</button></span></p>
+<ul class="papers" id="paper-ul">
+	<li id="nguyen2026bayesian" data-c="0" data-d="202612">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai/conferences/neurips/"><span class="tag accepted">NeurIPS 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai/topics/vlm-privacy/"><span class="tag other">Multimodal privacy &amp; extraction</span></a>
+		<a href="https://openreview.net/forum?id=7y5OCsNjHI">Bayesian Low-Rank Posteriors for Scalable Membership Inference</a> <span class="note">(<a href="https://arxiv.org/abs/2611.10455">arXiv</a>)</span> <span class="note cites">&middot; 0 citations</span>
+		<br><span class="authors">Khanh Nguyen, Antonio Cinà, Andrey Barsky, Alejandra Reinares, Fabio Roli, Dimosthenis Karatzas</span>
+	</li>
+	<li id="liu2026exposing" data-c="-1" data-d="202612">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai/conferences/neurips/"><span class="tag accepted">NeurIPS 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai/topics/vlm-privacy/"><span class="tag other">Multimodal privacy &amp; extraction</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai/topics/vlm-injection/"><span class="tag own">Visual prompt injection &amp; multimodal agents</span></a>
+		<a href="https://openreview.net/forum?id=A69wmC5lPE">Exposing Private Corpus Leakage in  Multimodal RAG</a>
+		<br><span class="authors">Yihao LIU, <a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/bin-xiao/">Xinqi Lyu</a>, Dong Wang, Bin Xiao</span>
+	</li>
+	<li id="zhang2026geo" data-c="3" data-d="202610">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai/conferences/eccv/"><span class="tag accepted">ECCV 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai/topics/vlm-privacy/"><span class="tag other">Multimodal privacy &amp; extraction</span></a>
+		<a href="https://doi.org/10.1007/978-3-032-37098-3_30">GEO-Detective: Unveiling Location Privacy Risks in Images with LLM Agents</a> <span class="note cites">&middot; 3 citations</span>
+		<br><span class="authors">Xinyu Zhang, <a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/yang-zhang/">Yixin Wu</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/yang-zhang/">Boyang Zhang</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/yang-zhang/">Chenhao Lin</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/yang-zhang/">Chao Shen</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/yang-zhang/">Michael Backes</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/yang-zhang/">Yang Zhang</a></span>
+	</li>
+	<li id="liu2026adversarial" data-c="0" data-d="202608">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai/conferences/ijcai/"><span class="tag accepted">IJCAI 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai/topics/vlm-privacy/"><span class="tag other">Multimodal privacy &amp; extraction</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai/topics/vlm-optimization/"><span class="tag own">Adversarial-input jailbreaks</span></a>
+		<a href="https://doi.org/10.24963/ijcai.2026/510">Adversarial Attack Framework Against Vision-Language Model Unlearning</a> <span class="note cites">&middot; 0 citations</span>
+		<br><span class="authors">Yimin Liu, Peng Jiang, Yajie Wang</span>
+	</li>
+	<li id="hu2026steal" data-c="2" data-d="202607">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai/conferences/icml/"><span class="tag accepted">ICML 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai/topics/vlm-privacy/"><span class="tag other">Multimodal privacy &amp; extraction</span></a>
+		<a href="https://openreview.net/forum?id=LrMoEItzRJ">Steal the Patch Size: Adversarially Manipulate Vision Language Models</a> <span class="note">(<a href="https://arxiv.org/abs/2607.00174">arXiv</a>)</span> <span class="note cites">&middot; 2 citations</span>
+		<br><span class="authors">Kai Hu, <a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/akash-bharadwaj/">Akash Bharadwaj</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/matt-fredrikson/">Weichen Yu</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/matt-fredrikson/">Matt Fredrikson</a></span>
+	</li>
+	<li id="wang2026black" data-c="1" data-d="202607">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai/conferences/acl/"><span class="tag accepted">ACL 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai/topics/vlm-privacy/"><span class="tag other">Multimodal privacy &amp; extraction</span></a>
+		<a href="https://doi.org/10.18653/v1/2026.acl-long.1820">Black-Box Membership Inference Attacks for Video Training Data in Multimodal Large Language Models</a> <span class="note cites">&middot; 1 citation</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/tao-qi/">Jinrui Wang</a>, Zhenfeng Gao, Wendan Wang, <a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/tao-qi/">Huili Wang</a>, Zichen Qin, Linjie Zhu, Hongke Fu, <a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/tao-qi/">Shangguang Wang</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/tao-qi/">Tao Qi</a></span>
+	</li>
+	<li id="nguyen2026do" data-c="4" data-d="202606">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai/conferences/cvpr/"><span class="tag accepted">CVPR 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai/topics/vlm-privacy/"><span class="tag other">Multimodal privacy &amp; extraction</span></a>
+		<a href="https://dblp.org/rec/conf/cvpr/NguyenHHC26">Do Vision-Language Models Leak What They Learn? Adaptive Token-Weighted Model Inversion Attacks</a> <span class="note">(<a href="https://arxiv.org/abs/2508.04097">arXiv</a>)</span> <span class="note cites">&middot; 4 citations</span>
+		<br><span class="authors">Ngoc-Bao Nguyen, Sy-Tuyen Ho, Koh Jun Hao, <a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/ngai-man-cheung/">Ngai-Man Cheung</a></span>
+	</li>
+	<li id="luo2026doxing" data-c="45" data-d="202604">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai/conferences/iclr/"><span class="tag accepted">ICLR 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai/topics/vlm-privacy/"><span class="tag other">Multimodal privacy &amp; extraction</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai/topics/vlm-redteam/"><span class="tag own">Multimodal red teaming &amp; benchmarks</span></a>
+		<a href="https://dblp.org/rec/conf/iclr/LuoLZLHZZGMXX26">Doxing via the Lens: Revealing Location-related Privacy Leakage on Multi-modal Large Reasoning Models</a> <span class="note">(<a href="https://arxiv.org/abs/2504.19373">arXiv</a>)</span> <span class="note cites">&middot; 45 citations</span>
+		<br><span class="authors">Weidi Luo, Tianyu Lu, Qiming Zhang, <a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/chaowei-xiao/">Xiaogeng Liu</a>, Bin Hu, Yue Zhao, Jieyu Zhao, Song Gao, <a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/patrick-d-mcdaniel/">Patrick D. McDaniel</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/zhen-xiang/">Zhen Xiang</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/chaowei-xiao/">Chaowei Xiao</a></span>
+	</li>
+	<li id="liu2026geoshield" data-c="13" data-d="202601">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai/conferences/aaai/"><span class="tag accepted">AAAI 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai/topics/vlm-privacy/"><span class="tag other">Multimodal privacy &amp; extraction</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai/topics/vlm-optimization/"><span class="tag own">Adversarial-input jailbreaks</span></a>
+		<a href="https://doi.org/10.1609/aaai.v40i42.40877">GeoShield: Safeguarding Geolocation Privacy from Vision-Language Models via Adversarial Perturbations</a> <span class="note cites">&middot; 13 citations</span>
+		<br><span class="authors">Xinwei Liu, <a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/yang-liu/">Xiaojun Jia</a>, Yuan Xun, <a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/yang-liu/">Simeng Qin</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/xiaochun-cao/">Xiaochun Cao</a></span>
+	</li>
+	<li id="yang2026mrm" data-c="4" data-d="202601">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai/conferences/aaai/"><span class="tag accepted">AAAI 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai/topics/vlm-privacy/"><span class="tag other">Multimodal privacy &amp; extraction</span></a>
+		<a href="https://doi.org/10.1609/aaai.v40i40.40726">MrM: Black-Box Membership Inference Attacks Against Multimodal RAG Systems</a> <span class="note">(<a href="https://arxiv.org/abs/2506.07399">arXiv</a>)</span> <span class="note cites">&middot; 4 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/tao-qi/">Peiru Yang</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/tao-qi/">Jinhua Yin</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/tao-qi/">Haoran Zheng</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/tao-qi/">Xueying Bai</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/tao-qi/">Huili Wang</a>, Yufei Sun, Xintian Li, Songwei Pei, <a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/tao-qi/">Yongfeng Huang</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/tao-qi/">Tao Qi</a></span>
+	</li>
+	<li id="yin2025black" data-c="5" data-d="202512">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai/conferences/neurips/"><span class="tag accepted">NeurIPS 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai/topics/vlm-privacy/"><span class="tag other">Multimodal privacy &amp; extraction</span></a>
+		<a href="https://dblp.org/rec/conf/nips/YinYYWHWHQ25">Black-Box Membership Inference Attack for LVLMs via Prior Knowledge-Calibrated Memory Probing</a> <span class="note">(<a href="https://arxiv.org/abs/2511.01952">arXiv</a>)</span> <span class="note cites">&middot; 5 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/tao-qi/">Jinhua Yin</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/tao-qi/">Peiru Yang</a>, Chen Yang, <a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/tao-qi/">Huili Wang</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/tao-qi/">Zhiyang Hu</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/tao-qi/">Shangguang Wang</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/tao-qi/">Yongfeng Huang</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/tao-qi/">Tao Qi</a></span>
+	</li>
+	<li id="liu2025lomia" data-c="7" data-d="202512">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai/conferences/neurips/"><span class="tag accepted">NeurIPS 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai/topics/vlm-privacy/"><span class="tag other">Multimodal privacy &amp; extraction</span></a>
+		<a href="https://dblp.org/rec/conf/nips/LiuLWLX25">LOMIA: Label-Only Membership Inference Attacks against Pre-trained Large Vision-Language Models</a> <span class="note cites">&middot; 7 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/bin-xiao/">Yihao Liu</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/bin-xiao/">Xinqi Lyu</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/bin-xiao/">Dong Wang</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/bin-xiao/">Yanjie Li</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/bin-xiao/">Bin Xiao</a></span>
+	</li>
+	<li id="li2025vid" data-c="24" data-d="202512">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai/conferences/neurips/"><span class="tag accepted">NeurIPS 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai/topics/vlm-privacy/"><span class="tag other">Multimodal privacy &amp; extraction</span></a>
+		<a href="https://dblp.org/rec/conf/nips/LiYW25">Vid-SME: Membership Inference Attacks against Large Video Understanding Models</a> <span class="note cites">&middot; 24 citations</span>
+		<br><span class="authors">Qi Li, Runpeng Yu, <a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/xinchao-wang/">Xinchao Wang</a></span>
+	</li>
+	<li id="zhang2025beyond" data-c="14" data-d="202511">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai/conferences/emnlp/"><span class="tag accepted">EMNLP 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai/topics/vlm-privacy/"><span class="tag other">Multimodal privacy &amp; extraction</span></a>
+		<a href="https://doi.org/10.18653/v1/2025.emnlp-main.1259">Beyond Text: Unveiling Privacy Vulnerabilities in Multi-modal Retrieval-Augmented Generation</a> <span class="note cites">&middot; 14 citations</span>
+		<br><span class="authors">Jiankun Zhang, <a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/pengfei-he/">Shenglai Zeng</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/yi-chang/">Jie Ren</a>, Tianqi Zheng, <a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/yi-chang/">Hui Liu</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/yi-chang/">Xianfeng Tang</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/jiliang-tang/">Hui Liu</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/yi-chang/">Yi Chang</a></span>
+	</li>
+	<li id="zhang2025sua" data-c="14" data-d="202511">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai/conferences/emnlp/"><span class="tag accepted">EMNLP 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai/topics/vlm-privacy/"><span class="tag other">Multimodal privacy &amp; extraction</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai/topics/vlm-optimization/"><span class="tag own">Adversarial-input jailbreaks</span></a>
+		<a href="https://doi.org/10.18653/v1/2025.emnlp-main.565">SUA: Stealthy Multimodal Large Language Model Unlearning Attack</a> <span class="note cites">&middot; 14 citations</span>
+		<br><span class="authors">Xianren Zhang, <a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/yi-chang/">Hui Liu</a>, Delvin Ce Zhang, <a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/yi-chang/">Xianfeng Tang</a>, Qi He, <a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/suhang-wang/">Dongwon Lee</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/suhang-wang/">Suhang Wang</a></span>
+	</li>
+	<li id="hu2025membership" data-c="49" data-d="202508">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai/conferences/uss/"><span class="tag accepted">USENIX Security 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai/topics/vlm-privacy/"><span class="tag other">Multimodal privacy &amp; extraction</span></a>
+		<a href="https://dblp.org/rec/conf/uss/HuLLZQ0025">Membership Inference Attacks Against Vision-Language Models</a> <span class="note">(<a href="https://arxiv.org/abs/2501.18624">arXiv</a>)</span> <span class="note cites">&middot; 49 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/zhan-qin/">Yuke Hu</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/yang-zhang/">Zheng Li</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/zhan-qin/">Zhihao Liu</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/yang-zhang/">Yang Zhang</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/zhan-qin/">Zhan Qin</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/kui-ren/">Kui Ren</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/kui-ren/">Chun Chen</a></span>
+	</li>
+	<li id="duarte2025dis" data-c="3" data-d="202507">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai/conferences/icml/"><span class="tag accepted">ICML 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai/topics/vlm-privacy/"><span class="tag other">Multimodal privacy &amp; extraction</span></a>
+		<a href="https://dblp.org/rec/conf/icml/DuarteZO025">DIS-CO: Discovering Copyrighted Content in VLMs Training Data</a> <span class="note">(<a href="https://arxiv.org/abs/2502.17358">arXiv</a>)</span> <span class="note cites">&middot; 3 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/lei-li/">André V. Duarte</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/lei-li/">Xuandong Zhao</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/lei-li/">Arlindo L. Oliveira</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/lei-li/">Lei Li</a></span>
+	</li>
+	<li id="ju2025watch" data-c="10" data-d="202507">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai/conferences/icml/"><span class="tag accepted">ICML 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai/topics/vlm-privacy/"><span class="tag other">Multimodal privacy &amp; extraction</span></a>
+		<a href="https://dblp.org/rec/conf/icml/JuH0SZZLH0L25">Watch Out Your Album! On the Inadvertent Privacy Memorization in Multi-Modal Large Language Models</a> <span class="note">(<a href="https://arxiv.org/abs/2503.01208">arXiv</a>)</span> <span class="note cites">&middot; 10 citations</span>
+		<br><span class="authors">Tianjie Ju, Yi Hua, Hao Fei, Zhenyu Shao, Yubin Zheng, <a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/simin-chen/">Haodong Zhao</a>, Mong-Li Lee, Wynne Hsu, Zhuosheng Zhang, <a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/gongshen-liu/">Gongshen Liu</a></span>
+	</li>
+	<li id="samira2025variance" data-c="6" data-d="202506">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai/conferences/cvpr/"><span class="tag accepted">CVPR 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai/topics/vlm-privacy/"><span class="tag other">Multimodal privacy &amp; extraction</span></a>
+		<a href="https://doi.org/10.1109/cvpr52734.2025.00860">Variance-Based Membership Inference Attacks Against Large-Scale Image Captioning Models</a> <span class="note cites">&middot; 6 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/yuval-elovici/">Daniel Samira</a>, Edan Habler, <a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/yuval-elovici/">Yuval Elovici</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/asaf-shabtai/">Asaf Shabtai</a></span>
+	</li>
+	<li id="shen2025medical" data-c="17" data-d="202502">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai/conferences/aaai/"><span class="tag accepted">AAAI 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai/topics/vlm-privacy/"><span class="tag other">Multimodal privacy &amp; extraction</span></a>
+		<a href="https://doi.org/10.1609/aaai.v39i7.32734">Medical Multimodal Model Stealing Attacks via Adversarial Domain Alignment</a> <span class="note cites">&middot; 17 citations</span>
+		<br><span class="authors">Yaling Shen, <a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/mario-fritz/">Zhixiong Zhuang</a>, Kun Yuan, <a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/mario-fritz/">Maria-Irina Nicolae</a>, Nassir Navab, Nicolas Padoy, <a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/mario-fritz/">Mario Fritz</a></span>
+	</li>
+	<li id="li2024membership" data-c="68" data-d="202412">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai/conferences/neurips/"><span class="tag accepted">NeurIPS 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai/topics/vlm-privacy/"><span class="tag other">Multimodal privacy &amp; extraction</span></a>
+		<a href="https://dblp.org/rec/conf/nips/LiWCTAC24">Membership Inference Attacks against Large Vision-Language Models</a> <span class="note cites">&middot; 68 citations</span>
+		<br><span class="authors">Zhan Li, <a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/volkan-cevher/">Yongtao Wu</a>, Yihang Chen, Francesco Tonin, <a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/volkan-cevher/">Elías Abad-Rocamora</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/volkan-cevher/">Volkan Cevher</a></span>
+	</li>
+	<li id="pinto2024extracting" data-c="12" data-d="202407">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai/conferences/icml/"><span class="tag accepted">ICML 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai/topics/vlm-privacy/"><span class="tag other">Multimodal privacy &amp; extraction</span></a>
+		<a href="https://dblp.org/rec/conf/icml/PintoRT0T24">Extracting Training Data From Document-Based VQA Models</a> <span class="note">(<a href="https://arxiv.org/abs/2407.08707">arXiv</a>)</span> <span class="note cites">&middot; 12 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/florian-tramer/">Francesco Pinto</a>, Nathalie Rauschmayr, <a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/florian-tramer/">Florian Tramèr</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai/groups/philip-torr/">Philip Torr</a>, Federico Tombari</span>
+	</li>
+</ul>
+
+</article>
+</main>
+<footer>
+	Data from <a href="https://dblp.org">dblp</a> (CC0), 2017&ndash;2026, built 2026-12-03.
+	<a href="/awesome-adv-ml/llm-vlm-drl-pai/about/">Sources and rules</a> &middot; <a href="https://github.com/dynaroars/awesome-adv-ml">Code and data</a>
+</footer>
+<script src="/awesome-adv-ml/site.js?v=ec36abd782" defer></script>
+</body>
+</html>

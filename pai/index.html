@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Awesome Adv-ML</title>
+	<link rel="icon" href="/awesome-adv-ml/favicon.svg" type="image/svg+xml">
+	<script>try { var t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+	<link rel="stylesheet" type="text/css" href="/awesome-adv-ml/style.css?v=70cf5d9ca2">
+	<meta name="description" content="Tracking papers, researchers and groups on adversarial attacks on physical-AI models: robot policies, autonomous-vehicle perception and world models at top CSRankings venues since 2017.">
+	<link rel="canonical" href="https://roars.dev/awesome-adv-ml/pai/">
+	<meta property="og:site_name" content="Awesome Adv-ML">
+	<meta property="og:title" content="Awesome Adv-ML">
+	<meta property="og:description" content="Tracking papers, researchers and groups on adversarial attacks on physical-AI models: robot policies, autonomous-vehicle perception and world models at top CSRankings venues since 2017.">
+	<meta property="og:url" content="https://roars.dev/awesome-adv-ml/pai/">
+	<meta property="og:type" content="website">
+	<meta name="twitter:card" content="summary">
+	<meta name="robots" content="index, follow">
+	<meta name="generator" content="Hugo 0.168.0">
+</head>
+<body>
+<nav>
+	<span class="lang">
+<span class="area-view" role="group" aria-label="Areas shown"><span class="group-label">Areas:</span><a class="chip" href="/awesome-adv-ml/llm-pai/" aria-pressed="false" title="Show LLM attacks">LLM</a><a class="chip" href="/awesome-adv-ml/vlm-pai/" aria-pressed="false" title="Show VLM attacks">VLM</a><a class="chip" href="/awesome-adv-ml/drl-pai/" aria-pressed="false" title="Show DRL attacks">DRL</a><a class="chip" href="/awesome-adv-ml/t2i-pai/" aria-pressed="false" title="Show T2I attacks">T2I</a><span class="chip" aria-pressed="true" aria-disabled="true" title="At least one area stays on">PAI</span><a class="chip" href="/awesome-adv-ml/pai-fl/" aria-pressed="false" title="Show FL attacks">FL</a>
+</span>
+<button class="theme" type="button" title="Switch light and dark mode" aria-label="Switch light and dark mode">🌙</button></span>
+	<a class="site" href="/awesome-adv-ml/pai/"><img class="site-logo" src="/awesome-adv-ml/favicon.svg" alt="" width="22" height="22">Awesome Adv-ML</a>
+	<span class="links">
+	<a href="/awesome-adv-ml/pai/" class="current">Groups</a>
+	<a href="/awesome-adv-ml/pai/topics/">Topics</a>
+	<a href="/awesome-adv-ml/pai/papers/">Papers</a>
+	<a href="/awesome-adv-ml/pai/conferences/">Conferences</a>
+	<a href="/awesome-adv-ml/pai/about/">About</a>
+	</span>
+</nav>
+<main>
+<header><h1>PAI attack groups, 2017&ndash;2026</h1></header>
+<article>
+<p>This site tracks papers on <strong>adversarial attacks on physical-AI models: robot policies, autonomous-vehicle perception and world models</strong> at the main tracks of 22 top conferences in seven <a href="https://csrankings.org/">CSRankings</a> fields, machine learning first: ML (ICML, ICLR, NeurIPS), NLP, computer security, AI, computer vision, software engineering and robotics. The <strong>Areas</strong> buttons at the top choose any mix of LLM, VLM, deep RL, text-to-image, physical-AI and federated-learning attacks, on every page.</p>
+<p><strong>Physical-AI attacks</strong> (since 2017): adversarial patches, objects and sensor attacks, jailbreaks and backdoors against vision-language-action models, embodied agents and robot policies; attacks on the camera, lidar and radar perception and the trajectory prediction of autonomous vehicles, drones and robots; and attacks on JEPA and other world models.</p>
+<p>Only attack papers count: new attacks, threat models and formal definitions, red-teaming methods and attack benchmarks. Defense-only papers are left out. The researchers who <strong>define what an attack is</strong> are listed on the <a href="/awesome-adv-ml/pai/topics/pai-formal/">PAI threat models &amp; formal definitions</a> page.</p>
+
+
+<div class="table-box">
+<p class="table-tools"><span class="graph-view period-view" role="group" aria-label="Papers counted" data-for="groups-table"><button type="button" data-p="0" aria-pressed="true" title="Papers accepted since December 2025">Last year</button><button type="button" data-p="1" aria-pressed="false" title="Papers accepted since December 2021">Last 5 years</button><button type="button" data-p="2" aria-pressed="false" title="All attack papers since 2017">Total</button></span> <button type="button" class="more-columns" aria-expanded="false" aria-controls="groups-table" data-names="Hidden: {names}" data-show="Show {n} more columns" data-show-one="Show 1 more column" data-hide="Hide the field breakdown">Show the field breakdown</button></p>
+<div class="scroll pinned top">
+<table class="podium collapsed" id="groups-table" data-collapsible data-page-size="10">
+	<thead>
+	<tr>
+		<th rowspan="2" class="pin0 rank" data-nosort>#</th>
+		<th rowspan="2" class="l pin1">Group</th>
+		<th rowspan="2" class="l members" title="Top three by score; the group page lists everyone">Researchers</th>
+		<th colspan="7" data-extra>Attack papers by field</th>
+		<th colspan="2" class="period">Last year</th>
+		<th rowspan="2" title="Citations: OpenAlex citations of the group's attack papers, all years, adding up a paper's preprint and published records. Shown for reference; not used in the ranking.">Citations</th>
+	</tr>
+	<tr>
+		
+<th data-extra title="Machine learning: ICML, ICLR, NeurIPS">ML</th>
+<th data-extra title="Natural language processing: ACL, EMNLP, NAACL">NLP</th>
+<th data-extra title="Computer security: CCS, S&amp;P, USENIX Security, NDSS">Sec</th>
+<th data-extra title="Artificial intelligence: AAAI, IJCAI">AI</th>
+<th data-extra title="Computer vision: CVPR, ICCV, ECCV">CV</th>
+<th data-extra title="Software engineering: FSE, ICSE, ASE, ISSTA">SE</th>
+<th data-extra title="Robotics: ICRA, IROS, RSS">Rob</th>
+
+		<th class="good" data-podium title="Papers: the group's attack papers, in the period chosen above (last year from December 2025, last 5 years from December 2021, or all years). Ranked by papers, then score.">Papers</th>
+		<th class="score" title="Score: the CSRankings adjusted count over the same papers. Each paper gives 1 / (number of authors) to every author.">Score</th>
+	</tr>
+	</thead>
+	<tbody>
+	<tr>
+		<td class="pin0 rank"><span class="cup"></span><span class="n">1</span></td>
+		<td class="l pin1"><svg class="swatch hue4" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/pai/groups/furong-huang/" title="Furong Huang group">Furong Huang group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/us.svg" alt="United States" title="United States" width="16" height="12" loading="lazy"> University of Central Florida</span></td>
+		<td class="l members" data-sort="9">Amrit Singh Bedi, Dinesh Manocha, Xiyang Wu, <a class="more" href="/awesome-adv-ml/pai/groups/furong-huang/">+6 more</a></td>
+		
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td>2</td>
+
+
+		<td class="total good" data-sort="01001.0600" data-v0="1" data-v1="2" data-v2="2" data-s0="01001.0600" data-s1="02001.1400" data-s2="02001.1400">1</td>
+		<td class="score" data-v0="1.06" data-v1="1.14" data-v2="1.14">1.06</td>
+		<td>61</td>
+	</tr>
+	<tr>
+		<td class="pin0 rank"><span class="cup"></span><span class="n">2</span></td>
+		<td class="l pin1"><svg class="swatch hue7" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/pai/groups/chaowei-xiao/" title="Safe And secure Foundation mOdel systems Lab: safe and secure AI, with a focus on LLM security and AI agent security">Safe And secure Foundation mOdel systems Lab</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/us.svg" alt="United States" title="United States" width="16" height="12" loading="lazy"> Johns Hopkins University</span></td>
+		<td class="l members" data-sort="4">Yulong Cao, Zhuoqing Mao, Chaowei Xiao, <a class="more" href="/awesome-adv-ml/pai/groups/chaowei-xiao/">+1 more</a></td>
+		
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td>6</td>
+
+<td class="zero">0</td>
+
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="01001.0320" data-v0="1" data-v1="4" data-v2="7" data-s0="01001.0320" data-s1="04001.1700" data-s2="07001.2450">1</td>
+		<td class="score" data-v0="1.03" data-v1="1.17" data-v2="1.25">1.03</td>
+		<td>1813</td>
+	</tr>
+	<tr>
+		<td class="pin0 rank"><span class="cup"></span><span class="n">3</span></td>
+		<td class="l pin1"><svg class="swatch hue2" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/pai/groups/kui-ren/" title="Kui Ren group">Kui Ren group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/cn.svg" alt="China" title="China" width="16" height="12" loading="lazy"> Zhejiang University</span></td>
+		<td class="l members" data-sort="11">Yi Zhu, Chunming Qiao, Chenglin Miao, <a class="more" href="/awesome-adv-ml/pai/groups/kui-ren/">+8 more</a></td>
+		
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td>4</td>
+
+<td class="zero">0</td>
+
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="01001.0220" data-v0="1" data-v1="4" data-v2="5" data-s0="01001.0220" data-s1="04001.2100" data-s2="05001.2500">1</td>
+		<td class="score" data-v0="1.02" data-v1="1.21" data-v2="1.25">1.02</td>
+		<td>179</td>
+	</tr>
+	</tbody>
+</table>
+</div>
+<nav class="pager" aria-controls="groups-table" aria-label="Pages" data-prev="Previous" data-next="Next" hidden></nav>
+<noscript><style>#groups-table tr.off-page { display: table-row ; }</style></noscript>
+</div>
+<aside class="callout"><p>Groups are named after their head, the researcher who is last author on most of the group's attack papers; lab names replace them once checked on the head's own pages. Each researcher belongs to one group, and their institution is shown on their own row.</p></aside>
+
+
+
+
+<div class="fig-row">
+<figure>
+<svg class="chart" viewBox="0 0 640 400" role="img" aria-label="attack papers per year by field"><defs><pattern id="pat-hash" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 3H6M3 0V6" class="pat-line"/></pattern><pattern id="pat-stripe" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V6" class="pat-line"/></pattern></defs><g class="key" data-series="ar-sec" tabindex="0"><rect class="key-hit" x="31" y="3" width="43.2" height="18"/><rect class="ar-sec" x="34" y="6" width="12" height="12"/><text x="52" y="16">Sec</text></g><g class="key" data-series="ar-cv" tabindex="0"><rect class="key-hit" x="80.2" y="3" width="36.8" height="18"/><rect class="ar-cv" x="83.2" y="6" width="12" height="12"/><text x="101.2" y="16">CV</text></g><g class="key" data-series="ar-ro" tabindex="0"><rect class="key-hit" x="123.0" y="3" width="43.2" height="18"/><rect class="ar-ro" x="126.0" y="6" width="12" height="12"/><text x="144.0" y="16">Rob</text></g><g class="key" data-series="ar-other" tabindex="0"><rect class="key-hit" x="172.2" y="3" width="171.2" height="18"/><rect class="ar-other" x="175.2" y="6" width="12" height="12"/><text x="193.2" y="16">Other (ML, AI, NLP, SE)</text></g><line class="axis" x1="34" y1="376.0" x2="630" y2="376.0"/><text x="28" y="380.0" text-anchor="end">0</text><line class="grid" x1="34" y1="262.0" x2="630" y2="262.0"/><text x="28" y="266.0" text-anchor="end">10</text><line class="grid" x1="34" y1="148.0" x2="630" y2="148.0"/><text x="28" y="152.0" text-anchor="end">20</text><line class="grid" x1="34" y1="34.0" x2="630" y2="34.0"/><text x="28" y="38.0" text-anchor="end">30</text><text x="63.8" y="393" text-anchor="middle">2017</text><text x="123.4" y="393" text-anchor="middle">2018</text><rect class="ar-sec seg" x="168.0" y="364.6" width="30.0" height="11.4"><title>2019, Sec: 1 papers</title></rect><rect class="ar-cv seg" x="168.0" y="341.8" width="30.0" height="22.8"><title>2019, CV: 2 papers</title></rect><text class="value" x="183.0" y="336.8" text-anchor="middle">3</text><text x="183.0" y="393" text-anchor="middle">2019</text><rect class="ar-sec seg" x="227.6" y="364.6" width="30.0" height="11.4"><title>2020, Sec: 1 papers</title></rect><rect class="ar-cv seg" x="227.6" y="341.8" width="30.0" height="22.8"><title>2020, CV: 2 papers</title></rect><rect class="ar-other seg" x="227.6" y="330.4" width="30.0" height="11.4"><title>2020, Other (ML, AI, NLP, SE): 1 papers</title></rect><text class="value" x="242.6" y="325.4" text-anchor="middle">4</text><text x="242.6" y="393" text-anchor="middle">2020</text><rect class="ar-sec seg" x="287.2" y="319.0" width="30.0" height="57.0"><title>2021, Sec: 5 papers</title></rect><rect class="ar-cv seg" x="287.2" y="307.6" width="30.0" height="11.4"><title>2021, CV: 1 papers</title></rect><rect class="ar-ro seg" x="287.2" y="296.2" width="30.0" height="11.4"><title>2021, Rob: 1 papers</title></rect><rect class="ar-other seg" x="287.2" y="284.8" width="30.0" height="11.4"><title>2021, Other (ML, AI, NLP, SE): 1 papers</title></rect><text class="value" x="302.2" y="279.8" text-anchor="middle">8</text><text x="302.2" y="393" text-anchor="middle">2021</text><rect class="ar-sec seg" x="346.8" y="353.2" width="30.0" height="22.8"><title>2022, Sec: 2 papers</title></rect><rect class="ar-cv seg" x="346.8" y="319.0" width="30.0" height="34.2"><title>2022, CV: 3 papers</title></rect><rect class="ar-ro seg" x="346.8" y="307.6" width="30.0" height="11.4"><title>2022, Rob: 1 papers</title></rect><text class="value" x="361.8" y="302.6" text-anchor="middle">6</text><text x="361.8" y="393" text-anchor="middle">2022</text><rect class="ar-sec seg" x="406.4" y="341.8" width="30.0" height="34.2"><title>2023, Sec: 3 papers</title></rect><rect class="ar-cv seg" x="406.4" y="307.6" width="30.0" height="34.2"><title>2023, CV: 3 papers</title></rect><rect class="ar-ro seg" x="406.4" y="296.2" width="30.0" height="11.4"><title>2023, Rob: 1 papers</title></rect><text class="value" x="421.4" y="291.2" text-anchor="middle">7</text><text x="421.4" y="393" text-anchor="middle">2023</text><rect class="ar-sec seg" x="466.0" y="330.4" width="30.0" height="45.6"><title>2024, Sec: 4 papers</title></rect><rect class="ar-cv seg" x="466.0" y="296.2" width="30.0" height="34.2"><title>2024, CV: 3 papers</title></rect><rect class="ar-ro seg" x="466.0" y="216.4" width="30.0" height="79.8"><title>2024, Rob: 7 papers</title></rect><rect class="ar-other seg" x="466.0" y="148.0" width="30.0" height="68.4"><title>2024, Other (ML, AI, NLP, SE): 6 papers</title></rect><text class="value" x="481.0" y="143.0" text-anchor="middle">20</text><text x="481.0" y="393" text-anchor="middle">2024</text><rect class="ar-sec seg" x="525.6" y="296.2" width="30.0" height="79.8"><title>2025, Sec: 7 papers</title></rect><rect class="ar-cv seg" x="525.6" y="262.0" width="30.0" height="34.2"><title>2025, CV: 3 papers</title></rect><rect class="ar-ro seg" x="525.6" y="205.0" width="30.0" height="57.0"><title>2025, Rob: 5 papers</title></rect><rect class="ar-other seg" x="525.6" y="136.6" width="30.0" height="68.4"><title>2025, Other (ML, AI, NLP, SE): 6 papers</title></rect><text class="value" x="540.6" y="131.6" text-anchor="middle">21</text><text x="540.6" y="393" text-anchor="middle">2025</text><rect class="ar-sec seg" x="585.2" y="364.6" width="30.0" height="11.4"><title>2026, Sec: 1 papers</title></rect><rect class="ar-cv seg" x="585.2" y="284.8" width="30.0" height="79.8"><title>2026, CV: 7 papers</title></rect><rect class="ar-ro seg" x="585.2" y="205.0" width="30.0" height="79.8"><title>2026, Rob: 7 papers</title></rect><rect class="ar-other seg" x="585.2" y="68.2" width="30.0" height="136.8"><title>2026, Other (ML, AI, NLP, SE): 12 papers</title></rect><text class="value" x="600.2" y="63.2" text-anchor="middle">27</text><text x="600.2" y="393" text-anchor="middle">2026</text></svg>
+<figcaption>Attack papers per year across all 22 conferences, broken down by field (includes all authors, not just listed researchers).</figcaption>
+</figure>
+<figure>
+<svg class="chart pie" viewBox="0 0 640 400" role="img" aria-label="attack papers per primary topic"><a class="pie-item pie-pai-camera" href="topics/pai-camera/" aria-label="Camera perception attacks: 29 papers (30%)"><path class="slice" d="M320,200 L320.0,88.0 A112,112 0 0 1 426.1,236.0 Z"><title>Camera perception attacks: 29 papers (30%)</title></path><polyline class="leader" points="412.7,133.6 452.0,124.3 462.0,124.3"/><rect class="pie-hit" x="466.0" y="116.8" width="200" height="15.0"/><text class="pie-label" text-anchor="start"><tspan x="466.0" y="128.3">Camera perception attacks <tspan class="value">29 (30%)</tspan></tspan></text></a><a class="pie-item pie-pai-lidar" href="topics/pai-lidar/" aria-label="LiDAR, radar &amp; sensor-fusion attacks: 19 papers (20%)"><path class="slice" d="M320,200 L426.1,236.0 A112,112 0 0 1 320.0,312.0 Z"><title>LiDAR, radar &amp; sensor-fusion attacks: 19 papers (20%)</title></path><polyline class="leader" points="386.4,292.7 452.0,305.7 462.0,305.7"/><rect class="pie-hit" x="466.0" y="292.2" width="200" height="27.0"/><text class="pie-label" text-anchor="start"><tspan x="466.0" y="303.7">LiDAR, radar &amp; sensor-fusion</tspan><tspan x="466.0" y="315.7">attacks <tspan class="value">19 (20%)</tspan></tspan></text></a><a class="pie-item pie-pai-robot" href="topics/pai-robot/" aria-label="Attacks on VLA models &amp; robot policies: 17 papers (18%)"><path class="slice" d="M320,200 L320.0,312.0 A112,112 0 0 1 219.6,249.5 Z"><title>Attacks on VLA models &amp; robot policies: 17 papers (18%)</title></path><polyline class="leader" points="259.8,296.8 188.0,310.4 178.0,310.4"/><rect class="pie-hit" x="-26.0" y="296.9" width="200" height="27.0"/><text class="pie-label" text-anchor="end"><tspan x="174.0" y="308.4">Attacks on VLA models &amp; robot</tspan><tspan x="174.0" y="320.4">policies <tspan class="value">17 (18%)</tspan></tspan></text></a><a class="pie-item pie-pai-prediction" href="topics/pai-prediction/" aria-label="Prediction, planning &amp; localization attacks: 12 papers (12%)"><path class="slice" d="M320,200 L219.6,249.5 A112,112 0 0 1 213.9,164.0 Z"><title>Prediction, planning &amp; localization attacks: 12 papers (12%)</title></path><polyline class="leader" points="206.2,207.5 188.0,208.5 178.0,208.5"/><rect class="pie-hit" x="-26.0" y="195.0" width="200" height="27.0"/><text class="pie-label" text-anchor="end"><tspan x="174.0" y="206.5">Prediction, planning &amp;</tspan><tspan x="174.0" y="218.5">localization attacks <tspan class="value">12 (12%)</tspan></tspan></text></a><a class="pie-item pie-pai-backdoor" href="topics/pai-backdoor/" aria-label="Backdoors &amp; poisoning: 11 papers (11%)"><path class="slice" d="M320,200 L213.9,164.0 A112,112 0 0 1 264.0,103.0 Z"><title>Backdoors &amp; poisoning: 11 papers (11%)</title></path><polyline class="leader" points="231.9,127.7 188.0,117.5 178.0,117.5"/><rect class="pie-hit" x="-26.0" y="110.0" width="200" height="15.0"/><text class="pie-label" text-anchor="end"><tspan x="174.0" y="121.5">Backdoors &amp; poisoning <tspan class="value">11 (11%)</tspan></tspan></text></a><a class="pie-item pie-pai-jailbreak" href="topics/pai-jailbreak/" aria-label="Jailbreaks &amp; red teaming of embodied agents: 8 papers (8%)"><path class="slice" d="M320,200 L264.0,103.0 A112,112 0 0 1 320.0,88.0 Z"><title>Jailbreaks &amp; red teaming of embodied agents: 8 papers (8%)</title></path><polyline class="leader" points="290.5,89.9 188.0,74.4 178.0,74.4"/><rect class="pie-hit" x="-26.0" y="60.9" width="200" height="27.0"/><text class="pie-label" text-anchor="end"><tspan x="174.0" y="72.4">Jailbreaks &amp; red teaming of</tspan><tspan x="174.0" y="84.4">embodied agents <tspan class="value">8 (8%)</tspan></tspan></text></a></svg>
+<figcaption>All attack papers by primary topic, largest first (clockwise from the top).</figcaption>
+</figure>
+</div>
+</article>
+</main>
+<footer>
+	Data from <a href="https://dblp.org">dblp</a> (CC0), 2017&ndash;2026, built 2026-12-03.
+	<a href="/awesome-adv-ml/pai/about/">Sources and rules</a> &middot; <a href="https://github.com/dynaroars/awesome-adv-ml">Code and data</a>
+</footer>
+<script src="/awesome-adv-ml/site.js?v=ec36abd782" defer></script>
+</body>
+</html>

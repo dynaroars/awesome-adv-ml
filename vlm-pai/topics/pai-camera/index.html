@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Camera perception attacks | Awesome Adv-ML</title>
+	<link rel="icon" href="/awesome-adv-ml/favicon.svg" type="image/svg+xml">
+	<script>try { var t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+	<link rel="stylesheet" type="text/css" href="/awesome-adv-ml/style.css?v=70cf5d9ca2">
+	<meta name="description" content="Camera perception attacks: Physical and digital adversarial examples against camera-based perception of autonomous vehicles, drones and robots: object, traffic-sign and lane detection, depth and optical-flow estimation, tracking, and latency attacks. 29 papers at top venues.">
+	<link rel="canonical" href="https://roars.dev/awesome-adv-ml/vlm-pai/topics/pai-camera/">
+	<meta property="og:site_name" content="Awesome Adv-ML">
+	<meta property="og:title" content="Camera perception attacks">
+	<meta property="og:description" content="Camera perception attacks: Physical and digital adversarial examples against camera-based perception of autonomous vehicles, drones and robots: object, traffic-sign and lane detection, depth and optical-flow estimation, tracking, and latency attacks. 29 papers at top venues.">
+	<meta property="og:url" content="https://roars.dev/awesome-adv-ml/vlm-pai/topics/pai-camera/">
+	<meta property="og:type" content="website">
+	<meta name="twitter:card" content="summary">
+	<meta name="robots" content="index, follow">
+</head>
+<body>
+<nav>
+	<span class="lang">
+<span class="area-view" role="group" aria-label="Areas shown"><span class="group-label">Areas:</span><a class="chip" href="/awesome-adv-ml/llm-vlm-pai/topics/pai-camera/" aria-pressed="false" title="Show LLM attacks">LLM</a><a class="chip" href="/awesome-adv-ml/pai/topics/pai-camera/" aria-pressed="true" title="Hide VLM attacks">VLM</a><a class="chip" href="/awesome-adv-ml/vlm-drl-pai/topics/pai-camera/" aria-pressed="false" title="Show DRL attacks">DRL</a><a class="chip" href="/awesome-adv-ml/vlm-t2i-pai/topics/pai-camera/" aria-pressed="false" title="Show T2I attacks">T2I</a><a class="chip" href="/awesome-adv-ml/vlm/topics/" aria-pressed="true" title="Hide PAI attacks">PAI</a><a class="chip" href="/awesome-adv-ml/vlm-pai-fl/topics/pai-camera/" aria-pressed="false" title="Show FL attacks">FL</a>
+</span>
+<button class="theme" type="button" title="Switch light and dark mode" aria-label="Switch light and dark mode">🌙</button></span>
+	<a class="site" href="/awesome-adv-ml/vlm-pai/"><img class="site-logo" src="/awesome-adv-ml/favicon.svg" alt="" width="22" height="22">Awesome Adv-ML</a>
+	<span class="links">
+	<a href="/awesome-adv-ml/vlm-pai/">Groups</a>
+	<a href="/awesome-adv-ml/vlm-pai/topics/" class="current">Topics</a>
+	<a href="/awesome-adv-ml/vlm-pai/papers/">Papers</a>
+	<a href="/awesome-adv-ml/vlm-pai/conferences/">Conferences</a>
+	<a href="/awesome-adv-ml/vlm-pai/about/">About</a>
+	</span>
+</nav>
+<main>
+<header><h1>Camera perception attacks</h1></header>
+<article>
+
+<p>Physical and digital adversarial examples against camera-based perception of autonomous vehicles, drones and robots: object, traffic-sign and lane detection, depth and optical-flow estimation, tracking, and latency attacks.</p>
+<p>31 attack papers in this topic.</p>
+<div class="fig-row clear">
+<figure>
+<svg class="chart" viewBox="0 0 640 400" role="img" aria-label="Camera perception attacks: attack papers per year by field"><defs><pattern id="pat-hash" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 3H6M3 0V6" class="pat-line"/></pattern><pattern id="pat-stripe" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V6" class="pat-line"/></pattern></defs><g class="key" data-series="ar-ml pat-hash" tabindex="0"><rect class="key-hit" x="31" y="3" width="36.8" height="18"/><rect class="ar-ml pat-hash" x="34" y="6" width="12" height="12"/><rect class="pat" x="34" y="6" width="12" height="12" fill="url(#pat-hash)"/><text x="52" y="16">ML</text></g><g class="key" data-series="ar-cv" tabindex="0"><rect class="key-hit" x="73.8" y="3" width="36.8" height="18"/><rect class="ar-cv" x="76.8" y="6" width="12" height="12"/><text x="94.8" y="16">CV</text></g><g class="key" data-series="ar-nlp" tabindex="0"><rect class="key-hit" x="116.6" y="3" width="43.2" height="18"/><rect class="ar-nlp" x="119.6" y="6" width="12" height="12"/><text x="137.6" y="16">NLP</text></g><g class="key" data-series="ar-sec" tabindex="0"><rect class="key-hit" x="165.8" y="3" width="43.2" height="18"/><rect class="ar-sec" x="168.8" y="6" width="12" height="12"/><text x="186.8" y="16">Sec</text></g><g class="key" data-series="ar-ai pat-stripe" tabindex="0"><rect class="key-hit" x="215.0" y="3" width="36.8" height="18"/><rect class="ar-ai pat-stripe" x="218.0" y="6" width="12" height="12"/><rect class="pat" x="218.0" y="6" width="12" height="12" fill="url(#pat-stripe)"/><text x="236.0" y="16">AI</text></g><g class="key" data-series="ar-ro" tabindex="0"><rect class="key-hit" x="257.8" y="3" width="43.2" height="18"/><rect class="ar-ro" x="260.8" y="6" width="12" height="12"/><text x="278.8" y="16">Rob</text></g><g class="key" data-series="ar-other" tabindex="0"><rect class="key-hit" x="307.0" y="3" width="88.0" height="18"/><rect class="ar-other" x="310.0" y="6" width="12" height="12"/><text x="328.0" y="16">Other (SE)</text></g><line class="axis" x1="34" y1="376.0" x2="630" y2="376.0"/><text x="28" y="380.0" text-anchor="end">0</text><line class="grid" x1="34" y1="307.6" x2="630" y2="307.6"/><text x="28" y="311.6" text-anchor="end">2</text><line class="grid" x1="34" y1="239.2" x2="630" y2="239.2"/><text x="28" y="243.2" text-anchor="end">4</text><line class="grid" x1="34" y1="170.8" x2="630" y2="170.8"/><text x="28" y="174.8" text-anchor="end">6</text><line class="grid" x1="34" y1="102.4" x2="630" y2="102.4"/><text x="28" y="106.4" text-anchor="end">8</text><line class="grid" x1="34" y1="34.0" x2="630" y2="34.0"/><text x="28" y="38.0" text-anchor="end">10</text><text x="63.8" y="393" text-anchor="middle">2017</text><text x="123.4" y="393" text-anchor="middle">2018</text><rect class="ar-cv seg" x="168.0" y="307.6" width="30.0" height="68.4"><title>2019, CV: 2 papers</title></rect><text class="value" x="183.0" y="302.6" text-anchor="middle">2</text><text x="183.0" y="393" text-anchor="middle">2019</text><rect class="ar-ml pat-hash seg" x="227.6" y="341.8" width="30.0" height="34.2"><title>2020, ML: 1 papers</title></rect><rect class="pat" x="227.6" y="341.8" width="30.0" height="34.2" fill="url(#pat-hash)"/><text class="value" x="242.6" y="336.8" text-anchor="middle">1</text><text x="242.6" y="393" text-anchor="middle">2020</text><rect class="ar-sec seg" x="287.2" y="273.4" width="30.0" height="102.6"><title>2021, Sec: 3 papers</title></rect><rect class="ar-ai pat-stripe seg" x="287.2" y="239.2" width="30.0" height="34.2"><title>2021, AI: 1 papers</title></rect><rect class="pat" x="287.2" y="239.2" width="30.0" height="34.2" fill="url(#pat-stripe)"/><text class="value" x="302.2" y="234.2" text-anchor="middle">4</text><text x="302.2" y="393" text-anchor="middle">2021</text><rect class="ar-cv seg" x="346.8" y="307.6" width="30.0" height="68.4"><title>2022, CV: 2 papers</title></rect><rect class="ar-sec seg" x="346.8" y="273.4" width="30.0" height="34.2"><title>2022, Sec: 1 papers</title></rect><rect class="ar-ro seg" x="346.8" y="239.2" width="30.0" height="34.2"><title>2022, Rob: 1 papers</title></rect><text class="value" x="361.8" y="234.2" text-anchor="middle">4</text><text x="361.8" y="393" text-anchor="middle">2022</text><rect class="ar-cv seg" x="406.4" y="341.8" width="30.0" height="34.2"><title>2023, CV: 1 papers</title></rect><rect class="ar-ro seg" x="406.4" y="307.6" width="30.0" height="34.2"><title>2023, Rob: 1 papers</title></rect><text class="value" x="421.4" y="302.6" text-anchor="middle">2</text><text x="421.4" y="393" text-anchor="middle">2023</text><rect class="ar-ml pat-hash seg" x="466.0" y="341.8" width="30.0" height="34.2"><title>2024, ML: 1 papers</title></rect><rect class="pat" x="466.0" y="341.8" width="30.0" height="34.2" fill="url(#pat-hash)"/><rect class="ar-cv seg" x="466.0" y="273.4" width="30.0" height="68.4"><title>2024, CV: 2 papers</title></rect><rect class="ar-sec seg" x="466.0" y="239.2" width="30.0" height="34.2"><title>2024, Sec: 1 papers</title></rect><rect class="ar-ai pat-stripe seg" x="466.0" y="170.8" width="30.0" height="68.4"><title>2024, AI: 2 papers</title></rect><rect class="pat" x="466.0" y="170.8" width="30.0" height="68.4" fill="url(#pat-stripe)"/><rect class="ar-ro seg" x="466.0" y="68.2" width="30.0" height="102.6"><title>2024, Rob: 3 papers</title></rect><text class="value" x="481.0" y="63.2" text-anchor="middle">9</text><text x="481.0" y="393" text-anchor="middle">2024</text><rect class="ar-ml pat-hash seg" x="525.6" y="341.8" width="30.0" height="34.2"><title>2025, ML: 1 papers</title></rect><rect class="pat" x="525.6" y="341.8" width="30.0" height="34.2" fill="url(#pat-hash)"/><rect class="ar-sec seg" x="525.6" y="239.2" width="30.0" height="102.6"><title>2025, Sec: 3 papers</title></rect><text class="value" x="540.6" y="234.2" text-anchor="middle">4</text><text x="540.6" y="393" text-anchor="middle">2025</text><rect class="ar-cv seg" x="585.2" y="307.6" width="30.0" height="68.4"><title>2026, CV: 2 papers</title></rect><rect class="ar-sec seg" x="585.2" y="273.4" width="30.0" height="34.2"><title>2026, Sec: 1 papers</title></rect><rect class="ar-ai pat-stripe seg" x="585.2" y="205.0" width="30.0" height="68.4"><title>2026, AI: 2 papers</title></rect><rect class="pat" x="585.2" y="205.0" width="30.0" height="68.4" fill="url(#pat-stripe)"/><text class="value" x="600.2" y="200.0" text-anchor="middle">5</text><text x="600.2" y="393" text-anchor="middle">2026</text></svg>
+<figcaption>Papers per year, by CSRankings field.</figcaption>
+</figure>
+<figure>
+<svg class="chart pie" viewBox="0 0 640 400" role="img" aria-label="Camera perception attacks: attack papers of the leading groups"><a class="pie-item pie-g0" href="../../groups/qi-alfred-chen/" aria-label="Qi Alfred Chen group: 7 papers (21%)"><path class="slice" d="M320,200 L320.0,60.0 A140,140 0 0 1 456.1,167.0 Z"><title>Qi Alfred Chen group: 7 papers (21%)</title></path><polyline class="leader" points="407.8,88.4 480.0,75.8 490.0,75.8"/><rect class="pie-hit" x="494.0" y="68.3" width="200" height="15.0"/><text class="pie-label" text-anchor="start"><tspan x="494.0" y="79.8">Qi Alfred Chen group <tspan class="value">7 (21%)</tspan></tspan></text></a><a class="pie-item pie-g1" href="../../groups/yang-zhang/" aria-label="TrustAIRLab: 3 papers (9%)"><path class="slice" d="M320,200 L456.1,167.0 A140,140 0 0 1 452.3,245.8 Z"><title>TrustAIRLab: 3 papers (9%)</title></path><polyline class="leader" points="461.8,206.8 480.0,207.5 490.0,207.5"/><rect class="pie-hit" x="494.0" y="200.0" width="200" height="15.0"/><text class="pie-label" text-anchor="start"><tspan x="494.0" y="211.5">TrustAIRLab <tspan class="value">3 (9%)</tspan></tspan></text></a><a class="pie-item pie-g2" href="../../groups/kaidi-xu/" aria-label="Kaidi Xu group: 3 papers (9%)"><path class="slice" d="M320,200 L452.3,245.8 A140,140 0 0 1 406.5,310.0 Z"><title>Kaidi Xu group: 3 papers (9%)</title></path><polyline class="leader" points="435.7,282.4 480.0,291.6 490.0,291.6"/><rect class="pie-hit" x="494.0" y="284.1" width="200" height="15.0"/><text class="pie-label" text-anchor="start"><tspan x="494.0" y="295.6">Kaidi Xu group <tspan class="value">3 (9%)</tspan></tspan></text></a><a class="pie-item pie-g3" href="../../groups/yinqian-zhang/" aria-label="Yinqian Zhang group: 2 papers (6%)"><path class="slice" d="M320,200 L406.5,310.0 A140,140 0 0 1 359.4,334.3 Z"><title>Yinqian Zhang group: 2 papers (6%)</title></path><polyline class="leader" points="385.1,326.2 480.0,340.4 490.0,340.4"/><rect class="pie-hit" x="494.0" y="332.9" width="200" height="15.0"/><text class="pie-label" text-anchor="start"><tspan x="494.0" y="344.4">Yinqian Zhang group <tspan class="value">2 (6%)</tspan></tspan></text></a><a class="pie-item pie-g4" href="../../groups/kwok-yan-lam/" aria-label="Kwok-Yan Lam group: 2 papers (6%)"><path class="slice" d="M320,200 L359.4,334.3 A140,140 0 0 1 306.7,339.4 Z"><title>Kwok-Yan Lam group: 2 papers (6%)</title></path><polyline class="leader" points="333.5,341.4 480.0,357.3 490.0,357.3"/><rect class="pie-hit" x="494.0" y="349.8" width="200" height="15.0"/><text class="pie-label" text-anchor="start"><tspan x="494.0" y="361.3">Kwok-Yan Lam group <tspan class="value">2 (6%)</tspan></tspan></text></a><a class="pie-item pie-rest" href="../" aria-label="Other groups: 16 papers (48%)"><path class="slice" d="M320,200 L306.7,339.4 A140,140 0 0 1 320.0,60.0 Z"><title>Other groups: 16 papers (48%)</title></path><polyline class="leader" points="178.2,193.2 160.0,192.5 150.0,192.5"/><rect class="pie-hit" x="-54.0" y="185.0" width="200" height="15.0"/><text class="pie-label" text-anchor="end"><tspan x="146.0" y="196.5">Other groups <tspan class="value">16 (48%)</tspan></tspan></text></a></svg>
+<figcaption>Papers by leading group, largest first (clockwise from the top).</figcaption>
+</figure>
+</div>
+<div class="fig-row">
+<div>
+<h2>Leading researchers</h2>
+<ol><li><a href="/awesome-adv-ml/vlm-pai/groups/qi-alfred-chen/">Qi Alfred Chen</a> <span class="note">(Qi Alfred Chen group)</span>: 7</li><li><a href="/awesome-adv-ml/vlm-pai/groups/qi-alfred-chen/">Ningfei Wang</a> <span class="note">(Qi Alfred Chen group)</span>: 6</li><li><a href="/awesome-adv-ml/vlm-pai/groups/qi-alfred-chen/">Takami Sato</a> <span class="note">(Qi Alfred Chen group)</span>: 4</li><li><a href="/awesome-adv-ml/vlm-pai/groups/yang-zhang/">Chao Shen</a> <span class="note">(TrustAIRLab)</span>: 3</li><li><a href="/awesome-adv-ml/vlm-pai/groups/kaidi-xu/">Kaidi Xu</a> <span class="note">(Kaidi Xu group)</span>: 3</li><li><a href="/awesome-adv-ml/vlm-pai/groups/yang-zhang/">Chen Ma</a> <span class="note">(TrustAIRLab)</span>: 2</li><li><a href="/awesome-adv-ml/vlm-pai/groups/yinqian-zhang/">Jun Luo</a> <span class="note">(Yinqian Zhang group)</span>: 2</li><li><a href="/awesome-adv-ml/vlm-pai/groups/qi-alfred-chen/">Yunpeng Luo</a> <span class="note">(Qi Alfred Chen group)</span>: 2</li><li><a href="/awesome-adv-ml/vlm-pai/groups/yang-zhang/">Zhengyu Zhao</a> <span class="note">(TrustAIRLab)</span>: 2</li><li><a href="/awesome-adv-ml/vlm-pai/groups/qi-alfred-chen/">Junjie Shen</a> <span class="note">(Qi Alfred Chen group)</span>: 2</li></ol>
+</div>
+<div>
+<h2>Leading groups</h2>
+<ol><li><a href="/awesome-adv-ml/vlm-pai/groups/qi-alfred-chen/">Qi Alfred Chen group</a>: 7</li><li><a href="/awesome-adv-ml/vlm-pai/groups/yang-zhang/">TrustAIRLab</a>: 3</li><li><a href="/awesome-adv-ml/vlm-pai/groups/kaidi-xu/">Kaidi Xu group</a>: 3</li><li><a href="/awesome-adv-ml/vlm-pai/groups/yinqian-zhang/">Yinqian Zhang group</a>: 2</li><li><a href="/awesome-adv-ml/vlm-pai/groups/kwok-yan-lam/">Kwok-Yan Lam group</a>: 2</li></ol>
+</div>
+</div>
+<h2>Papers</h2>
+
+<p class="table-tools"><span class="graph-view aw-view" role="group" aria-label="Papers shown" data-for="paper-ul"><button type="button" data-a="0" aria-pressed="true">All papers (31)</button><button type="button" data-a="1" aria-pressed="false" title="Papers the conference chose for an oral, a spotlight or a highlight">Oral, spotlight or highlight 🎉 (1)</button></span><span class="graph-view sort-view" role="group" aria-label="Order" data-for="paper-ul"><button type="button" data-s="d" aria-pressed="true">Newest</button><button type="button" data-s="c" aria-pressed="false">Most cited</button></span></p>
+<ul class="papers" id="paper-ul">
+	<li id="li2026saber" data-aw data-c="2" data-d="202606">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-pai/conferences/cvpr/"><span class="tag accepted">CVPR 2026</span></a> <span class="tag other">highlight</span> 🎉
+		<a class="tag-link" href="/awesome-adv-ml/vlm-pai/topics/pai-camera/"><span class="tag other">Camera perception attacks</span></a>
+		<a href="https://dblp.org/rec/conf/cvpr/LiXHWZD26">SABER: Spatially Consistent 3D Universal Adversarial Objects for BEV Detectors</a> <span class="note">(<a href="https://arxiv.org/abs/2505.22499">arXiv</a>)</span> <span class="note cites">&middot; 2 citations</span>
+		<br><span class="authors">Aixuan Li, Mochu Xiang, Bosen Hou, Zhexiong Wan, Jing Zhang, Yuchao Dai</span>
+	</li>
+	<li id="li2026banshee" data-c="0" data-d="202605">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-pai/conferences/sp/"><span class="tag accepted">S&amp;P 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-pai/topics/pai-camera/"><span class="tag other">Camera perception attacks</span></a>
+		<a href="https://doi.org/10.1109/sp63933.2026.00129">Banshee: Target Switch Attacks on Gimbal-Stabilized Visual Tracking Systems via Acoustic Injection</a> <span class="note cites">&middot; 0 citations</span>
+		<br><span class="authors">Jiarui Li, Joseph Brewington, Qingzhao Zhang, <a href="/awesome-adv-ml/vlm-pai/groups/chaowei-xiao/">Zhuoqing Mao</a></span>
+	</li>
+	<li id="zhao2026cheating" data-c="3" data-d="202601">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-pai/conferences/aaai/"><span class="tag accepted">AAAI 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-pai/topics/pai-camera/"><span class="tag other">Camera perception attacks</span></a>
+		<a href="https://doi.org/10.1609/aaai.v40i16.38320">Cheating Stereo Matching in Full-Scale: Physical Adversarial Attack Against Binocular Depth Estimation in Autonomous Driving</a> <span class="note">(<a href="https://arxiv.org/abs/2511.14386">arXiv</a>)</span> <span class="note cites">&middot; 3 citations</span>
+		<br><span class="authors">Kangqiao Zhao, Shuo Huai, <a href="/awesome-adv-ml/vlm-pai/groups/yinqian-zhang/">Xurui Song</a>, <a href="/awesome-adv-ml/vlm-pai/groups/yinqian-zhang/">Jun Luo</a></span>
+	</li>
+	<li id="wang2026invisible" data-c="3" data-d="202601">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-pai/conferences/aaai/"><span class="tag accepted">AAAI 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-pai/topics/pai-camera/"><span class="tag other">Camera perception attacks</span></a>
+		<a href="https://doi.org/10.1609/aaai.v40i12.37955">Invisible Triggers, Visible Threats! Road-Style Adversarial Creation Attack for Visual 3D Detection in Autonomous Driving</a> <span class="note cites">&middot; 3 citations</span>
+		<br><span class="authors">Jian Wang, Lijun He, Yixing Yong, Haixia Bi, Fan Li</span>
+	</li>
+	<li id="yuan2025fluorescent" data-c="22" data-d="202512">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-pai/conferences/neurips/"><span class="tag accepted">NeurIPS 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-pai/topics/pai-camera/"><span class="tag other">Camera perception attacks</span></a>
+		<a href="https://dblp.org/rec/conf/nips/YuanHLXJNZF25">The Fluorescent Veil: A Stealthy and Effective Physical Adversarial Patch Against Traffic Sign Recognition</a> <span class="note cites">&middot; 22 citations</span>
+		<br><span class="authors">Shuai Yuan, <a href="/awesome-adv-ml/vlm-pai/groups/kwok-yan-lam/">Xingshuo Han</a>, Hongwei Li, Guowen Xu, <a href="/awesome-adv-ml/vlm-pai/groups/wenbo-jiang/">Wenbo Jiang</a>, Tao Ni, Qingchuan Zhao, Yuguang Fang</span>
+	</li>
+	<li id="ma2025controlloc" data-c="18" data-d="202510">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-pai/conferences/ccs/"><span class="tag accepted">CCS 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-pai/topics/pai-camera/"><span class="tag other">Camera perception attacks</span></a>
+		<a href="https://doi.org/10.1145/3719027.3744842">ControlLoc: Physical-World Hijacking Attack on Camera-based Perception in Autonomous Driving</a> <span class="note cites">&middot; 18 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/vlm-pai/groups/yang-zhang/">Chen Ma</a>, <a href="/awesome-adv-ml/vlm-pai/groups/qi-alfred-chen/">Ningfei Wang</a>, <a href="/awesome-adv-ml/vlm-pai/groups/yang-zhang/">Zhengyu Zhao</a>, <a href="/awesome-adv-ml/vlm-pai/groups/yang-zhang/">Qian Wang</a>, <a href="/awesome-adv-ml/vlm-pai/groups/qi-alfred-chen/">Qi Alfred Chen</a>, <a href="/awesome-adv-ml/vlm-pai/groups/yang-zhang/">Chao Shen</a></span>
+	</li>
+	<li id="muller2025investigating" data-c="21" data-d="202505">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-pai/conferences/sp/"><span class="tag accepted">S&amp;P 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-pai/topics/pai-camera/"><span class="tag other">Camera perception attacks</span></a>
+		<a href="https://doi.org/10.1109/sp61157.2025.00236">Investigating Physical Latency Attacks Against Camera-Based Perception</a> <span class="note cites">&middot; 21 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/vlm-pai/groups/ming-li/">Raymond Muller</a>, <a href="/awesome-adv-ml/vlm-pai/groups/ming-li/">Ruoyu Song</a>, <a href="/awesome-adv-ml/vlm-pai/groups/ming-li/">Chenyi Wang</a>, Yuxia Zhan, <a href="/awesome-adv-ml/vlm-pai/groups/ming-li/">Jean-Philippe Monteuuis</a>, <a href="/awesome-adv-ml/vlm-pai/groups/ming-li/">Yanmao Man</a>, <a href="/awesome-adv-ml/vlm-pai/groups/ming-li/">Ming Li</a>, <a href="/awesome-adv-ml/vlm-pai/groups/ming-li/">Ryan M. Gerdes</a>, <a href="/awesome-adv-ml/vlm-pai/groups/ming-li/">Jonathan Petit</a>, <a href="/awesome-adv-ml/vlm-pai/groups/ming-li/">Z. Berkay Celik</a></span>
+	</li>
+	<li id="wang2025revisiting" data-c="30" data-d="202502">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-pai/conferences/ndss/"><span class="tag accepted">NDSS 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-pai/topics/pai-camera/"><span class="tag other">Camera perception attacks</span></a>
+		<a href="https://dblp.org/rec/conf/ndss/WangXSLXC25">Revisiting Physical-World Adversarial Attack on Traffic Sign Recognition: A Commercial Systems Perspective</a> <span class="note cites">&middot; 30 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/vlm-pai/groups/qi-alfred-chen/">Ningfei Wang</a>, <a href="/awesome-adv-ml/vlm-pai/groups/qi-alfred-chen/">Shaoyuan Xie</a>, <a href="/awesome-adv-ml/vlm-pai/groups/qi-alfred-chen/">Takami Sato</a>, <a href="/awesome-adv-ml/vlm-pai/groups/qi-alfred-chen/">Yunpeng Luo</a>, <a href="/awesome-adv-ml/vlm-pai/groups/kaidi-xu/">Kaidi Xu</a>, <a href="/awesome-adv-ml/vlm-pai/groups/qi-alfred-chen/">Qi Alfred Chen</a></span>
+	</li>
+	<li id="liu2024beware" data-c="19" data-d="202412">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-pai/conferences/neurips/"><span class="tag accepted">NeurIPS 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-pai/topics/pai-camera/"><span class="tag other">Camera perception attacks</span></a>
+		<a href="https://dblp.org/rec/conf/nips/LiuWWHGX024">Beware of Road Markings: A New Adversarial Patch Attack to Monocular Depth Estimation</a> <span class="note cites">&middot; 19 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/vlm-pai/groups/kwok-yan-lam/">Hangcheng Liu</a>, Zhenhu Wu, <a href="/awesome-adv-ml/vlm-pai/groups/lei-sha/">Hao Wang</a>, <a href="/awesome-adv-ml/vlm-pai/groups/kwok-yan-lam/">Xingshuo Han</a>, <a href="/awesome-adv-ml/vlm-pai/groups/tianwei-zhang/">Shangwei Guo</a>, <a href="/awesome-adv-ml/vlm-pai/groups/tianwei-zhang/">Tao Xiang</a>, <a href="/awesome-adv-ml/vlm-pai/groups/tianwei-zhang/">Tianwei Zhang</a></span>
+	</li>
+	<li id="li2024adv3d" data-c="28" data-d="202410">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-pai/conferences/iros/"><span class="tag accepted">IROS 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-pai/topics/pai-camera/"><span class="tag other">Camera perception attacks</span></a>
+		<a href="https://doi.org/10.1109/iros58592.2024.10801323">Adv3D: Generating 3D Adversarial Examples for 3D Object Detection in Driving Scenarios with NeRF</a> <span class="note cites">&middot; 28 citations</span>
+		<br><span class="authors">Leheng Li, Qing Lian, Ying-Cong Chen</span>
+	</li>
+	<li id="guesmi2024ssap" data-c="15" data-d="202410">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-pai/conferences/iros/"><span class="tag accepted">IROS 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-pai/topics/pai-camera/"><span class="tag other">Camera perception attacks</span></a>
+		<a href="https://doi.org/10.1109/iros58592.2024.10802252">SSAP: A Shape-Sensitive Adversarial Patch for Comprehensive Disruption of Monocular Depth Estimation in Autonomous Navigation Applications</a> <span class="note cites">&middot; 15 citations</span>
+		<br><span class="authors">Amira Guesmi, Muhammad Abdullah Hanif, <a href="/awesome-adv-ml/vlm-pai/groups/nael-b-abu-ghazaleh/">Ihsen Alouani</a>, Bassem Ouni, Muhammad Shafique</span>
+	</li>
+	<li id="zheng2024pi" data-c="-1" data-d="202408">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-pai/conferences/uss/"><span class="tag accepted">USENIX Security 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-pai/topics/pai-camera/"><span class="tag other">Camera perception attacks</span></a>
+		<a href="https://dblp.org/rec/conf/uss/ZhengHTZ0024">pi-Jack: Physical-World Adversarial Attack on Monocular Depth Estimation with Perspective Hijacking</a>
+		<br><span class="authors">Tianyue Zheng, Jingzhi Hu, Rui Tan, <a href="/awesome-adv-ml/vlm-pai/groups/yinqian-zhang/">Yinqian Zhang</a>, Ying He, <a href="/awesome-adv-ml/vlm-pai/groups/yinqian-zhang/">Jun Luo</a></span>
+	</li>
+	<li id="chahe2024dynamic" data-c="45" data-d="202407">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-pai/conferences/rss/"><span class="tag accepted">RSS 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-pai/topics/pai-camera/"><span class="tag other">Camera perception attacks</span></a>
+		<a href="https://doi.org/10.15607/rss.2024.xx.076">Dynamic Adversarial Attacks on Autonomous Driving Systems</a> <span class="note cites">&middot; 45 citations</span>
+		<br><span class="authors">Amirhosein Chahe, <a href="/awesome-adv-ml/vlm-pai/groups/jindong-gu/">Chenan Wang</a>, Abhishek Jeyapratap, <a href="/awesome-adv-ml/vlm-pai/groups/kaidi-xu/">Kaidi Xu</a>, Lifeng Zhou</span>
+	</li>
+	<li id="sato2024intriguing" data-c="16" data-d="202406">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-pai/conferences/cvpr/"><span class="tag accepted">CVPR 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-pai/topics/pai-camera/"><span class="tag other">Camera perception attacks</span></a>
+		<a href="https://doi.org/10.1109/cvpr52733.2024.02326">Intriguing Properties of Diffusion Models: An Empirical Study of the Natural Attack Capability in Text-to-Image Generative Models</a> <span class="note cites">&middot; 16 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/vlm-pai/groups/qi-alfred-chen/">Takami Sato</a>, <a href="/awesome-adv-ml/vlm-pai/groups/qi-alfred-chen/">Justin Yue</a>, Nanze Chen, <a href="/awesome-adv-ml/vlm-pai/groups/qi-alfred-chen/">Ningfei Wang</a>, <a href="/awesome-adv-ml/vlm-pai/groups/qi-alfred-chen/">Qi Alfred Chen</a></span>
+	</li>
+	<li id="zheng2024physical" data-c="115" data-d="202406">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-pai/conferences/cvpr/"><span class="tag accepted">CVPR 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-pai/topics/pai-camera/"><span class="tag other">Camera perception attacks</span></a>
+		<a href="https://doi.org/10.1109/cvpr52733.2024.02308">Physical 3D Adversarial Attacks against Monocular Depth Estimation in Autonomous Driving</a> <span class="note cites">&middot; 115 citations</span>
+		<br><span class="authors">Junhao Zheng, <a href="/awesome-adv-ml/vlm-pai/groups/yang-zhang/">Chenhao Lin</a>, Jiahao Sun, <a href="/awesome-adv-ml/vlm-pai/groups/yang-zhang/">Zhengyu Zhao</a>, Qian Li, <a href="/awesome-adv-ml/vlm-pai/groups/yang-zhang/">Chao Shen</a></span>
+	</li>
+	<li id="ma2024slowtrack" data-c="62" data-d="202402">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-pai/conferences/aaai/"><span class="tag accepted">AAAI 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-pai/topics/pai-camera/"><span class="tag other">Camera perception attacks</span></a>
+		<a href="https://doi.org/10.1609/aaai.v38i5.28200">SlowTrack: Increasing the Latency of Camera-Based Perception in Autonomous Driving Using Adversarial Examples</a> <span class="note cites">&middot; 62 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/vlm-pai/groups/yang-zhang/">Chen Ma</a>, <a href="/awesome-adv-ml/vlm-pai/groups/qi-alfred-chen/">Ningfei Wang</a>, <a href="/awesome-adv-ml/vlm-pai/groups/qi-alfred-chen/">Qi Alfred Chen</a>, <a href="/awesome-adv-ml/vlm-pai/groups/yang-zhang/">Chao Shen</a></span>
+	</li>
+	<li id="wang2023does" data-c="86" data-d="202310">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-pai/conferences/iccv/"><span class="tag accepted">ICCV 2023</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-pai/topics/pai-camera/"><span class="tag other">Camera perception attacks</span></a>
+		<a href="https://doi.org/10.1109/iccv51070.2023.00407">Does Physical Adversarial Example Really Matter to Autonomous Driving? Towards System-Level Effect of Adversarial Object Evasion Attack</a> <span class="note cites">&middot; 86 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/vlm-pai/groups/qi-alfred-chen/">Ningfei Wang</a>, <a href="/awesome-adv-ml/vlm-pai/groups/qi-alfred-chen/">Yunpeng Luo</a>, <a href="/awesome-adv-ml/vlm-pai/groups/qi-alfred-chen/">Takami Sato</a>, <a href="/awesome-adv-ml/vlm-pai/groups/kaidi-xu/">Kaidi Xu</a>, <a href="/awesome-adv-ml/vlm-pai/groups/qi-alfred-chen/">Qi Alfred Chen</a></span>
+	</li>
+	<li id="shrestha2023towards" data-c="46" data-d="202310">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-pai/conferences/iros/"><span class="tag accepted">IROS 2023</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-pai/topics/pai-camera/"><span class="tag other">Camera perception attacks</span></a>
+		<a href="https://doi.org/10.1109/iros55552.2023.10342460">Towards a Robust Adversarial Patch Attack Against Unmanned Aerial Vehicles Object Detection</a> <span class="note cites">&middot; 46 citations</span>
+		<br><span class="authors">Samridha Shrestha, Saurabh Pathak, Eduardo K. Viegas</span>
+	</li>
+	<li id="schmalfuss2022perturbation" data-c="28" data-d="202210">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-pai/conferences/eccv/"><span class="tag accepted">ECCV 2022</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-pai/topics/pai-camera/"><span class="tag other">Camera perception attacks</span></a>
+		<a href="https://doi.org/10.1007/978-3-031-20047-2_11">A Perturbation-Constrained Adversarial Attack for Evaluating the Robustness of Optical Flow</a> <span class="note cites">&middot; 28 citations</span>
+		<br><span class="authors">Jenny Schmalfuss, Philipp Scholze, Andrés Bruhn</span>
+	</li>
+	<li id="cheng2022physical" data-c="161" data-d="202210">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-pai/conferences/eccv/"><span class="tag accepted">ECCV 2022</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-pai/topics/pai-camera/"><span class="tag other">Camera perception attacks</span></a>
+		<a href="https://doi.org/10.1007/978-3-031-19839-7_30">Physical Attack on Monocular Depth Estimation with Optimal Adversarial Patches</a> <span class="note cites">&middot; 161 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/vlm-pai/groups/xiangyu-zhang/">Zhiyuan Cheng</a>, <a href="/awesome-adv-ml/vlm-pai/groups/xiangyu-zhang/">James Chenhao Liang</a>, <a href="/awesome-adv-ml/vlm-pai/groups/xiangyu-zhang/">Hongjun Choi</a>, <a href="/awesome-adv-ml/vlm-pai/groups/xiangyu-zhang/">Guanhong Tao</a>, Zhiwen Cao, <a href="/awesome-adv-ml/vlm-pai/groups/xiangyu-zhang/">Dongfang Liu</a>, <a href="/awesome-adv-ml/vlm-pai/groups/xiangyu-zhang/">Xiangyu Zhang</a></span>
+	</li>
+	<li id="fu2022ad2attack" data-c="42" data-d="202205">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-pai/conferences/icra/"><span class="tag accepted">ICRA 2022</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-pai/topics/pai-camera/"><span class="tag other">Camera perception attacks</span></a>
+		<a href="https://doi.org/10.1109/icra46639.2022.9812056">Ad2Attack: Adaptive Adversarial Attack on Real-Time UAV Tracking</a> <span class="note">(<a href="https://arxiv.org/abs/2203.01516">arXiv</a>)</span> <span class="note cites">&middot; 42 citations</span>
+		<br><span class="authors">Changhong Fu, Sihang Li, Xinnan Yuan, Junjie Ye, Ziang Cao, Fangqiang Ding</span>
+	</li>
+	<li id="jia2022fooling" data-c="104" data-d="202202">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-pai/conferences/ndss/"><span class="tag accepted">NDSS 2022</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-pai/topics/pai-camera/"><span class="tag other">Camera perception attacks</span></a>
+		<a href="https://dblp.org/rec/conf/ndss/JiaLZL0022">Fooling the Eyes of Autonomous Vehicles: Robust Physical Adversarial Examples Against Traffic Sign Recognition Systems</a> <span class="note cites">&middot; 104 citations</span>
+		<br><span class="authors">Wei Jia, Zhaojun Lu, Haichun Zhang, Zhenglin Liu, Jie Wang, Gang Qu</span>
+	</li>
+	<li id="wang2021i" data-c="128" data-d="202111">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-pai/conferences/ccs/"><span class="tag accepted">CCS 2021</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-pai/topics/pai-camera/"><span class="tag other">Camera perception attacks</span></a>
+		<a href="https://doi.org/10.1145/3460120.3484766">I Can See the Light: Attacks on Autonomous Vehicles Using Invisible Lights</a> <span class="note cites">&middot; 128 citations</span>
+		<br><span class="authors">Wei Wang, Yao Yao, Xin Liu, Xiang Li, Pei Hao, Ting Zhu</span>
+	</li>
+	<li id="sato2021dirty" data-c="136" data-d="202108">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-pai/conferences/uss/"><span class="tag accepted">USENIX Security 2021</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-pai/topics/pai-camera/"><span class="tag other">Camera perception attacks</span></a>
+		<a href="https://dblp.org/rec/conf/uss/Sato0WJLC21">Dirty Road Can Attack: Security of Deep Learning based Automated Lane Centering under Physical-World Attack</a> <span class="note">(<a href="https://arxiv.org/abs/2009.06701">arXiv</a>)</span> <span class="note cites">&middot; 136 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/vlm-pai/groups/qi-alfred-chen/">Takami Sato</a>, <a href="/awesome-adv-ml/vlm-pai/groups/qi-alfred-chen/">Junjie Shen</a>, <a href="/awesome-adv-ml/vlm-pai/groups/qi-alfred-chen/">Ningfei Wang</a>, <a href="/awesome-adv-ml/vlm-pai/groups/qi-alfred-chen/">Yunhan Jia</a>, Xue Lin, <a href="/awesome-adv-ml/vlm-pai/groups/qi-alfred-chen/">Qi Alfred Chen</a></span>
+	</li>
+	<li id="jing2021too" data-c="111" data-d="202108">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-pai/conferences/uss/"><span class="tag accepted">USENIX Security 2021</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-pai/topics/pai-camera/"><span class="tag other">Camera perception attacks</span></a>
+		<a href="https://dblp.org/rec/conf/uss/Jing0D0L0NW21">Too Good to Be Safe: Tricking Lane Detection in Autonomous Driving with Crafted Perturbations</a> <span class="note cites">&middot; 111 citations</span>
+		<br><span class="authors">Pengfei Jing, Qiyi Tang, Yuefeng Du, Lei Xue, <a href="/awesome-adv-ml/vlm-pai/groups/yang-liu/">Xiapu Luo</a>, <a href="/awesome-adv-ml/vlm-pai/groups/yang-liu/">Ting Wang</a>, <a href="/awesome-adv-ml/vlm-pai/groups/yang-liu/">Sen Nie</a>, Shi Wu</span>
+	</li>
+	<li id="ding2021towards" data-c="46" data-d="202102">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-pai/conferences/aaai/"><span class="tag accepted">AAAI 2021</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-pai/topics/pai-camera/"><span class="tag other">Camera perception attacks</span></a>
+		<a href="https://doi.org/10.1609/aaai.v35i2.16211">Towards Universal Physical Attacks on Single Object Tracking</a> <span class="note cites">&middot; 46 citations</span>
+		<br><span class="authors">Li Ding, Yongwei Wang, <a href="/awesome-adv-ml/vlm-pai/groups/z-jane-wang/">Kaiwen Yuan</a>, Minyang Jiang, Ping Wang, Hua Huang, <a href="/awesome-adv-ml/vlm-pai/groups/z-jane-wang/">Z. Jane Wang</a></span>
+	</li>
+	<li id="jia2020fooling" data-c="-1" data-d="202004">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-pai/conferences/iclr/"><span class="tag accepted">ICLR 2020</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-pai/topics/pai-camera/"><span class="tag other">Camera perception attacks</span></a>
+		<a href="https://dblp.org/rec/conf/iclr/JiaLSCCZW20">Fooling Detection Alone is Not Enough: Adversarial Attack against Multiple Object Tracking</a>
+		<br><span class="authors"><a href="/awesome-adv-ml/vlm-pai/groups/qi-alfred-chen/">Yunhan Jia</a>, Yantao Lu, <a href="/awesome-adv-ml/vlm-pai/groups/qi-alfred-chen/">Junjie Shen</a>, <a href="/awesome-adv-ml/vlm-pai/groups/qi-alfred-chen/">Qi Alfred Chen</a>, Hao Chan, Zhenyu Zhong, Tao Wei</span>
+	</li>
+	<li id="ranjan2019attacking" data-c="102" data-d="201910">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-pai/conferences/iccv/"><span class="tag accepted">ICCV 2019</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-pai/topics/pai-camera/"><span class="tag other">Camera perception attacks</span></a>
+		<a href="https://doi.org/10.1109/iccv.2019.00249">Attacking Optical Flow</a> <span class="note cites">&middot; 102 citations</span>
+		<br><span class="authors">Anurag Ranjan, Joel Janai, Andreas Geiger, Michael J. Black</span>
+	</li>
+	<li id="wiyatno2019physical" data-c="97" data-d="201910">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-pai/conferences/iccv/"><span class="tag accepted">ICCV 2019</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-pai/topics/pai-camera/"><span class="tag other">Camera perception attacks</span></a>
+		<a href="https://doi.org/10.1109/iccv.2019.00492">Physical Adversarial Textures That Fool Visual Object Tracking</a> <span class="note cites">&middot; 97 citations</span>
+		<br><span class="authors">Rey Wiyatno, Anqi Xu</span>
+	</li>
+	<li id="liao2026towards" data-c="8" data-d="202606">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-pai/conferences/cvpr/"><span class="tag accepted">CVPR 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-pai/topics/pai-backdoor/"><span class="tag other">Backdoors &amp; poisoning</span></a><a class="tag-link" href="/awesome-adv-ml/vlm-pai/topics/pai-camera/"><span class="tag own">Camera perception attacks</span></a>
+		<a href="https://dblp.org/rec/conf/cvpr/LiaoCZHXDHD26">Towards Stealthy and Effective Backdoor Attacks on Lane Detection: A Naturalistic Data Poisoning Approach</a> <span class="note">(<a href="https://arxiv.org/abs/2508.15778">arXiv</a>)</span> <span class="note cites">&middot; 8 citations</span>
+		<br><span class="authors">Yifan Liao, <a href="/awesome-adv-ml/vlm-pai/groups/jin-song-dong/">Yuxin Cao</a>, Yedi Zhang, Wentao He, Yan Xiao, Xianglong Du, Zhiyong Huang, <a href="/awesome-adv-ml/vlm-pai/groups/jin-song-dong/">Jin Song Dong</a></span>
+	</li>
+	<li id="chaturvedi2024badfusion" data-c="15" data-d="202408">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-pai/conferences/ijcai/"><span class="tag accepted">IJCAI 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-pai/topics/pai-backdoor/"><span class="tag other">Backdoors &amp; poisoning</span></a><a class="tag-link" href="/awesome-adv-ml/vlm-pai/topics/pai-camera/"><span class="tag own">Camera perception attacks</span></a>
+		<a href="https://dblp.org/rec/conf/ijcai/Chaturvedi0ZHY24">BadFusion: 2D-Oriented Backdoor Attacks against 3D Object Detection</a> <span class="note cites">&middot; 15 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/vlm-pai/groups/lan-zhang/">Saket S. Chaturvedi</a>, <a href="/awesome-adv-ml/vlm-pai/groups/lan-zhang/">Lan Zhang</a>, <a href="/awesome-adv-ml/vlm-pai/groups/xiaoyong-yuan/">Wenbin Zhang</a>, <a href="/awesome-adv-ml/vlm-pai/groups/xiaoyong-yuan/">Pan He</a>, <a href="/awesome-adv-ml/vlm-pai/groups/xiaoyong-yuan/">Xiaoyong Yuan</a></span>
+	</li>
+</ul>
+
+</article>
+</main>
+<footer>
+	Data from <a href="https://dblp.org">dblp</a> (CC0), 2017&ndash;2026, built 2026-12-03.
+	<a href="/awesome-adv-ml/vlm-pai/about/">Sources and rules</a> &middot; <a href="https://github.com/dynaroars/awesome-adv-ml">Code and data</a>
+</footer>
+<script src="/awesome-adv-ml/site.js?v=ec36abd782" defer></script>
+</body>
+</html>

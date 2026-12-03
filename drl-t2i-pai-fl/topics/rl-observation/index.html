@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Observation &amp; state perturbation | Awesome Adv-ML</title>
+	<link rel="icon" href="/awesome-adv-ml/favicon.svg" type="image/svg+xml">
+	<script>try { var t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+	<link rel="stylesheet" type="text/css" href="/awesome-adv-ml/style.css?v=70cf5d9ca2">
+	<meta name="description" content="Observation & state perturbation: Test-time attacks that perturb what the agent observes: adversarial examples on observations and states, strategically timed and enchanting attacks, optimal and learned state adversaries, universal and physical perturbations. 18 papers at top venues.">
+	<link rel="canonical" href="https://roars.dev/awesome-adv-ml/drl-t2i-pai-fl/topics/rl-observation/">
+	<meta property="og:site_name" content="Awesome Adv-ML">
+	<meta property="og:title" content="Observation &amp; state perturbation">
+	<meta property="og:description" content="Observation & state perturbation: Test-time attacks that perturb what the agent observes: adversarial examples on observations and states, strategically timed and enchanting attacks, optimal and learned state adversaries, universal and physical perturbations. 18 papers at top venues.">
+	<meta property="og:url" content="https://roars.dev/awesome-adv-ml/drl-t2i-pai-fl/topics/rl-observation/">
+	<meta property="og:type" content="website">
+	<meta name="twitter:card" content="summary">
+	<meta name="robots" content="index, follow">
+</head>
+<body>
+<nav>
+	<span class="lang">
+<span class="area-view" role="group" aria-label="Areas shown"><span class="group-label">Areas:</span><a class="chip" href="/awesome-adv-ml/llm-drl-t2i-pai-fl/topics/rl-observation/" aria-pressed="false" title="Show LLM attacks">LLM</a><a class="chip" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/topics/rl-observation/" aria-pressed="false" title="Show VLM attacks">VLM</a><a class="chip" href="/awesome-adv-ml/t2i-pai-fl/topics/" aria-pressed="true" title="Hide DRL attacks">DRL</a><a class="chip" href="/awesome-adv-ml/drl-pai-fl/topics/rl-observation/" aria-pressed="true" title="Hide T2I attacks">T2I</a><a class="chip" href="/awesome-adv-ml/drl-t2i-fl/topics/rl-observation/" aria-pressed="true" title="Hide PAI attacks">PAI</a><a class="chip" href="/awesome-adv-ml/drl-t2i-pai/topics/rl-observation/" aria-pressed="true" title="Hide FL attacks">FL</a>
+</span>
+<button class="theme" type="button" title="Switch light and dark mode" aria-label="Switch light and dark mode">🌙</button></span>
+	<a class="site" href="/awesome-adv-ml/drl-t2i-pai-fl/"><img class="site-logo" src="/awesome-adv-ml/favicon.svg" alt="" width="22" height="22">Awesome Adv-ML</a>
+	<span class="links">
+	<a href="/awesome-adv-ml/drl-t2i-pai-fl/">Groups</a>
+	<a href="/awesome-adv-ml/drl-t2i-pai-fl/topics/" class="current">Topics</a>
+	<a href="/awesome-adv-ml/drl-t2i-pai-fl/papers/">Papers</a>
+	<a href="/awesome-adv-ml/drl-t2i-pai-fl/conferences/">Conferences</a>
+	<a href="/awesome-adv-ml/drl-t2i-pai-fl/about/">About</a>
+	</span>
+</nav>
+<main>
+<header><h1>Observation &amp; state perturbation</h1></header>
+<article>
+
+<p>Test-time attacks that perturb what the agent observes: adversarial examples on observations and states, strategically timed and enchanting attacks, optimal and learned state adversaries, universal and physical perturbations.</p>
+<p>23 attack papers in this topic.</p>
+<div class="fig-row clear">
+<figure>
+<svg class="chart" viewBox="0 0 640 400" role="img" aria-label="Observation &amp; state perturbation: attack papers per year by field"><defs><pattern id="pat-hash" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 3H6M3 0V6" class="pat-line"/></pattern><pattern id="pat-stripe" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V6" class="pat-line"/></pattern></defs><g class="key" data-series="ar-ml pat-hash" tabindex="0"><rect class="key-hit" x="31" y="3" width="36.8" height="18"/><rect class="ar-ml pat-hash" x="34" y="6" width="12" height="12"/><rect class="pat" x="34" y="6" width="12" height="12" fill="url(#pat-hash)"/><text x="52" y="16">ML</text></g><g class="key" data-series="ar-cv" tabindex="0"><rect class="key-hit" x="73.8" y="3" width="36.8" height="18"/><rect class="ar-cv" x="76.8" y="6" width="12" height="12"/><text x="94.8" y="16">CV</text></g><g class="key" data-series="ar-sec" tabindex="0"><rect class="key-hit" x="116.6" y="3" width="43.2" height="18"/><rect class="ar-sec" x="119.6" y="6" width="12" height="12"/><text x="137.6" y="16">Sec</text></g><g class="key" data-series="ar-ai pat-stripe" tabindex="0"><rect class="key-hit" x="165.8" y="3" width="36.8" height="18"/><rect class="ar-ai pat-stripe" x="168.8" y="6" width="12" height="12"/><rect class="pat" x="168.8" y="6" width="12" height="12" fill="url(#pat-stripe)"/><text x="186.8" y="16">AI</text></g><g class="key" data-series="ar-ro" tabindex="0"><rect class="key-hit" x="208.60000000000002" y="3" width="43.2" height="18"/><rect class="ar-ro" x="211.60000000000002" y="6" width="12" height="12"/><text x="229.60000000000002" y="16">Rob</text></g><g class="key" data-series="ar-other" tabindex="0"><rect class="key-hit" x="257.8" y="3" width="120.0" height="18"/><rect class="ar-other" x="260.8" y="6" width="12" height="12"/><text x="278.8" y="16">Other (NLP, SE)</text></g><line class="axis" x1="34" y1="376.0" x2="630" y2="376.0"/><text x="28" y="380.0" text-anchor="end">0</text><line class="grid" x1="34" y1="262.0" x2="630" y2="262.0"/><text x="28" y="266.0" text-anchor="end">2</text><line class="grid" x1="34" y1="148.0" x2="630" y2="148.0"/><text x="28" y="152.0" text-anchor="end">4</text><line class="grid" x1="34" y1="34.0" x2="630" y2="34.0"/><text x="28" y="38.0" text-anchor="end">6</text><rect class="ar-ai pat-stripe seg" x="48.8" y="319.0" width="30.0" height="57.0"><title>2017, AI: 1 papers</title></rect><rect class="pat" x="48.8" y="319.0" width="30.0" height="57.0" fill="url(#pat-stripe)"/><text class="value" x="63.8" y="314.0" text-anchor="middle">1</text><text x="63.8" y="393" text-anchor="middle">2017</text><text x="123.4" y="393" text-anchor="middle">2018</text><text x="183.0" y="393" text-anchor="middle">2019</text><rect class="ar-ml pat-hash seg" x="227.6" y="262.0" width="30.0" height="114.0"><title>2020, ML: 2 papers</title></rect><rect class="pat" x="227.6" y="262.0" width="30.0" height="114.0" fill="url(#pat-hash)"/><rect class="ar-ai pat-stripe seg" x="227.6" y="205.0" width="30.0" height="57.0"><title>2020, AI: 1 papers</title></rect><rect class="pat" x="227.6" y="205.0" width="30.0" height="57.0" fill="url(#pat-stripe)"/><text class="value" x="242.6" y="200.0" text-anchor="middle">3</text><text x="242.6" y="393" text-anchor="middle">2020</text><rect class="ar-ml pat-hash seg" x="287.2" y="319.0" width="30.0" height="57.0"><title>2021, ML: 1 papers</title></rect><rect class="pat" x="287.2" y="319.0" width="30.0" height="57.0" fill="url(#pat-hash)"/><text class="value" x="302.2" y="314.0" text-anchor="middle">1</text><text x="302.2" y="393" text-anchor="middle">2021</text><rect class="ar-ml pat-hash seg" x="346.8" y="262.0" width="30.0" height="114.0"><title>2022, ML: 2 papers</title></rect><rect class="pat" x="346.8" y="262.0" width="30.0" height="114.0" fill="url(#pat-hash)"/><rect class="ar-ai pat-stripe seg" x="346.8" y="91.0" width="30.0" height="171.0"><title>2022, AI: 3 papers</title></rect><rect class="pat" x="346.8" y="91.0" width="30.0" height="171.0" fill="url(#pat-stripe)"/><rect class="ar-ro seg" x="346.8" y="34.0" width="30.0" height="57.0"><title>2022, Rob: 1 papers</title></rect><text class="value" x="361.8" y="29.0" text-anchor="middle">6</text><text x="361.8" y="393" text-anchor="middle">2022</text><rect class="ar-ml pat-hash seg" x="406.4" y="262.0" width="30.0" height="114.0"><title>2023, ML: 2 papers</title></rect><rect class="pat" x="406.4" y="262.0" width="30.0" height="114.0" fill="url(#pat-hash)"/><text class="value" x="421.4" y="257.0" text-anchor="middle">2</text><text x="421.4" y="393" text-anchor="middle">2023</text><rect class="ar-ml pat-hash seg" x="466.0" y="262.0" width="30.0" height="114.0"><title>2024, ML: 2 papers</title></rect><rect class="pat" x="466.0" y="262.0" width="30.0" height="114.0" fill="url(#pat-hash)"/><rect class="ar-ai pat-stripe seg" x="466.0" y="205.0" width="30.0" height="57.0"><title>2024, AI: 1 papers</title></rect><rect class="pat" x="466.0" y="205.0" width="30.0" height="57.0" fill="url(#pat-stripe)"/><rect class="ar-ro seg" x="466.0" y="148.0" width="30.0" height="57.0"><title>2024, Rob: 1 papers</title></rect><text class="value" x="481.0" y="143.0" text-anchor="middle">4</text><text x="481.0" y="393" text-anchor="middle">2024</text><rect class="ar-ml pat-hash seg" x="525.6" y="319.0" width="30.0" height="57.0"><title>2025, ML: 1 papers</title></rect><rect class="pat" x="525.6" y="319.0" width="30.0" height="57.0" fill="url(#pat-hash)"/><rect class="ar-ai pat-stripe seg" x="525.6" y="262.0" width="30.0" height="57.0"><title>2025, AI: 1 papers</title></rect><rect class="pat" x="525.6" y="262.0" width="30.0" height="57.0" fill="url(#pat-stripe)"/><rect class="ar-ro seg" x="525.6" y="205.0" width="30.0" height="57.0"><title>2025, Rob: 1 papers</title></rect><text class="value" x="540.6" y="200.0" text-anchor="middle">3</text><text x="540.6" y="393" text-anchor="middle">2025</text><rect class="ar-cv seg" x="585.2" y="319.0" width="30.0" height="57.0"><title>2026, CV: 1 papers</title></rect><rect class="ar-ai pat-stripe seg" x="585.2" y="262.0" width="30.0" height="57.0"><title>2026, AI: 1 papers</title></rect><rect class="pat" x="585.2" y="262.0" width="30.0" height="57.0" fill="url(#pat-stripe)"/><rect class="ar-ro seg" x="585.2" y="205.0" width="30.0" height="57.0"><title>2026, Rob: 1 papers</title></rect><text class="value" x="600.2" y="200.0" text-anchor="middle">3</text><text x="600.2" y="393" text-anchor="middle">2026</text></svg>
+<figcaption>Papers per year, by CSRankings field.</figcaption>
+</figure>
+<figure>
+<svg class="chart pie" viewBox="0 0 640 400" role="img" aria-label="Observation &amp; state perturbation: attack papers of the leading groups"><a class="pie-item pie-g0" href="../../groups/yang-liu/" aria-label="Yang Liu group: 2 papers (11%)"><path class="slice" d="M320,200 L320.0,60.0 A140,140 0 0 1 410.0,92.8 Z"><title>Yang Liu group: 2 papers (11%)</title></path><polyline class="leader" points="368.6,66.6 480.0,51.5 490.0,51.5"/><rect class="pie-hit" x="494.0" y="44.0" width="200" height="15.0"/><text class="pie-label" text-anchor="start"><tspan x="494.0" y="55.5">Yang Liu group <tspan class="value">2 (11%)</tspan></tspan></text></a><a class="pie-item pie-g1" href="../../groups/jakob-nicolaus-foerster/" aria-label="Jakob Nicolaus Foerster group: 2 papers (11%)"><path class="slice" d="M320,200 L410.0,92.8 A140,140 0 0 1 457.9,175.7 Z"><title>Jakob Nicolaus Foerster group: 2 papers (11%)</title></path><polyline class="leader" points="443.0,129.0 480.0,121.0 490.0,121.0"/><rect class="pie-hit" x="494.0" y="107.5" width="200" height="27.0"/><text class="pie-label" text-anchor="start"><tspan x="494.0" y="119.0">Jakob Nicolaus Foerster group</tspan><tspan x="494.0" y="131.0"><tspan class="value">2 (11%)</tspan></tspan></text></a><a class="pie-item pie-g2" href="../../groups/huan-zhang/" aria-label="Huan Zhang group: 2 papers (11%)"><path class="slice" d="M320,200 L457.9,175.7 A140,140 0 0 1 441.2,270.0 Z"><title>Huan Zhang group: 2 papers (11%)</title></path><polyline class="leader" points="459.8,224.7 480.0,227.4 490.0,227.4"/><rect class="pie-hit" x="494.0" y="219.9" width="200" height="15.0"/><text class="pie-label" text-anchor="start"><tspan x="494.0" y="231.4">Huan Zhang group <tspan class="value">2 (11%)</tspan></tspan></text></a><a class="pie-item pie-rest" href="../" aria-label="Other groups: 12 papers (67%)"><path class="slice" d="M320,200 L441.2,270.0 A140,140 0 1 1 320.0,60.0 Z"><title>Other groups: 12 papers (67%)</title></path><polyline class="leader" points="197.0,271.0 160.0,279.0 150.0,279.0"/><rect class="pie-hit" x="-54.0" y="271.5" width="200" height="15.0"/><text class="pie-label" text-anchor="end"><tspan x="146.0" y="283.0">Other groups <tspan class="value">12 (67%)</tspan></tspan></text></a></svg>
+<figcaption>Papers by leading group, largest first (clockwise from the top).</figcaption>
+</figure>
+</div>
+<div class="fig-row">
+<div>
+<h2>Leading researchers</h2>
+<ol><li><a href="/awesome-adv-ml/drl-t2i-pai-fl/groups/huan-zhang/">Huan Zhang</a> <span class="note">(Huan Zhang group)</span>: 2</li><li><a href="/awesome-adv-ml/drl-t2i-pai-fl/groups/yang-liu/">Xiaofei Xie</a> <span class="note">(Yang Liu group)</span>: 2</li><li><a href="/awesome-adv-ml/drl-t2i-pai-fl/groups/jakob-nicolaus-foerster/">Jakob Nicolaus Foerster</a> <span class="note">(Jakob Nicolaus Foerster group)</span>: 2</li></ol>
+</div>
+<div>
+<h2>Leading groups</h2>
+<ol><li><a href="/awesome-adv-ml/drl-t2i-pai-fl/groups/yang-liu/">Yang Liu group</a>: 2</li><li><a href="/awesome-adv-ml/drl-t2i-pai-fl/groups/jakob-nicolaus-foerster/">Jakob Nicolaus Foerster group</a>: 2</li><li><a href="/awesome-adv-ml/drl-t2i-pai-fl/groups/huan-zhang/">Huan Zhang group</a>: 2</li></ol>
+</div>
+</div>
+<h2>Papers</h2>
+
+<p class="table-tools"><span class="graph-view aw-view" role="group" aria-label="Papers shown" data-for="paper-ul"><button type="button" data-a="0" aria-pressed="true">All papers (23)</button><button type="button" data-a="1" aria-pressed="false" title="Papers the conference chose for an oral, a spotlight or a highlight">Oral, spotlight or highlight 🎉 (1)</button></span><span class="graph-view sort-view" role="group" aria-label="Order" data-for="paper-ul"><button type="button" data-s="d" aria-pressed="true">Newest</button><button type="button" data-s="c" aria-pressed="false">Most cited</button></span></p>
+<ul class="papers" id="paper-ul">
+	<li id="huang2026seba" data-c="1" data-d="202606">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-pai-fl/conferences/cvpr/"><span class="tag accepted">CVPR 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-pai-fl/topics/rl-observation/"><span class="tag other">Observation &amp; state perturbation</span></a>
+		<a href="https://dblp.org/rec/conf/cvpr/HuangJLYH26">SEBA: Sample-Efficient Black-Box Attacks on Visual Reinforcement Learning</a> <span class="note">(<a href="https://arxiv.org/abs/2511.09681">arXiv</a>)</span> <span class="note cites">&middot; 1 citation</span>
+		<br><span class="authors">Tairan Huang, Yulin Jin, Junxu Liu, <a href="/awesome-adv-ml/drl-t2i-pai-fl/groups/haibo-hu/">Qingqing Ye</a>, <a href="/awesome-adv-ml/drl-t2i-pai-fl/groups/haibo-hu/">Haibo Hu</a></span>
+	</li>
+	<li id="chen2026multi" data-c="0" data-d="202606">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-pai-fl/conferences/icra/"><span class="tag accepted">ICRA 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-pai-fl/topics/rl-observation/"><span class="tag other">Observation &amp; state perturbation</span></a>
+		<a href="https://doi.org/10.1109/icra57385.2026.11697011">Multi-Dimensional Perturbation Strategies for Adversarial Attacks in Multi-Agent Deep Reinforcement Learning</a> <span class="note cites">&middot; 0 citations</span>
+		<br><span class="authors">Runwen Chen, Shuo Feng, Tianzhe Qi, Yucheng Shi, Xiaorong Hu, Yang Zhao, Bo Sun, Zhao Jin, Yizhe Luo, Mingliang Xu</span>
+	</li>
+	<li id="chen2026adversarial" data-c="7" data-d="202601">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-pai-fl/conferences/aaai/"><span class="tag accepted">AAAI 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-pai-fl/topics/rl-observation/"><span class="tag other">Observation &amp; state perturbation</span></a><a class="tag-link" href="/awesome-adv-ml/drl-t2i-pai-fl/topics/rl-policy/"><span class="tag own">Adversarial policies &amp; multi-agent attacks</span></a>
+		<a href="https://doi.org/10.1609/aaai.v40i35.40176">Adversarial Attack on Black-Box Multi-Agent by Adaptive Perturbation</a> <span class="note cites">&middot; 7 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/drl-t2i-pai-fl/groups/qing-wang/">Jianming Chen</a>, <a href="/awesome-adv-ml/drl-t2i-pai-fl/groups/qing-wang/">Yawen Wang</a>, <a href="/awesome-adv-ml/drl-t2i-pai-fl/groups/qing-wang/">Junjie Wang</a>, <a href="/awesome-adv-ml/drl-t2i-pai-fl/groups/yang-liu/">Xiaofei Xie</a>, Yuanzhe Hu, <a href="/awesome-adv-ml/drl-t2i-pai-fl/groups/qing-wang/">Qing Wang</a>, Fanjiang Xu</span>
+	</li>
+	<li id="sun2025diffusion" data-c="3" data-d="202512">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-pai-fl/conferences/neurips/"><span class="tag accepted">NeurIPS 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-pai-fl/topics/rl-observation/"><span class="tag other">Observation &amp; state perturbation</span></a>
+		<a href="https://dblp.org/rec/conf/nips/SunLDZ25">Diffusion Guided Adversarial State Perturbations in Reinforcement Learning</a> <span class="note cites">&middot; 3 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/drl-t2i-pai-fl/groups/zizhan-zheng/">Xiaolin Sun</a>, Feidi Liu, Zhengming Ding, <a href="/awesome-adv-ml/drl-t2i-pai-fl/groups/zizhan-zheng/">Zizhan Zheng</a></span>
+	</li>
+	<li id="zhang2025robust" data-c="19" data-d="202510">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-pai-fl/conferences/iros/"><span class="tag accepted">IROS 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-pai-fl/topics/rl-observation/"><span class="tag other">Observation &amp; state perturbation</span></a>
+		<a href="https://doi.org/10.1109/iros60139.2025.11246652">Robust Deep Reinforcement Learning in Robotics via Adaptive Gradient-Masked Adversarial Attacks</a> <span class="note cites">&middot; 19 citations</span>
+		<br><span class="authors">Zongyuan Zhang, Tianyang Duan, Zheng Lin, Dong Huang, Zihan Fang, Zekai Sun, Ling Xiong, Hongbin Liang, Heming Cui, Yong Cui, Yue Gao</span>
+	</li>
+	<li id="bai2025rat" data-c="32" data-d="202502">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-pai-fl/conferences/aaai/"><span class="tag accepted">AAAI 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-pai-fl/topics/rl-observation/"><span class="tag other">Observation &amp; state perturbation</span></a>
+		<a href="https://doi.org/10.1609/aaai.v39i15.33696">RAT: Adversarial Attacks on Deep Reinforcement Agents for Targeted Behaviors</a> <span class="note cites">&middot; 32 citations</span>
+		<br><span class="authors">Fengshuo Bai, Runze Liu, Yali Du, Ying Wen, Yaodong Yang</span>
+	</li>
+	<li id="franzmeyer2024illusory" data-aw data-c="21" data-d="202405">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-pai-fl/conferences/iclr/"><span class="tag accepted">ICLR 2024</span></a> <span class="tag other">spotlight</span> 🎉
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-pai-fl/topics/rl-observation/"><span class="tag other">Observation &amp; state perturbation</span></a><a class="tag-link" href="/awesome-adv-ml/drl-t2i-pai-fl/topics/rl-formal/"><span class="tag own">RL threat models &amp; formal definitions</span></a>
+		<a href="https://dblp.org/rec/conf/iclr/FranzmeyerMHF0B24">Illusory Attacks: Information-theoretic detectability matters in adversarial attacks</a> <span class="note">(<a href="https://arxiv.org/abs/2207.10170">arXiv</a>)</span> <span class="note cites">&middot; 21 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/drl-t2i-pai-fl/groups/yarin-gal/">Tim Franzmeyer</a>, <a href="/awesome-adv-ml/drl-t2i-pai-fl/groups/stephen-marcus-mcaleer/">Stephen Marcus McAleer</a>, <a href="/awesome-adv-ml/drl-t2i-pai-fl/groups/yarin-gal/">João F. Henriques</a>, <a href="/awesome-adv-ml/drl-t2i-pai-fl/groups/jakob-nicolaus-foerster/">Jakob Nicolaus Foerster</a>, <a href="/awesome-adv-ml/drl-t2i-pai-fl/groups/philip-torr/">Philip Torr</a>, <a href="/awesome-adv-ml/drl-t2i-pai-fl/groups/adel-bibi/">Adel Bibi</a>, <a href="/awesome-adv-ml/drl-t2i-pai-fl/groups/yarin-gal/">Christian Schroeder de Witt</a></span>
+	</li>
+	<li id="lu2023adversarial" data-c="7" data-d="202307">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-pai-fl/conferences/icml/"><span class="tag accepted">ICML 2023</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-pai-fl/topics/rl-observation/"><span class="tag other">Observation &amp; state perturbation</span></a><a class="tag-link" href="/awesome-adv-ml/drl-t2i-pai-fl/topics/rl-poisoning/"><span class="tag own">Reward &amp; data poisoning</span></a><a class="tag-link" href="/awesome-adv-ml/drl-t2i-pai-fl/topics/rl-policy/"><span class="tag own">Adversarial policies &amp; multi-agent attacks</span></a>
+		<a href="https://dblp.org/rec/conf/icml/0001WLF23">Adversarial Cheap Talk</a> <span class="note">(<a href="https://arxiv.org/abs/2211.11030">arXiv</a>)</span> <span class="note cites">&middot; 7 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/drl-t2i-pai-fl/groups/jakob-nicolaus-foerster/">Chris Lu</a>, <a href="/awesome-adv-ml/drl-t2i-pai-fl/groups/jakob-nicolaus-foerster/">Timon Willi</a>, <a href="/awesome-adv-ml/drl-t2i-pai-fl/groups/jakob-nicolaus-foerster/">Alistair Letcher</a>, <a href="/awesome-adv-ml/drl-t2i-pai-fl/groups/jakob-nicolaus-foerster/">Jakob Nicolaus Foerster</a></span>
+	</li>
+	<li id="liu2023robustness" data-c="61" data-d="202305">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-pai-fl/conferences/iclr/"><span class="tag accepted">ICLR 2023</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-pai-fl/topics/rl-observation/"><span class="tag other">Observation &amp; state perturbation</span></a><a class="tag-link" href="/awesome-adv-ml/drl-t2i-pai-fl/topics/rl-formal/"><span class="tag own">RL threat models &amp; formal definitions</span></a>
+		<a href="https://dblp.org/rec/conf/iclr/LiuGCZT0Z23">On the Robustness of Safe Reinforcement Learning under Observational Perturbations</a> <span class="note">(<a href="https://arxiv.org/abs/2205.14691">arXiv</a>)</span> <span class="note cites">&middot; 61 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/drl-t2i-pai-fl/groups/ding-zhao/">Zuxin Liu</a>, <a href="/awesome-adv-ml/drl-t2i-pai-fl/groups/ding-zhao/">Zijian Guo</a>, <a href="/awesome-adv-ml/drl-t2i-pai-fl/groups/ding-zhao/">Zhepeng Cen</a>, <a href="/awesome-adv-ml/drl-t2i-pai-fl/groups/huan-zhang/">Huan Zhang</a>, <a href="/awesome-adv-ml/drl-t2i-pai-fl/groups/ding-zhao/">Jie Tan</a>, <a href="/awesome-adv-ml/drl-t2i-pai-fl/groups/bo-li/">Bo Li</a>, <a href="/awesome-adv-ml/drl-t2i-pai-fl/groups/ding-zhao/">Ding Zhao</a></span>
+	</li>
+	<li id="lan2022alphazero" data-c="24" data-d="202212">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-pai-fl/conferences/neurips/"><span class="tag accepted">NeurIPS 2022</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-pai-fl/topics/rl-observation/"><span class="tag other">Observation &amp; state perturbation</span></a>
+		<a href="https://dblp.org/rec/conf/nips/Lan0W0WH22">Are AlphaZero-like Agents Robust to Adversarial Perturbations?</a> <span class="note cites">&middot; 24 citations</span>
+		<br><span class="authors">Li-Cheng Lan, <a href="/awesome-adv-ml/drl-t2i-pai-fl/groups/huan-zhang/">Huan Zhang</a>, Ti-Rong Wu, Meng-Yu Tsai, I-Chen Wu, <a href="/awesome-adv-ml/drl-t2i-pai-fl/groups/cho-jui-hsieh/">Cho-Jui Hsieh</a></span>
+	</li>
+	<li id="wan2022exploring" data-c="13" data-d="202207">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-pai-fl/conferences/ijcai/"><span class="tag accepted">IJCAI 2022</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-pai-fl/topics/rl-observation/"><span class="tag other">Observation &amp; state perturbation</span></a>
+		<a href="https://doi.org/10.24963/ijcai.2022/549">Exploring the Vulnerability of Deep Reinforcement Learning-based Emergency Control for Low Carbon Power Systems</a> <span class="note cites">&middot; 13 citations</span>
+		<br><span class="authors">Xu Wan, Lanting Zeng, Mingyang Sun</span>
+	</li>
+	<li id="buddareddygari2022targeted" data-c="19" data-d="202205">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-pai-fl/conferences/icra/"><span class="tag accepted">ICRA 2022</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-pai-fl/topics/rl-observation/"><span class="tag other">Observation &amp; state perturbation</span></a>
+		<a href="https://doi.org/10.1109/icra46639.2022.9811574">Targeted Attack on Deep RL-based Autonomous Driving with Learned Visual Patterns</a> <span class="note cites">&middot; 19 citations</span>
+		<br><span class="authors">Prasanth Buddareddygari, Travis Zhang, Yezhou Yang, Yi Ren</span>
+	</li>
+	<li id="sun2022who" data-c="98" data-d="202204">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-pai-fl/conferences/iclr/"><span class="tag accepted">ICLR 2022</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-pai-fl/topics/rl-observation/"><span class="tag other">Observation &amp; state perturbation</span></a><a class="tag-link" href="/awesome-adv-ml/drl-t2i-pai-fl/topics/rl-formal/"><span class="tag own">RL threat models &amp; formal definitions</span></a>
+		<a href="https://dblp.org/rec/conf/iclr/SunZLH22">Who Is the Strongest Enemy? Towards Optimal and Efficient Evasion Attacks in Deep RL</a> <span class="note">(<a href="https://arxiv.org/abs/2106.05087">arXiv</a>)</span> <span class="note cites">&middot; 98 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/drl-t2i-pai-fl/groups/furong-huang/">Yanchao Sun</a>, <a href="/awesome-adv-ml/drl-t2i-pai-fl/groups/furong-huang/">Ruijie Zheng</a>, <a href="/awesome-adv-ml/drl-t2i-pai-fl/groups/furong-huang/">Yongyuan Liang</a>, <a href="/awesome-adv-ml/drl-t2i-pai-fl/groups/furong-huang/">Furong Huang</a></span>
+	</li>
+	<li id="korkmaz2022deep" data-c="28" data-d="202202">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-pai-fl/conferences/aaai/"><span class="tag accepted">AAAI 2022</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-pai-fl/topics/rl-observation/"><span class="tag other">Observation &amp; state perturbation</span></a>
+		<a href="https://doi.org/10.1609/aaai.v36i7.20684">Deep Reinforcement Learning Policies Learn Shared Adversarial Features across MDPs</a> <span class="note cites">&middot; 28 citations</span>
+		<br><span class="authors">Ezgi Korkmaz</span>
+	</li>
+	<li id="yu2022natural" data-c="18" data-d="202202">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-pai-fl/conferences/aaai/"><span class="tag accepted">AAAI 2022</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-pai-fl/topics/rl-observation/"><span class="tag other">Observation &amp; state perturbation</span></a>
+		<a href="https://doi.org/10.1609/aaai.v36i8.20876">Natural Black-Box Adversarial Examples against Deep Reinforcement Learning</a> <span class="note cites">&middot; 18 citations</span>
+		<br><span class="authors">Mengran Yu, Shiliang Sun</span>
+	</li>
+	<li id="weng2020toward" data-c="38" data-d="202004">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-pai-fl/conferences/iclr/"><span class="tag accepted">ICLR 2020</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-pai-fl/topics/rl-observation/"><span class="tag other">Observation &amp; state perturbation</span></a><a class="tag-link" href="/awesome-adv-ml/drl-t2i-pai-fl/topics/rl-action/"><span class="tag own">Action, dynamics &amp; environment attacks</span></a>
+		<a href="https://dblp.org/rec/conf/iclr/WengDUXGSK20">Toward Evaluating Robustness of Deep Reinforcement Learning with Continuous Control</a> <span class="note cites">&middot; 38 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/drl-t2i-pai-fl/groups/pushmeet-kohli/">Tsui-Wei Weng</a>, <a href="/awesome-adv-ml/drl-t2i-pai-fl/groups/krishnamurthy-dj-dvijotham/">Krishnamurthy Dj Dvijotham</a>, <a href="/awesome-adv-ml/drl-t2i-pai-fl/groups/pushmeet-kohli/">Jonathan Uesato</a>, Kai Xiao, Sven Gowal, Robert Stanforth, <a href="/awesome-adv-ml/drl-t2i-pai-fl/groups/pushmeet-kohli/">Pushmeet Kohli</a></span>
+	</li>
+	<li id="sun2020stealthy" data-c="189" data-d="202002">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-pai-fl/conferences/aaai/"><span class="tag accepted">AAAI 2020</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-pai-fl/topics/rl-observation/"><span class="tag other">Observation &amp; state perturbation</span></a>
+		<a href="https://doi.org/10.1609/aaai.v34i04.6047">Stealthy and Efficient Adversarial Attacks against Deep Reinforcement Learning</a> <span class="note cites">&middot; 189 citations</span>
+		<br><span class="authors">Jianwen Sun, <a href="/awesome-adv-ml/drl-t2i-pai-fl/groups/tianwei-zhang/">Tianwei Zhang</a>, <a href="/awesome-adv-ml/drl-t2i-pai-fl/groups/yang-liu/">Xiaofei Xie</a>, <a href="/awesome-adv-ml/drl-t2i-pai-fl/groups/yang-liu/">Lei Ma</a>, Yan Zheng, <a href="/awesome-adv-ml/drl-t2i-pai-fl/groups/kwok-yan-lam/">Kangjie Chen</a>, <a href="/awesome-adv-ml/drl-t2i-pai-fl/groups/yang-liu/">Yang Liu</a></span>
+	</li>
+	<li id="lin2017tactics" data-c="554" data-d="201708">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-pai-fl/conferences/ijcai/"><span class="tag accepted">IJCAI 2017</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-pai-fl/topics/rl-observation/"><span class="tag other">Observation &amp; state perturbation</span></a>
+		<a href="https://doi.org/10.24963/ijcai.2017/525">Tactics of Adversarial Attack on Deep Reinforcement Learning Agents</a> <span class="note cites">&middot; 554 citations</span>
+		<br><span class="authors">Yen-Chen Lin, Zhang-Wei Hong, Yuan-Hong Liao, Meng-Li Shih, Ming-Yu Liu, Min Sun</span>
+	</li>
+	<li id="shi2024rethinking" data-c="45" data-d="202407">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-pai-fl/conferences/rss/"><span class="tag accepted">RSS 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-pai-fl/topics/rl-control/"><span class="tag other">Neural-controller attacks</span></a><a class="tag-link" href="/awesome-adv-ml/drl-t2i-pai-fl/topics/rl-observation/"><span class="tag own">Observation &amp; state perturbation</span></a><a class="tag-link" href="/awesome-adv-ml/drl-t2i-pai-fl/topics/rl-action/"><span class="tag own">Action, dynamics &amp; environment attacks</span></a>
+		<a href="https://doi.org/10.15607/rss.2024.xx.057">Rethinking Robustness Assessment: Adversarial Attacks on Learning-based Quadrupedal Locomotion Controllers</a> <span class="note cites">&middot; 45 citations</span>
+		<br><span class="authors">Fan Shi, Chong Zhang, Takahiro Miki, Joonho Lee, Marco Hutter, Stelian Coros</span>
+	</li>
+	<li id="liang2024game" data-c="22" data-d="202405">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-pai-fl/conferences/iclr/"><span class="tag accepted">ICLR 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-pai-fl/topics/rl-formal/"><span class="tag other">RL threat models &amp; formal definitions</span></a><a class="tag-link" href="/awesome-adv-ml/drl-t2i-pai-fl/topics/rl-observation/"><span class="tag own">Observation &amp; state perturbation</span></a>
+		<a href="https://dblp.org/rec/conf/iclr/LiangSZLESHM24">Game-Theoretic Robust Reinforcement Learning Handles Temporally-Coupled Perturbations</a> <span class="note">(<a href="https://arxiv.org/abs/2307.12062">arXiv</a>)</span> <span class="note cites">&middot; 22 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/drl-t2i-pai-fl/groups/furong-huang/">Yongyuan Liang</a>, <a href="/awesome-adv-ml/drl-t2i-pai-fl/groups/furong-huang/">Yanchao Sun</a>, <a href="/awesome-adv-ml/drl-t2i-pai-fl/groups/furong-huang/">Ruijie Zheng</a>, <a href="/awesome-adv-ml/drl-t2i-pai-fl/groups/furong-huang/">Xiangyu Liu</a>, <a href="/awesome-adv-ml/drl-t2i-pai-fl/groups/stephen-marcus-mcaleer/">Benjamin Eysenbach</a>, <a href="/awesome-adv-ml/drl-t2i-pai-fl/groups/stephen-marcus-mcaleer/">Tuomas Sandholm</a>, <a href="/awesome-adv-ml/drl-t2i-pai-fl/groups/furong-huang/">Furong Huang</a>, <a href="/awesome-adv-ml/drl-t2i-pai-fl/groups/stephen-marcus-mcaleer/">Stephen Marcus McAleer</a></span>
+	</li>
+	<li id="mcmahan2024optimal" data-c="34" data-d="202402">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-pai-fl/conferences/aaai/"><span class="tag accepted">AAAI 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-pai-fl/topics/rl-formal/"><span class="tag other">RL threat models &amp; formal definitions</span></a><a class="tag-link" href="/awesome-adv-ml/drl-t2i-pai-fl/topics/rl-observation/"><span class="tag own">Observation &amp; state perturbation</span></a><a class="tag-link" href="/awesome-adv-ml/drl-t2i-pai-fl/topics/rl-action/"><span class="tag own">Action, dynamics &amp; environment attacks</span></a><a class="tag-link" href="/awesome-adv-ml/drl-t2i-pai-fl/topics/rl-poisoning/"><span class="tag own">Reward &amp; data poisoning</span></a>
+		<a href="https://doi.org/10.1609/aaai.v38i13.29346">Optimal Attack and Defense for Reinforcement Learning</a> <span class="note cites">&middot; 34 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/drl-t2i-pai-fl/groups/qiaomin-xie/">Jeremy McMahan</a>, <a href="/awesome-adv-ml/drl-t2i-pai-fl/groups/qiaomin-xie/">Young Wu</a>, <a href="/awesome-adv-ml/drl-t2i-pai-fl/groups/qiaomin-xie/">Xiaojin Zhu</a>, <a href="/awesome-adv-ml/drl-t2i-pai-fl/groups/qiaomin-xie/">Qiaomin Xie</a></span>
+	</li>
+	<li id="zhang2021robust" data-c="260" data-d="202105">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-pai-fl/conferences/iclr/"><span class="tag accepted">ICLR 2021</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-pai-fl/topics/rl-formal/"><span class="tag other">RL threat models &amp; formal definitions</span></a><a class="tag-link" href="/awesome-adv-ml/drl-t2i-pai-fl/topics/rl-observation/"><span class="tag own">Observation &amp; state perturbation</span></a>
+		<a href="https://dblp.org/rec/conf/iclr/ZhangCBH21">Robust Reinforcement Learning on State Observations with Learned Optimal Adversary</a> <span class="note">(<a href="https://arxiv.org/abs/2101.08452">arXiv</a>)</span> <span class="note cites">&middot; 260 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/drl-t2i-pai-fl/groups/huan-zhang/">Huan Zhang</a>, <a href="/awesome-adv-ml/drl-t2i-pai-fl/groups/cho-jui-hsieh/">Hongge Chen</a>, <a href="/awesome-adv-ml/drl-t2i-pai-fl/groups/cho-jui-hsieh/">Duane S. Boning</a>, <a href="/awesome-adv-ml/drl-t2i-pai-fl/groups/cho-jui-hsieh/">Cho-Jui Hsieh</a></span>
+	</li>
+	<li id="zhang2020robust" data-c="496" data-d="202012">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-pai-fl/conferences/neurips/"><span class="tag accepted">NeurIPS 2020</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-pai-fl/topics/rl-formal/"><span class="tag other">RL threat models &amp; formal definitions</span></a><a class="tag-link" href="/awesome-adv-ml/drl-t2i-pai-fl/topics/rl-observation/"><span class="tag own">Observation &amp; state perturbation</span></a>
+		<a href="https://dblp.org/rec/conf/nips/0001CX0LBH20">Robust Deep Reinforcement Learning against Adversarial Perturbations on State Observations</a> <span class="note">(<a href="https://arxiv.org/abs/2003.08938">arXiv</a>)</span> <span class="note cites">&middot; 496 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/drl-t2i-pai-fl/groups/huan-zhang/">Huan Zhang</a>, <a href="/awesome-adv-ml/drl-t2i-pai-fl/groups/cho-jui-hsieh/">Hongge Chen</a>, <a href="/awesome-adv-ml/drl-t2i-pai-fl/groups/chaowei-xiao/">Chaowei Xiao</a>, <a href="/awesome-adv-ml/drl-t2i-pai-fl/groups/bo-li/">Bo Li</a>, <a href="/awesome-adv-ml/drl-t2i-pai-fl/groups/cho-jui-hsieh/">Mingyan Liu</a>, <a href="/awesome-adv-ml/drl-t2i-pai-fl/groups/cho-jui-hsieh/">Duane S. Boning</a>, <a href="/awesome-adv-ml/drl-t2i-pai-fl/groups/cho-jui-hsieh/">Cho-Jui Hsieh</a></span>
+	</li>
+</ul>
+
+</article>
+</main>
+<footer>
+	Data from <a href="https://dblp.org">dblp</a> (CC0), 2017&ndash;2026, built 2026-12-03.
+	<a href="/awesome-adv-ml/drl-t2i-pai-fl/about/">Sources and rules</a> &middot; <a href="https://github.com/dynaroars/awesome-adv-ml">Code and data</a>
+</footer>
+<script src="/awesome-adv-ml/site.js?v=ec36abd782" defer></script>
+</body>
+</html>

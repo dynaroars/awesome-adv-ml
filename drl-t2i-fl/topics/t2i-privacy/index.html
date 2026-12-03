@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Membership inference &amp; extraction | Awesome Adv-ML</title>
+	<link rel="icon" href="/awesome-adv-ml/favicon.svg" type="image/svg+xml">
+	<script>try { var t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+	<link rel="stylesheet" type="text/css" href="/awesome-adv-ml/style.css?v=70cf5d9ca2">
+	<meta name="description" content="Membership inference & extraction: Membership inference and training-data extraction from image generators, model and prompt stealing, and inversion of personalized models. 29 papers at top venues.">
+	<link rel="canonical" href="https://roars.dev/awesome-adv-ml/drl-t2i-fl/topics/t2i-privacy/">
+	<meta property="og:site_name" content="Awesome Adv-ML">
+	<meta property="og:title" content="Membership inference &amp; extraction">
+	<meta property="og:description" content="Membership inference & extraction: Membership inference and training-data extraction from image generators, model and prompt stealing, and inversion of personalized models. 29 papers at top venues.">
+	<meta property="og:url" content="https://roars.dev/awesome-adv-ml/drl-t2i-fl/topics/t2i-privacy/">
+	<meta property="og:type" content="website">
+	<meta name="twitter:card" content="summary">
+	<meta name="robots" content="index, follow">
+</head>
+<body>
+<nav>
+	<span class="lang">
+<span class="area-view" role="group" aria-label="Areas shown"><span class="group-label">Areas:</span><a class="chip" href="/awesome-adv-ml/llm-drl-t2i-fl/topics/t2i-privacy/" aria-pressed="false" title="Show LLM attacks">LLM</a><a class="chip" href="/awesome-adv-ml/vlm-drl-t2i-fl/topics/t2i-privacy/" aria-pressed="false" title="Show VLM attacks">VLM</a><a class="chip" href="/awesome-adv-ml/t2i-fl/topics/t2i-privacy/" aria-pressed="true" title="Hide DRL attacks">DRL</a><a class="chip" href="/awesome-adv-ml/drl-fl/topics/" aria-pressed="true" title="Hide T2I attacks">T2I</a><a class="chip" href="/awesome-adv-ml/drl-t2i-pai-fl/topics/t2i-privacy/" aria-pressed="false" title="Show PAI attacks">PAI</a><a class="chip" href="/awesome-adv-ml/drl-t2i/topics/t2i-privacy/" aria-pressed="true" title="Hide FL attacks">FL</a>
+</span>
+<button class="theme" type="button" title="Switch light and dark mode" aria-label="Switch light and dark mode">🌙</button></span>
+	<a class="site" href="/awesome-adv-ml/drl-t2i-fl/"><img class="site-logo" src="/awesome-adv-ml/favicon.svg" alt="" width="22" height="22">Awesome Adv-ML</a>
+	<span class="links">
+	<a href="/awesome-adv-ml/drl-t2i-fl/">Groups</a>
+	<a href="/awesome-adv-ml/drl-t2i-fl/topics/" class="current">Topics</a>
+	<a href="/awesome-adv-ml/drl-t2i-fl/papers/">Papers</a>
+	<a href="/awesome-adv-ml/drl-t2i-fl/conferences/">Conferences</a>
+	<a href="/awesome-adv-ml/drl-t2i-fl/about/">About</a>
+	</span>
+</nav>
+<main>
+<header><h1>Membership inference &amp; extraction</h1></header>
+<article>
+
+<p>Membership inference and training-data extraction from image generators, model and prompt stealing, and inversion of personalized models.</p>
+<p>30 attack papers in this topic.</p>
+<div class="fig-row clear">
+<figure>
+<svg class="chart" viewBox="0 0 640 400" role="img" aria-label="Membership inference &amp; extraction: attack papers per year by field"><defs><pattern id="pat-hash" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 3H6M3 0V6" class="pat-line"/></pattern><pattern id="pat-stripe" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V6" class="pat-line"/></pattern></defs><g class="key" data-series="ar-ml pat-hash" tabindex="0"><rect class="key-hit" x="31" y="3" width="36.8" height="18"/><rect class="ar-ml pat-hash" x="34" y="6" width="12" height="12"/><rect class="pat" x="34" y="6" width="12" height="12" fill="url(#pat-hash)"/><text x="52" y="16">ML</text></g><g class="key" data-series="ar-cv" tabindex="0"><rect class="key-hit" x="73.8" y="3" width="36.8" height="18"/><rect class="ar-cv" x="76.8" y="6" width="12" height="12"/><text x="94.8" y="16">CV</text></g><g class="key" data-series="ar-sec" tabindex="0"><rect class="key-hit" x="116.6" y="3" width="43.2" height="18"/><rect class="ar-sec" x="119.6" y="6" width="12" height="12"/><text x="137.6" y="16">Sec</text></g><g class="key" data-series="ar-ai pat-stripe" tabindex="0"><rect class="key-hit" x="165.8" y="3" width="36.8" height="18"/><rect class="ar-ai pat-stripe" x="168.8" y="6" width="12" height="12"/><rect class="pat" x="168.8" y="6" width="12" height="12" fill="url(#pat-stripe)"/><text x="186.8" y="16">AI</text></g><g class="key" data-series="ar-other" tabindex="0"><rect class="key-hit" x="208.60000000000002" y="3" width="152.0" height="18"/><rect class="ar-other" x="211.60000000000002" y="6" width="12" height="12"/><text x="229.60000000000002" y="16">Other (NLP, Rob, SE)</text></g><line class="axis" x1="34" y1="376.0" x2="630" y2="376.0"/><text x="28" y="380.0" text-anchor="end">0</text><line class="grid" x1="34" y1="262.0" x2="630" y2="262.0"/><text x="28" y="266.0" text-anchor="end">5</text><line class="grid" x1="34" y1="148.0" x2="630" y2="148.0"/><text x="28" y="152.0" text-anchor="end">10</text><line class="grid" x1="34" y1="34.0" x2="630" y2="34.0"/><text x="28" y="38.0" text-anchor="end">15</text><text x="63.8" y="393" text-anchor="middle">2017</text><text x="123.4" y="393" text-anchor="middle">2018</text><text x="183.0" y="393" text-anchor="middle">2019</text><rect class="ar-sec seg" x="227.6" y="353.2" width="30.0" height="22.8"><title>2020, Sec: 1 papers</title></rect><text class="value" x="242.6" y="348.2" text-anchor="middle">1</text><text x="242.6" y="393" text-anchor="middle">2020</text><text x="302.2" y="393" text-anchor="middle">2021</text><rect class="ar-sec seg" x="346.8" y="353.2" width="30.0" height="22.8"><title>2022, Sec: 1 papers</title></rect><text class="value" x="361.8" y="348.2" text-anchor="middle">1</text><text x="361.8" y="393" text-anchor="middle">2022</text><rect class="ar-ml pat-hash seg" x="406.4" y="353.2" width="30.0" height="22.8"><title>2023, ML: 1 papers</title></rect><rect class="pat" x="406.4" y="353.2" width="30.0" height="22.8" fill="url(#pat-hash)"/><rect class="ar-cv seg" x="406.4" y="330.4" width="30.0" height="22.8"><title>2023, CV: 1 papers</title></rect><rect class="ar-sec seg" x="406.4" y="307.6" width="30.0" height="22.8"><title>2023, Sec: 1 papers</title></rect><text class="value" x="421.4" y="302.6" text-anchor="middle">3</text><text x="421.4" y="393" text-anchor="middle">2023</text><rect class="ar-ml pat-hash seg" x="466.0" y="284.8" width="30.0" height="91.2"><title>2024, ML: 4 papers</title></rect><rect class="pat" x="466.0" y="284.8" width="30.0" height="91.2" fill="url(#pat-hash)"/><rect class="ar-cv seg" x="466.0" y="262.0" width="30.0" height="22.8"><title>2024, CV: 1 papers</title></rect><rect class="ar-sec seg" x="466.0" y="239.2" width="30.0" height="22.8"><title>2024, Sec: 1 papers</title></rect><rect class="ar-ai pat-stripe seg" x="466.0" y="216.4" width="30.0" height="22.8"><title>2024, AI: 1 papers</title></rect><rect class="pat" x="466.0" y="216.4" width="30.0" height="22.8" fill="url(#pat-stripe)"/><text class="value" x="481.0" y="211.4" text-anchor="middle">7</text><text x="481.0" y="393" text-anchor="middle">2024</text><rect class="ar-ml pat-hash seg" x="525.6" y="330.4" width="30.0" height="45.6"><title>2025, ML: 2 papers</title></rect><rect class="pat" x="525.6" y="330.4" width="30.0" height="45.6" fill="url(#pat-hash)"/><rect class="ar-cv seg" x="525.6" y="284.8" width="30.0" height="45.6"><title>2025, CV: 2 papers</title></rect><rect class="ar-sec seg" x="525.6" y="262.0" width="30.0" height="22.8"><title>2025, Sec: 1 papers</title></rect><rect class="ar-ai pat-stripe seg" x="525.6" y="239.2" width="30.0" height="22.8"><title>2025, AI: 1 papers</title></rect><rect class="pat" x="525.6" y="239.2" width="30.0" height="22.8" fill="url(#pat-stripe)"/><text class="value" x="540.6" y="234.2" text-anchor="middle">6</text><text x="540.6" y="393" text-anchor="middle">2025</text><rect class="ar-ml pat-hash seg" x="585.2" y="307.6" width="30.0" height="68.4"><title>2026, ML: 3 papers</title></rect><rect class="pat" x="585.2" y="307.6" width="30.0" height="68.4" fill="url(#pat-hash)"/><rect class="ar-cv seg" x="585.2" y="239.2" width="30.0" height="68.4"><title>2026, CV: 3 papers</title></rect><rect class="ar-sec seg" x="585.2" y="170.8" width="30.0" height="68.4"><title>2026, Sec: 3 papers</title></rect><rect class="ar-ai pat-stripe seg" x="585.2" y="102.4" width="30.0" height="68.4"><title>2026, AI: 3 papers</title></rect><rect class="pat" x="585.2" y="102.4" width="30.0" height="68.4" fill="url(#pat-stripe)"/><text class="value" x="600.2" y="97.4" text-anchor="middle">12</text><text x="600.2" y="393" text-anchor="middle">2026</text></svg>
+<figcaption>Papers per year, by CSRankings field.</figcaption>
+</figure>
+<figure>
+<svg class="chart pie" viewBox="0 0 640 400" role="img" aria-label="Membership inference &amp; extraction: attack papers of the leading groups"><a class="pie-item pie-g0" href="../../groups/yang-zhang/" aria-label="TrustAIRLab: 4 papers (13%)"><path class="slice" d="M320,200 L320.0,60.0 A140,140 0 0 1 421.5,103.5 Z"><title>TrustAIRLab: 4 papers (13%)</title></path><polyline class="leader" points="376.0,69.5 480.0,54.8 490.0,54.8"/><rect class="pie-hit" x="494.0" y="47.3" width="200" height="15.0"/><text class="pie-label" text-anchor="start"><tspan x="494.0" y="58.8">TrustAIRLab <tspan class="value">4 (13%)</tspan></tspan></text></a><a class="pie-item pie-g1" href="../../groups/kwok-yan-lam/" aria-label="Kwok-Yan Lam group: 3 papers (10%)"><path class="slice" d="M320,200 L421.5,103.5 A140,140 0 0 1 458.4,178.8 Z"><title>Kwok-Yan Lam group: 3 papers (10%)</title></path><polyline class="leader" points="447.5,137.5 480.0,130.4 490.0,130.4"/><rect class="pie-hit" x="494.0" y="122.9" width="200" height="15.0"/><text class="pie-label" text-anchor="start"><tspan x="494.0" y="134.4">Kwok-Yan Lam group <tspan class="value">3 (10%)</tspan></tspan></text></a><a class="pie-item pie-g2" href="../../groups/yang-liu/" aria-label="Yang Liu group: 3 papers (10%)"><path class="slice" d="M320,200 L458.4,178.8 A140,140 0 0 1 445.7,261.7 Z"><title>Yang Liu group: 3 papers (10%)</title></path><polyline class="leader" points="460.4,221.5 480.0,223.9 490.0,223.9"/><rect class="pie-hit" x="494.0" y="216.4" width="200" height="15.0"/><text class="pie-label" text-anchor="start"><tspan x="494.0" y="227.9">Yang Liu group <tspan class="value">3 (10%)</tspan></tspan></text></a><a class="pie-item pie-g3" href="../../groups/adam-dziedzic/" aria-label="Adam Dziedzic group: 3 papers (10%)"><path class="slice" d="M320,200 L445.7,261.7 A140,140 0 0 1 387.9,322.4 Z"><title>Adam Dziedzic group: 3 papers (10%)</title></path><polyline class="leader" points="422.9,297.8 480.0,308.9 490.0,308.9"/><rect class="pie-hit" x="494.0" y="301.4" width="200" height="15.0"/><text class="pie-label" text-anchor="start"><tspan x="494.0" y="312.9">Adam Dziedzic group <tspan class="value">3 (10%)</tspan></tspan></text></a><a class="pie-item pie-g4" href="../../groups/haibing-guan/" aria-label="Haibing Guan group: 2 papers (6%)"><path class="slice" d="M320,200 L387.9,322.4 A140,140 0 0 1 334.2,339.3 Z"><title>Haibing Guan group: 2 papers (6%)</title></path><polyline class="leader" points="362.5,335.5 480.0,350.8 490.0,350.8"/><rect class="pie-hit" x="494.0" y="343.3" width="200" height="15.0"/><text class="pie-label" text-anchor="start"><tspan x="494.0" y="354.8">Haibing Guan group <tspan class="value">2 (6%)</tspan></tspan></text></a><a class="pie-item pie-g5" href="../../groups/kaidi-xu/" aria-label="Kaidi Xu group: 2 papers (6%)"><path class="slice" d="M320,200 L334.2,339.3 A140,140 0 0 1 278.1,333.6 Z"><title>Kaidi Xu group: 2 papers (6%)</title></path><polyline class="leader" points="305.6,341.3 160.0,357.2 150.0,357.2"/><rect class="pie-hit" x="-54.0" y="349.7" width="200" height="15.0"/><text class="pie-label" text-anchor="end"><tspan x="146.0" y="361.2">Kaidi Xu group <tspan class="value">2 (6%)</tspan></tspan></text></a><a class="pie-item pie-g6" href="../../groups/steven-z-wu/" aria-label="Steven Z. Wu group: 2 papers (6%)"><path class="slice" d="M320,200 L278.1,333.6 A140,140 0 0 1 228.8,306.2 Z"><title>Steven Z. Wu group: 2 papers (6%)</title></path><polyline class="leader" points="251.1,324.2 160.0,338.1 150.0,338.1"/><rect class="pie-hit" x="-54.0" y="330.6" width="200" height="15.0"/><text class="pie-label" text-anchor="end"><tspan x="146.0" y="342.1">Steven Z. Wu group <tspan class="value">2 (6%)</tspan></tspan></text></a><a class="pie-item pie-rest" href="../" aria-label="Other groups: 12 papers (39%)"><path class="slice" d="M320,200 L228.8,306.2 A140,140 0 0 1 320.0,60.0 Z"><title>Other groups: 12 papers (39%)</title></path><polyline class="leader" points="186.8,150.7 160.0,145.1 150.0,145.1"/><rect class="pie-hit" x="-54.0" y="137.6" width="200" height="15.0"/><text class="pie-label" text-anchor="end"><tspan x="146.0" y="149.1">Other groups <tspan class="value">12 (39%)</tspan></tspan></text></a></svg>
+<figcaption>Papers by leading group, largest first (clockwise from the top).</figcaption>
+</figure>
+</div>
+<div class="fig-row">
+<div>
+<h2>Leading researchers</h2>
+<ol><li><a href="/awesome-adv-ml/drl-t2i-fl/groups/yang-zhang/">Yang Zhang</a> <span class="note">(TrustAIRLab)</span>: 3</li><li><a href="/awesome-adv-ml/drl-t2i-fl/groups/adam-dziedzic/">Adam Dziedzic</a> <span class="note">(Adam Dziedzic group)</span>: 3</li><li><a href="/awesome-adv-ml/drl-t2i-fl/groups/adam-dziedzic/">Franziska Boenisch</a> <span class="note">(Adam Dziedzic group)</span>: 3</li><li><a href="/awesome-adv-ml/drl-t2i-fl/groups/haibing-guan/">Xiaoyu Wu</a> <span class="note">(Haibing Guan group)</span>: 2</li><li><a href="/awesome-adv-ml/drl-t2i-fl/groups/yang-zhang/">Ning Yu</a> <span class="note">(TrustAIRLab)</span>: 2</li><li><a href="/awesome-adv-ml/drl-t2i-fl/groups/haibing-guan/">Jiaru Zhang</a> <span class="note">(Haibing Guan group)</span>: 2</li><li><a href="/awesome-adv-ml/drl-t2i-fl/groups/kaidi-xu/">Kaidi Xu</a> <span class="note">(Kaidi Xu group)</span>: 2</li><li><a href="/awesome-adv-ml/drl-t2i-fl/groups/steven-z-wu/">Steven Z. Wu</a> <span class="note">(Steven Z. Wu group)</span>: 2</li><li><a href="/awesome-adv-ml/drl-t2i-fl/groups/kaidi-xu/">Jinhao Duan</a> <span class="note">(Kaidi Xu group)</span>: 2</li><li><a href="/awesome-adv-ml/drl-t2i-fl/groups/kaidi-xu/">Fei Kong</a> <span class="note">(Kaidi Xu group)</span>: 2</li></ol>
+</div>
+<div>
+<h2>Leading groups</h2>
+<ol><li><a href="/awesome-adv-ml/drl-t2i-fl/groups/yang-zhang/">TrustAIRLab</a>: 4</li><li><a href="/awesome-adv-ml/drl-t2i-fl/groups/kwok-yan-lam/">Kwok-Yan Lam group</a>: 3</li><li><a href="/awesome-adv-ml/drl-t2i-fl/groups/yang-liu/">Yang Liu group</a>: 3</li><li><a href="/awesome-adv-ml/drl-t2i-fl/groups/adam-dziedzic/">Adam Dziedzic group</a>: 3</li><li><a href="/awesome-adv-ml/drl-t2i-fl/groups/haibing-guan/">Haibing Guan group</a>: 2</li><li><a href="/awesome-adv-ml/drl-t2i-fl/groups/kaidi-xu/">Kaidi Xu group</a>: 2</li><li><a href="/awesome-adv-ml/drl-t2i-fl/groups/steven-z-wu/">Steven Z. Wu group</a>: 2</li></ol>
+</div>
+</div>
+<h2>Papers</h2>
+
+<p class="table-tools"><span class="graph-view aw-view" role="group" aria-label="Papers shown" data-for="paper-ul"><button type="button" data-a="0" aria-pressed="true">All papers (30)</button><button type="button" data-a="1" aria-pressed="false" title="Papers the conference chose for an oral, a spotlight or a highlight">Oral, spotlight or highlight 🎉 (0)</button></span><span class="graph-view sort-view" role="group" aria-label="Order" data-for="paper-ul"><button type="button" data-s="d" aria-pressed="true">Newest</button><button type="button" data-s="c" aria-pressed="false">Most cited</button></span></p>
+<ul class="papers" id="paper-ul">
+	<li id="sharma2026cyclic" data-c="-1" data-d="202612">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/conferences/neurips/"><span class="tag accepted">NeurIPS 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/t2i-privacy/"><span class="tag other">Membership inference &amp; extraction</span></a>
+		<a href="https://openreview.net/forum?id=JaiESGVAVn">Cyclic Denoising Reveals Ultrastable Memories in Diffusion Models</a>
+		<br><span class="authors">Rishabh Sharma, Stefano Martiniani</span>
+	</li>
+	<li id="zhao2026mgi" data-c="-1" data-d="202610">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/conferences/eccv/"><span class="tag accepted">ECCV 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/t2i-privacy/"><span class="tag other">Membership inference &amp; extraction</span></a>
+		<a href="https://doi.org/10.1007/978-3-032-37369-4_22">MGI: Member vs Generated Inference</a>
+		<br><span class="authors">Bihe Zhao, Michel Meintz, Juangui Xu, <a href="/awesome-adv-ml/drl-t2i-fl/groups/adam-dziedzic/">Franziska Boenisch</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/adam-dziedzic/">Adam Dziedzic</a></span>
+	</li>
+	<li id="wang2026vidleaks" data-c="6" data-d="202608">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/conferences/uss/"><span class="tag accepted">USENIX Security 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/t2i-privacy/"><span class="tag other">Membership inference &amp; extraction</span></a>
+		<a href="https://dblp.org/rec/conf/uss/WangCYLG26">VidLeaks: Membership Inference Attacks Against Text-to-Video Models</a> <span class="note">(<a href="https://arxiv.org/abs/2601.11210">arXiv</a>)</span> <span class="note cites">&middot; 6 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/drl-t2i-fl/groups/yang-zhang/">Li Wang</a>, Wenyu Chen, <a href="/awesome-adv-ml/drl-t2i-fl/groups/yang-zhang/">Ning Yu</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/yang-zhang/">Zheng Li</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/yang-zhang/">Shanqing Guo</a></span>
+	</li>
+	<li id="lian2026enhancing" data-c="7" data-d="202607">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/conferences/icml/"><span class="tag accepted">ICML 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/t2i-privacy/"><span class="tag other">Membership inference &amp; extraction</span></a><a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/t2i-formal/"><span class="tag own">T2I threat models &amp; formal definitions</span></a>
+		<a href="https://openreview.net/forum?id=QZlNaWuxO6">Enhancing Membership Inference Attacks on Diffusion Models from a Frequency-Domain Perspective</a> <span class="note">(<a href="https://arxiv.org/abs/2505.20955">arXiv</a>)</span> <span class="note cites">&middot; 7 citations</span>
+		<br><span class="authors">Puwei Lian, Yujun Cai, Songze Li, Bingkun BAO</span>
+	</li>
+	<li id="wei2026recover" data-c="-1" data-d="202607">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/conferences/icml/"><span class="tag accepted">ICML 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/t2i-privacy/"><span class="tag other">Membership inference &amp; extraction</span></a>
+		<a href="https://openreview.net/forum?id=HYZ3ooGuew">RECOVER: Reliable Detection of Unauthorized Data Usage in Text-to-Image Diffusion Models via Inversion Robustness</a>
+		<br><span class="authors">Yanhao Wei, Xiaokang Zhao, <a href="/awesome-adv-ml/drl-t2i-fl/groups/kwok-yan-lam/">Boheng Li</a>, Yang Zhang, Run Wang</span>
+	</li>
+	<li id="rao2026latent" data-c="-1" data-d="202606">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/conferences/cvpr/"><span class="tag accepted">CVPR 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/t2i-privacy/"><span class="tag other">Membership inference &amp; extraction</span></a>
+		<a href="https://dblp.org/rec/conf/cvpr/RaoQM26">Latent Diffusion Inversion Requires Understanding the Latent Space</a>
+		<br><span class="authors">Mingxing Rao, Bowen Qu, Daniel Moyer</span>
+	</li>
+	<li id="li2026promptminer" data-c="-1" data-d="202606">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/conferences/cvpr/"><span class="tag accepted">CVPR 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/t2i-privacy/"><span class="tag other">Membership inference &amp; extraction</span></a>
+		<a href="https://dblp.org/rec/conf/cvpr/LiZWPSZM26">PROMPTMINER: Black-Box Prompt Stealing against Text-to-Image Generative Models via Reinforcement Learning and VLM-Guided Optimization</a>
+		<br><span class="authors"><a href="/awesome-adv-ml/drl-t2i-fl/groups/kwok-yan-lam/">Mingzhe Li</a>, Renhao Zhang, Zhiyang Wen, Siqi Pan, Bruno Castro da Silva, Juan Zhai, Shiqing Ma</span>
+	</li>
+	<li id="zhao2026towards" data-c="3" data-d="202602">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/conferences/ndss/"><span class="tag accepted">NDSS 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/t2i-privacy/"><span class="tag other">Membership inference &amp; extraction</span></a>
+		<a href="https://dblp.org/rec/conf/ndss/ZhaoWLHQLXCZZ26">Towards Effective Prompt Stealing Attack against Text-to-Image Diffusion Models</a> <span class="note cites">&middot; 3 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/drl-t2i-fl/groups/dacheng-tao/">Shiqian Zhao</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/yang-liu/">Chong Wang</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/jiaheng-zhang/">Yiming Li</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/yang-liu/">Yihao Huang</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/jiaheng-zhang/">Wenjie Qu</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/dacheng-tao/">Siew Kei Lam</a>, Yi Xie, <a href="/awesome-adv-ml/drl-t2i-fl/groups/kwok-yan-lam/">Kangjie Chen</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/tianwei-zhang/">Jie Zhang</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/tianwei-zhang/">Tianwei Zhang</a></span>
+	</li>
+	<li id="man2026copyright" data-c="-1" data-d="202601">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/conferences/aaai/"><span class="tag accepted">AAAI 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/t2i-privacy/"><span class="tag other">Membership inference &amp; extraction</span></a>
+		<a href="https://doi.org/10.1609/aaai.v40i10.37735">Copyright Infringement Detection in Text-to-Image Diffusion Models via Differential Privacy</a>
+		<br><span class="authors">Xiafeng Man, Zhipeng Wei, Jingjing Chen</span>
+	</li>
+	<li id="di2026demystifying" data-c="-1" data-d="202601">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/conferences/aaai/"><span class="tag accepted">AAAI 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/t2i-privacy/"><span class="tag other">Membership inference &amp; extraction</span></a>
+		<a href="https://doi.org/10.1609/aaai.v40i25.39215">Demystifying Foreground-Background Memorization in Diffusion Models</a>
+		<br><span class="authors"><a href="/awesome-adv-ml/drl-t2i-fl/groups/adam-dziedzic/">Jimmy Z. Di</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/seth-neel/">Yiwei Lu</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/yaoliang-yu/">Yaoliang Yu</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/seth-neel/">Gautam Kamath</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/adam-dziedzic/">Adam Dziedzic</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/adam-dziedzic/">Franziska Boenisch</a></span>
+	</li>
+	<li id="chen2026side" data-c="18" data-d="202601">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/conferences/aaai/"><span class="tag accepted">AAAI 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/t2i-privacy/"><span class="tag other">Membership inference &amp; extraction</span></a><a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/t2i-formal/"><span class="tag own">T2I threat models &amp; formal definitions</span></a>
+		<a href="https://doi.org/10.1609/aaai.v40i1.36972">SIDE: Surrogate Conditional Data Extraction from Diffusion Models</a> <span class="note cites">&middot; 18 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/drl-t2i-fl/groups/yu-gang-jiang/">Yunhao Chen</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/yu-gang-jiang/">Shujie Wang</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/yu-gang-jiang/">Difan Zou</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/yu-gang-jiang/">Xingjun Ma</a></span>
+	</li>
+	<li id="ma2025inversion" data-c="-1" data-d="202510">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/conferences/iccv/"><span class="tag accepted">ICCV 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/t2i-privacy/"><span class="tag other">Membership inference &amp; extraction</span></a>
+		<a href="https://doi.org/10.1109/iccv51701.2025.01575">An Inversion-Based Measure of Memorization for Diffusion Models</a>
+		<br><span class="authors">Zhe Ma, <a href="/awesome-adv-ml/drl-t2i-fl/groups/shouling-ji/">Qingming Li</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/yang-liu/">Xuhong Zhang</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/shouling-ji/">Tianyu Du</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/shouling-ji/">Ruixiao Lin</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/shouling-ji/">Zonghui Wang</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/shouling-ji/">Shouling Ji</a>, Wenzhi Chen</span>
+	</li>
+	<li id="fu2025oms" data-c="1" data-d="202508">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/conferences/ijcai/"><span class="tag accepted">IJCAI 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/t2i-privacy/"><span class="tag other">Membership inference &amp; extraction</span></a>
+		<a href="https://doi.org/10.24963/ijcai.2025/43">OMS: One More Step Noise Searching to Enhance Membership Inference Attacks for Diffusion Models</a> <span class="note cites">&middot; 1 citation</span>
+		<br><span class="authors">Xiaomeng Fu, Xi Wang, Qiao Li, Jin Liu, Jiao Dai, Jizhong Han, Xingyu Gao</span>
+	</li>
+	<li id="wu2025leveraging" data-c="6" data-d="202507">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/conferences/icml/"><span class="tag accepted">ICML 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/t2i-privacy/"><span class="tag other">Membership inference &amp; extraction</span></a>
+		<a href="https://dblp.org/rec/conf/icml/WuZ025">Leveraging Model Guidance to Extract Training Data from Personalized Diffusion Models</a> <span class="note">(<a href="https://arxiv.org/abs/2410.03039">arXiv</a>)</span> <span class="note cites">&middot; 6 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/drl-t2i-fl/groups/haibing-guan/">Xiaoyu Wu</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/haibing-guan/">Jiaru Zhang</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/steven-z-wu/">Steven Z. Wu</a></span>
+	</li>
+	<li id="li2025towards" data-c="23" data-d="202507">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/conferences/icml/"><span class="tag accepted">ICML 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/t2i-privacy/"><span class="tag other">Membership inference &amp; extraction</span></a>
+		<a href="https://dblp.org/rec/conf/icml/Li0HZ25">Towards Black-Box Membership Inference Attack for Diffusion Models</a> <span class="note">(<a href="https://arxiv.org/abs/2405.20771">arXiv</a>)</span> <span class="note cites">&middot; 23 citations</span>
+		<br><span class="authors">Jingwei Li, Jing Dong, Tianxing He, Jingzhao Zhang</span>
+	</li>
+	<li id="dubinski2025cdi" data-c="21" data-d="202506">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/conferences/cvpr/"><span class="tag accepted">CVPR 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/t2i-privacy/"><span class="tag other">Membership inference &amp; extraction</span></a>
+		<a href="https://doi.org/10.1109/cvpr52734.2025.01740">CDI: Copyrighted Data Identification in Diffusion Models</a> <span class="note cites">&middot; 21 citations</span>
+		<br><span class="authors">Jan Dubinski, Antoni Kowalczuk, <a href="/awesome-adv-ml/drl-t2i-fl/groups/adam-dziedzic/">Franziska Boenisch</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/adam-dziedzic/">Adam Dziedzic</a></span>
+	</li>
+	<li id="pang2025black" data-c="59" data-d="202502">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/conferences/ndss/"><span class="tag accepted">NDSS 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/t2i-privacy/"><span class="tag other">Membership inference &amp; extraction</span></a>
+		<a href="https://dblp.org/rec/conf/ndss/Pang025">Black-box Membership Inference Attacks against Fine-tuned Diffusion Models</a> <span class="note cites">&middot; 59 citations</span>
+		<br><span class="authors">Yan Pang, <a href="/awesome-adv-ml/drl-t2i-fl/groups/li-xiong/">Tianhao Wang</a></span>
+	</li>
+	<li id="gan2024datastealing" data-c="7" data-d="202412">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/conferences/neurips/"><span class="tag accepted">NeurIPS 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/t2i-privacy/"><span class="tag other">Membership inference &amp; extraction</span></a><a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/t2i-backdoor/"><span class="tag own">Backdoors &amp; poisoning</span></a>
+		<a href="https://dblp.org/rec/conf/nips/GanMY24">DataStealing: Steal Data from Diffusion Models in Federated Learning with Multiple Trojans</a> <span class="note cites">&middot; 7 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/drl-t2i-fl/groups/yuan-gan/">Yuan Gan</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/jiaxu-miao/">Jiaxu Miao</a>, Yi Yang</span>
+	</li>
+	<li id="zhai2024membership" data-c="57" data-d="202412">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/conferences/neurips/"><span class="tag accepted">NeurIPS 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/t2i-privacy/"><span class="tag other">Membership inference &amp; extraction</span></a>
+		<a href="https://dblp.org/rec/conf/nips/ZhaiCDLSG0L24">Membership Inference on Text-to-Image Diffusion Models via Conditional Likelihood Discrepancy</a> <span class="note cites">&middot; 57 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/drl-t2i-fl/groups/yinpeng-dong/">Shengfang Zhai</a>, Huanran Chen, <a href="/awesome-adv-ml/drl-t2i-fl/groups/yinpeng-dong/">Yinpeng Dong</a>, Jiajun Li, Qingni Shen, <a href="/awesome-adv-ml/drl-t2i-fl/groups/yang-liu/">Yansong Gao</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/yinpeng-dong/">Hang Su</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/yang-liu/">Yang Liu</a></span>
+	</li>
+	<li id="shen2024prompt" data-c="51" data-d="202408">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/conferences/uss/"><span class="tag accepted">USENIX Security 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/t2i-privacy/"><span class="tag other">Membership inference &amp; extraction</span></a>
+		<a href="https://dblp.org/rec/conf/uss/ShenQ0024">Prompt Stealing Attacks Against Text-to-Image Generation Models</a> <span class="note cites">&middot; 51 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/drl-t2i-fl/groups/yang-zhang/">Xinyue Shen</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/yang-zhang/">Yiting Qu</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/yang-zhang/">Michael Backes</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/yang-zhang/">Yang Zhang</a></span>
+	</li>
+	<li id="tang2024membership" data-c="27" data-d="202407">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/conferences/icml/"><span class="tag accepted">ICML 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/t2i-privacy/"><span class="tag other">Membership inference &amp; extraction</span></a>
+		<a href="https://dblp.org/rec/conf/icml/Tang0AK024">Membership Inference Attacks on Diffusion Models via Quantile Regression</a> <span class="note">(<a href="https://arxiv.org/abs/2312.05140">arXiv</a>)</span> <span class="note cites">&middot; 27 citations</span>
+		<br><span class="authors">Shuai Tang, <a href="/awesome-adv-ml/drl-t2i-fl/groups/steven-z-wu/">Steven Z. Wu</a>, Sergül Aydöre, Michael Kearns, <a href="/awesome-adv-ml/drl-t2i-fl/groups/steven-z-wu/">Aaron Roth</a></span>
+	</li>
+	<li id="wu2024cgi" data-c="-1" data-d="202406">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/conferences/cvpr/"><span class="tag accepted">CVPR 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/t2i-privacy/"><span class="tag other">Membership inference &amp; extraction</span></a>
+		<a href="https://doi.org/10.1109/cvpr52733.2024.01028">CGI-DM: Digital Copyright Authentication for Diffusion Models via Contrasting Gradient Inversion</a>
+		<br><span class="authors"><a href="/awesome-adv-ml/drl-t2i-fl/groups/haibing-guan/">Xiaoyu Wu</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/haibing-guan/">Yang Hua</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/haibing-guan/">Chumeng Liang</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/haibing-guan/">Jiaru Zhang</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/haibing-guan/">Hao Wang</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/haibing-guan/">Tao Song</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/haibing-guan/">Haibing Guan</a></span>
+	</li>
+	<li id="kong2024efficient" data-c="72" data-d="202405">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/conferences/iclr/"><span class="tag accepted">ICLR 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/t2i-privacy/"><span class="tag other">Membership inference &amp; extraction</span></a>
+		<a href="https://dblp.org/rec/conf/iclr/KongDMSS0X24">An Efficient Membership Inference Attack for the Diffusion Model by Proximal Initialization</a> <span class="note">(<a href="https://arxiv.org/abs/2305.18355">arXiv</a>)</span> <span class="note cites">&middot; 72 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/drl-t2i-fl/groups/kaidi-xu/">Fei Kong</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/kaidi-xu/">Jinhao Duan</a>, Ruipeng Ma, <a href="/awesome-adv-ml/drl-t2i-fl/groups/kaidi-xu/">Heng Tao Shen</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/kaidi-xu/">Xiaoshuang Shi</a>, Xiaofeng Zhu, <a href="/awesome-adv-ml/drl-t2i-fl/groups/kaidi-xu/">Kaidi Xu</a></span>
+	</li>
+	<li id="mi2024towards" data-c="6" data-d="202402">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/conferences/aaai/"><span class="tag accepted">AAAI 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/t2i-privacy/"><span class="tag other">Membership inference &amp; extraction</span></a>
+		<a href="https://doi.org/10.1609/aaai.v38i18.29966">Towards Model Extraction Attacks in GAN-Based Image Translation via Domain Shift Mitigation</a> <span class="note cites">&middot; 6 citations</span>
+		<br><span class="authors">Di Mi, <a href="/awesome-adv-ml/drl-t2i-fl/groups/leo-yu-zhang/">Yanjun Zhang</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/leo-yu-zhang/">Leo Yu Zhang</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/shengshan-hu/">Shengshan Hu</a>, Qi Zhong, Haizhuan Yuan, <a href="/awesome-adv-ml/drl-t2i-fl/groups/shirui-pan/">Shirui Pan</a></span>
+	</li>
+	<li id="carlini2023extracting" data-c="1244" data-d="202308">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/conferences/uss/"><span class="tag accepted">USENIX Security 2023</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/t2i-privacy/"><span class="tag other">Membership inference &amp; extraction</span></a>
+		<a href="https://dblp.org/rec/conf/uss/CarliniHNJSTBIW23">Extracting Training Data from Diffusion Models</a> <span class="note">(<a href="https://arxiv.org/abs/2301.13188">arXiv</a>)</span> <span class="note cites">&middot; 1244 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/drl-t2i-fl/groups/nicholas-carlini/">Nicholas Carlini</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/jamie-hayes/">Jamie Hayes</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/milad-nasr/">Milad Nasr</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/jamie-hayes/">Matthew Jagielski</a>, Vikash Sehwag, <a href="/awesome-adv-ml/drl-t2i-fl/groups/florian-tramer/">Florian Tramèr</a>, Borja Balle, Daphne Ippolito, Eric Wallace</span>
+	</li>
+	<li id="duan2023diffusion" data-c="190" data-d="202307">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/conferences/icml/"><span class="tag accepted">ICML 2023</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/t2i-privacy/"><span class="tag other">Membership inference &amp; extraction</span></a>
+		<a href="https://dblp.org/rec/conf/icml/DuanK0SX23">Are Diffusion Models Vulnerable to Membership Inference Attacks?</a> <span class="note">(<a href="https://arxiv.org/abs/2302.01316">arXiv</a>)</span> <span class="note cites">&middot; 190 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/drl-t2i-fl/groups/kaidi-xu/">Jinhao Duan</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/kaidi-xu/">Fei Kong</a>, Shiqi Wang, <a href="/awesome-adv-ml/drl-t2i-fl/groups/kaidi-xu/">Xiaoshuang Shi</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/kaidi-xu/">Kaidi Xu</a></span>
+	</li>
+	<li id="somepalli2023diffusion" data-c="727" data-d="202306">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/conferences/cvpr/"><span class="tag accepted">CVPR 2023</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/t2i-privacy/"><span class="tag other">Membership inference &amp; extraction</span></a>
+		<a href="https://doi.org/10.1109/cvpr52729.2023.00586">Diffusion Art or Digital Forgery? Investigating Data Replication in Diffusion Models</a> <span class="note cites">&middot; 727 citations</span>
+		<br><span class="authors">Gowthami Somepalli, Vasu Singla, <a href="/awesome-adv-ml/drl-t2i-fl/groups/tom-goldstein/">Micah Goldblum</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/jonas-geiping/">Jonas Geiping</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/tom-goldstein/">Tom Goldstein</a></span>
+	</li>
+	<li id="zhou2022property" data-c="95" data-d="202202">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/conferences/ndss/"><span class="tag accepted">NDSS 2022</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/t2i-privacy/"><span class="tag other">Membership inference &amp; extraction</span></a>
+		<a href="https://dblp.org/rec/conf/ndss/Zhou00022">Property Inference Attacks Against GANs</a> <span class="note">(<a href="https://arxiv.org/abs/2111.07608">arXiv</a>)</span> <span class="note cites">&middot; 95 citations</span>
+		<br><span class="authors">Junhao Zhou, Yufei Chen, <a href="/awesome-adv-ml/drl-t2i-fl/groups/yang-zhang/">Chao Shen</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/yang-zhang/">Yang Zhang</a></span>
+	</li>
+	<li id="chen2020gan" data-c="575" data-d="202011">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/conferences/ccs/"><span class="tag accepted">CCS 2020</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/t2i-privacy/"><span class="tag other">Membership inference &amp; extraction</span></a><a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/t2i-formal/"><span class="tag own">T2I threat models &amp; formal definitions</span></a>
+		<a href="https://doi.org/10.1145/3372297.3417238">GAN-Leaks: A Taxonomy of Membership Inference Attacks against Generative Models</a> <span class="note cites">&middot; 575 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/drl-t2i-fl/groups/mario-fritz/">Dingfan Chen</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/yang-zhang/">Ning Yu</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/yang-zhang/">Yang Zhang</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/mario-fritz/">Mario Fritz</a></span>
+	</li>
+	<li id="sun2026attacks" data-c="1" data-d="202608">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/conferences/uss/"><span class="tag accepted">USENIX Security 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/t2i-other/"><span class="tag other">Other generative-image attacks</span></a><a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/t2i-privacy/"><span class="tag own">Membership inference &amp; extraction</span></a><a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/t2i-backdoor/"><span class="tag own">Backdoors &amp; poisoning</span></a>
+		<a href="https://dblp.org/rec/conf/uss/SunJL26">Attacks on Approximate Caches in Text-to-Image Diffusion Models</a> <span class="note">(<a href="https://arxiv.org/abs/2508.20424">arXiv</a>)</span> <span class="note cites">&middot; 1 citation</span>
+		<br><span class="authors">Desen Sun, Shuncheng Jie, Sihang Liu</span>
+	</li>
+</ul>
+
+</article>
+</main>
+<footer>
+	Data from <a href="https://dblp.org">dblp</a> (CC0), 2017&ndash;2026, built 2026-12-03.
+	<a href="/awesome-adv-ml/drl-t2i-fl/about/">Sources and rules</a> &middot; <a href="https://github.com/dynaroars/awesome-adv-ml">Code and data</a>
+</footer>
+<script src="/awesome-adv-ml/site.js?v=ec36abd782" defer></script>
+</body>
+</html>

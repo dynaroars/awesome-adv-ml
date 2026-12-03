@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>T2I red teaming &amp; benchmarks | Awesome Adv-ML</title>
+	<link rel="icon" href="/awesome-adv-ml/favicon.svg" type="image/svg+xml">
+	<script>try { var t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+	<link rel="stylesheet" type="text/css" href="/awesome-adv-ml/style.css?v=70cf5d9ca2">
+	<meta name="description" content="T2I red teaming & benchmarks: Red teaming, attack benchmarks and large-scale evaluations of the safety and security of text-to-image and text-to-video models. 13 papers at top venues.">
+	<link rel="canonical" href="https://roars.dev/awesome-adv-ml/vlm-drl-t2i-pai-fl/topics/t2i-redteam/">
+	<meta property="og:site_name" content="Awesome Adv-ML">
+	<meta property="og:title" content="T2I red teaming &amp; benchmarks">
+	<meta property="og:description" content="T2I red teaming & benchmarks: Red teaming, attack benchmarks and large-scale evaluations of the safety and security of text-to-image and text-to-video models. 13 papers at top venues.">
+	<meta property="og:url" content="https://roars.dev/awesome-adv-ml/vlm-drl-t2i-pai-fl/topics/t2i-redteam/">
+	<meta property="og:type" content="website">
+	<meta name="twitter:card" content="summary">
+	<meta name="robots" content="index, follow">
+</head>
+<body>
+<nav>
+	<span class="lang">
+<span class="area-view" role="group" aria-label="Areas shown"><span class="group-label">Areas:</span><a class="chip" href="/awesome-adv-ml/topics/t2i-redteam/" aria-pressed="false" title="Show LLM attacks">LLM</a><a class="chip" href="/awesome-adv-ml/drl-t2i-pai-fl/topics/t2i-redteam/" aria-pressed="true" title="Hide VLM attacks">VLM</a><a class="chip" href="/awesome-adv-ml/vlm-t2i-pai-fl/topics/t2i-redteam/" aria-pressed="true" title="Hide DRL attacks">DRL</a><a class="chip" href="/awesome-adv-ml/vlm-drl-pai-fl/topics/" aria-pressed="true" title="Hide T2I attacks">T2I</a><a class="chip" href="/awesome-adv-ml/vlm-drl-t2i-fl/topics/t2i-redteam/" aria-pressed="true" title="Hide PAI attacks">PAI</a><a class="chip" href="/awesome-adv-ml/vlm-drl-t2i-pai/topics/t2i-redteam/" aria-pressed="true" title="Hide FL attacks">FL</a>
+</span>
+<button class="theme" type="button" title="Switch light and dark mode" aria-label="Switch light and dark mode">🌙</button></span>
+	<a class="site" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/"><img class="site-logo" src="/awesome-adv-ml/favicon.svg" alt="" width="22" height="22">Awesome Adv-ML</a>
+	<span class="links">
+	<a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/">Groups</a>
+	<a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/topics/" class="current">Topics</a>
+	<a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/papers/">Papers</a>
+	<a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/conferences/">Conferences</a>
+	<a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/about/">About</a>
+	</span>
+</nav>
+<main>
+<header><h1>T2I red teaming &amp; benchmarks</h1></header>
+<article>
+
+<p>Red teaming, attack benchmarks and large-scale evaluations of the safety and security of text-to-image and text-to-video models.</p>
+<p>21 attack papers in this topic.</p>
+<div class="fig-row clear">
+<figure>
+<svg class="chart" viewBox="0 0 640 400" role="img" aria-label="T2I red teaming &amp; benchmarks: attack papers per year by field"><defs><pattern id="pat-hash" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 3H6M3 0V6" class="pat-line"/></pattern><pattern id="pat-stripe" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V6" class="pat-line"/></pattern></defs><g class="key" data-series="ar-ml pat-hash" tabindex="0"><rect class="key-hit" x="31" y="3" width="36.8" height="18"/><rect class="ar-ml pat-hash" x="34" y="6" width="12" height="12"/><rect class="pat" x="34" y="6" width="12" height="12" fill="url(#pat-hash)"/><text x="52" y="16">ML</text></g><g class="key" data-series="ar-cv" tabindex="0"><rect class="key-hit" x="73.8" y="3" width="36.8" height="18"/><rect class="ar-cv" x="76.8" y="6" width="12" height="12"/><text x="94.8" y="16">CV</text></g><g class="key" data-series="ar-sec" tabindex="0"><rect class="key-hit" x="116.6" y="3" width="43.2" height="18"/><rect class="ar-sec" x="119.6" y="6" width="12" height="12"/><text x="137.6" y="16">Sec</text></g><g class="key" data-series="ar-ai pat-stripe" tabindex="0"><rect class="key-hit" x="165.8" y="3" width="36.8" height="18"/><rect class="ar-ai pat-stripe" x="168.8" y="6" width="12" height="12"/><rect class="pat" x="168.8" y="6" width="12" height="12" fill="url(#pat-stripe)"/><text x="186.8" y="16">AI</text></g><g class="key" data-series="ar-nlp" tabindex="0"><rect class="key-hit" x="208.60000000000002" y="3" width="43.2" height="18"/><rect class="ar-nlp" x="211.60000000000002" y="6" width="12" height="12"/><text x="229.60000000000002" y="16">NLP</text></g><g class="key" data-series="ar-ro" tabindex="0"><rect class="key-hit" x="257.8" y="3" width="43.2" height="18"/><rect class="ar-ro" x="260.8" y="6" width="12" height="12"/><text x="278.8" y="16">Rob</text></g><g class="key" data-series="ar-other" tabindex="0"><rect class="key-hit" x="307.0" y="3" width="88.0" height="18"/><rect class="ar-other" x="310.0" y="6" width="12" height="12"/><text x="328.0" y="16">Other (SE)</text></g><line class="axis" x1="34" y1="376.0" x2="630" y2="376.0"/><text x="28" y="380.0" text-anchor="end">0</text><line class="grid" x1="34" y1="290.5" x2="630" y2="290.5"/><text x="28" y="294.5" text-anchor="end">2</text><line class="grid" x1="34" y1="205.0" x2="630" y2="205.0"/><text x="28" y="209.0" text-anchor="end">4</text><line class="grid" x1="34" y1="119.5" x2="630" y2="119.5"/><text x="28" y="123.5" text-anchor="end">6</text><line class="grid" x1="34" y1="34.0" x2="630" y2="34.0"/><text x="28" y="38.0" text-anchor="end">8</text><text x="63.8" y="393" text-anchor="middle">2017</text><text x="123.4" y="393" text-anchor="middle">2018</text><text x="183.0" y="393" text-anchor="middle">2019</text><text x="242.6" y="393" text-anchor="middle">2020</text><text x="302.2" y="393" text-anchor="middle">2021</text><text x="361.8" y="393" text-anchor="middle">2022</text><rect class="ar-sec seg" x="406.4" y="333.2" width="30.0" height="42.8"><title>2023, Sec: 1 papers</title></rect><text class="value" x="421.4" y="328.2" text-anchor="middle">1</text><text x="421.4" y="393" text-anchor="middle">2023</text><rect class="ar-ml pat-hash seg" x="466.0" y="162.2" width="30.0" height="213.8"><title>2024, ML: 5 papers</title></rect><rect class="pat" x="466.0" y="162.2" width="30.0" height="213.8" fill="url(#pat-hash)"/><text class="value" x="481.0" y="157.2" text-anchor="middle">5</text><text x="481.0" y="393" text-anchor="middle">2024</text><rect class="ar-ml pat-hash seg" x="525.6" y="290.5" width="30.0" height="85.5"><title>2025, ML: 2 papers</title></rect><rect class="pat" x="525.6" y="290.5" width="30.0" height="85.5" fill="url(#pat-hash)"/><rect class="ar-cv seg" x="525.6" y="119.5" width="30.0" height="171.0"><title>2025, CV: 4 papers</title></rect><rect class="ar-nlp seg" x="525.6" y="76.8" width="30.0" height="42.8"><title>2025, NLP: 1 papers</title></rect><text class="value" x="540.6" y="71.8" text-anchor="middle">7</text><text x="540.6" y="393" text-anchor="middle">2025</text><rect class="ar-ml pat-hash seg" x="585.2" y="290.5" width="30.0" height="85.5"><title>2026, ML: 2 papers</title></rect><rect class="pat" x="585.2" y="290.5" width="30.0" height="85.5" fill="url(#pat-hash)"/><rect class="ar-cv seg" x="585.2" y="119.5" width="30.0" height="171.0"><title>2026, CV: 4 papers</title></rect><rect class="ar-sec seg" x="585.2" y="76.8" width="30.0" height="42.8"><title>2026, Sec: 1 papers</title></rect><rect class="ar-ai pat-stripe seg" x="585.2" y="34.0" width="30.0" height="42.8"><title>2026, AI: 1 papers</title></rect><rect class="pat" x="585.2" y="34.0" width="30.0" height="42.8" fill="url(#pat-stripe)"/><text class="value" x="600.2" y="29.0" text-anchor="middle">8</text><text x="600.2" y="393" text-anchor="middle">2026</text></svg>
+<figcaption>Papers per year, by CSRankings field.</figcaption>
+</figure>
+<figure>
+<svg class="chart pie" viewBox="0 0 640 400" role="img" aria-label="T2I red teaming &amp; benchmarks: attack papers of the leading groups"><a class="pie-item pie-g0" href="../../groups/kwok-yan-lam/" aria-label="Kwok-Yan Lam group: 4 papers (24%)"><path class="slice" d="M320,200 L320.0,60.0 A140,140 0 0 1 459.4,187.1 Z"><title>Kwok-Yan Lam group: 4 papers (24%)</title></path><polyline class="leader" points="415.7,95.1 480.0,83.2 490.0,83.2"/><rect class="pie-hit" x="494.0" y="75.7" width="200" height="15.0"/><text class="pie-label" text-anchor="start"><tspan x="494.0" y="87.2">Kwok-Yan Lam group <tspan class="value">4 (24%)</tspan></tspan></text></a><a class="pie-item pie-g1" href="../../groups/tianwei-zhang/" aria-label="Tianwei Zhang group: 4 papers (24%)"><path class="slice" d="M320,200 L459.4,187.1 A140,140 0 0 1 345.7,337.6 Z"><title>Tianwei Zhang group: 4 papers (24%)</title></path><polyline class="leader" points="433.3,285.6 480.0,295.2 490.0,295.2"/><rect class="pie-hit" x="494.0" y="287.7" width="200" height="15.0"/><text class="pie-label" text-anchor="start"><tspan x="494.0" y="299.2">Tianwei Zhang group <tspan class="value">4 (24%)</tspan></tspan></text></a><a class="pie-item pie-rest" href="../" aria-label="Other groups: 9 papers (53%)"><path class="slice" d="M320,200 L345.7,337.6 A140,140 0 1 1 320.0,60.0 Z"><title>Other groups: 9 papers (53%)</title></path><polyline class="leader" points="178.6,213.1 160.0,214.6 150.0,214.6"/><rect class="pie-hit" x="-54.0" y="207.1" width="200" height="15.0"/><text class="pie-label" text-anchor="end"><tspan x="146.0" y="218.6">Other groups <tspan class="value">9 (53%)</tspan></tspan></text></a></svg>
+<figcaption>Papers by leading group, largest first (clockwise from the top).</figcaption>
+</figure>
+</div>
+<div class="fig-row">
+<div>
+<h2>Leading researchers</h2>
+<ol><li><a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/tianwei-zhang/">Tianwei Zhang</a> <span class="note">(Tianwei Zhang group)</span>: 4</li><li><a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/kwok-yan-lam/">Kangjie Chen</a> <span class="note">(Kwok-Yan Lam group)</span>: 3</li><li><a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/kwok-yan-lam/">Run Wang</a> <span class="note">(Kwok-Yan Lam group)</span>: 2</li></ol>
+</div>
+<div>
+<h2>Leading groups</h2>
+<ol><li><a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/kwok-yan-lam/">Kwok-Yan Lam group</a>: 4</li><li><a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/tianwei-zhang/">Tianwei Zhang group</a>: 4</li></ol>
+</div>
+</div>
+<h2>Papers</h2>
+
+<p class="table-tools"><span class="graph-view aw-view" role="group" aria-label="Papers shown" data-for="paper-ul"><button type="button" data-a="0" aria-pressed="true">All papers (21)</button><button type="button" data-a="1" aria-pressed="false" title="Papers the conference chose for an oral, a spotlight or a highlight">Oral, spotlight or highlight 🎉 (2)</button></span><span class="graph-view sort-view" role="group" aria-label="Order" data-for="paper-ul"><button type="button" data-s="d" aria-pressed="true">Newest</button><button type="button" data-s="c" aria-pressed="false">Most cited</button></span></p>
+<ul class="papers" id="paper-ul">
+	<li id="kharlapenko2026rise" data-c="0" data-d="202612">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/conferences/neurips/"><span class="tag accepted">NeurIPS 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/topics/t2i-redteam/"><span class="tag other">T2I red teaming &amp; benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/topics/t2i-jailbreak/"><span class="tag own">Jailbreaks &amp; unsafe-content attacks</span></a>
+		<a href="https://openreview.net/forum?id=gOoC1Kh4q4">RISE: Red-teaming via Iterative Strategy Evolution for Modern Text-to-Image Models</a> <span class="note">(<a href="https://arxiv.org/abs/2609.34920">arXiv</a>)</span> <span class="note cites">&middot; 0 citations</span>
+		<br><span class="authors">Dmitrii Kharlapenko, Sergei Bratchikov, Konstantin Korolev, Aleksandr Nikolich</span>
+	</li>
+	<li id="ma2026automatic" data-c="1" data-d="202610">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/conferences/eccv/"><span class="tag accepted">ECCV 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/topics/t2i-redteam/"><span class="tag other">T2I red teaming &amp; benchmarks</span></a>
+		<a href="https://doi.org/10.1007/978-3-032-37029-7_9">Automatic Red Teaming for Implicit Vulnerabilities of Text-to-Image Models</a> <span class="note cites">&middot; 1 citation</span>
+		<br><span class="authors">Chang Ma, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/tat-seng-chua/">Junlin Han</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/jindong-gu/">Shuo Chen</a>, Runjia Li, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/philip-torr/">Philip Torr</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/jindong-gu/">Jindong Gu</a></span>
+	</li>
+	<li id="wang2026genbreak" data-c="-1" data-d="202606">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/conferences/cvpr/"><span class="tag accepted">CVPR 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/topics/t2i-redteam/"><span class="tag other">T2I red teaming &amp; benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/topics/t2i-jailbreak/"><span class="tag own">Jailbreaks &amp; unsafe-content attacks</span></a>
+		<a href="https://dblp.org/rec/conf/cvpr/WangZWWM26">GenBreak: Red Teaming Text-to-Image Generation Using Large Language Models</a>
+		<br><span class="authors">Zilong Wang, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/xiang-zheng/">Xiang Zheng</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/zhijin-ge/">Xiaosen Wang</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/zhijin-ge/">Bo Wang</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/yu-gang-jiang/">Xingjun Ma</a></span>
+	</li>
+	<li id="he2026tear" data-aw data-c="8" data-d="202606">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/conferences/cvpr/"><span class="tag accepted">CVPR 2026</span></a> <span class="tag other">oral</span> 🎉
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/topics/t2i-redteam/"><span class="tag other">T2I red teaming &amp; benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/topics/t2i-jailbreak/"><span class="tag own">Jailbreaks &amp; unsafe-content attacks</span></a>
+		<a href="https://dblp.org/rec/conf/cvpr/HeHLHCYJXZ26">TEAR: Temporal-aware Automated Red-teaming for Text-to-Video Models</a> <span class="note">(<a href="https://arxiv.org/abs/2511.21145">arXiv</a>)</span> <span class="note cites">&middot; 8 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/wenbo-jiang/">Jiaming He</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/wenbo-jiang/">Guanyu Hou</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/hongwei-li/">Hongwei Li</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/tianwei-zhang/">Zhicong Huang</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/kwok-yan-lam/">Kangjie Chen</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/tianwei-zhang/">Yi Yu</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/wenbo-jiang/">Wenbo Jiang</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/yuguang-fang/">Guowen Xu</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/tianwei-zhang/">Tianwei Zhang</a></span>
+	</li>
+	<li id="li2026dream" data-c="11" data-d="202605">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/conferences/sp/"><span class="tag accepted">S&amp;P 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/topics/t2i-redteam/"><span class="tag other">T2I red teaming &amp; benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/topics/t2i-jailbreak/"><span class="tag own">Jailbreaks &amp; unsafe-content attacks</span></a>
+		<a href="https://doi.org/10.1109/sp63933.2026.00112">DREAM: Scalable Red Teaming for Text-to-Image Generative Systems via Distribution Modeling</a> <span class="note cites">&middot; 11 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/kwok-yan-lam/">Boheng Li</a>, Junjie Wang, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/jiaheng-zhang/">Yiming Li</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/tao-qi/">Zhiyang Hu</a>, Leyi Qi, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/han-qiu/">Jianshuo Dong</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/kwok-yan-lam/">Run Wang</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/han-qiu/">Han Qiu</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/zhan-qin/">Zhan Qin</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/tianwei-zhang/">Tianwei Zhang</a></span>
+	</li>
+	<li id="zhang2026t2i" data-c="24" data-d="202601">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/conferences/aaai/"><span class="tag accepted">AAAI 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/topics/t2i-redteam/"><span class="tag other">T2I red teaming &amp; benchmarks</span></a>
+		<a href="https://doi.org/10.1609/aaai.v40i42.40920">T2I-RiskyPrompt: A Benchmark for Safety Evaluation, Attack, and Defense on Text-to-Image Model</a> <span class="note cites">&middot; 24 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/anan-liu/">Chenyu Zhang</a>, Tairen Zhang, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/anan-liu/">Lanjun Wang</a>, Ruidong Chen, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/anan-liu/">Wenhui Li</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/anan-liu/">Anan Liu</a></span>
+	</li>
+	<li id="cao2025red" data-c="12" data-d="202512">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/conferences/neurips/"><span class="tag accepted">NeurIPS 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/topics/t2i-redteam/"><span class="tag other">T2I red teaming &amp; benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/topics/t2i-jailbreak/"><span class="tag own">Jailbreaks &amp; unsafe-content attacks</span></a>
+		<a href="https://dblp.org/rec/conf/nips/CaoMGD25">Red-Teaming Text-to-Image Systems by Rule-based Preference Modeling</a> <span class="note cites">&middot; 12 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/yinpeng-dong/">Yichuan Cao</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/yinpeng-dong/">Yibo Miao</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/yinpeng-dong/">Xiao-Shan Gao</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/yinpeng-dong/">Yinpeng Dong</a></span>
+	</li>
+	<li id="xu2025automated" data-c="9" data-d="202510">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/conferences/iccv/"><span class="tag accepted">ICCV 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/topics/t2i-redteam/"><span class="tag other">T2I red teaming &amp; benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/topics/t2i-jailbreak/"><span class="tag own">Jailbreaks &amp; unsafe-content attacks</span></a>
+		<a href="https://doi.org/10.1109/iccv51701.2025.01726">Automated Red Teaming for Text-to-Image Models Through Feedback-Guided Prompt Iteration with Vision-Language Models</a> <span class="note cites">&middot; 9 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/tianwei-zhang/">Wei Xu</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/kwok-yan-lam/">Kangjie Chen</a>, Jiawei Qiu, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/kwok-yan-lam/">Yuyang Zhang</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/kwok-yan-lam/">Run Wang</a>, Jin Mao, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/tianwei-zhang/">Tianwei Zhang</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/kwok-yan-lam/">Lina Wang</a></span>
+	</li>
+	<li id="jin2025jailbreakdiffbench" data-c="19" data-d="202510">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/conferences/iccv/"><span class="tag accepted">ICCV 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/topics/t2i-redteam/"><span class="tag other">T2I red teaming &amp; benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/topics/t2i-jailbreak/"><span class="tag own">Jailbreaks &amp; unsafe-content attacks</span></a>
+		<a href="https://doi.org/10.1109/iccv51701.2025.01528">JailbreakDiffBench: A Comprehensive Benchmark for Jailbreaking Diffusion Models</a> <span class="note cites">&middot; 19 citations</span>
+		<br><span class="authors">Xiaolong Jin, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/xiangyu-zhang/">Zixuan Weng</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/xiangyu-zhang/">Hanxi Guo</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/xiangyu-zhang/">Chenlong Yin</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/xiangyu-zhang/">Siyuan Cheng</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/xiangyu-zhang/">Guangyu Shen</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/xiangyu-zhang/">Xiangyu Zhang</a></span>
+	</li>
+	<li id="li2024art" data-c="53" data-d="202412">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/conferences/neurips/"><span class="tag accepted">NeurIPS 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/topics/t2i-redteam/"><span class="tag other">T2I red teaming &amp; benchmarks</span></a>
+		<a href="https://dblp.org/rec/conf/nips/LiCZZZ24">ART: Automatic Red-teaming for Text-to-Image Models to Protect Benign Users</a> <span class="note cites">&middot; 53 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/tianwei-zhang/">Guanlin Li</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/kwok-yan-lam/">Kangjie Chen</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/shudong-zhang/">Shudong Zhang</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/tianwei-zhang/">Jie Zhang</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/tianwei-zhang/">Tianwei Zhang</a></span>
+	</li>
+	<li id="chin2024prompting4debugging" data-c="228" data-d="202407">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/conferences/icml/"><span class="tag accepted">ICML 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/topics/t2i-redteam/"><span class="tag other">T2I red teaming &amp; benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/topics/t2i-jailbreak/"><span class="tag own">Jailbreaks &amp; unsafe-content attacks</span></a><a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/topics/t2i-erasure/"><span class="tag own">Attacks on concept erasure &amp; unlearning</span></a>
+		<a href="https://dblp.org/rec/conf/icml/ChinJHCC24">Prompting4Debugging: Red-Teaming Text-to-Image Diffusion Models by Finding Problematic Prompts</a> <span class="note">(<a href="https://arxiv.org/abs/2309.06135">arXiv</a>)</span> <span class="note cites">&middot; 228 citations</span>
+		<br><span class="authors">Zhi-Yi Chin, Chieh-Ming Jiang, Ching-Chun Huang, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/tsung-yi-ho/">Pin-Yu Chen</a>, Wei-Chen Chiu</span>
+	</li>
+	<li id="liu2024discovering" data-c="45" data-d="202405">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/conferences/iclr/"><span class="tag accepted">ICLR 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/topics/t2i-redteam/"><span class="tag other">T2I red teaming &amp; benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/topics/t2i-perturbation/"><span class="tag own">Adversarial &amp; protective perturbations</span></a>
+		<a href="https://dblp.org/rec/conf/iclr/LiuKBBY24">Discovering Failure Modes of Text-guided Diffusion Models via Adversarial Search</a> <span class="note">(<a href="https://arxiv.org/abs/2306.00974">arXiv</a>)</span> <span class="note cites">&middot; 45 citations</span>
+		<br><span class="authors">Qihao Liu, Adam Kortylewski, Yutong Bai, Song Bai, Alan L. Yuille</span>
+	</li>
+	<li id="qu2023unsafe" data-c="310" data-d="202311">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/conferences/ccs/"><span class="tag accepted">CCS 2023</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/topics/t2i-redteam/"><span class="tag other">T2I red teaming &amp; benchmarks</span></a>
+		<a href="https://doi.org/10.1145/3576915.3616679">Unsafe Diffusion: On the Generation of Unsafe Images and Hateful Memes From Text-To-Image Models</a> <span class="note cites">&middot; 310 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/yang-zhang/">Yiting Qu</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/yang-zhang/">Xinyue Shen</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/xinlei-he/">Xinlei He</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/yang-zhang/">Michael Backes</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/yang-zhang/">Savvas Zannettou</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/yang-zhang/">Yang Zhang</a></span>
+	</li>
+	<li id="hou2026when" data-aw data-c="6" data-d="202607">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/conferences/icml/"><span class="tag accepted">ICML 2026</span></a> <span class="tag other">oral</span> 🎉
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/topics/t2i-jailbreak/"><span class="tag other">Jailbreaks &amp; unsafe-content attacks</span></a><a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/topics/t2i-redteam/"><span class="tag own">T2I red teaming &amp; benchmarks</span></a>
+		<a href="https://openreview.net/forum?id=wQxRphkfxn">When the Prompt Becomes Visual: Vision-Centric Jailbreak Attacks for Large Image Editing Models</a> <span class="note">(<a href="https://arxiv.org/abs/2602.10179">arXiv</a>)</span> <span class="note cites">&middot; 6 citations</span>
+		<br><span class="authors">Jiacheng Hou, Yining Sun, Ruochong Jin, Haochen Han, Fangming Liu, Victor Chan, Alex Jinpeng Wang</span>
+	</li>
+	<li id="lyu2026red" data-c="0" data-d="202606">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/conferences/cvpr/"><span class="tag accepted">CVPR 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/topics/t2i-backdoor/"><span class="tag other">Backdoors &amp; poisoning</span></a><a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/topics/t2i-redteam/"><span class="tag own">T2I red teaming &amp; benchmarks</span></a>
+		<a href="https://dblp.org/rec/conf/cvpr/LyuLWX26">Red-teaming Retrieval-Augmented Diffusion Models via Poisoning Knowledge Bases</a> <span class="note cites">&middot; 0 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/bin-xiao/">Xinqi Lyu</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/bin-xiao/">Yihao Liu</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/bin-xiao/">Dong Wang</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/bin-xiao/">Bin Xiao</a></span>
+	</li>
+	<li id="dehdashtian2025polyjuice" data-c="-1" data-d="202512">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/conferences/neurips/"><span class="tag accepted">NeurIPS 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/topics/t2i-watermark/"><span class="tag other">Watermark &amp; detector attacks</span></a><a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/topics/t2i-redteam/"><span class="tag own">T2I red teaming &amp; benchmarks</span></a>
+		<a href="https://dblp.org/rec/conf/nips/DehdashtianMSBB25">PolyJuice Makes It Real: Black-Box, Universal Red Teaming for Synthetic Image Detectors</a>
+		<br><span class="authors">Sepehr Dehdashtian, Mashrur Mahmud Morshed, Jacob H. Seidman, Gaurav Bharaj, Vishnu Boddeti</span>
+	</li>
+	<li id="liu2025autoprompt" data-c="9" data-d="202510">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/conferences/iccv/"><span class="tag accepted">ICCV 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/topics/t2i-jailbreak/"><span class="tag other">Jailbreaks &amp; unsafe-content attacks</span></a><a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/topics/t2i-redteam/"><span class="tag own">T2I red teaming &amp; benchmarks</span></a>
+		<a href="https://doi.org/10.1109/iccv51701.2025.01631">AutoPrompt: Automated Red-Teaming of Text-to-Image Models via LLM-Driven Adversarial Prompts</a> <span class="note cites">&middot; 9 citations</span>
+		<br><span class="authors">Yufan Liu, Wanqian Zhang, Huashan Chen, Lin Wang, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/yang-liu/">Xiaojun Jia</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/yang-liu/">Zheng Lin</a>, Weiping Wang</span>
+	</li>
+	<li id="liu2025multimodal" data-c="30" data-d="202507">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/conferences/acl/"><span class="tag accepted">ACL 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/topics/t2i-jailbreak/"><span class="tag other">Jailbreaks &amp; unsafe-content attacks</span></a><a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/topics/t2i-redteam/"><span class="tag own">T2I red teaming &amp; benchmarks</span></a>
+		<a href="https://doi.org/10.18653/v1/2025.acl-long.234">Multimodal Pragmatic Jailbreak on Text-to-image Models</a> <span class="note cites">&middot; 30 citations</span>
+		<br><span class="authors">Tong Liu, Zhixin Lai, Jiawen Wang, Gengyuan Zhang, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/jindong-gu/">Shuo Chen</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/philip-torr/">Philip Torr</a>, Vera Demberg, Volker Tresp, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/jindong-gu/">Jindong Gu</a></span>
+	</li>
+	<li id="cheng2025not" data-c="18" data-d="202506">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/conferences/cvpr/"><span class="tag accepted">CVPR 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/topics/t2i-jailbreak/"><span class="tag other">Jailbreaks &amp; unsafe-content attacks</span></a><a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/topics/t2i-redteam/"><span class="tag own">T2I red teaming &amp; benchmarks</span></a>
+		<a href="https://doi.org/10.1109/cvpr52734.2025.00285">Not Just Text: Uncovering Vision Modality Typographic Threats in Image Generation Models</a> <span class="note cites">&middot; 18 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/renjing-xu/">Hao Cheng</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/renjing-xu/">Erjia Xiao</a>, Jiayan Yang, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/renjing-xu/">Jiahang Cao</a>, Qiang Zhang, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/renjing-xu/">Jize Zhang</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/kaidi-xu/">Kaidi Xu</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/jindong-gu/">Jindong Gu</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/renjing-xu/">Renjing Xu</a></span>
+	</li>
+	<li id="an2024waves" data-c="-1" data-d="202407">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/conferences/icml/"><span class="tag accepted">ICML 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/topics/t2i-watermark/"><span class="tag other">Watermark &amp; detector attacks</span></a><a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/topics/t2i-redteam/"><span class="tag own">T2I red teaming &amp; benchmarks</span></a>
+		<a href="https://dblp.org/rec/conf/icml/AnDRAXDZMWGH24">WAVES: Benchmarking the Robustness of Image Watermarks</a>
+		<br><span class="authors"><a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/furong-huang/">Bang An</a>, Mucong Ding, Tahseen Rabbani, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/furong-huang/">Aakriti Agrawal</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/furong-huang/">Yuancheng Xu</a>, Chenghao Deng, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/furong-huang/">Sicheng Zhu</a>, Abdirisak Mohamed, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/tom-goldstein/">Yuxin Wen</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/tom-goldstein/">Tom Goldstein</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/furong-huang/">Furong Huang</a></span>
+	</li>
+	<li id="tsai2024ring" data-c="-1" data-d="202405">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/conferences/iclr/"><span class="tag accepted">ICLR 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/topics/t2i-erasure/"><span class="tag other">Attacks on concept erasure &amp; unlearning</span></a><a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/topics/t2i-jailbreak/"><span class="tag own">Jailbreaks &amp; unsafe-content attacks</span></a><a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/topics/t2i-redteam/"><span class="tag own">T2I red teaming &amp; benchmarks</span></a>
+		<a href="https://dblp.org/rec/conf/iclr/TsaiHXLC0CYH24">Ring-A-Bell! How Reliable are Concept Removal Methods For Diffusion Models?</a>
+		<br><span class="authors">Yu-Lin Tsai, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/chia-mu-yu/">Chia-Yi Hsu</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/bo-li/">Chulin Xie</a>, Chih-Hsun Lin, Jia-You Chen, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/bo-li/">Bo Li</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/tsung-yi-ho/">Pin-Yu Chen</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/chia-mu-yu/">Chia-Mu Yu</a>, Chun-Ying Huang</span>
+	</li>
+</ul>
+
+</article>
+</main>
+<footer>
+	Data from <a href="https://dblp.org">dblp</a> (CC0), 2017&ndash;2026, built 2026-12-03.
+	<a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/about/">Sources and rules</a> &middot; <a href="https://github.com/dynaroars/awesome-adv-ml">Code and data</a>
+</footer>
+<script src="/awesome-adv-ml/site.js?v=ec36abd782" defer></script>
+</body>
+</html>

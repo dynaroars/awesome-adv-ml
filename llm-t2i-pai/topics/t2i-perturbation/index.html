@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Adversarial &amp; protective perturbations | Awesome Adv-ML</title>
+	<link rel="icon" href="/awesome-adv-ml/favicon.svg" type="image/svg+xml">
+	<script>try { var t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+	<link rel="stylesheet" type="text/css" href="/awesome-adv-ml/style.css?v=70cf5d9ca2">
+	<meta name="description" content="Adversarial & protective perturbations: Adversarial examples against image generators and editors: perturbations that disrupt diffusion-based editing, mimicry or personalization (anti-mimicry cloaks and image immunization included), and adversarial attacks on the generation process. 63 papers at top venues.">
+	<link rel="canonical" href="https://roars.dev/awesome-adv-ml/llm-t2i-pai/topics/t2i-perturbation/">
+	<meta property="og:site_name" content="Awesome Adv-ML">
+	<meta property="og:title" content="Adversarial &amp; protective perturbations">
+	<meta property="og:description" content="Adversarial & protective perturbations: Adversarial examples against image generators and editors: perturbations that disrupt diffusion-based editing, mimicry or personalization (anti-mimicry cloaks and image immunization included), and adversarial attacks on the generation process. 63 papers at top venues.">
+	<meta property="og:url" content="https://roars.dev/awesome-adv-ml/llm-t2i-pai/topics/t2i-perturbation/">
+	<meta property="og:type" content="website">
+	<meta name="twitter:card" content="summary">
+	<meta name="robots" content="index, follow">
+</head>
+<body>
+<nav>
+	<span class="lang">
+<span class="area-view" role="group" aria-label="Areas shown"><span class="group-label">Areas:</span><a class="chip" href="/awesome-adv-ml/t2i-pai/topics/t2i-perturbation/" aria-pressed="true" title="Hide LLM attacks">LLM</a><a class="chip" href="/awesome-adv-ml/llm-vlm-t2i-pai/topics/t2i-perturbation/" aria-pressed="false" title="Show VLM attacks">VLM</a><a class="chip" href="/awesome-adv-ml/llm-drl-t2i-pai/topics/t2i-perturbation/" aria-pressed="false" title="Show DRL attacks">DRL</a><a class="chip" href="/awesome-adv-ml/llm-pai/topics/" aria-pressed="true" title="Hide T2I attacks">T2I</a><a class="chip" href="/awesome-adv-ml/llm-t2i/topics/t2i-perturbation/" aria-pressed="true" title="Hide PAI attacks">PAI</a><a class="chip" href="/awesome-adv-ml/llm-t2i-pai-fl/topics/t2i-perturbation/" aria-pressed="false" title="Show FL attacks">FL</a>
+</span>
+<button class="theme" type="button" title="Switch light and dark mode" aria-label="Switch light and dark mode">🌙</button></span>
+	<a class="site" href="/awesome-adv-ml/llm-t2i-pai/"><img class="site-logo" src="/awesome-adv-ml/favicon.svg" alt="" width="22" height="22">Awesome Adv-ML</a>
+	<span class="links">
+	<a href="/awesome-adv-ml/llm-t2i-pai/">Groups</a>
+	<a href="/awesome-adv-ml/llm-t2i-pai/topics/" class="current">Topics</a>
+	<a href="/awesome-adv-ml/llm-t2i-pai/papers/">Papers</a>
+	<a href="/awesome-adv-ml/llm-t2i-pai/conferences/">Conferences</a>
+	<a href="/awesome-adv-ml/llm-t2i-pai/about/">About</a>
+	</span>
+</nav>
+<main>
+<header><h1>Adversarial &amp; protective perturbations</h1></header>
+<article>
+
+<p>Adversarial examples against image generators and editors: perturbations that disrupt diffusion-based editing, mimicry or personalization (anti-mimicry cloaks and image immunization included), and adversarial attacks on the generation process.</p>
+<p>65 attack papers in this topic.</p>
+<div class="fig-row clear">
+<figure>
+<svg class="chart" viewBox="0 0 640 400" role="img" aria-label="Adversarial &amp; protective perturbations: attack papers per year by field"><defs><pattern id="pat-hash" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 3H6M3 0V6" class="pat-line"/></pattern><pattern id="pat-stripe" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V6" class="pat-line"/></pattern></defs><g class="key" data-series="ar-ml pat-hash" tabindex="0"><rect class="key-hit" x="31" y="3" width="36.8" height="18"/><rect class="ar-ml pat-hash" x="34" y="6" width="12" height="12"/><rect class="pat" x="34" y="6" width="12" height="12" fill="url(#pat-hash)"/><text x="52" y="16">ML</text></g><g class="key" data-series="ar-nlp" tabindex="0"><rect class="key-hit" x="73.8" y="3" width="43.2" height="18"/><rect class="ar-nlp" x="76.8" y="6" width="12" height="12"/><text x="94.8" y="16">NLP</text></g><g class="key" data-series="ar-sec" tabindex="0"><rect class="key-hit" x="123.0" y="3" width="43.2" height="18"/><rect class="ar-sec" x="126.0" y="6" width="12" height="12"/><text x="144.0" y="16">Sec</text></g><g class="key" data-series="ar-cv" tabindex="0"><rect class="key-hit" x="172.2" y="3" width="36.8" height="18"/><rect class="ar-cv" x="175.2" y="6" width="12" height="12"/><text x="193.2" y="16">CV</text></g><g class="key" data-series="ar-ai pat-stripe" tabindex="0"><rect class="key-hit" x="215.0" y="3" width="36.8" height="18"/><rect class="ar-ai pat-stripe" x="218.0" y="6" width="12" height="12"/><rect class="pat" x="218.0" y="6" width="12" height="12" fill="url(#pat-stripe)"/><text x="236.0" y="16">AI</text></g><g class="key" data-series="ar-se" tabindex="0"><rect class="key-hit" x="257.8" y="3" width="36.8" height="18"/><rect class="ar-se" x="260.8" y="6" width="12" height="12"/><text x="278.8" y="16">SE</text></g><g class="key" data-series="ar-ro" tabindex="0"><rect class="key-hit" x="300.6" y="3" width="43.2" height="18"/><rect class="ar-ro" x="303.6" y="6" width="12" height="12"/><text x="321.6" y="16">Rob</text></g><line class="axis" x1="34" y1="376.0" x2="630" y2="376.0"/><text x="28" y="380.0" text-anchor="end">0</text><line class="grid" x1="34" y1="307.6" x2="630" y2="307.6"/><text x="28" y="311.6" text-anchor="end">5</text><line class="grid" x1="34" y1="239.2" x2="630" y2="239.2"/><text x="28" y="243.2" text-anchor="end">10</text><line class="grid" x1="34" y1="170.8" x2="630" y2="170.8"/><text x="28" y="174.8" text-anchor="end">15</text><line class="grid" x1="34" y1="102.4" x2="630" y2="102.4"/><text x="28" y="106.4" text-anchor="end">20</text><line class="grid" x1="34" y1="34.0" x2="630" y2="34.0"/><text x="28" y="38.0" text-anchor="end">25</text><text x="63.8" y="393" text-anchor="middle">2017</text><text x="123.4" y="393" text-anchor="middle">2018</text><text x="183.0" y="393" text-anchor="middle">2019</text><text x="242.6" y="393" text-anchor="middle">2020</text><rect class="ar-cv seg" x="287.2" y="362.3" width="30.0" height="13.7"><title>2021, CV: 1 papers</title></rect><text class="value" x="302.2" y="357.3" text-anchor="middle">1</text><text x="302.2" y="393" text-anchor="middle">2021</text><rect class="ar-ai pat-stripe seg" x="346.8" y="348.6" width="30.0" height="27.4"><title>2022, AI: 2 papers</title></rect><rect class="pat" x="346.8" y="348.6" width="30.0" height="27.4" fill="url(#pat-stripe)"/><text class="value" x="361.8" y="343.6" text-anchor="middle">2</text><text x="361.8" y="393" text-anchor="middle">2022</text><rect class="ar-ml pat-hash seg" x="406.4" y="335.0" width="30.0" height="41.0"><title>2023, ML: 3 papers</title></rect><rect class="pat" x="406.4" y="335.0" width="30.0" height="41.0" fill="url(#pat-hash)"/><rect class="ar-sec seg" x="406.4" y="321.3" width="30.0" height="13.7"><title>2023, Sec: 1 papers</title></rect><rect class="ar-cv seg" x="406.4" y="293.9" width="30.0" height="27.4"><title>2023, CV: 2 papers</title></rect><rect class="ar-ai pat-stripe seg" x="406.4" y="280.2" width="30.0" height="13.7"><title>2023, AI: 1 papers</title></rect><rect class="pat" x="406.4" y="280.2" width="30.0" height="13.7" fill="url(#pat-stripe)"/><text class="value" x="421.4" y="275.2" text-anchor="middle">7</text><text x="421.4" y="393" text-anchor="middle">2023</text><rect class="ar-ml pat-hash seg" x="466.0" y="321.3" width="30.0" height="54.7"><title>2024, ML: 4 papers</title></rect><rect class="pat" x="466.0" y="321.3" width="30.0" height="54.7" fill="url(#pat-hash)"/><rect class="ar-sec seg" x="466.0" y="307.6" width="30.0" height="13.7"><title>2024, Sec: 1 papers</title></rect><rect class="ar-cv seg" x="466.0" y="211.8" width="30.0" height="95.8"><title>2024, CV: 7 papers</title></rect><rect class="ar-ai pat-stripe seg" x="466.0" y="198.2" width="30.0" height="13.7"><title>2024, AI: 1 papers</title></rect><rect class="pat" x="466.0" y="198.2" width="30.0" height="13.7" fill="url(#pat-stripe)"/><text class="value" x="481.0" y="193.2" text-anchor="middle">13</text><text x="481.0" y="393" text-anchor="middle">2024</text><rect class="ar-ml pat-hash seg" x="525.6" y="266.6" width="30.0" height="109.4"><title>2025, ML: 8 papers</title></rect><rect class="pat" x="525.6" y="266.6" width="30.0" height="109.4" fill="url(#pat-hash)"/><rect class="ar-sec seg" x="525.6" y="239.2" width="30.0" height="27.4"><title>2025, Sec: 2 papers</title></rect><rect class="ar-cv seg" x="525.6" y="88.7" width="30.0" height="150.5"><title>2025, CV: 11 papers</title></rect><rect class="ar-ai pat-stripe seg" x="525.6" y="47.7" width="30.0" height="41.0"><title>2025, AI: 3 papers</title></rect><rect class="pat" x="525.6" y="47.7" width="30.0" height="41.0" fill="url(#pat-stripe)"/><text class="value" x="540.6" y="42.7" text-anchor="middle">24</text><text x="540.6" y="393" text-anchor="middle">2025</text><rect class="ar-ml pat-hash seg" x="585.2" y="293.9" width="30.0" height="82.1"><title>2026, ML: 6 papers</title></rect><rect class="pat" x="585.2" y="293.9" width="30.0" height="82.1" fill="url(#pat-hash)"/><rect class="ar-sec seg" x="585.2" y="280.2" width="30.0" height="13.7"><title>2026, Sec: 1 papers</title></rect><rect class="ar-cv seg" x="585.2" y="198.2" width="30.0" height="82.1"><title>2026, CV: 6 papers</title></rect><rect class="ar-ai pat-stripe seg" x="585.2" y="129.8" width="30.0" height="68.4"><title>2026, AI: 5 papers</title></rect><rect class="pat" x="585.2" y="129.8" width="30.0" height="68.4" fill="url(#pat-stripe)"/><text class="value" x="600.2" y="124.8" text-anchor="middle">18</text><text x="600.2" y="393" text-anchor="middle">2026</text></svg>
+<figcaption>Papers per year, by CSRankings field.</figcaption>
+</figure>
+<figure>
+<svg class="chart pie" viewBox="0 0 640 400" role="img" aria-label="Adversarial &amp; protective perturbations: attack papers of the leading groups"><a class="pie-item pie-g0" href="../../groups/yang-zhang/" aria-label="TrustAIRLab: 3 papers (5%)"><path class="slice" d="M320,200 L320.0,60.0 A140,140 0 0 1 360.6,66.0 Z"><title>TrustAIRLab: 3 papers (5%)</title></path><polyline class="leader" points="340.8,59.5 480.0,43.7 490.0,43.7"/><rect class="pie-hit" x="494.0" y="36.2" width="200" height="15.0"/><text class="pie-label" text-anchor="start"><tspan x="494.0" y="47.7">TrustAIRLab <tspan class="value">3 (5%)</tspan></tspan></text></a><a class="pie-item pie-g1" href="../../groups/shouling-ji/" aria-label="Network System Security &amp; Privacy Lab: 3 papers (5%)"><path class="slice" d="M320,200 L360.6,66.0 A140,140 0 0 1 397.8,83.6 Z"><title>Network System Security &amp; Privacy Lab: 3 papers (5%)</title></path><polyline class="leader" points="380.7,71.6 480.0,64.7 490.0,64.7"/><rect class="pie-hit" x="494.0" y="51.2" width="200" height="27.0"/><text class="pie-label" text-anchor="start"><tspan x="494.0" y="62.7">Network System Security &amp; Privacy</tspan><tspan x="494.0" y="74.7">Lab <tspan class="value">3 (5%)</tspan></tspan></text></a><a class="pie-item pie-g2" href="../../groups/haibing-guan/" aria-label="Haibing Guan group: 3 papers (5%)"><path class="slice" d="M320,200 L397.8,83.6 A140,140 0 0 1 428.2,111.2 Z"><title>Haibing Guan group: 3 papers (5%)</title></path><polyline class="leader" points="415.4,94.8 480.0,85.7 490.0,85.7"/><rect class="pie-hit" x="494.0" y="78.2" width="200" height="15.0"/><text class="pie-label" text-anchor="start"><tspan x="494.0" y="89.7">Haibing Guan group <tspan class="value">3 (5%)</tspan></tspan></text></a><a class="pie-item pie-g3" href="../../groups/leo-yu-zhang/" aria-label="Leo Yu Zhang group: 3 papers (5%)"><path class="slice" d="M320,200 L428.2,111.2 A140,140 0 0 1 449.3,146.4 Z"><title>Leo Yu Zhang group: 3 papers (5%)</title></path><polyline class="leader" points="441.8,127.0 480.0,118.8 490.0,118.8"/><rect class="pie-hit" x="494.0" y="111.3" width="200" height="15.0"/><text class="pie-label" text-anchor="start"><tspan x="494.0" y="122.8">Leo Yu Zhang group <tspan class="value">3 (5%)</tspan></tspan></text></a><a class="pie-item pie-g4" href="../../groups/jeany-son/" aria-label="Jeany Son group: 3 papers (5%)"><path class="slice" d="M320,200 L449.3,146.4 A140,140 0 0 1 459.3,186.3 Z"><title>Jeany Son group: 3 papers (5%)</title></path><polyline class="leader" points="457.7,165.5 480.0,161.6 490.0,161.6"/><rect class="pie-hit" x="494.0" y="154.1" width="200" height="15.0"/><text class="pie-label" text-anchor="start"><tspan x="494.0" y="165.6">Jeany Son group <tspan class="value">3 (5%)</tspan></tspan></text></a><a class="pie-item pie-g5" href="../../groups/lichao-sun/" aria-label="Lehigh AI Research Lab: 2 papers (3%)"><path class="slice" d="M320,200 L459.3,186.3 A140,140 0 0 1 459.3,213.7 Z"><title>Lehigh AI Research Lab: 2 papers (3%)</title></path><polyline class="leader" points="462.0,200.0 480.0,200.0 490.0,200.0"/><rect class="pie-hit" x="494.0" y="192.5" width="200" height="15.0"/><text class="pie-label" text-anchor="start"><tspan x="494.0" y="204.0">Lehigh AI Research Lab <tspan class="value">2 (3%)</tspan></tspan></text></a><a class="pie-item pie-g6" href="../../groups/kimin-lee/" aria-label="Kimin Lee group: 2 papers (3%)"><path class="slice" d="M320,200 L459.3,213.7 A140,140 0 0 1 454.0,240.6 Z"><title>Kimin Lee group: 2 papers (3%)</title></path><polyline class="leader" points="459.3,227.7 480.0,230.8 490.0,230.8"/><rect class="pie-hit" x="494.0" y="223.3" width="200" height="15.0"/><text class="pie-label" text-anchor="start"><tspan x="494.0" y="234.8">Kimin Lee group <tspan class="value">2 (3%)</tspan></tspan></text></a><a class="pie-item pie-g7" href="../../groups/jiaxu-miao/" aria-label="Jiaxu Miao group: 2 papers (3%)"><path class="slice" d="M320,200 L454.0,240.6 A140,140 0 0 1 443.5,266.0 Z"><title>Jiaxu Miao group: 2 papers (3%)</title></path><polyline class="leader" points="451.2,254.3 480.0,260.5 490.0,260.5"/><rect class="pie-hit" x="494.0" y="253.0" width="200" height="15.0"/><text class="pie-label" text-anchor="start"><tspan x="494.0" y="264.5">Jiaxu Miao group <tspan class="value">2 (3%)</tspan></tspan></text></a><a class="pie-item pie-g8" href="../../groups/huimin-ma/" aria-label="Huimin Ma group: 2 papers (3%)"><path class="slice" d="M320,200 L443.5,266.0 A140,140 0 0 1 428.2,288.8 Z"><title>Huimin Ma group: 2 papers (3%)</title></path><polyline class="leader" points="438.1,278.9 480.0,287.8 490.0,287.8"/><rect class="pie-hit" x="494.0" y="280.3" width="200" height="15.0"/><text class="pie-label" text-anchor="start"><tspan x="494.0" y="291.8">Huimin Ma group <tspan class="value">2 (3%)</tspan></tspan></text></a><a class="pie-item pie-g9" href="../../groups/hong-han-shuai/" aria-label="Hong-Han Shuai group: 2 papers (3%)"><path class="slice" d="M320,200 L428.2,288.8 A140,140 0 0 1 408.8,308.2 Z"><title>Hong-Han Shuai group: 2 papers (3%)</title></path><polyline class="leader" points="420.4,300.4 480.0,311.7 490.0,311.7"/><rect class="pie-hit" x="494.0" y="304.2" width="200" height="15.0"/><text class="pie-label" text-anchor="start"><tspan x="494.0" y="315.7">Hong-Han Shuai group <tspan class="value">2 (3%)</tspan></tspan></text></a><a class="pie-item pie-rest" href="../" aria-label="Other groups: 39 papers (61%)"><path class="slice" d="M320,200 L408.8,308.2 A140,140 0 1 1 320.0,60.0 Z"><title>Other groups: 39 papers (61%)</title></path><polyline class="leader" points="186.3,247.8 160.0,253.2 150.0,253.2"/><rect class="pie-hit" x="-54.0" y="245.7" width="200" height="15.0"/><text class="pie-label" text-anchor="end"><tspan x="146.0" y="257.2">Other groups <tspan class="value">39 (61%)</tspan></tspan></text></a></svg>
+<figcaption>Papers by leading group, largest first (clockwise from the top).</figcaption>
+</figure>
+</div>
+<div class="fig-row">
+<div>
+<h2>Leading researchers</h2>
+<ol><li><a href="/awesome-adv-ml/llm-t2i-pai/groups/haibing-guan/">Xiaoyu Wu</a> <span class="note">(Haibing Guan group)</span>: 3</li><li><a href="/awesome-adv-ml/llm-t2i-pai/groups/haibing-guan/">Chumeng Liang</a> <span class="note">(Haibing Guan group)</span>: 3</li><li><a href="/awesome-adv-ml/llm-t2i-pai/groups/jeany-son/">Chanhui Lee</a> <span class="note">(Jeany Son group)</span>: 3</li><li><a href="/awesome-adv-ml/llm-t2i-pai/groups/jeany-son/">Jeany Son</a> <span class="note">(Jeany Son group)</span>: 3</li><li><a href="/awesome-adv-ml/llm-t2i-pai/groups/leo-yu-zhang/">Lihua Jing</a> <span class="note">(Leo Yu Zhang group)</span>: 3</li><li><a href="/awesome-adv-ml/llm-t2i-pai/groups/shouling-ji/">Shouling Ji</a> <span class="note">(Network System Security &amp; Privacy Lab)</span>: 2</li><li><a href="/awesome-adv-ml/llm-t2i-pai/groups/jiaxu-miao/">Jiaxu Miao</a> <span class="note">(Jiaxu Miao group)</span>: 2</li><li><a href="/awesome-adv-ml/llm-t2i-pai/groups/lichao-sun/">Lichao Sun</a> <span class="note">(Lehigh AI Research Lab)</span>: 2</li><li><a href="/awesome-adv-ml/llm-t2i-pai/groups/jeany-son/">Yeonghwan Song</a> <span class="note">(Jeany Son group)</span>: 2</li><li><a href="/awesome-adv-ml/llm-t2i-pai/groups/hong-han-shuai/">Hong-Han Shuai</a> <span class="note">(Hong-Han Shuai group)</span>: 2</li></ol>
+</div>
+<div>
+<h2>Leading groups</h2>
+<ol><li><a href="/awesome-adv-ml/llm-t2i-pai/groups/yang-zhang/">TrustAIRLab</a>: 3</li><li><a href="/awesome-adv-ml/llm-t2i-pai/groups/shouling-ji/">Network System Security &amp; Privacy Lab</a>: 3</li><li><a href="/awesome-adv-ml/llm-t2i-pai/groups/haibing-guan/">Haibing Guan group</a>: 3</li><li><a href="/awesome-adv-ml/llm-t2i-pai/groups/leo-yu-zhang/">Leo Yu Zhang group</a>: 3</li><li><a href="/awesome-adv-ml/llm-t2i-pai/groups/jeany-son/">Jeany Son group</a>: 3</li><li><a href="/awesome-adv-ml/llm-t2i-pai/groups/lichao-sun/">Lehigh AI Research Lab</a>: 2</li><li><a href="/awesome-adv-ml/llm-t2i-pai/groups/kimin-lee/">Kimin Lee group</a>: 2</li><li><a href="/awesome-adv-ml/llm-t2i-pai/groups/jiaxu-miao/">Jiaxu Miao group</a>: 2</li><li><a href="/awesome-adv-ml/llm-t2i-pai/groups/huimin-ma/">Huimin Ma group</a>: 2</li><li><a href="/awesome-adv-ml/llm-t2i-pai/groups/hong-han-shuai/">Hong-Han Shuai group</a>: 2</li></ol>
+</div>
+</div>
+<h2>Papers</h2>
+
+<p class="table-tools"><span class="graph-view aw-view" role="group" aria-label="Papers shown" data-for="paper-ul"><button type="button" data-a="0" aria-pressed="true">All papers (65)</button><button type="button" data-a="1" aria-pressed="false" title="Papers the conference chose for an oral, a spotlight or a highlight">Oral, spotlight or highlight 🎉 (11)</button></span><span class="graph-view sort-view" role="group" aria-label="Order" data-for="paper-ul"><button type="button" data-s="d" aria-pressed="true">Newest</button><button type="button" data-s="c" aria-pressed="false">Most cited</button></span></p>
+<ul class="papers" id="paper-ul">
+	<li id="tan2026dssa" data-c="-1" data-d="202612">
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/conferences/neurips/"><span class="tag accepted">NeurIPS 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/topics/t2i-perturbation/"><span class="tag other">Adversarial &amp; protective perturbations</span></a>
+		<a href="https://openreview.net/forum?id=McpuicfpXa">DSSA: Dynamic Sparse Semantic Anchoring for Purifying Protective Perturbations against Diffusion Models</a>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-t2i-pai/groups/leo-yu-zhang/">Weiwei Tan</a>, Rui Wang, <a href="/awesome-adv-ml/llm-t2i-pai/groups/leo-yu-zhang/">Lihua Jing</a>, Yanjun Zhang, <a href="/awesome-adv-ml/llm-t2i-pai/groups/leo-yu-zhang/">Runbo Li</a>, Zhishen Wang, Leo Zhang</span>
+	</li>
+	<li id="lee2026i2v" data-c="-1" data-d="202612">
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/conferences/neurips/"><span class="tag accepted">NeurIPS 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/topics/t2i-perturbation/"><span class="tag other">Adversarial &amp; protective perturbations</span></a>
+		<a href="https://openreview.net/forum?id=2jiZgfYwnk">I2V-DETACH: Source Grounding Detachment for Unauthorized Image-to-Video Generation</a>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-t2i-pai/groups/jeany-son/">Chanhui Lee</a>, <a href="/awesome-adv-ml/llm-t2i-pai/groups/jeany-son/">Yeonghwan Song</a>, Yewon Kang, <a href="/awesome-adv-ml/llm-t2i-pai/groups/jeany-son/">Jeany Son</a></span>
+	</li>
+	<li id="liu2026manifold" data-c="-1" data-d="202612">
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/conferences/neurips/"><span class="tag accepted">NeurIPS 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/topics/t2i-perturbation/"><span class="tag other">Adversarial &amp; protective perturbations</span></a>
+		<a href="https://openreview.net/forum?id=2MUQVPJZ7T">Manifold-Aligned Adversarial Perturbation for Anti-Customization under Diffusion-based Purification</a>
+		<br><span class="authors">Ruotian Liu, Zhen Chen, Zhiguo Yang, Xiangyu Yin, Peipei Xu, Wenjie Ruan</span>
+	</li>
+	<li id="song2026anti" data-c="1" data-d="202610">
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/conferences/eccv/"><span class="tag accepted">ECCV 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/topics/t2i-perturbation/"><span class="tag other">Adversarial &amp; protective perturbations</span></a>
+		<a href="https://doi.org/10.1007/978-3-032-37467-7_2">Anti-prompt: Image Protection Against Text-Guided Image-to-Video Generation</a> <span class="note cites">&middot; 1 citation</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-t2i-pai/groups/jeany-son/">Yeonghwan Song</a>, <a href="/awesome-adv-ml/llm-t2i-pai/groups/jeany-son/">Chanhui Lee</a>, Jinsoo Park, <a href="/awesome-adv-ml/llm-t2i-pai/groups/jeany-son/">Jeany Son</a></span>
+	</li>
+	<li id="wang2026facearmor" data-c="-1" data-d="202610">
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/conferences/eccv/"><span class="tag accepted">ECCV 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/topics/t2i-perturbation/"><span class="tag other">Adversarial &amp; protective perturbations</span></a>
+		<a href="https://doi.org/10.1007/978-3-032-37132-4_29">FaceArmor: A Universal Facial Image Protection Against Diffusion-Based Manipulations</a>
+		<br><span class="authors">Yiming Wang, <a href="/awesome-adv-ml/llm-t2i-pai/groups/shouling-ji/">Jiahao Chen</a>, <a href="/awesome-adv-ml/llm-t2i-pai/groups/shouling-ji/">Qingming Li</a>, <a href="/awesome-adv-ml/llm-t2i-pai/groups/shouling-ji/">Chunyi Zhou</a>, Zhi Chen, Lingzhong Meng, <a href="/awesome-adv-ml/llm-t2i-pai/groups/shouling-ji/">Jinbao Li</a>, <a href="/awesome-adv-ml/llm-t2i-pai/groups/shouling-ji/">Shouling Ji</a></span>
+	</li>
+	<li id="lee2026universal" data-c="7" data-d="202610">
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/conferences/eccv/"><span class="tag accepted">ECCV 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/topics/t2i-perturbation/"><span class="tag other">Adversarial &amp; protective perturbations</span></a>
+		<a href="https://doi.org/10.1007/978-3-032-37167-6_27">Universal Image Immunization Against Diffusion-Based Image Editing via Semantic Injection</a> <span class="note cites">&middot; 7 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-t2i-pai/groups/jeany-son/">Chanhui Lee</a>, Donggyu Choi, Seunghyun Shin, Hae-Gon Jeon, <a href="/awesome-adv-ml/llm-t2i-pai/groups/jeany-son/">Jeany Son</a></span>
+	</li>
+	<li id="qiu2026void" data-c="0" data-d="202608">
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/conferences/uss/"><span class="tag accepted">USENIX Security 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/topics/t2i-perturbation/"><span class="tag other">Adversarial &amp; protective perturbations</span></a>
+		<a href="https://dblp.org/rec/conf/uss/QiuLHGGZDZSW26">VOID: Defeating Unauthorized Mimicry in Latent Diffusion Models</a> <span class="note">(<a href="https://arxiv.org/abs/2606.12263">arXiv</a>)</span> <span class="note cites">&middot; 0 citations</span>
+		<br><span class="authors">Chunlin Qiu, <a href="/awesome-adv-ml/llm-t2i-pai/groups/yang-zhang/">Ang Li</a>, Tianxiao Huang, Ruilin Gan, Yunjie Ge, <a href="/awesome-adv-ml/llm-t2i-pai/groups/yang-zhang/">Shenyi Zhang</a>, Huayi Duan, Lingchen Zhao, <a href="/awesome-adv-ml/llm-t2i-pai/groups/yang-zhang/">Chao Shen</a>, <a href="/awesome-adv-ml/llm-t2i-pai/groups/yang-zhang/">Qian Wang</a></span>
+	</li>
+	<li id="tan2026identitymask" data-c="0" data-d="202608">
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/conferences/ijcai/"><span class="tag accepted">IJCAI 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/topics/t2i-perturbation/"><span class="tag other">Adversarial &amp; protective perturbations</span></a>
+		<a href="https://doi.org/10.24963/ijcai.2026/187">IdentityMask: A Robust Face-Centric Privacy Protection Against Unauthorized Personalization of Diffusion Models</a> <span class="note cites">&middot; 0 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-t2i-pai/groups/leo-yu-zhang/">Weiwei Tan</a>, Rui Wang, <a href="/awesome-adv-ml/llm-t2i-pai/groups/leo-yu-zhang/">Lihua Jing</a>, <a href="/awesome-adv-ml/llm-t2i-pai/groups/leo-yu-zhang/">Yanjun Zhang</a>, <a href="/awesome-adv-ml/llm-t2i-pai/groups/leo-yu-zhang/">Runbo Li</a>, <a href="/awesome-adv-ml/llm-t2i-pai/groups/leo-yu-zhang/">Leo Yu Zhang</a></span>
+	</li>
+	<li id="qiu2026ddim" data-c="0" data-d="202607">
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/conferences/icml/"><span class="tag accepted">ICML 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/topics/t2i-perturbation/"><span class="tag other">Adversarial &amp; protective perturbations</span></a>
+		<a href="https://openreview.net/forum?id=A2KdZrSSZl">DDIM Inversion as a Perturbation Amplifier: Breaking Mimicry Protection via Reconstruction Error Minimization</a> <span class="note cites">&middot; 0 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-t2i-pai/groups/min-yang/">Huming Qiu</a>, Peiyi Chen, Mi Zhang, <a href="/awesome-adv-ml/llm-t2i-pai/groups/yuan-zhang/">Geng Hong</a>, <a href="/awesome-adv-ml/llm-t2i-pai/groups/min-yang/">Xiaoyu You</a>, Mi Wen, Min Yang</span>
+	</li>
+	<li id="yu2026medusa" data-c="-1" data-d="202607">
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/conferences/icml/"><span class="tag accepted">ICML 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/topics/t2i-perturbation/"><span class="tag other">Adversarial &amp; protective perturbations</span></a>
+		<a href="https://openreview.net/forum?id=2UoBybbzoM">MEDUSA: Motion Elimination in Diffusion Using Spectral Attack</a>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-t2i-pai/groups/huimin-ma/">Hongwei Yu</a>, Daoqing Zha, <a href="/awesome-adv-ml/llm-t2i-pai/groups/huimin-ma/">Xinlong Ding</a>, Jiawei Li, Junbao Zhuo, Qiankun Liu, <a href="/awesome-adv-ml/llm-t2i-pai/groups/huimin-ma/">Huimin Ma</a>, Jiansheng Chen</span>
+	</li>
+	<li id="jia2026adapter" data-c="-1" data-d="202606">
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/conferences/cvpr/"><span class="tag accepted">CVPR 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/topics/t2i-perturbation/"><span class="tag other">Adversarial &amp; protective perturbations</span></a>
+		<a href="https://dblp.org/rec/conf/cvpr/JiaMZZZCZYMSZ26">Adapter Shield: A Unified Framework with Built-in Authentication for Preventing Unauthorized Zero-Shot Image-to-Image Generation</a>
+		<br><span class="authors">Jun Jia, Hongyi Miao, Yingjie Zhou, Wangqiu Zhou, Jianbo Zhang, Linhan Cao, Dandan Zhu, Hua Yang, Xiongkuo Min, Wei Sun, Guangtao Zhai</span>
+	</li>
+	<li id="vu2026anti" data-c="12" data-d="202606">
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/conferences/cvpr/"><span class="tag accepted">CVPR 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/topics/t2i-perturbation/"><span class="tag other">Adversarial &amp; protective perturbations</span></a>
+		<a href="https://dblp.org/rec/conf/cvpr/VuNTT26">Anti-I2V: Safeguarding your Photos from Malicious Image-to-video Generation</a> <span class="note">(<a href="https://arxiv.org/abs/2603.24570">arXiv</a>)</span> <span class="note cites">&middot; 12 citations</span>
+		<br><span class="authors">Duc Vu, Anh Nguyen, Chi Tran, <a href="/awesome-adv-ml/llm-t2i-pai/groups/anh-tran/">Anh Tran</a></span>
+	</li>
+	<li id="xiong2026no" data-c="4" data-d="202606">
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/conferences/cvpr/"><span class="tag accepted">CVPR 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/topics/t2i-perturbation/"><span class="tag other">Adversarial &amp; protective perturbations</span></a>
+		<a href="https://dblp.org/rec/conf/cvpr/XiongLLJF26">No Way To Steal My Face: Proactive Defense Against Identity-Preserving Personalized Generation</a> <span class="note">(<a href="https://arxiv.org/abs/2610.19717">arXiv</a>)</span> <span class="note cites">&middot; 4 citations</span>
+		<br><span class="authors">Lizhi Xiong, Jun Li, Ziqiang Li, Weiwei Jiang, Zhangjie Fu</span>
+	</li>
+	<li id="ozden2026diffvax" data-c="13" data-d="202604">
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/conferences/iclr/"><span class="tag accepted">ICLR 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/topics/t2i-perturbation/"><span class="tag other">Adversarial &amp; protective perturbations</span></a>
+		<a href="https://dblp.org/rec/conf/iclr/OzdenKAZSCR26">DiffVax: Optimization-Free Image Immunization Against Diffusion-Based Editing</a> <span class="note">(<a href="https://arxiv.org/abs/2411.17957">arXiv</a>)</span> <span class="note cites">&middot; 13 citations</span>
+		<br><span class="authors">Tarik Can Ozden, Ozgur Kara, Oguzhan Akcin, Kerem Zaman, Shashank Srivastava, Sandeep Chinchali, James M. Rehg</span>
+	</li>
+	<li id="mo2026qrshield" data-c="0" data-d="202601">
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/conferences/aaai/"><span class="tag accepted">AAAI 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/topics/t2i-perturbation/"><span class="tag other">Adversarial &amp; protective perturbations</span></a>
+		<a href="https://doi.org/10.1609/aaai.v40i10.37756">QRShield: Exploiting Vulnerabilities of Latent Diffusion Models for Preventing AI Art Plagiarism</a> <span class="note cites">&middot; 0 citations</span>
+		<br><span class="authors">Xunyue Mo, <a href="/awesome-adv-ml/llm-t2i-pai/groups/zibin-zheng/">Weibin Wu</a>, Qingrui Tu, Hang Wang, Junxi He, <a href="/awesome-adv-ml/llm-t2i-pai/groups/zibin-zheng/">Zibin Zheng</a></span>
+	</li>
+	<li id="lee2026targeted" data-c="1" data-d="202601">
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/conferences/aaai/"><span class="tag accepted">AAAI 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/topics/t2i-perturbation/"><span class="tag other">Adversarial &amp; protective perturbations</span></a>
+		<a href="https://doi.org/10.1609/aaai.v40i7.37507">Targeted Data Protection for Diffusion Model by Matching Training Trajectory</a> <span class="note cites">&middot; 1 citation</span>
+		<br><span class="authors">Hojun Lee, Mijin Koo, Yeji Song, Nojun Kwak</span>
+	</li>
+	<li id="shen2026tarpro" data-c="11" data-d="202601">
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/conferences/aaai/"><span class="tag accepted">AAAI 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/topics/t2i-perturbation/"><span class="tag other">Adversarial &amp; protective perturbations</span></a>
+		<a href="https://doi.org/10.1609/aaai.v40i11.37844">TarPro: Targeted Protection Against Malicious Image Editing</a> <span class="note cites">&middot; 11 citations</span>
+		<br><span class="authors">Kaixin Shen, Ruijie Quan, <a href="/awesome-adv-ml/llm-t2i-pai/groups/jiaxu-miao/">Jiaxu Miao</a>, Jun Xiao</span>
+	</li>
+	<li id="zheng2026universal" data-c="1" data-d="202601">
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/conferences/aaai/"><span class="tag accepted">AAAI 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/topics/t2i-perturbation/"><span class="tag other">Adversarial &amp; protective perturbations</span></a>
+		<a href="https://doi.org/10.1609/aaai.v40i16.38345">Universal Adversarial Purification with DDIM Metric Loss for Stable Diffusion</a> <span class="note cites">&middot; 1 citation</span>
+		<br><span class="authors">Li Zheng, Liangbin Xie, Jiantao Zhou, Yimin He</span>
+	</li>
+	<li id="li2025styleguard" data-c="11" data-d="202512">
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/conferences/neurips/"><span class="tag accepted">NeurIPS 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/topics/t2i-perturbation/"><span class="tag other">Adversarial &amp; protective perturbations</span></a>
+		<a href="https://dblp.org/rec/conf/nips/LiZLLX25">StyleGuard: Preventing Text-to-Image-Model-based Style Mimicry Attacks by Style Perturbations</a> <span class="note cites">&middot; 11 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-t2i-pai/groups/bin-xiao/">Yanjie Li</a>, Wenxuan Zhang, <a href="/awesome-adv-ml/llm-t2i-pai/groups/bin-xiao/">Xinqi Lyu</a>, <a href="/awesome-adv-ml/llm-t2i-pai/groups/bin-xiao/">Yihao Liu</a>, <a href="/awesome-adv-ml/llm-t2i-pai/groups/bin-xiao/">Bin Xiao</a></span>
+	</li>
+	<li id="li2025anti" data-c="2" data-d="202510">
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/conferences/iccv/"><span class="tag accepted">ICCV 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/topics/t2i-perturbation/"><span class="tag other">Adversarial &amp; protective perturbations</span></a>
+		<a href="https://doi.org/10.1109/iccv51701.2025.01438">Anti-Tamper Protection for Unauthorized Individual Image Generation</a> <span class="note cites">&middot; 2 citations</span>
+		<br><span class="authors">Zelin Li, Ruohan Zong, Yifan Liu, Ruichen Yao, Yaokun Liu, Yang Zhang, Dong Wang</span>
+	</li>
+	<li id="bala2025dct" data-aw data-c="12" data-d="202510">
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/conferences/iccv/"><span class="tag accepted">ICCV 2025</span></a> <span class="tag other">highlight</span> 🎉
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/topics/t2i-perturbation/"><span class="tag other">Adversarial &amp; protective perturbations</span></a>
+		<a href="https://doi.org/10.1109/iccv51701.2025.01754">DCT-Shield: A Robust Frequency Domain Defense Against Malicious Image Editing</a> <span class="note cites">&middot; 12 citations</span>
+		<br><span class="authors">Aniruddha Bala, Rohit Chowdhury, Rohan Jaiswal, Siddharth Roheda</span>
+	</li>
+	<li id="hong2025dia" data-c="3" data-d="202510">
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/conferences/iccv/"><span class="tag accepted">ICCV 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/topics/t2i-perturbation/"><span class="tag other">Adversarial &amp; protective perturbations</span></a>
+		<a href="https://doi.org/10.1109/iccv51701.2025.01672">DIA: The Adversarial Exposure of Deterministic Inversion in Diffusion Models</a> <span class="note cites">&middot; 3 citations</span>
+		<br><span class="authors">Seunghoo Hong, Geonho Son, Juhun Lee, Simon S. Woo</span>
+	</li>
+	<li id="jeong2025faceshield" data-c="19" data-d="202510">
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/conferences/iccv/"><span class="tag accepted">ICCV 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/topics/t2i-perturbation/"><span class="tag other">Adversarial &amp; protective perturbations</span></a>
+		<a href="https://doi.org/10.1109/iccv51701.2025.00965">FaceShield: Defending Facial Image Against Deepfake Threats</a> <span class="note cites">&middot; 19 citations</span>
+		<br><span class="authors">Jaehwan Jeong, Sumin In, Sieun Kim, Hannie Shin, <a href="/awesome-adv-ml/llm-t2i-pai/groups/kimin-lee/">Jongheon Jeong</a>, Sang Ho Yoon, Jaewook Chung, Sangpil Kim</span>
+	</li>
+	<li id="wang2025nullswap" data-aw data-c="27" data-d="202510">
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/conferences/iccv/"><span class="tag accepted">ICCV 2025</span></a> <span class="tag other">oral</span> 🎉
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/topics/t2i-perturbation/"><span class="tag other">Adversarial &amp; protective perturbations</span></a>
+		<a href="https://doi.org/10.1109/iccv51701.2025.00927">NullSwap: Proactive Identity Cloaking Against Deepfake Face Swapping</a> <span class="note cites">&middot; 27 citations</span>
+		<br><span class="authors">Tianyi Wang, Shuaicheng Niu, Harry Cheng, <a href="/awesome-adv-ml/llm-t2i-pai/groups/xiao-zhang/">Xiao Zhang</a>, Yinglong Wang</span>
+	</li>
+	<li id="yang2025towards" data-aw data-c="-1" data-d="202510">
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/conferences/iccv/"><span class="tag accepted">ICCV 2025</span></a> <span class="tag other">highlight</span> 🎉
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/topics/t2i-perturbation/"><span class="tag other">Adversarial &amp; protective perturbations</span></a>
+		<a href="https://doi.org/10.1109/iccv51701.2025.01793">Towards Robust Defense Against Customization via Protective Perturbation Resistant to Diffusion-based Purification</a>
+		<br><span class="authors">Wenkui Yang, Jie Cao, Junxian Duan, Ran He</span>
+	</li>
+	<li id="hu2025who" data-c="2" data-d="202510">
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/conferences/iccv/"><span class="tag accepted">ICCV 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/topics/t2i-perturbation/"><span class="tag other">Adversarial &amp; protective perturbations</span></a>
+		<a href="https://doi.org/10.1109/iccv51701.2025.01469">Who Controls the Authorization? Invertible Networks for Copyright Protection in Text-to-Image Synthesis</a> <span class="note cites">&middot; 2 citations</span>
+		<br><span class="authors">Baoyue Hu, Yang Wei, Junhao Xiao, Wendong Huang, Xiuli Bi, Bin Xiao</span>
+	</li>
+	<li id="sun2025pretender" data-c="-1" data-d="202508">
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/conferences/uss/"><span class="tag accepted">USENIX Security 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/topics/t2i-perturbation/"><span class="tag other">Adversarial &amp; protective perturbations</span></a>
+		<a href="https://dblp.org/rec/conf/uss/SunLJLR25">Pretender: Universal Active Defense against Diffusion Finetuning Attacks</a>
+		<br><span class="authors">Zekun Sun, Zijian Liu, <a href="/awesome-adv-ml/llm-t2i-pai/groups/shouling-ji/">Shouling Ji</a>, <a href="/awesome-adv-ml/llm-t2i-pai/groups/yang-zhang/">Chenhao Lin</a>, Na Ruan</span>
+	</li>
+	<li id="li2025preventing" data-c="3" data-d="202508">
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/conferences/ijcai/"><span class="tag accepted">IJCAI 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/topics/t2i-perturbation/"><span class="tag other">Adversarial &amp; protective perturbations</span></a>
+		<a href="https://doi.org/10.24963/ijcai.2025/156">Preventing Latent Diffusion Model-Based Image Mimicry via Angle Shifting and Ensemble Learning</a> <span class="note cites">&middot; 3 citations</span>
+		<br><span class="authors">Minghao Li, Rui Wang, Ming Sun, <a href="/awesome-adv-ml/llm-t2i-pai/groups/leo-yu-zhang/">Lihua Jing</a></span>
+	</li>
+	<li id="peng2025cat" data-c="5" data-d="202507">
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/conferences/icml/"><span class="tag accepted">ICML 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/topics/t2i-perturbation/"><span class="tag other">Adversarial &amp; protective perturbations</span></a>
+		<a href="https://dblp.org/rec/conf/icml/PengWHYJ25">CAT: Contrastive Adversarial Training for Evaluating the Robustness of Protective Perturbations in Latent Diffusion Models</a> <span class="note">(<a href="https://arxiv.org/abs/2502.07225">arXiv</a>)</span> <span class="note cites">&middot; 5 citations</span>
+		<br><span class="authors">Sen Peng, Mingyue Wang, Jianfei He, Jijia Yang, <a href="/awesome-adv-ml/llm-t2i-pai/groups/xiaohua-jia/">Xiaohua Jia</a></span>
+	</li>
+	<li id="yang2025variance" data-c="3" data-d="202507">
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/conferences/icml/"><span class="tag accepted">ICML 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/topics/t2i-perturbation/"><span class="tag other">Adversarial &amp; protective perturbations</span></a>
+		<a href="https://dblp.org/rec/conf/icml/YangWFDH25">Variance as a Catalyst: Efficient and Transferable Semantic Erasure Adversarial Attack for Customized Diffusion Models</a> <span class="note cites">&middot; 3 citations</span>
+		<br><span class="authors">Jiachen Yang, Yusong Wang, Yanmei Fang, Yunshu Dai, Fangjun Huang</span>
+	</li>
+	<li id="xu2025harnessing" data-c="-1" data-d="202506">
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/conferences/cvpr/"><span class="tag accepted">CVPR 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/topics/t2i-perturbation/"><span class="tag other">Adversarial &amp; protective perturbations</span></a>
+		<a href="https://doi.org/10.1109/cvpr52734.2025.01252">Harnessing Global-Local Collaborative Adversarial Perturbation for Anti-Customization</a>
+		<br><span class="authors">Long Xu, <a href="/awesome-adv-ml/llm-t2i-pai/groups/xianglong-liu/">Jiakai Wang</a>, <a href="/awesome-adv-ml/llm-t2i-pai/groups/xianglong-liu/">Haojie Hao</a>, <a href="/awesome-adv-ml/llm-t2i-pai/groups/xianglong-liu/">Haotong Qin</a>, Jiejie Zhao, <a href="/awesome-adv-ml/llm-t2i-pai/groups/xianglong-liu/">Xianglong Liu</a></span>
+	</li>
+	<li id="song2025idprotector" data-aw data-c="37" data-d="202506">
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/conferences/cvpr/"><span class="tag accepted">CVPR 2025</span></a> <span class="tag other">highlight</span> 🎉
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/topics/t2i-perturbation/"><span class="tag other">Adversarial &amp; protective perturbations</span></a>
+		<a href="https://doi.org/10.1109/cvpr52734.2025.00287">IDProtector: An Adversarial Noise Encoder to Protect Against ID-Preserving Image Generation</a> <span class="note cites">&middot; 37 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-t2i-pai/groups/mike-zheng-shou/">Yiren Song</a>, Pei Yang, <a href="/awesome-adv-ml/llm-t2i-pai/groups/mike-zheng-shou/">Hai Ci</a>, <a href="/awesome-adv-ml/llm-t2i-pai/groups/mike-zheng-shou/">Mike Zheng Shou</a></span>
+	</li>
+	<li id="ahn2025nearly" data-c="18" data-d="202506">
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/conferences/cvpr/"><span class="tag accepted">CVPR 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/topics/t2i-perturbation/"><span class="tag other">Adversarial &amp; protective perturbations</span></a>
+		<a href="https://doi.org/10.1109/cvpr52734.2025.02682">Nearly Zero-Cost Protection Against Mimicry by Personalized Diffusion Models</a> <span class="note cites">&middot; 18 citations</span>
+		<br><span class="authors">Namhyuk Ahn, KiYoon Yoo, Wonhyuk Ahn, Daesik Kim, Seung-Hun Nam</span>
+	</li>
+	<li id="gan2025silence" data-aw data-c="-1" data-d="202506">
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/conferences/cvpr/"><span class="tag accepted">CVPR 2025</span></a> <span class="tag other">highlight</span> 🎉
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/topics/t2i-perturbation/"><span class="tag other">Adversarial &amp; protective perturbations</span></a>
+		<a href="https://doi.org/10.1109/cvpr52734.2025.01254">Silence is Golden: Leveraging Adversarial Examples to Nullify Audio Control in LDM-based Talking-Head Generation</a>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-t2i-pai/groups/yuan-gan/">Yuan Gan</a>, <a href="/awesome-adv-ml/llm-t2i-pai/groups/jiaxu-miao/">Jiaxu Miao</a>, Yunze Wang, Yi Yang</span>
+	</li>
+	<li id="honig2025adversarial" data-aw data-c="61" data-d="202505">
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/conferences/iclr/"><span class="tag accepted">ICLR 2025</span></a> <span class="tag other">spotlight</span> 🎉
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/topics/t2i-perturbation/"><span class="tag other">Adversarial &amp; protective perturbations</span></a>
+		<a href="https://dblp.org/rec/conf/iclr/HonigRCT25">Adversarial Perturbations Cannot Reliably Protect Artists From Generative AI</a> <span class="note">(<a href="https://arxiv.org/abs/2406.12027">arXiv</a>)</span> <span class="note cites">&middot; 61 citations</span>
+		<br><span class="authors">Robert Hönig, <a href="/awesome-adv-ml/llm-t2i-pai/groups/florian-tramer/">Javier Rando</a>, <a href="/awesome-adv-ml/llm-t2i-pai/groups/nicholas-carlini/">Nicholas Carlini</a>, <a href="/awesome-adv-ml/llm-t2i-pai/groups/florian-tramer/">Florian Tramèr</a></span>
+	</li>
+	<li id="jeon2025advpaint" data-c="-1" data-d="202505">
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/conferences/iclr/"><span class="tag accepted">ICLR 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/topics/t2i-perturbation/"><span class="tag other">Adversarial &amp; protective perturbations</span></a>
+		<a href="https://dblp.org/rec/conf/iclr/JeonKHSY25">AdvPaint: Protecting Images from Inpainting Manipulation via Adversarial Attention Disruption</a>
+		<br><span class="authors">Joonsung Jeon, Woo Jae Kim, Suhyeon Ha, <a href="/awesome-adv-ml/llm-t2i-pai/groups/sooel-son/">Sooel Son</a>, <a href="/awesome-adv-ml/llm-t2i-pai/groups/sung-eui-yoon/">Sung-Eui Yoon</a></span>
+	</li>
+	<li id="choi2025diffusionguard" data-c="40" data-d="202505">
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/conferences/iclr/"><span class="tag accepted">ICLR 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/topics/t2i-perturbation/"><span class="tag other">Adversarial &amp; protective perturbations</span></a>
+		<a href="https://dblp.org/rec/conf/iclr/ChoiLJXSL25">DiffusionGuard: A Robust Defense Against Malicious Diffusion-based Image Editing</a> <span class="note">(<a href="https://arxiv.org/abs/2410.05694">arXiv</a>)</span> <span class="note cites">&middot; 40 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-t2i-pai/groups/kimin-lee/">June Suk Choi</a>, Kyungmin Lee, <a href="/awesome-adv-ml/llm-t2i-pai/groups/kimin-lee/">Jongheon Jeong</a>, Saining Xie, Jinwoo Shin, <a href="/awesome-adv-ml/llm-t2i-pai/groups/kimin-lee/">Kimin Lee</a></span>
+	</li>
+	<li id="zheng2025targeted" data-aw data-c="-1" data-d="202505">
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/conferences/iclr/"><span class="tag accepted">ICLR 2025</span></a> <span class="tag other">spotlight</span> 🎉
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/topics/t2i-perturbation/"><span class="tag other">Adversarial &amp; protective perturbations</span></a>
+		<a href="https://dblp.org/rec/conf/iclr/ZhengLW25">Targeted Attack Improves Protection against Unauthorized Diffusion Customization</a>
+		<br><span class="authors">Boyang Zheng, <a href="/awesome-adv-ml/llm-t2i-pai/groups/haibing-guan/">Chumeng Liang</a>, <a href="/awesome-adv-ml/llm-t2i-pai/groups/haibing-guan/">Xiaoyu Wu</a></span>
+	</li>
+	<li id="zhu2025gap" data-c="-1" data-d="202502">
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/conferences/ndss/"><span class="tag accepted">NDSS 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/topics/t2i-perturbation/"><span class="tag other">Adversarial &amp; protective perturbations</span></a>
+		<a href="https://dblp.org/rec/conf/ndss/ZhuPLZ025">GAP-Diff: Protecting JPEG-Compressed Images from Diffusion-based Facial Customization</a>
+		<br><span class="authors">Haotian Zhu, <a href="/awesome-adv-ml/llm-t2i-pai/groups/minhui-xue/">Shuchao Pang</a>, Zhigang Lu, Yongbin Zhou, <a href="/awesome-adv-ml/llm-t2i-pai/groups/minhui-xue/">Minhui Xue</a></span>
+	</li>
+	<li id="wu2025myopia" data-c="10" data-d="202502">
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/conferences/aaai/"><span class="tag accepted">AAAI 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/topics/t2i-perturbation/"><span class="tag other">Adversarial &amp; protective perturbations</span></a>
+		<a href="https://doi.org/10.1609/aaai.v39i1.32075">MYOPIA: Protecting Face Privacy from Malicious Personalized Text-to-Image Synthesis via Unlearnable Examples</a> <span class="note cites">&middot; 10 citations</span>
+		<br><span class="authors">Zhihao Wu, <a href="/awesome-adv-ml/llm-t2i-pai/groups/wenyuan-xu/">Yushi Cheng</a>, Tianyang Sun, <a href="/awesome-adv-ml/llm-t2i-pai/groups/wenyuan-xu/">Xiaoyu Ji</a>, <a href="/awesome-adv-ml/llm-t2i-pai/groups/wenyuan-xu/">Wenyuan Xu</a></span>
+	</li>
+	<li id="shih2025pixel" data-c="7" data-d="202502">
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/conferences/aaai/"><span class="tag accepted">AAAI 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/topics/t2i-perturbation/"><span class="tag other">Adversarial &amp; protective perturbations</span></a>
+		<a href="https://doi.org/10.1609/aaai.v39i7.32741">Pixel Is Not a Barrier: An Effective Evasion Attack for Pixel-Domain Diffusion Models</a> <span class="note cites">&middot; 7 citations</span>
+		<br><span class="authors">Chun-Yen Shih, Li-Xuan Peng, Jia-Wei Liao, Ernie Chu, Cheng-Fu Chou, Jun-Cheng Chen</span>
+	</li>
+	<li id="wan2024prompt" data-c="27" data-d="202412">
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/conferences/neurips/"><span class="tag accepted">NeurIPS 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/topics/t2i-perturbation/"><span class="tag other">Adversarial &amp; protective perturbations</span></a>
+		<a href="https://dblp.org/rec/conf/nips/WanH0G24">Prompt-Agnostic Adversarial Perturbation for Customized Diffusion Models</a> <span class="note cites">&middot; 27 citations</span>
+		<br><span class="authors">Cong Wan, Yuhang He, Xiang Song, Yihong Gong</span>
+	</li>
+	<li id="chen2024editshield" data-c="50" data-d="202409">
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/conferences/eccv/"><span class="tag accepted">ECCV 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/topics/t2i-perturbation/"><span class="tag other">Adversarial &amp; protective perturbations</span></a>
+		<a href="https://doi.org/10.1007/978-3-031-73036-8_8">EditShield: Protecting Unauthorized Image Editing by Instruction-Guided Diffusion Models</a> <span class="note cites">&middot; 50 citations</span>
+		<br><span class="authors">Ruoxi Chen, <a href="/awesome-adv-ml/llm-t2i-pai/groups/haohan-wang/">Haibo Jin</a>, <a href="/awesome-adv-ml/llm-t2i-pai/groups/lichao-sun/">Yixin Liu</a>, <a href="/awesome-adv-ml/llm-t2i-pai/groups/lichao-sun/">Jinyin Chen</a>, <a href="/awesome-adv-ml/llm-t2i-pai/groups/haohan-wang/">Haohan Wang</a>, <a href="/awesome-adv-ml/llm-t2i-pai/groups/lichao-sun/">Lichao Sun</a></span>
+	</li>
+	<li id="an2024rethinking" data-c="-1" data-d="202408">
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/conferences/uss/"><span class="tag accepted">USENIX Security 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/topics/t2i-perturbation/"><span class="tag other">Adversarial &amp; protective perturbations</span></a>
+		<a href="https://dblp.org/rec/conf/uss/AnY0S0X0024">Rethinking the Invisible Protection against Unauthorized Image Usage in Stable Diffusion</a>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-t2i-pai/groups/xiangyu-zhang/">Shengwei An</a>, <a href="/awesome-adv-ml/llm-t2i-pai/groups/ruqi-zhang/">Lu Yan</a>, <a href="/awesome-adv-ml/llm-t2i-pai/groups/xiangyu-zhang/">Siyuan Cheng</a>, <a href="/awesome-adv-ml/llm-t2i-pai/groups/xiangyu-zhang/">Guangyu Shen</a>, <a href="/awesome-adv-ml/llm-t2i-pai/groups/ninghui-li/">Kaiyuan Zhang</a>, Qiuling Xu, <a href="/awesome-adv-ml/llm-t2i-pai/groups/xiangyu-zhang/">Guanhong Tao</a>, <a href="/awesome-adv-ml/llm-t2i-pai/groups/xiangyu-zhang/">Xiangyu Zhang</a></span>
+	</li>
+	<li id="li2024pid" data-c="15" data-d="202407">
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/conferences/icml/"><span class="tag accepted">ICML 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/topics/t2i-perturbation/"><span class="tag other">Adversarial &amp; protective perturbations</span></a>
+		<a href="https://dblp.org/rec/conf/icml/LiML024">PID: Prompt-Independent Data Protection Against Latent Diffusion Models</a> <span class="note">(<a href="https://arxiv.org/abs/2406.15305">arXiv</a>)</span> <span class="note cites">&middot; 15 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-t2i-pai/groups/yang-zhang/">Ang Li</a>, Yichuan Mo, <a href="/awesome-adv-ml/llm-t2i-pai/groups/yang-zhang/">Mingjie Li</a>, Yisen Wang</span>
+	</li>
+	<li id="zhao2024can" data-c="63" data-d="202406">
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/conferences/cvpr/"><span class="tag accepted">CVPR 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/topics/t2i-perturbation/"><span class="tag other">Adversarial &amp; protective perturbations</span></a>
+		<a href="https://doi.org/10.1109/cvpr52733.2024.02303">Can Protective Perturbation Safeguard Personal Data from Being Exploited by Stable Diffusion?</a> <span class="note cites">&middot; 63 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-t2i-pai/groups/jindong-gu/">Zhengyue Zhao</a>, <a href="/awesome-adv-ml/llm-t2i-pai/groups/kaidi-xu/">Jinhao Duan</a>, <a href="/awesome-adv-ml/llm-t2i-pai/groups/kaidi-xu/">Kaidi Xu</a>, <a href="/awesome-adv-ml/llm-t2i-pai/groups/jindong-gu/">Chenan Wang</a>, Rui Zhang, Zidong Du, Qi Guo, Xing Hu</span>
+	</li>
+	<li id="lo2024distraction" data-aw data-c="33" data-d="202406">
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/conferences/cvpr/"><span class="tag accepted">CVPR 2024</span></a> <span class="tag other">highlight</span> 🎉
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/topics/t2i-perturbation/"><span class="tag other">Adversarial &amp; protective perturbations</span></a>
+		<a href="https://doi.org/10.1109/cvpr52733.2024.02309">Distraction is All You Need: Memory-Efficient Image Immunization against Diffusion-Based Image Editing</a> <span class="note cites">&middot; 33 citations</span>
+		<br><span class="authors">Ling Lo, Cheng Yu Yeo, <a href="/awesome-adv-ml/llm-t2i-pai/groups/hong-han-shuai/">Hong-Han Shuai</a>, Wen-Huang Cheng</span>
+	</li>
+	<li id="liu2024metacloak" data-aw data-c="105" data-d="202406">
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/conferences/cvpr/"><span class="tag accepted">CVPR 2024</span></a> <span class="tag other">oral</span> 🎉
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/topics/t2i-perturbation/"><span class="tag other">Adversarial &amp; protective perturbations</span></a>
+		<a href="https://doi.org/10.1109/cvpr52733.2024.02286">MetaCloak: Preventing Unauthorized Subject-Driven Text-to-Image Diffusion-Based Synthesis via Meta-Learning</a> <span class="note cites">&middot; 105 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-t2i-pai/groups/lichao-sun/">Yixin Liu</a>, Chenrui Fan, Yutong Dai, Xun Chen, <a href="/awesome-adv-ml/llm-t2i-pai/groups/pan-zhou/">Pan Zhou</a>, <a href="/awesome-adv-ml/llm-t2i-pai/groups/lichao-sun/">Lichao Sun</a></span>
+	</li>
+	<li id="xu2024perturbing" data-c="-1" data-d="202406">
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/conferences/cvpr/"><span class="tag accepted">CVPR 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/topics/t2i-perturbation/"><span class="tag other">Adversarial &amp; protective perturbations</span></a>
+		<a href="https://doi.org/10.1109/cvpr52733.2024.02316">Perturbing Attention Gives You More Bang for the Buck: Subtle Imaging Perturbations That Efficiently Fool Customized Diffusion Models</a>
+		<br><span class="authors">Jingyao Xu, Yuetong Lu, Yandong Li, Siyang Lu, Dongdong Wang, Xiang Wei</span>
+	</li>
+	<li id="wang2024simac" data-c="81" data-d="202406">
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/conferences/cvpr/"><span class="tag accepted">CVPR 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/topics/t2i-perturbation/"><span class="tag other">Adversarial &amp; protective perturbations</span></a>
+		<a href="https://doi.org/10.1109/cvpr52733.2024.01145">SimAC: A Simple Anti-Customization Method for Protecting Face Privacy Against Text-to-Image Synthesis of Diffusion Models</a> <span class="note cites">&middot; 81 citations</span>
+		<br><span class="authors">Feifei Wang, Zhentao Tan, Tianyi Wei, Yue Wu, Qidong Huang</span>
+	</li>
+	<li id="zhu2024watermark" data-c="61" data-d="202406">
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/conferences/cvpr/"><span class="tag accepted">CVPR 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/topics/t2i-perturbation/"><span class="tag other">Adversarial &amp; protective perturbations</span></a>
+		<a href="https://doi.org/10.1109/cvpr52733.2024.02305">Watermark-embedded Adversarial Examples for Copyright Protection against Diffusion Models</a> <span class="note cites">&middot; 61 citations</span>
+		<br><span class="authors">Peifei Zhu, Tsubasa Takahashi, Hirokatsu Kataoka</span>
+	</li>
+	<li id="xue2024toward" data-c="85" data-d="202405">
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/conferences/iclr/"><span class="tag accepted">ICLR 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/topics/t2i-perturbation/"><span class="tag other">Adversarial &amp; protective perturbations</span></a>
+		<a href="https://dblp.org/rec/conf/iclr/XueLWC24">Toward effective protection against diffusion-based mimicry through score distillation</a> <span class="note">(<a href="https://arxiv.org/abs/2311.12832">arXiv</a>)</span> <span class="note cites">&middot; 85 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-t2i-pai/groups/yongxin-chen/">Haotian Xue</a>, <a href="/awesome-adv-ml/llm-t2i-pai/groups/haibing-guan/">Chumeng Liang</a>, <a href="/awesome-adv-ml/llm-t2i-pai/groups/haibing-guan/">Xiaoyu Wu</a>, <a href="/awesome-adv-ml/llm-t2i-pai/groups/yongxin-chen/">Yongxin Chen</a></span>
+	</li>
+	<li id="yu2024step" data-c="27" data-d="202402">
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/conferences/aaai/"><span class="tag accepted">AAAI 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/topics/t2i-perturbation/"><span class="tag other">Adversarial &amp; protective perturbations</span></a>
+		<a href="https://doi.org/10.1609/aaai.v38i7.28503">Step Vulnerability Guided Mean Fluctuation Adversarial Attack against Conditional Diffusion Models</a> <span class="note cites">&middot; 27 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-t2i-pai/groups/huimin-ma/">Hongwei Yu</a>, Jiansheng Chen, <a href="/awesome-adv-ml/llm-t2i-pai/groups/huimin-ma/">Xinlong Ding</a>, Yudong Zhang, Ting Tang, <a href="/awesome-adv-ml/llm-t2i-pai/groups/huimin-ma/">Huimin Ma</a></span>
+	</li>
+	<li id="cao2023impress" data-c="-1" data-d="202312">
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/conferences/neurips/"><span class="tag accepted">NeurIPS 2023</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/topics/t2i-perturbation/"><span class="tag other">Adversarial &amp; protective perturbations</span></a>
+		<a href="https://dblp.org/rec/conf/nips/CaoL0JLC23">IMPRESS: Evaluating the Resilience of Imperceptible Perturbations Against Unauthorized Data Usage in Diffusion-Based Generative AI</a>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-t2i-pai/groups/jinghui-chen/">Bochuan Cao</a>, <a href="/awesome-adv-ml/llm-t2i-pai/groups/shouling-ji/">Changjiang Li</a>, <a href="/awesome-adv-ml/llm-t2i-pai/groups/yang-liu/">Ting Wang</a>, <a href="/awesome-adv-ml/llm-t2i-pai/groups/jinyuan-jia/">Jinyuan Jia</a>, <a href="/awesome-adv-ml/llm-t2i-pai/groups/bo-li/">Bo Li</a>, <a href="/awesome-adv-ml/llm-t2i-pai/groups/jinghui-chen/">Jinghui Chen</a></span>
+	</li>
+	<li id="le2023anti" data-c="296" data-d="202310">
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/conferences/iccv/"><span class="tag accepted">ICCV 2023</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/topics/t2i-perturbation/"><span class="tag other">Adversarial &amp; protective perturbations</span></a>
+		<a href="https://doi.org/10.1109/iccv51070.2023.00202">Anti-DreamBooth: Protecting users from personalized text-to-image synthesis</a> <span class="note cites">&middot; 296 citations</span>
+		<br><span class="authors">Thanh Van Le, Hao Phung, Thuan Hoang Nguyen, Quan Dao, Ngoc N. Tran, <a href="/awesome-adv-ml/llm-t2i-pai/groups/anh-tran/">Anh Tran</a></span>
+	</li>
+	<li id="shan2023glaze" data-c="462" data-d="202308">
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/conferences/uss/"><span class="tag accepted">USENIX Security 2023</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/topics/t2i-perturbation/"><span class="tag other">Adversarial &amp; protective perturbations</span></a>
+		<a href="https://dblp.org/rec/conf/uss/ShanCW0HZ23">Glaze: Protecting Artists from Style Mimicry by Text-to-Image Models</a> <span class="note">(<a href="https://arxiv.org/abs/2302.04222">arXiv</a>)</span> <span class="note cites">&middot; 462 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-t2i-pai/groups/ben-y-zhao/">Shawn Shan</a>, Jenna Cryan, Emily Wenger, <a href="/awesome-adv-ml/llm-t2i-pai/groups/ben-y-zhao/">Haitao Zheng</a>, Rana Hanocka, <a href="/awesome-adv-ml/llm-t2i-pai/groups/ben-y-zhao/">Ben Y. Zhao</a></span>
+	</li>
+	<li id="kou2023character" data-c="34" data-d="202308">
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/conferences/ijcai/"><span class="tag accepted">IJCAI 2023</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/topics/t2i-perturbation/"><span class="tag other">Adversarial &amp; protective perturbations</span></a>
+		<a href="https://doi.org/10.24963/ijcai.2023/109">Character As Pixels: A Controllable Prompt Adversarial Attacking Framework for Black-Box Text Guided Image Generation Models</a> <span class="note cites">&middot; 34 citations</span>
+		<br><span class="authors">Ziyi Kou, <a href="/awesome-adv-ml/llm-t2i-pai/groups/shichao-pei/">Shichao Pei</a>, Yijun Tian, <a href="/awesome-adv-ml/llm-t2i-pai/groups/shichao-pei/">Xiangliang Zhang</a></span>
+	</li>
+	<li id="liang2023adversarial" data-aw data-c="262" data-d="202307">
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/conferences/icml/"><span class="tag accepted">ICML 2023</span></a> <span class="tag other">oral</span> 🎉
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/topics/t2i-perturbation/"><span class="tag other">Adversarial &amp; protective perturbations</span></a><a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/topics/t2i-formal/"><span class="tag own">T2I threat models &amp; formal definitions</span></a>
+		<a href="https://dblp.org/rec/conf/icml/LiangWHZXSXMG23">Adversarial Example Does Good: Preventing Painting Imitation from Diffusion Models via Adversarial Examples</a> <span class="note">(<a href="https://arxiv.org/abs/2302.04578">arXiv</a>)</span> <span class="note cites">&middot; 262 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-t2i-pai/groups/haibing-guan/">Chumeng Liang</a>, <a href="/awesome-adv-ml/llm-t2i-pai/groups/haibing-guan/">Xiaoyu Wu</a>, <a href="/awesome-adv-ml/llm-t2i-pai/groups/haibing-guan/">Yang Hua</a>, <a href="/awesome-adv-ml/llm-t2i-pai/groups/haibing-guan/">Jiaru Zhang</a>, <a href="/awesome-adv-ml/llm-t2i-pai/groups/yiming-xue/">Yiming Xue</a>, <a href="/awesome-adv-ml/llm-t2i-pai/groups/haibing-guan/">Tao Song</a>, <a href="/awesome-adv-ml/llm-t2i-pai/groups/steven-z-wu/">Zhengui Xue</a>, <a href="/awesome-adv-ml/llm-t2i-pai/groups/steven-z-wu/">Ruhui Ma</a>, <a href="/awesome-adv-ml/llm-t2i-pai/groups/haibing-guan/">Haibing Guan</a></span>
+	</li>
+	<li id="salman2023raising" data-aw data-c="255" data-d="202307">
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/conferences/icml/"><span class="tag accepted">ICML 2023</span></a> <span class="tag other">oral</span> 🎉
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/topics/t2i-perturbation/"><span class="tag other">Adversarial &amp; protective perturbations</span></a>
+		<a href="https://dblp.org/rec/conf/icml/SalmanKLIM23">Raising the Cost of Malicious AI-Powered Image Editing</a> <span class="note">(<a href="https://arxiv.org/abs/2302.06588">arXiv</a>)</span> <span class="note cites">&middot; 255 citations</span>
+		<br><span class="authors">Hadi Salman, Alaa Khaddaj, Guillaume Leclerc, <a href="/awesome-adv-ml/llm-t2i-pai/groups/andrew-ilyas/">Andrew Ilyas</a>, Aleksander Madry</span>
+	</li>
+	<li id="liu2023riatig" data-c="78" data-d="202306">
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/conferences/cvpr/"><span class="tag accepted">CVPR 2023</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/topics/t2i-perturbation/"><span class="tag other">Adversarial &amp; protective perturbations</span></a>
+		<a href="https://doi.org/10.1109/cvpr52729.2023.01972">RIATIG: Reliable and Imperceptible Adversarial Text-to-Image Generation with Natural Prompts</a> <span class="note cites">&middot; 78 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-t2i-pai/groups/ning-zhang/">Han Liu</a>, <a href="/awesome-adv-ml/llm-t2i-pai/groups/ning-zhang/">Yuhao Wu</a>, Shixuan Zhai, Bo Yuan, <a href="/awesome-adv-ml/llm-t2i-pai/groups/ning-zhang/">Ning Zhang</a></span>
+	</li>
+	<li id="wang2022anti" data-c="120" data-d="202207">
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/conferences/ijcai/"><span class="tag accepted">IJCAI 2022</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/topics/t2i-perturbation/"><span class="tag other">Adversarial &amp; protective perturbations</span></a>
+		<a href="https://doi.org/10.24963/ijcai.2022/107">Anti-Forgery: Towards a Stealthy and Robust DeepFake Disruption Attack via Adversarial Perceptual-aware Perturbations</a> <span class="note cites">&middot; 120 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-t2i-pai/groups/kwok-yan-lam/">Run Wang</a>, Ziheng Huang, Zhikai Chen, Li Liu, <a href="/awesome-adv-ml/llm-t2i-pai/groups/kwok-yan-lam/">Jing Chen</a>, <a href="/awesome-adv-ml/llm-t2i-pai/groups/kwok-yan-lam/">Lina Wang</a></span>
+	</li>
+	<li id="huang2022cmua" data-c="175" data-d="202202">
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/conferences/aaai/"><span class="tag accepted">AAAI 2022</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/topics/t2i-perturbation/"><span class="tag other">Adversarial &amp; protective perturbations</span></a>
+		<a href="https://doi.org/10.1609/aaai.v36i1.19982">CMUA-Watermark: A Cross-Model Universal Adversarial Watermark for Combating Deepfakes</a> <span class="note cites">&middot; 175 citations</span>
+		<br><span class="authors">Hao Huang, Yongtao Wang, <a href="/awesome-adv-ml/llm-t2i-pai/groups/wenqiang-zhang/">Zhaoyu Chen</a>, Yuze Zhang, Yuheng Li, Zhi Tang, Wei Chu, Jingdong Chen, Weisi Lin, Kai-Kuang Ma</span>
+	</li>
+	<li id="yeh2021attack" data-c="46" data-d="202110">
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/conferences/iccv/"><span class="tag accepted">ICCV 2021</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/topics/t2i-perturbation/"><span class="tag other">Adversarial &amp; protective perturbations</span></a>
+		<a href="https://doi.org/10.1109/iccv48922.2021.01588">Attack as the Best Defense: Nullifying Image-to-image Translation GANs via Limit-aware Adversarial Attack</a> <span class="note cites">&middot; 46 citations</span>
+		<br><span class="authors">Chin-Yuan Yeh, Hsi-Wen Chen, <a href="/awesome-adv-ml/llm-t2i-pai/groups/hong-han-shuai/">Hong-Han Shuai</a>, De-Nian Yang, Ming-Syan Chen</span>
+	</li>
+	<li id="zeng2025advi2i" data-c="17" data-d="202507">
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/conferences/icml/"><span class="tag accepted">ICML 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/topics/t2i-jailbreak/"><span class="tag other">Jailbreaks &amp; unsafe-content attacks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/topics/t2i-perturbation/"><span class="tag own">Adversarial &amp; protective perturbations</span></a>
+		<a href="https://dblp.org/rec/conf/icml/ZengCCCC025">AdvI2I: Adversarial Image Attack on Image-to-Image Diffusion Models</a> <span class="note">(<a href="https://arxiv.org/abs/2410.21471">arXiv</a>)</span> <span class="note cites">&middot; 17 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-t2i-pai/groups/jinghui-chen/">Yaopei Zeng</a>, <a href="/awesome-adv-ml/llm-t2i-pai/groups/jinghui-chen/">Yuanpu Cao</a>, <a href="/awesome-adv-ml/llm-t2i-pai/groups/jinghui-chen/">Bochuan Cao</a>, <a href="/awesome-adv-ml/llm-t2i-pai/groups/jinghui-chen/">Yurui Chang</a>, <a href="/awesome-adv-ml/llm-t2i-pai/groups/jinghui-chen/">Jinghui Chen</a>, <a href="/awesome-adv-ml/llm-t2i-pai/groups/jinghui-chen/">Lu Lin</a></span>
+	</li>
+	<li id="liu2024discovering" data-c="45" data-d="202405">
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/conferences/iclr/"><span class="tag accepted">ICLR 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/topics/t2i-redteam/"><span class="tag other">T2I red teaming &amp; benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-t2i-pai/topics/t2i-perturbation/"><span class="tag own">Adversarial &amp; protective perturbations</span></a>
+		<a href="https://dblp.org/rec/conf/iclr/LiuKBBY24">Discovering Failure Modes of Text-guided Diffusion Models via Adversarial Search</a> <span class="note">(<a href="https://arxiv.org/abs/2306.00974">arXiv</a>)</span> <span class="note cites">&middot; 45 citations</span>
+		<br><span class="authors">Qihao Liu, Adam Kortylewski, Yutong Bai, Song Bai, Alan L. Yuille</span>
+	</li>
+</ul>
+
+</article>
+</main>
+<footer>
+	Data from <a href="https://dblp.org">dblp</a> (CC0), 2017&ndash;2026, built 2026-12-03.
+	<a href="/awesome-adv-ml/llm-t2i-pai/about/">Sources and rules</a> &middot; <a href="https://github.com/dynaroars/awesome-adv-ml">Code and data</a>
+</footer>
+<script src="/awesome-adv-ml/site.js?v=ec36abd782" defer></script>
+</body>
+</html>

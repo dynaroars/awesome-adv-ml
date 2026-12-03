@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Prediction, planning &amp; localization attacks | Awesome Adv-ML</title>
+	<link rel="icon" href="/awesome-adv-ml/favicon.svg" type="image/svg+xml">
+	<script>try { var t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+	<link rel="stylesheet" type="text/css" href="/awesome-adv-ml/style.css?v=70cf5d9ca2">
+	<meta name="description" content="Prediction, planning & localization attacks: Attacks on learned trajectory prediction, planning, map construction, localization, odometry and place recognition, and on cooperative (V2X) perception. 12 papers at top venues.">
+	<link rel="canonical" href="https://roars.dev/awesome-adv-ml/t2i-pai-fl/topics/pai-prediction/">
+	<meta property="og:site_name" content="Awesome Adv-ML">
+	<meta property="og:title" content="Prediction, planning &amp; localization attacks">
+	<meta property="og:description" content="Prediction, planning & localization attacks: Attacks on learned trajectory prediction, planning, map construction, localization, odometry and place recognition, and on cooperative (V2X) perception. 12 papers at top venues.">
+	<meta property="og:url" content="https://roars.dev/awesome-adv-ml/t2i-pai-fl/topics/pai-prediction/">
+	<meta property="og:type" content="website">
+	<meta name="twitter:card" content="summary">
+	<meta name="robots" content="index, follow">
+</head>
+<body>
+<nav>
+	<span class="lang">
+<span class="area-view" role="group" aria-label="Areas shown"><span class="group-label">Areas:</span><a class="chip" href="/awesome-adv-ml/llm-t2i-pai-fl/topics/pai-prediction/" aria-pressed="false" title="Show LLM attacks">LLM</a><a class="chip" href="/awesome-adv-ml/vlm-t2i-pai-fl/topics/pai-prediction/" aria-pressed="false" title="Show VLM attacks">VLM</a><a class="chip" href="/awesome-adv-ml/drl-t2i-pai-fl/topics/pai-prediction/" aria-pressed="false" title="Show DRL attacks">DRL</a><a class="chip" href="/awesome-adv-ml/pai-fl/topics/pai-prediction/" aria-pressed="true" title="Hide T2I attacks">T2I</a><a class="chip" href="/awesome-adv-ml/t2i-fl/topics/" aria-pressed="true" title="Hide PAI attacks">PAI</a><a class="chip" href="/awesome-adv-ml/t2i-pai/topics/pai-prediction/" aria-pressed="true" title="Hide FL attacks">FL</a>
+</span>
+<button class="theme" type="button" title="Switch light and dark mode" aria-label="Switch light and dark mode">🌙</button></span>
+	<a class="site" href="/awesome-adv-ml/t2i-pai-fl/"><img class="site-logo" src="/awesome-adv-ml/favicon.svg" alt="" width="22" height="22">Awesome Adv-ML</a>
+	<span class="links">
+	<a href="/awesome-adv-ml/t2i-pai-fl/">Groups</a>
+	<a href="/awesome-adv-ml/t2i-pai-fl/topics/" class="current">Topics</a>
+	<a href="/awesome-adv-ml/t2i-pai-fl/papers/">Papers</a>
+	<a href="/awesome-adv-ml/t2i-pai-fl/conferences/">Conferences</a>
+	<a href="/awesome-adv-ml/t2i-pai-fl/about/">About</a>
+	</span>
+</nav>
+<main>
+<header><h1>Prediction, planning &amp; localization attacks</h1></header>
+<article>
+
+<p>Attacks on learned trajectory prediction, planning, map construction, localization, odometry and place recognition, and on cooperative (V2X) perception.</p>
+<p>13 attack papers in this topic.</p>
+<div class="fig-row clear">
+<figure>
+<svg class="chart" viewBox="0 0 640 400" role="img" aria-label="Prediction, planning &amp; localization attacks: attack papers per year by field"><defs><pattern id="pat-hash" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 3H6M3 0V6" class="pat-line"/></pattern><pattern id="pat-stripe" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V6" class="pat-line"/></pattern></defs><g class="key" data-series="ar-ml pat-hash" tabindex="0"><rect class="key-hit" x="31" y="3" width="36.8" height="18"/><rect class="ar-ml pat-hash" x="34" y="6" width="12" height="12"/><rect class="pat" x="34" y="6" width="12" height="12" fill="url(#pat-hash)"/><text x="52" y="16">ML</text></g><g class="key" data-series="ar-cv" tabindex="0"><rect class="key-hit" x="73.8" y="3" width="36.8" height="18"/><rect class="ar-cv" x="76.8" y="6" width="12" height="12"/><text x="94.8" y="16">CV</text></g><g class="key" data-series="ar-sec" tabindex="0"><rect class="key-hit" x="116.6" y="3" width="43.2" height="18"/><rect class="ar-sec" x="119.6" y="6" width="12" height="12"/><text x="137.6" y="16">Sec</text></g><g class="key" data-series="ar-ai pat-stripe" tabindex="0"><rect class="key-hit" x="165.8" y="3" width="36.8" height="18"/><rect class="ar-ai pat-stripe" x="168.8" y="6" width="12" height="12"/><rect class="pat" x="168.8" y="6" width="12" height="12" fill="url(#pat-stripe)"/><text x="186.8" y="16">AI</text></g><g class="key" data-series="ar-ro" tabindex="0"><rect class="key-hit" x="208.60000000000002" y="3" width="43.2" height="18"/><rect class="ar-ro" x="211.60000000000002" y="6" width="12" height="12"/><text x="229.60000000000002" y="16">Rob</text></g><g class="key" data-series="ar-other" tabindex="0"><rect class="key-hit" x="257.8" y="3" width="120.0" height="18"/><rect class="ar-other" x="260.8" y="6" width="12" height="12"/><text x="278.8" y="16">Other (NLP, SE)</text></g><line class="axis" x1="34" y1="376.0" x2="630" y2="376.0"/><text x="28" y="380.0" text-anchor="end">0</text><line class="grid" x1="34" y1="262.0" x2="630" y2="262.0"/><text x="28" y="266.0" text-anchor="end">2</text><line class="grid" x1="34" y1="148.0" x2="630" y2="148.0"/><text x="28" y="152.0" text-anchor="end">4</text><line class="grid" x1="34" y1="34.0" x2="630" y2="34.0"/><text x="28" y="38.0" text-anchor="end">6</text><text x="63.8" y="393" text-anchor="middle">2017</text><text x="123.4" y="393" text-anchor="middle">2018</text><text x="183.0" y="393" text-anchor="middle">2019</text><text x="242.6" y="393" text-anchor="middle">2020</text><text x="302.2" y="393" text-anchor="middle">2021</text><rect class="ar-cv seg" x="346.8" y="319.0" width="30.0" height="57.0"><title>2022, CV: 1 papers</title></rect><text class="value" x="361.8" y="314.0" text-anchor="middle">1</text><text x="361.8" y="393" text-anchor="middle">2022</text><text x="421.4" y="393" text-anchor="middle">2023</text><rect class="ar-cv seg" x="466.0" y="319.0" width="30.0" height="57.0"><title>2024, CV: 1 papers</title></rect><rect class="ar-sec seg" x="466.0" y="262.0" width="30.0" height="57.0"><title>2024, Sec: 1 papers</title></rect><rect class="ar-ro seg" x="466.0" y="148.0" width="30.0" height="114.0"><title>2024, Rob: 2 papers</title></rect><text class="value" x="481.0" y="143.0" text-anchor="middle">4</text><text x="481.0" y="393" text-anchor="middle">2024</text><rect class="ar-cv seg" x="525.6" y="262.0" width="30.0" height="114.0"><title>2025, CV: 2 papers</title></rect><rect class="ar-sec seg" x="525.6" y="148.0" width="30.0" height="114.0"><title>2025, Sec: 2 papers</title></rect><rect class="ar-ro seg" x="525.6" y="34.0" width="30.0" height="114.0"><title>2025, Rob: 2 papers</title></rect><text class="value" x="540.6" y="29.0" text-anchor="middle">6</text><text x="540.6" y="393" text-anchor="middle">2025</text><rect class="ar-ai pat-stripe seg" x="585.2" y="319.0" width="30.0" height="57.0"><title>2026, AI: 1 papers</title></rect><rect class="pat" x="585.2" y="319.0" width="30.0" height="57.0" fill="url(#pat-stripe)"/><rect class="ar-ro seg" x="585.2" y="262.0" width="30.0" height="57.0"><title>2026, Rob: 1 papers</title></rect><text class="value" x="600.2" y="257.0" text-anchor="middle">2</text><text x="600.2" y="393" text-anchor="middle">2026</text></svg>
+<figcaption>Papers per year, by CSRankings field.</figcaption>
+</figure>
+<figure>
+<svg class="chart pie" viewBox="0 0 640 400" role="img" aria-label="Prediction, planning &amp; localization attacks: attack papers of the leading groups"><a class="pie-item pie-g0" href="../../groups/kui-ren/" aria-label="Kui Ren group: 2 papers (17%)"><path class="slice" d="M320,200 L320.0,60.0 A140,140 0 0 1 441.2,130.0 Z"><title>Kui Ren group: 2 papers (17%)</title></path><polyline class="leader" points="391.0,77.0 480.0,63.2 490.0,63.2"/><rect class="pie-hit" x="494.0" y="55.7" width="200" height="15.0"/><text class="pie-label" text-anchor="start"><tspan x="494.0" y="67.2">Kui Ren group <tspan class="value">2 (17%)</tspan></tspan></text></a><a class="pie-item pie-g1" href="../../groups/ming-li/" aria-label="Ming Li group: 2 papers (17%)"><path class="slice" d="M320,200 L441.2,130.0 A140,140 0 0 1 441.2,270.0 Z"><title>Ming Li group: 2 papers (17%)</title></path><polyline class="leader" points="462.0,200.0 480.0,200.0 490.0,200.0"/><rect class="pie-hit" x="494.0" y="192.5" width="200" height="15.0"/><text class="pie-label" text-anchor="start"><tspan x="494.0" y="204.0">Ming Li group <tspan class="value">2 (17%)</tspan></tspan></text></a><a class="pie-item pie-rest" href="../" aria-label="Other groups: 8 papers (67%)"><path class="slice" d="M320,200 L441.2,270.0 A140,140 0 1 1 320.0,60.0 Z"><title>Other groups: 8 papers (67%)</title></path><polyline class="leader" points="197.0,271.0 160.0,279.0 150.0,279.0"/><rect class="pie-hit" x="-54.0" y="271.5" width="200" height="15.0"/><text class="pie-label" text-anchor="end"><tspan x="146.0" y="283.0">Other groups <tspan class="value">8 (67%)</tspan></tspan></text></a></svg>
+<figcaption>Papers by leading group, largest first (clockwise from the top).</figcaption>
+</figure>
+</div>
+<div class="fig-row">
+<div>
+<h2>Leading researchers</h2>
+<ol><li><a href="/awesome-adv-ml/t2i-pai-fl/groups/kui-ren/">Yi Zhu</a> <span class="note">(Kui Ren group)</span>: 2</li><li><a href="/awesome-adv-ml/t2i-pai-fl/groups/ming-li/">Chenyi Wang</a> <span class="note">(Ming Li group)</span>: 2</li><li><a href="/awesome-adv-ml/t2i-pai-fl/groups/ming-li/">Jean-Philippe Monteuuis</a> <span class="note">(Ming Li group)</span>: 2</li><li><a href="/awesome-adv-ml/t2i-pai-fl/groups/ming-li/">Jonathan Petit</a> <span class="note">(Ming Li group)</span>: 2</li><li><a href="/awesome-adv-ml/t2i-pai-fl/groups/ming-li/">Ming Li</a> <span class="note">(Ming Li group)</span>: 2</li><li><a href="/awesome-adv-ml/t2i-pai-fl/groups/ming-li/">Raymond Muller</a> <span class="note">(Ming Li group)</span>: 2</li><li><a href="/awesome-adv-ml/t2i-pai-fl/groups/ming-li/">Ruoyu Song</a> <span class="note">(Ming Li group)</span>: 2</li><li><a href="/awesome-adv-ml/t2i-pai-fl/groups/ming-li/">Ryan M. Gerdes</a> <span class="note">(Ming Li group)</span>: 2</li><li><a href="/awesome-adv-ml/t2i-pai-fl/groups/ming-li/">Z. Berkay Celik</a> <span class="note">(Ming Li group)</span>: 2</li><li><a href="/awesome-adv-ml/t2i-pai-fl/groups/kui-ren/">Jianping Wang</a> <span class="note">(Kui Ren group)</span>: 2</li></ol>
+</div>
+<div>
+<h2>Leading groups</h2>
+<ol><li><a href="/awesome-adv-ml/t2i-pai-fl/groups/kui-ren/">Kui Ren group</a>: 2</li><li><a href="/awesome-adv-ml/t2i-pai-fl/groups/ming-li/">Ming Li group</a>: 2</li></ol>
+</div>
+</div>
+<h2>Papers</h2>
+
+<p class="table-tools"><span class="graph-view aw-view" role="group" aria-label="Papers shown" data-for="paper-ul"><button type="button" data-a="0" aria-pressed="true">All papers (13)</button><button type="button" data-a="1" aria-pressed="false" title="Papers the conference chose for an oral, a spotlight or a highlight">Oral, spotlight or highlight 🎉 (0)</button></span><span class="graph-view sort-view" role="group" aria-label="Order" data-for="paper-ul"><button type="button" data-s="d" aria-pressed="true">Newest</button><button type="button" data-s="c" aria-pressed="false">Most cited</button></span></p>
+<ul class="papers" id="paper-ul">
+	<li id="li2026dtp" data-c="0" data-d="202606">
+		<a class="tag-link" href="/awesome-adv-ml/t2i-pai-fl/conferences/icra/"><span class="tag accepted">ICRA 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/t2i-pai-fl/topics/pai-prediction/"><span class="tag other">Prediction, planning &amp; localization attacks</span></a>
+		<a href="https://doi.org/10.1109/icra57385.2026.11696871">DTP-Attack: A decision-based black-box adversarial attack on trajectory prediction</a> <span class="note cites">&middot; 0 citations</span>
+		<br><span class="authors">Jiaxiang Li, Jun Yan, Daniel Watzenig, Huilin Yin</span>
+	</li>
+	<li id="wang2026cp" data-c="17" data-d="202601">
+		<a class="tag-link" href="/awesome-adv-ml/t2i-pai-fl/conferences/aaai/"><span class="tag accepted">AAAI 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/t2i-pai-fl/topics/pai-prediction/"><span class="tag other">Prediction, planning &amp; localization attacks</span></a>
+		<a href="https://doi.org/10.1609/aaai.v40i2.37082">CP-FREEZER: Latency Attacks Against Vehicular Cooperative Perception</a> <span class="note">(<a href="https://arxiv.org/abs/2508.01062">arXiv</a>)</span> <span class="note cites">&middot; 17 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/t2i-pai-fl/groups/ming-li/">Chenyi Wang</a>, <a href="/awesome-adv-ml/t2i-pai-fl/groups/ming-li/">Ruoyu Song</a>, <a href="/awesome-adv-ml/t2i-pai-fl/groups/ming-li/">Raymond Muller</a>, <a href="/awesome-adv-ml/t2i-pai-fl/groups/ming-li/">Jean-Philippe Monteuuis</a>, <a href="/awesome-adv-ml/t2i-pai-fl/groups/ming-li/">Z. Berkay Celik</a>, <a href="/awesome-adv-ml/t2i-pai-fl/groups/ming-li/">Jonathan Petit</a>, <a href="/awesome-adv-ml/t2i-pai-fl/groups/ming-li/">Ryan M. Gerdes</a>, <a href="/awesome-adv-ml/t2i-pai-fl/groups/ming-li/">Ming Li</a></span>
+	</li>
+	<li id="lou2025asymmetry" data-c="6" data-d="202510">
+		<a class="tag-link" href="/awesome-adv-ml/t2i-pai-fl/conferences/ccs/"><span class="tag accepted">CCS 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/t2i-pai-fl/topics/pai-prediction/"><span class="tag other">Prediction, planning &amp; localization attacks</span></a>
+		<a href="https://doi.org/10.1145/3719027.3765092">Asymmetry Vulnerability and Physical Attacks on Online Map Construction for Autonomous Driving</a> <span class="note cites">&middot; 6 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/t2i-pai-fl/groups/kui-ren/">Yang Lou</a>, Haibo Hu, <a href="/awesome-adv-ml/t2i-pai-fl/groups/kui-ren/">Qun Song</a>, Qian Xu, <a href="/awesome-adv-ml/t2i-pai-fl/groups/kui-ren/">Yi Zhu</a>, <a href="/awesome-adv-ml/t2i-pai-fl/groups/kui-ren/">Rui Tan</a>, <a href="/awesome-adv-ml/t2i-pai-fl/groups/kui-ren/">Wei-Bin Lee</a>, <a href="/awesome-adv-ml/t2i-pai-fl/groups/kui-ren/">Jianping Wang</a></span>
+	</li>
+	<li id="lin2025pretend" data-c="7" data-d="202510">
+		<a class="tag-link" href="/awesome-adv-ml/t2i-pai-fl/conferences/iccv/"><span class="tag accepted">ICCV 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/t2i-pai-fl/topics/pai-prediction/"><span class="tag other">Prediction, planning &amp; localization attacks</span></a>
+		<a href="https://doi.org/10.1109/iccv51701.2025.01855">Pretend Benign: A Stealthy Adversarial Attack by Exploiting Vulnerabilities in Cooperative Perception</a> <span class="note cites">&middot; 7 citations</span>
+		<br><span class="authors">Hongwei Lin, Dongyu Pan, Qiming Xia, Hai Wu, Cheng Wang, Siqi Shen, Chenglu Wen</span>
+	</li>
+	<li id="malone2025adversarial" data-c="5" data-d="202510">
+		<a class="tag-link" href="/awesome-adv-ml/t2i-pai-fl/conferences/iros/"><span class="tag accepted">IROS 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/t2i-pai-fl/topics/pai-prediction/"><span class="tag other">Prediction, planning &amp; localization attacks</span></a>
+		<a href="https://doi.org/10.1109/iros60139.2025.11246866">Adversarial Attacks and Detection in Visual Place Recognition for Safer Robot Navigation</a> <span class="note cites">&middot; 5 citations</span>
+		<br><span class="authors">Connor Malone, Owen Claxton, Iman Shames, Michael Milford</span>
+	</li>
+	<li id="wang2025threat" data-c="-1" data-d="202508">
+		<a class="tag-link" href="/awesome-adv-ml/t2i-pai-fl/conferences/uss/"><span class="tag accepted">USENIX Security 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/t2i-pai-fl/topics/pai-prediction/"><span class="tag other">Prediction, planning &amp; localization attacks</span></a>
+		<a href="https://dblp.org/rec/conf/uss/WangM0MPMGC025">From Threat to Trust: Exploiting Attention Mechanisms for Attacks and Defenses in Cooperative Perception</a>
+		<br><span class="authors"><a href="/awesome-adv-ml/t2i-pai-fl/groups/ming-li/">Chenyi Wang</a>, <a href="/awesome-adv-ml/t2i-pai-fl/groups/ming-li/">Raymond Muller</a>, <a href="/awesome-adv-ml/t2i-pai-fl/groups/ming-li/">Ruoyu Song</a>, <a href="/awesome-adv-ml/t2i-pai-fl/groups/ming-li/">Jean-Philippe Monteuuis</a>, <a href="/awesome-adv-ml/t2i-pai-fl/groups/ming-li/">Jonathan Petit</a>, <a href="/awesome-adv-ml/t2i-pai-fl/groups/ming-li/">Yanmao Man</a>, <a href="/awesome-adv-ml/t2i-pai-fl/groups/ming-li/">Ryan M. Gerdes</a>, <a href="/awesome-adv-ml/t2i-pai-fl/groups/ming-li/">Z. Berkay Celik</a>, <a href="/awesome-adv-ml/t2i-pai-fl/groups/ming-li/">Ming Li</a></span>
+	</li>
+	<li id="yu2025enduring" data-c="14" data-d="202506">
+		<a class="tag-link" href="/awesome-adv-ml/t2i-pai-fl/conferences/cvpr/"><span class="tag accepted">CVPR 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/t2i-pai-fl/topics/pai-prediction/"><span class="tag other">Prediction, planning &amp; localization attacks</span></a>
+		<a href="https://doi.org/10.1109/cvpr52734.2025.01606">Enduring, Efficient and Robust Trajectory Prediction Attack in Autonomous Driving via Optimization-Driven Multi-Frame Perturbation Framework</a> <span class="note cites">&middot; 14 citations</span>
+		<br><span class="authors">Yi Yu, Weizhen Han, Libing Wu, Bingyi Liu, Enshu Wang, Zhuangzhuang Zhang</span>
+	</li>
+	<li id="song2025gradient" data-c="3" data-d="202505">
+		<a class="tag-link" href="/awesome-adv-ml/t2i-pai-fl/conferences/icra/"><span class="tag accepted">ICRA 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/t2i-pai-fl/topics/pai-prediction/"><span class="tag other">Prediction, planning &amp; localization attacks</span></a>
+		<a href="https://doi.org/10.1109/icra55743.2025.11128081">Gradient-Based Adversarial Attacks on Deep LiDAR Odometry</a> <span class="note cites">&middot; 3 citations</span>
+		<br><span class="authors">Zhenbo Song, Xuanzhu Chen, Zhenyuan Zhang, Kaihao Zhang, Jianfeng Lu, Weiqing Li</span>
+	</li>
+	<li id="fan2024adversarial" data-c="10" data-d="202410">
+		<a class="tag-link" href="/awesome-adv-ml/t2i-pai-fl/conferences/iros/"><span class="tag accepted">IROS 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/t2i-pai-fl/topics/pai-prediction/"><span class="tag other">Prediction, planning &amp; localization attacks</span></a>
+		<a href="https://doi.org/10.1109/iros58592.2024.10802234">Adversarial Attack on Trajectory Prediction for Autonomous Vehicles with Generative Adversarial Networks</a> <span class="note cites">&middot; 10 citations</span>
+		<br><span class="authors">Jiping Fan, Zhenpo Wang, Guoqiang Li</span>
+	</li>
+	<li id="lou2024first" data-c="13" data-d="202408">
+		<a class="tag-link" href="/awesome-adv-ml/t2i-pai-fl/conferences/uss/"><span class="tag accepted">USENIX Security 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/t2i-pai-fl/topics/pai-prediction/"><span class="tag other">Prediction, planning &amp; localization attacks</span></a>
+		<a href="https://dblp.org/rec/conf/uss/LouZ00QL024">A First Physical-World Trajectory Prediction Attack via LiDAR-induced Deceptions in Autonomous Driving</a> <span class="note">(<a href="https://arxiv.org/abs/2406.11707">arXiv</a>)</span> <span class="note cites">&middot; 13 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/t2i-pai-fl/groups/kui-ren/">Yang Lou</a>, <a href="/awesome-adv-ml/t2i-pai-fl/groups/kui-ren/">Yi Zhu</a>, <a href="/awesome-adv-ml/t2i-pai-fl/groups/kui-ren/">Qun Song</a>, <a href="/awesome-adv-ml/t2i-pai-fl/groups/kui-ren/">Rui Tan</a>, <a href="/awesome-adv-ml/t2i-pai-fl/groups/kui-ren/">Chunming Qiao</a>, <a href="/awesome-adv-ml/t2i-pai-fl/groups/kui-ren/">Wei-Bin Lee</a>, <a href="/awesome-adv-ml/t2i-pai-fl/groups/kui-ren/">Jianping Wang</a></span>
+	</li>
+	<li id="li2024advgps" data-c="17" data-d="202405">
+		<a class="tag-link" href="/awesome-adv-ml/t2i-pai-fl/conferences/icra/"><span class="tag accepted">ICRA 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/t2i-pai-fl/topics/pai-prediction/"><span class="tag other">Prediction, planning &amp; localization attacks</span></a>
+		<a href="https://doi.org/10.1109/icra57147.2024.10610012">AdvGPS: Adversarial GPS for Multi-Agent Perception Attack</a> <span class="note cites">&middot; 17 citations</span>
+		<br><span class="authors">Jinlong Li, Baolu Li, Xinyu Liu, Jianwu Fang, <a href="/awesome-adv-ml/t2i-pai-fl/groups/qing-guo/">Felix Juefei-Xu</a>, <a href="/awesome-adv-ml/t2i-pai-fl/groups/qing-guo/">Qing Guo</a>, Hongkai Yu</span>
+	</li>
+	<li id="cao2022advdo" data-c="129" data-d="202210">
+		<a class="tag-link" href="/awesome-adv-ml/t2i-pai-fl/conferences/eccv/"><span class="tag accepted">ECCV 2022</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/t2i-pai-fl/topics/pai-prediction/"><span class="tag other">Prediction, planning &amp; localization attacks</span></a>
+		<a href="https://doi.org/10.1007/978-3-031-20065-6_3">AdvDO: Realistic Adversarial Attacks for Trajectory Prediction</a> <span class="note cites">&middot; 129 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/t2i-pai-fl/groups/chaowei-xiao/">Yulong Cao</a>, <a href="/awesome-adv-ml/t2i-pai-fl/groups/chaowei-xiao/">Chaowei Xiao</a>, Anima Anandkumar, Danfei Xu, Marco Pavone</span>
+	</li>
+	<li id="pourkeshavarz2024adversarial" data-c="39" data-d="202406">
+		<a class="tag-link" href="/awesome-adv-ml/t2i-pai-fl/conferences/cvpr/"><span class="tag accepted">CVPR 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/t2i-pai-fl/topics/pai-backdoor/"><span class="tag other">Backdoors &amp; poisoning</span></a><a class="tag-link" href="/awesome-adv-ml/t2i-pai-fl/topics/pai-prediction/"><span class="tag own">Prediction, planning &amp; localization attacks</span></a>
+		<a href="https://doi.org/10.1109/cvpr52733.2024.01410">Adversarial Backdoor Attack by Naturalistic Data Poisoning on Trajectory Prediction in Autonomous Driving</a> <span class="note cites">&middot; 39 citations</span>
+		<br><span class="authors">Mozhgan Pourkeshavarz, Mohammad Sabokrou, Amir Rasouli</span>
+	</li>
+</ul>
+
+</article>
+</main>
+<footer>
+	Data from <a href="https://dblp.org">dblp</a> (CC0), 2017&ndash;2026, built 2026-12-03.
+	<a href="/awesome-adv-ml/t2i-pai-fl/about/">Sources and rules</a> &middot; <a href="https://github.com/dynaroars/awesome-adv-ml">Code and data</a>
+</footer>
+<script src="/awesome-adv-ml/site.js?v=ec36abd782" defer></script>
+</body>
+</html>

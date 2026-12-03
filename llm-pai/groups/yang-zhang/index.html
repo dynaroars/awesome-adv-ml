@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>TrustAIRLab | Awesome Adv-ML</title>
+	<link rel="icon" href="/awesome-adv-ml/favicon.svg" type="image/svg+xml">
+	<script>try { var t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+	<link rel="stylesheet" type="text/css" href="/awesome-adv-ml/style.css?v=70cf5d9ca2">
+	<meta name="description" content="TrustAIRLab: 21 researchers, 20 attack papers at top venues.">
+	<link rel="canonical" href="https://roars.dev/awesome-adv-ml/llm-pai/groups/yang-zhang/">
+	<meta property="og:site_name" content="Awesome Adv-ML">
+	<meta property="og:title" content="TrustAIRLab">
+	<meta property="og:description" content="TrustAIRLab: 21 researchers, 20 attack papers at top venues.">
+	<meta property="og:url" content="https://roars.dev/awesome-adv-ml/llm-pai/groups/yang-zhang/">
+	<meta property="og:type" content="website">
+	<meta name="twitter:card" content="summary">
+	<meta name="robots" content="index, follow">
+</head>
+<body>
+<nav>
+	<span class="lang">
+<span class="area-view" role="group" aria-label="Areas shown"><span class="group-label">Areas:</span><a class="chip" href="/awesome-adv-ml/pai/groups/yang-zhang/" aria-pressed="true" title="Hide LLM attacks">LLM</a><a class="chip" href="/awesome-adv-ml/llm-vlm-pai/groups/yang-zhang/" aria-pressed="false" title="Show VLM attacks">VLM</a><a class="chip" href="/awesome-adv-ml/llm-drl-pai/groups/yang-zhang/" aria-pressed="false" title="Show DRL attacks">DRL</a><a class="chip" href="/awesome-adv-ml/llm-t2i-pai/groups/yang-zhang/" aria-pressed="false" title="Show T2I attacks">T2I</a><a class="chip" href="/awesome-adv-ml/llm/groups/yang-zhang/" aria-pressed="true" title="Hide PAI attacks">PAI</a><a class="chip" href="/awesome-adv-ml/llm-pai-fl/groups/yang-zhang/" aria-pressed="false" title="Show FL attacks">FL</a>
+</span>
+<button class="theme" type="button" title="Switch light and dark mode" aria-label="Switch light and dark mode">🌙</button></span>
+	<a class="site" href="/awesome-adv-ml/llm-pai/"><img class="site-logo" src="/awesome-adv-ml/favicon.svg" alt="" width="22" height="22">Awesome Adv-ML</a>
+	<span class="links">
+	<a href="/awesome-adv-ml/llm-pai/" class="current">Groups</a>
+	<a href="/awesome-adv-ml/llm-pai/topics/">Topics</a>
+	<a href="/awesome-adv-ml/llm-pai/papers/">Papers</a>
+	<a href="/awesome-adv-ml/llm-pai/conferences/">Conferences</a>
+	<a href="/awesome-adv-ml/llm-pai/about/">About</a>
+	</span>
+</nav>
+<main>
+<header><h1>TrustAIRLab</h1></header>
+<article>
+<p>trustworthy AI: safety, privacy and security <span class="note">(from <a href="https://yangzhangalmo.github.io/">its webpage</a>)</span></p>
+<p><a href="https://yangzhangalmo.github.io/">Website</a>. Institutions: CISPA Helmholtz Center for Information Security, Xi&#39;an Jiaotong University, University of California, Riverside, Wuhan University, Delft University of Technology, Shandong University, Helmholtz Center for Information Security.</p>
+<p>21 listed researchers, 20 attack papers (shared papers counted once), 2813 citations, and a score of 2.14.</p>
+<p>2 oral, spotlight or highlight papers 🎉 (2 oral): tied #3 of the 47 groups with one, all years (<a href="/awesome-adv-ml/llm-pai/#award-groups">table</a>).</p>
+
+
+<div class="table-box">
+<p class="table-tools"><span class="graph-view period-view" role="group" aria-label="Papers counted" data-for="members-table"><button type="button" data-p="0" aria-pressed="true" title="Papers accepted since December 2025">Last year</button><button type="button" data-p="1" aria-pressed="false" title="Papers accepted since December 2021">Last 5 years</button><button type="button" data-p="2" aria-pressed="false" title="All attack papers since 2017">Total</button></span></p>
+<div class="scroll pinned top">
+<table class="podium" id="members-table">
+	<thead>
+	<tr>
+		<th rowspan="2" class="pin0 rank" data-nosort>#</th>
+		<th rowspan="2" class="l pin1">Researcher</th>
+		<th rowspan="2" class="l">Institution</th>
+		<th colspan="5" data-extra>Attack papers by field</th>
+		<th colspan="2" class="period">Last year</th>
+		<th rowspan="2" title="Citations: OpenAlex citations of their attack papers, all years, adding up a paper's preprint and published records. Shown for reference; not used in the ranking.">Citations</th>
+	</tr>
+	<tr>
+		
+<th data-extra title="Machine learning: ICML, ICLR, NeurIPS">ML</th>
+<th data-extra title="Natural language processing: ACL, EMNLP, NAACL">NLP</th>
+<th data-extra title="Computer security: CCS, S&amp;P, USENIX Security, NDSS">Sec</th>
+<th data-extra title="Artificial intelligence: AAAI, IJCAI">AI</th>
+<th data-extra title="Computer vision: CVPR, ICCV, ECCV">CV</th>
+
+		<th class="good" data-podium title="Papers: their attack papers, in the period chosen above (last year from December 2025, last 5 years from December 2021, or all years). Ranked by papers, then score.">Papers</th>
+		<th class="score" title="Score: the CSRankings adjusted count over the same papers. Each paper gives 1 / (number of authors) to every author.">Score</th>
+	</tr>
+	</thead>
+	<tbody>
+	<tr>
+		<td class="pin0 rank"><span class="cup"></span><span class="n">1</span></td>
+		<td class="l pin1">Michael Backes</td>
+		<td class="l"><img class="flag" src="/awesome-adv-ml/img/flags/de.svg" alt="Germany" title="Germany" width="16" height="12" loading="lazy"> CISPA Helmholtz Center for Information Security</td>
+		
+<td>3</td>
+
+<td>4</td>
+
+<td>7</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="02000.3100" data-v0="2" data-v1="14" data-v2="14" data-s0="02000.3100" data-s1="14002.7310" data-s2="14002.7310">2</td>
+		<td class="score" data-v0="0.31" data-v1="2.73" data-v2="2.73">0.31</td>
+		<td>2550</td>
+	</tr>
+	<tr>
+		<td class="pin0 rank"><span class="cup"></span><span class="n">2</span></td>
+		<td class="l pin1">Emiliano De Cristofaro</td>
+		<td class="l"><img class="flag" src="/awesome-adv-ml/img/flags/us.svg" alt="United States" title="United States" width="16" height="12" loading="lazy"> University of California, Riverside</td>
+		
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="01000.3330" data-v0="1" data-v1="2" data-v2="2" data-s0="01000.3330" data-s1="02000.4760" data-s2="02000.4760">1</td>
+		<td class="score" data-v0="0.33" data-v1="0.48" data-v2="0.48">0.33</td>
+		<td>109</td>
+	</tr>
+	<tr>
+		<td class="pin0 rank"><span class="cup"></span><span class="n">3</span></td>
+		<td class="l pin1">Yukun Jiang</td>
+		<td class="l"><img class="flag" src="/awesome-adv-ml/img/flags/de.svg" alt="Germany" title="Germany" width="16" height="12" loading="lazy"> CISPA Helmholtz Center for Information Security</td>
+		
+<td>2</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="01000.1670" data-v0="1" data-v1="2" data-v2="2" data-s0="01000.1670" data-s1="02000.4170" data-s2="02000.4170">1</td>
+		<td class="score" data-v0="0.17" data-v1="0.42" data-v2="0.42">0.17</td>
+		<td>45</td>
+	</tr>
+	<tr>
+		<td class="pin0 rank"><span class="cup"></span><span class="n">4</span></td>
+		<td class="l pin1">Yang Zhang</td>
+		<td class="l"><img class="flag" src="/awesome-adv-ml/img/flags/de.svg" alt="Germany" title="Germany" width="16" height="12" loading="lazy"> CISPA Helmholtz Center for Information Security</td>
+		
+<td>1</td>
+
+<td>4</td>
+
+<td>7</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="00000.0000" data-v0="0" data-v1="12" data-v2="12" data-s0="00000.0000" data-s1="12002.4210" data-s2="12002.4210">0</td>
+		<td class="score" data-v0="0.00" data-v1="2.42" data-v2="2.42">0.00</td>
+		<td>2527</td>
+	</tr>
+	<tr>
+		<td class="pin0 rank"><span class="cup"></span><span class="n">5</span></td>
+		<td class="l pin1">Yun Shen</td>
+		<td class="l"><img class="flag" src="/awesome-adv-ml/img/flags/de.svg" alt="Germany" title="Germany" width="16" height="12" loading="lazy"> CISPA Helmholtz Center for Information Security<span class="note" title="Institution of Yang Zhang, their likely supervisor">*</span></td>
+		
+<td class="zero">0</td>
+
+<td>2</td>
+
+<td>3</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="00000.0000" data-v0="0" data-v1="5" data-v2="5" data-s0="00000.0000" data-s1="05000.9680" data-s2="05000.9680">0</td>
+		<td class="score" data-v0="0.00" data-v1="0.97" data-v2="0.97">0.00</td>
+		<td>2003</td>
+	</tr>
+	<tr>
+		<td class="pin0 rank"><span class="cup"></span><span class="n">6</span></td>
+		<td class="l pin1">Xinyue Shen</td>
+		<td class="l"><img class="flag" src="/awesome-adv-ml/img/flags/de.svg" alt="Germany" title="Germany" width="16" height="12" loading="lazy"> CISPA Helmholtz Center for Information Security</td>
+		
+<td class="zero">0</td>
+
+<td>2</td>
+
+<td>2</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="00000.0000" data-v0="0" data-v1="4" data-v2="4" data-s0="00000.0000" data-s1="04000.8670" data-s2="04000.8670">0</td>
+		<td class="score" data-v0="0.00" data-v1="0.87" data-v2="0.87">0.00</td>
+		<td>1968</td>
+	</tr>
+	<tr>
+		<td class="pin0 rank"><span class="cup"></span><span class="n">7</span></td>
+		<td class="l pin1">Chao Shen</td>
+		<td class="l"><img class="flag" src="/awesome-adv-ml/img/flags/cn.svg" alt="China" title="China" width="16" height="12" loading="lazy"> Xi&#39;an Jiaotong University</td>
+		
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td>1</td>
+
+<td>1</td>
+
+<td>1</td>
+
+
+		<td class="total good" data-sort="00000.0000" data-v0="0" data-v1="3" data-v2="3" data-s0="00000.0000" data-s1="03000.5840" data-s2="03000.5840">0</td>
+		<td class="score" data-v0="0.00" data-v1="0.58" data-v2="0.58">0.00</td>
+		<td>195</td>
+	</tr>
+	<tr>
+		<td class="pin0 rank"><span class="cup"></span><span class="n">8</span></td>
+		<td class="l pin1">Junjie Chu</td>
+		<td class="l"><img class="flag" src="/awesome-adv-ml/img/flags/de.svg" alt="Germany" title="Germany" width="16" height="12" loading="lazy"> CISPA Helmholtz Center for Information Security</td>
+		
+<td class="zero">0</td>
+
+<td>2</td>
+
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="00000.0000" data-v0="0" data-v1="3" data-v2="3" data-s0="00000.0000" data-s1="03000.5600" data-s2="03000.5600">0</td>
+		<td class="score" data-v0="0.00" data-v1="0.56" data-v2="0.56">0.00</td>
+		<td>285</td>
+	</tr>
+	<tr>
+		<td class="pin0 rank"><span class="cup"></span><span class="n">9</span></td>
+		<td class="l pin1">Zheng Li</td>
+		<td class="l"><img class="flag" src="/awesome-adv-ml/img/flags/de.svg" alt="Germany" title="Germany" width="16" height="12" loading="lazy"> CISPA Helmholtz Center for Information Security</td>
+		
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td>2</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="00000.0000" data-v0="0" data-v1="2" data-v2="2" data-s0="00000.0000" data-s1="02000.4500" data-s2="02000.4500">0</td>
+		<td class="score" data-v0="0.00" data-v1="0.45" data-v2="0.45">0.00</td>
+		<td>112</td>
+	</tr>
+	<tr>
+		<td class="pin0 rank"><span class="cup"></span><span class="n">10</span></td>
+		<td class="l pin1">Chen Ma</td>
+		<td class="l"><img class="flag" src="/awesome-adv-ml/img/flags/cn.svg" alt="China" title="China" width="16" height="12" loading="lazy"> Xi&#39;an Jiaotong University</td>
+		
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td>1</td>
+
+<td>1</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="00000.0000" data-v0="0" data-v1="2" data-v2="2" data-s0="00000.0000" data-s1="02000.4170" data-s2="02000.4170">0</td>
+		<td class="score" data-v0="0.00" data-v1="0.42" data-v2="0.42">0.00</td>
+		<td>80</td>
+	</tr>
+	<tr>
+		<td class="pin0 rank"><span class="cup"></span><span class="n">11</span></td>
+		<td class="l pin1">Wai Man Si</td>
+		<td class="l"><img class="flag" src="/awesome-adv-ml/img/flags/de.svg" alt="Germany" title="Germany" width="16" height="12" loading="lazy"> CISPA Helmholtz Center for Information Security</td>
+		
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td>2</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="00000.0000" data-v0="0" data-v1="2" data-v2="2" data-s0="00000.0000" data-s1="02000.3930" data-s2="02000.3930">0</td>
+		<td class="score" data-v0="0.00" data-v1="0.39" data-v2="0.39">0.00</td>
+		<td>113</td>
+	</tr>
+	<tr>
+		<td class="pin0 rank"><span class="cup"></span><span class="n">12</span></td>
+		<td class="l pin1">Mingjie Li</td>
+		<td class="l"><img class="flag" src="/awesome-adv-ml/img/flags/de.svg" alt="Germany" title="Germany" width="16" height="12" loading="lazy"> CISPA Helmholtz Center for Information Security</td>
+		
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="00000.0000" data-v0="0" data-v1="2" data-v2="2" data-s0="00000.0000" data-s1="02000.3930" data-s2="02000.3930">0</td>
+		<td class="score" data-v0="0.00" data-v1="0.39" data-v2="0.39">0.00</td>
+		<td>59</td>
+	</tr>
+	<tr>
+		<td class="pin0 rank"><span class="cup"></span><span class="n">13</span></td>
+		<td class="l pin1">Rui Wen</td>
+		<td class="l"><img class="flag" src="/awesome-adv-ml/img/flags/de.svg" alt="Germany" title="Germany" width="16" height="12" loading="lazy"> CISPA Helmholtz Center for Information Security</td>
+		
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td>2</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="00000.0000" data-v0="0" data-v1="2" data-v2="2" data-s0="00000.0000" data-s1="02000.3750" data-s2="02000.3750">0</td>
+		<td class="score" data-v0="0.00" data-v1="0.38" data-v2="0.38">0.00</td>
+		<td>223</td>
+	</tr>
+	<tr>
+		<td class="pin0 rank"><span class="cup"></span><span class="n">14</span></td>
+		<td class="l pin1">Zhengyu Zhao</td>
+		<td class="l"><img class="flag" src="/awesome-adv-ml/img/flags/cn.svg" alt="China" title="China" width="16" height="12" loading="lazy"> Xi&#39;an Jiaotong University</td>
+		
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td>1</td>
+
+
+		<td class="total good" data-sort="00000.0000" data-v0="0" data-v1="2" data-v2="2" data-s0="00000.0000" data-s1="02000.3340" data-s2="02000.3340">0</td>
+		<td class="score" data-v0="0.00" data-v1="0.33" data-v2="0.33">0.00</td>
+		<td>133</td>
+	</tr>
+	<tr>
+		<td class="pin0 rank"><span class="cup"></span><span class="n">15</span></td>
+		<td class="l pin1">Qian Wang</td>
+		<td class="l"><img class="flag" src="/awesome-adv-ml/img/flags/cn.svg" alt="China" title="China" width="16" height="12" loading="lazy"> Wuhan University</td>
+		
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td>2</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="00000.0000" data-v0="0" data-v1="2" data-v2="2" data-s0="00000.0000" data-s1="02000.2920" data-s2="02000.2920">0</td>
+		<td class="score" data-v0="0.00" data-v1="0.29" data-v2="0.29">0.00</td>
+		<td>61</td>
+	</tr>
+	<tr>
+		<td class="pin0 rank"><span class="cup"></span><span class="n">16</span></td>
+		<td class="l pin1">Savvas Zannettou</td>
+		<td class="l"><img class="flag" src="/awesome-adv-ml/img/flags/nl.svg" alt="Netherlands" title="Netherlands" width="16" height="12" loading="lazy"> Delft University of Technology</td>
+		
+<td class="zero">0</td>
+
+<td>1</td>
+
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="00000.0000" data-v0="0" data-v1="2" data-v2="2" data-s0="00000.0000" data-s1="02000.2860" data-s2="02000.2860">0</td>
+		<td class="score" data-v0="0.00" data-v1="0.29" data-v2="0.29">0.00</td>
+		<td>236</td>
+	</tr>
+	<tr>
+		<td class="pin0 rank"><span class="cup"></span><span class="n">17</span></td>
+		<td class="l pin1">Shanqing Guo</td>
+		<td class="l"> Shandong University</td>
+		
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="00000.0000" data-v0="0" data-v1="1" data-v2="1" data-s0="00000.0000" data-s1="01000.2000" data-s2="01000.2000">0</td>
+		<td class="score" data-v0="0.00" data-v1="0.20" data-v2="0.20">0.00</td>
+		<td>16</td>
+	</tr>
+	<tr>
+		<td class="pin0 rank"><span class="cup"></span><span class="n">18</span></td>
+		<td class="l pin1">Xiangtao Meng</td>
+		<td class="l"> Shandong University</td>
+		
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="00000.0000" data-v0="0" data-v1="1" data-v2="1" data-s0="00000.0000" data-s1="01000.2000" data-s2="01000.2000">0</td>
+		<td class="score" data-v0="0.00" data-v1="0.20" data-v2="0.20">0.00</td>
+		<td>16</td>
+	</tr>
+	<tr>
+		<td class="pin0 rank"><span class="cup"></span><span class="n">19</span></td>
+		<td class="l pin1">Yingkai Dong</td>
+		<td class="l"> Shandong University</td>
+		
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="00000.0000" data-v0="0" data-v1="1" data-v2="1" data-s0="00000.0000" data-s1="01000.2000" data-s2="01000.2000">0</td>
+		<td class="score" data-v0="0.00" data-v1="0.20" data-v2="0.20">0.00</td>
+		<td>16</td>
+	</tr>
+	<tr>
+		<td class="pin0 rank"><span class="cup"></span><span class="n">20</span></td>
+		<td class="l pin1">Chenhao Lin</td>
+		<td class="l"><img class="flag" src="/awesome-adv-ml/img/flags/cn.svg" alt="China" title="China" width="16" height="12" loading="lazy"> Xi&#39;an Jiaotong University</td>
+		
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td>1</td>
+
+
+		<td class="total good" data-sort="00000.0000" data-v0="0" data-v1="1" data-v2="1" data-s0="00000.0000" data-s1="01000.1670" data-s2="01000.1670">0</td>
+		<td class="score" data-v0="0.00" data-v1="0.17" data-v2="0.17">0.00</td>
+		<td>115</td>
+	</tr>
+	<tr>
+		<td class="pin0 rank"><span class="cup"></span><span class="n">21</span></td>
+		<td class="l pin1">Boyang Zhang</td>
+		<td class="l"><img class="flag" src="/awesome-adv-ml/img/flags/de.svg" alt="Germany" title="Germany" width="16" height="12" loading="lazy"> Helmholtz Center for Information Security</td>
+		
+<td class="zero">0</td>
+
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="00000.0000" data-v0="0" data-v1="1" data-v2="1" data-s0="00000.0000" data-s1="01000.1430" data-s2="01000.1430">0</td>
+		<td class="score" data-v0="0.00" data-v1="0.14" data-v2="0.14">0.00</td>
+		<td>136</td>
+	</tr>
+	</tbody>
+</table>
+</div>
+<p class="note table-note">* No affiliation on record for this researcher: shown with the institution of the co-author they share the most attack papers with, most likely their supervisor.</p>
+</div>
+
+<div class="fig-row clear">
+<figure>
+<svg class="chart" viewBox="0 0 640 400" role="img" aria-label="TrustAIRLab: attack papers per year by field"><defs><pattern id="pat-hash" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 3H6M3 0V6" class="pat-line"/></pattern><pattern id="pat-stripe" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V6" class="pat-line"/></pattern></defs><g class="key" data-series="ar-ml pat-hash" tabindex="0"><rect class="key-hit" x="31" y="3" width="36.8" height="18"/><rect class="ar-ml pat-hash" x="34" y="6" width="12" height="12"/><rect class="pat" x="34" y="6" width="12" height="12" fill="url(#pat-hash)"/><text x="52" y="16">ML</text></g><g class="key" data-series="ar-nlp" tabindex="0"><rect class="key-hit" x="73.8" y="3" width="43.2" height="18"/><rect class="ar-nlp" x="76.8" y="6" width="12" height="12"/><text x="94.8" y="16">NLP</text></g><g class="key" data-series="ar-sec" tabindex="0"><rect class="key-hit" x="123.0" y="3" width="43.2" height="18"/><rect class="ar-sec" x="126.0" y="6" width="12" height="12"/><text x="144.0" y="16">Sec</text></g><g class="key" data-series="ar-ai pat-stripe" tabindex="0"><rect class="key-hit" x="172.2" y="3" width="36.8" height="18"/><rect class="ar-ai pat-stripe" x="175.2" y="6" width="12" height="12"/><rect class="pat" x="175.2" y="6" width="12" height="12" fill="url(#pat-stripe)"/><text x="193.2" y="16">AI</text></g><g class="key" data-series="ar-se" tabindex="0"><rect class="key-hit" x="215.0" y="3" width="36.8" height="18"/><rect class="ar-se" x="218.0" y="6" width="12" height="12"/><text x="236.0" y="16">SE</text></g><g class="key" data-series="ar-cv" tabindex="0"><rect class="key-hit" x="257.8" y="3" width="36.8" height="18"/><rect class="ar-cv" x="260.8" y="6" width="12" height="12"/><text x="278.8" y="16">CV</text></g><g class="key" data-series="ar-ro" tabindex="0"><rect class="key-hit" x="300.6" y="3" width="43.2" height="18"/><rect class="ar-ro" x="303.6" y="6" width="12" height="12"/><text x="321.6" y="16">Rob</text></g><line class="axis" x1="34" y1="376.0" x2="630" y2="376.0"/><text x="28" y="380.0" text-anchor="end">0</text><line class="grid" x1="34" y1="307.6" x2="630" y2="307.6"/><text x="28" y="311.6" text-anchor="end">2</text><line class="grid" x1="34" y1="239.2" x2="630" y2="239.2"/><text x="28" y="243.2" text-anchor="end">4</text><line class="grid" x1="34" y1="170.8" x2="630" y2="170.8"/><text x="28" y="174.8" text-anchor="end">6</text><line class="grid" x1="34" y1="102.4" x2="630" y2="102.4"/><text x="28" y="106.4" text-anchor="end">8</text><line class="grid" x1="34" y1="34.0" x2="630" y2="34.0"/><text x="28" y="38.0" text-anchor="end">10</text><text x="63.8" y="393" text-anchor="middle">2017</text><text x="123.4" y="393" text-anchor="middle">2018</text><text x="183.0" y="393" text-anchor="middle">2019</text><text x="242.6" y="393" text-anchor="middle">2020</text><text x="302.2" y="393" text-anchor="middle">2021</text><rect class="ar-sec seg" x="346.8" y="341.8" width="30.0" height="34.2"><title>2022, Sec: 1 papers</title></rect><text class="value" x="361.8" y="336.8" text-anchor="middle">1</text><text x="361.8" y="393" text-anchor="middle">2022</text><rect class="ar-sec seg" x="406.4" y="341.8" width="30.0" height="34.2"><title>2023, Sec: 1 papers</title></rect><text class="value" x="421.4" y="336.8" text-anchor="middle">1</text><text x="421.4" y="393" text-anchor="middle">2023</text><rect class="ar-nlp seg" x="466.0" y="341.8" width="30.0" height="34.2"><title>2024, NLP: 1 papers</title></rect><rect class="ar-sec seg" x="466.0" y="239.2" width="30.0" height="102.6"><title>2024, Sec: 3 papers</title></rect><rect class="ar-ai pat-stripe seg" x="466.0" y="205.0" width="30.0" height="34.2"><title>2024, AI: 1 papers</title></rect><rect class="pat" x="466.0" y="205.0" width="30.0" height="34.2" fill="url(#pat-stripe)"/><rect class="ar-cv seg" x="466.0" y="170.8" width="30.0" height="34.2"><title>2024, CV: 1 papers</title></rect><text class="value" x="481.0" y="165.8" text-anchor="middle">6</text><text x="481.0" y="393" text-anchor="middle">2024</text><rect class="ar-ml pat-hash seg" x="525.6" y="341.8" width="30.0" height="34.2"><title>2025, ML: 1 papers</title></rect><rect class="pat" x="525.6" y="341.8" width="30.0" height="34.2" fill="url(#pat-hash)"/><rect class="ar-nlp seg" x="525.6" y="239.2" width="30.0" height="102.6"><title>2025, NLP: 3 papers</title></rect><rect class="ar-sec seg" x="525.6" y="68.2" width="30.0" height="171.0"><title>2025, Sec: 5 papers</title></rect><text class="value" x="540.6" y="63.2" text-anchor="middle">9</text><text x="540.6" y="393" text-anchor="middle">2025</text><rect class="ar-ml pat-hash seg" x="585.2" y="273.4" width="30.0" height="102.6"><title>2026, ML: 3 papers</title></rect><rect class="pat" x="585.2" y="273.4" width="30.0" height="102.6" fill="url(#pat-hash)"/><text class="value" x="600.2" y="268.4" text-anchor="middle">3</text><text x="600.2" y="393" text-anchor="middle">2026</text></svg>
+<figcaption>The group's attack papers per year, by CSRankings field (a paper with several members counts once).</figcaption>
+</figure>
+<figure>
+<svg class="chart pie" viewBox="0 0 640 400" role="img" aria-label="TrustAIRLab: attack papers per area"><a class="pie-item pie-llm" href="../../../llm/" aria-label="LLM: 17 papers (85%)"><path class="slice" d="M320,200 L320.0,88.0 A112,112 0 1 1 229.4,134.2 Z"><title>LLM: 17 papers (85%)</title></path><polyline class="leader" points="371.8,301.6 452.0,315.8 462.0,315.8"/><rect class="pie-hit" x="466.0" y="308.3" width="200" height="15.0"/><text class="pie-label" text-anchor="start"><tspan x="466.0" y="319.8">LLM <tspan class="value">17 (85%)</tspan></tspan></text></a><a class="pie-item pie-pai" href="../../../pai/" aria-label="PAI: 3 papers (15%)"><path class="slice" d="M320,200 L229.4,134.2 A112,112 0 0 1 320.0,88.0 Z"><title>PAI: 3 papers (15%)</title></path><polyline class="leader" points="268.2,98.4 188.0,84.2 178.0,84.2"/><rect class="pie-hit" x="-26.0" y="76.7" width="200" height="15.0"/><text class="pie-label" text-anchor="end"><tspan x="174.0" y="88.2">PAI <tspan class="value">3 (15%)</tspan></tspan></text></a></svg>
+<figcaption>The group's attack papers by primary area, largest first (clockwise from the top).</figcaption>
+</figure>
+</div>
+<h2>Topics</h2>
+<ul class="area-counts">
+	<li><a href="/awesome-adv-ml/llm-pai/topics/blackbox/">LLM: Black-box &amp; LLM-driven jailbreaks</a>: 3</li>
+	<li><a href="/awesome-adv-ml/llm-pai/topics/finetuning/">LLM: Fine-tuning &amp; weight attacks</a>: 1</li>
+	<li><a href="/awesome-adv-ml/llm-pai/topics/injection/">LLM: Prompt injection &amp; agent attacks</a>: 1</li>
+	<li><a href="/awesome-adv-ml/llm-pai/topics/backdoor/">LLM: Backdoors &amp; poisoning</a>: 2</li>
+	<li><a href="/awesome-adv-ml/llm-pai/topics/privacy/">LLM: Privacy &amp; extraction attacks</a>: 7</li>
+	<li><a href="/awesome-adv-ml/llm-pai/topics/redteam/">LLM: Red teaming &amp; attack benchmarks</a>: 3</li>
+	<li><a href="/awesome-adv-ml/llm-pai/topics/pai-camera/">PAI: Camera perception attacks</a>: 3</li>
+</ul>
+<h2>Papers</h2>
+
+<p class="table-tools"><span class="graph-view aw-view" role="group" aria-label="Papers shown" data-for="paper-ul"><button type="button" data-a="0" aria-pressed="true">All papers (20)</button><button type="button" data-a="1" aria-pressed="false" title="Papers the conference chose for an oral, a spotlight or a highlight">Oral, spotlight or highlight 🎉 (2)</button></span><span class="graph-view sort-view" role="group" aria-label="Order" data-for="paper-ul"><button type="button" data-s="d" aria-pressed="true">Newest</button><button type="button" data-s="c" aria-pressed="false">Most cited</button></span></p>
+<ul class="papers" id="paper-ul">
+	<li id="annamalai2026cliopatra" data-aw data-c="9" data-d="202612">
+		<a class="tag-link" href="/awesome-adv-ml/llm-pai/conferences/neurips/"><span class="tag accepted">NeurIPS 2026</span></a> <span class="tag other">oral</span> 🎉
+		<a class="tag-link" href="/awesome-adv-ml/llm-pai/topics/privacy/"><span class="tag other">Privacy &amp; extraction attacks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-pai/topics/injection/"><span class="tag own">Prompt injection &amp; agent attacks</span></a>
+		<a href="https://openreview.net/forum?id=SNNm5MJ9dg">CLIOPATRA: Extracting Private Information from LLM Insights</a> <span class="note">(<a href="https://arxiv.org/abs/2603.09781">arXiv</a>)</span> <span class="note cites">&middot; 9 citations</span>
+		<br><span class="authors">Meenatchi Sundaram Muthu Selva Annamalai, Emiliano De Cristofaro, Peter Kairouz</span>
+	</li>
+	<li id="jiang2026sparse" data-c="15" data-d="202607">
+		<a class="tag-link" href="/awesome-adv-ml/llm-pai/conferences/icml/"><span class="tag accepted">ICML 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-pai/topics/finetuning/"><span class="tag other">Fine-tuning &amp; weight attacks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-pai/topics/optimization/"><span class="tag own">Optimization-based jailbreaks</span></a>
+		<a href="https://openreview.net/forum?id=fVpGsFEgQU">Sparse Models, Sparse Safety: Unsafe Routes in Mixture-of-Experts LLMs</a> <span class="note">(<a href="https://arxiv.org/abs/2602.08621">arXiv</a>)</span> <span class="note cites">&middot; 15 citations</span>
+		<br><span class="authors">Yukun Jiang, Hai Huang, Mingjie Li, Yage Zhang, Michael Backes, Yang Zhang</span>
+	</li>
+	<li id="marek2026benchmarking" data-aw data-c="8" data-d="202604">
+		<a class="tag-link" href="/awesome-adv-ml/llm-pai/conferences/iclr/"><span class="tag accepted">ICLR 2026</span></a> <span class="tag other">oral</span> 🎉
+		<a class="tag-link" href="/awesome-adv-ml/llm-pai/topics/privacy/"><span class="tag other">Privacy &amp; extraction attacks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-pai/topics/redteam/"><span class="tag own">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://dblp.org/rec/conf/iclr/MarekRHWBBD26">Benchmarking Empirical Privacy Protection for Adaptations of Large Language Models</a> <span class="note">(<a href="https://arxiv.org/abs/2606.09401">arXiv</a>)</span> <span class="note cites">&middot; 8 citations</span>
+		<br><span class="authors">Bartlomiej Marek, Lorenzo Rossi, Vincent Hanke, Xun Wang, Michael Backes, Franziska Boenisch, Adam Dziedzic</span>
+	</li>
+	<li id="jiang2025adjacent" data-c="30" data-d="202512">
+		<a class="tag-link" href="/awesome-adv-ml/llm-pai/conferences/neurips/"><span class="tag accepted">NeurIPS 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-pai/topics/blackbox/"><span class="tag other">Black-box &amp; LLM-driven jailbreaks</span></a>
+		<a href="https://dblp.org/rec/conf/nips/JiangLBZ25">Adjacent Words, Divergent Intents: Jailbreaking Large Language Models via Task Concurrency</a> <span class="note cites">&middot; 30 citations</span>
+		<br><span class="authors">Yukun Jiang, Mingjie Li, Michael Backes, Yang Zhang</span>
+	</li>
+	<li id="zhang2025breaking" data-c="136" data-d="202511">
+		<a class="tag-link" href="/awesome-adv-ml/llm-pai/conferences/emnlp/"><span class="tag accepted">EMNLP 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-pai/topics/injection/"><span class="tag other">Prompt injection &amp; agent attacks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-pai/topics/other/"><span class="tag own">Other attacks</span></a>
+		<a href="https://doi.org/10.18653/v1/2025.emnlp-main.1771">Breaking Agents: Compromising Autonomous LLM Agents Through Malfunction Amplification</a> <span class="note cites">&middot; 136 citations</span>
+		<br><span class="authors">Boyang Zhang, Yicong Tan, Yun Shen, Ahmed Salem, Michael Backes, Savvas Zannettou, Yang Zhang</span>
+	</li>
+	<li id="ma2025controlloc" data-c="18" data-d="202510">
+		<a class="tag-link" href="/awesome-adv-ml/llm-pai/conferences/ccs/"><span class="tag accepted">CCS 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-pai/topics/pai-camera/"><span class="tag other">Camera perception attacks</span></a>
+		<a href="https://doi.org/10.1145/3719027.3744842">ControlLoc: Physical-World Hijacking Attack on Camera-based Perception in Autonomous Driving</a> <span class="note cites">&middot; 18 citations</span>
+		<br><span class="authors">Chen Ma, Ningfei Wang, Zhengyu Zhao, Qian Wang, Qi Alfred Chen, Chao Shen</span>
+	</li>
+	<li id="gao2025dcmi" data-c="16" data-d="202510">
+		<a class="tag-link" href="/awesome-adv-ml/llm-pai/conferences/ccs/"><span class="tag accepted">CCS 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-pai/topics/privacy/"><span class="tag other">Privacy &amp; extraction attacks</span></a>
+		<a href="https://doi.org/10.1145/3719027.3765103">DCMI:  A Differential Calibration Membership Inference Attack Against Retrieval-Augmented Generation</a> <span class="note cites">&middot; 16 citations</span>
+		<br><span class="authors">Xinyu Gao, Xiangtao Meng, Yingkai Dong, Zheng Li, Shanqing Guo</span>
+	</li>
+	<li id="akkus2025generated" data-c="29" data-d="202508">
+		<a class="tag-link" href="/awesome-adv-ml/llm-pai/conferences/uss/"><span class="tag accepted">USENIX Security 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-pai/topics/privacy/"><span class="tag other">Privacy &amp; extraction attacks</span></a>
+		<a href="https://dblp.org/rec/conf/uss/AkkusA000ZS25">Generated Data with Fake Privacy: Hidden Dangers of Fine-tuning Large Language Models on Generated Data</a> <span class="note">(<a href="https://arxiv.org/abs/2409.11423">arXiv</a>)</span> <span class="note cites">&middot; 29 citations</span>
+		<br><span class="authors">Atilla Akkus, Masoud Poorghaffar Aghdam, Mingjie Li, Junjie Chu, Michael Backes, Yang Zhang, Sinem Sav</span>
+	</li>
+	<li id="gong2025papillon" data-c="43" data-d="202508">
+		<a class="tag-link" href="/awesome-adv-ml/llm-pai/conferences/uss/"><span class="tag accepted">USENIX Security 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-pai/topics/blackbox/"><span class="tag other">Black-box &amp; LLM-driven jailbreaks</span></a>
+		<a href="https://dblp.org/rec/conf/uss/GongLZRCC0L25">PAPILLON: Efficient and Stealthy Fuzz Testing-Powered Jailbreaks for LLMs</a> <span class="note">(<a href="https://arxiv.org/abs/2409.14866">arXiv</a>)</span> <span class="note cites">&middot; 43 citations</span>
+		<br><span class="authors">Xueluan Gong, Mingzhe Li, Yilin Zhang, Fengyuan Ran, Chen Chen, Yanjiao Chen, Qian Wang, Kwok-Yan Lam</span>
+	</li>
+	<li id="chu2025jailbreakradar" data-c="228" data-d="202507">
+		<a class="tag-link" href="/awesome-adv-ml/llm-pai/conferences/acl/"><span class="tag accepted">ACL 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-pai/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-pai/topics/blackbox/"><span class="tag own">Black-box &amp; LLM-driven jailbreaks</span></a>
+		<a href="https://doi.org/10.18653/v1/2025.acl-long.1045">JailbreakRadar: Comprehensive Assessment of Jailbreak Attacks Against LLMs</a> <span class="note cites">&middot; 228 citations</span>
+		<br><span class="authors">Junjie Chu, Yugeng Liu, Ziqing Yang, Xinyue Shen, Michael Backes, Yang Zhang</span>
+	</li>
+	<li id="shen2025when" data-c="2" data-d="202507">
+		<a class="tag-link" href="/awesome-adv-ml/llm-pai/conferences/acl/"><span class="tag accepted">ACL 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-pai/topics/privacy/"><span class="tag other">Privacy &amp; extraction attacks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-pai/topics/redteam/"><span class="tag own">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://doi.org/10.18653/v1/2025.acl-long.936">When GPT Spills the Tea: Comprehensive Assessment of Knowledge File Leakage in GPTs</a> <span class="note">(<a href="https://arxiv.org/abs/2506.00197">arXiv</a>)</span> <span class="note cites">&middot; 2 citations</span>
+		<br><span class="authors">Xinyue Shen, Yun Shen, Michael Backes, Yang Zhang</span>
+	</li>
+	<li id="shen2025gptracker" data-c="24" data-d="202505">
+		<a class="tag-link" href="/awesome-adv-ml/llm-pai/conferences/sp/"><span class="tag accepted">S&amp;P 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-pai/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://doi.org/10.1109/sp61157.2025.00118">GPTracker: A Large-Scale Measurement of Misused GPTs</a> <span class="note cites">&middot; 24 citations</span>
+		<br><span class="authors">Xinyue Shen, Yun Shen, Michael Backes, Yang Zhang</span>
+	</li>
+	<li id="chu2024reconstruct" data-c="28" data-d="202411">
+		<a class="tag-link" href="/awesome-adv-ml/llm-pai/conferences/emnlp/"><span class="tag accepted">EMNLP 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-pai/topics/privacy/"><span class="tag other">Privacy &amp; extraction attacks</span></a>
+		<a href="https://doi.org/10.18653/v1/2024.emnlp-main.377">Reconstruct Your Previous Conversations! Comprehensively Investigating Privacy Leakage Risks in Conversations with GPT Models</a> <span class="note cites">&middot; 28 citations</span>
+		<br><span class="authors">Junjie Chu, Zeyang Sha, Michael Backes, Yang Zhang</span>
+	</li>
+	<li id="shen2024do" data-c="1714" data-d="202410">
+		<a class="tag-link" href="/awesome-adv-ml/llm-pai/conferences/ccs/"><span class="tag accepted">CCS 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-pai/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-pai/topics/blackbox/"><span class="tag own">Black-box &amp; LLM-driven jailbreaks</span></a>
+		<a href="https://doi.org/10.1145/3658644.3670388">&#34;Do Anything Now&#34;: Characterizing and Evaluating In-The-Wild Jailbreak Prompts on Large Language Models</a> <span class="note cites">&middot; 1714 citations</span>
+		<br><span class="authors">Xinyue Shen, Zeyuan Chen, Michael Backes, Yun Shen, Yang Zhang</span>
+	</li>
+	<li id="wen2024membership" data-c="96" data-d="202410">
+		<a class="tag-link" href="/awesome-adv-ml/llm-pai/conferences/ccs/"><span class="tag accepted">CCS 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-pai/topics/privacy/"><span class="tag other">Privacy &amp; extraction attacks</span></a>
+		<a href="https://doi.org/10.1145/3658644.3690306">Membership Inference Attacks Against In-Context Learning</a> <span class="note cites">&middot; 96 citations</span>
+		<br><span class="authors">Rui Wen, Zheng Li, Michael Backes, Yang Zhang</span>
+	</li>
+	<li id="zhang2024instruction" data-c="127" data-d="202408">
+		<a class="tag-link" href="/awesome-adv-ml/llm-pai/conferences/uss/"><span class="tag accepted">USENIX Security 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-pai/topics/backdoor/"><span class="tag other">Backdoors &amp; poisoning</span></a>
+		<a href="https://dblp.org/rec/conf/uss/Zhang00JZ0S024">Instruction Backdoor Attacks Against Customized LLMs</a> <span class="note">(<a href="https://arxiv.org/abs/2402.09179">arXiv</a>)</span> <span class="note cites">&middot; 127 citations</span>
+		<br><span class="authors">Rui Zhang, Hongwei Li, Rui Wen, Wenbo Jiang, Yuan Zhang, Michael Backes, Yun Shen, Yang Zhang</span>
+	</li>
+	<li id="zheng2024physical" data-c="115" data-d="202406">
+		<a class="tag-link" href="/awesome-adv-ml/llm-pai/conferences/cvpr/"><span class="tag accepted">CVPR 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-pai/topics/pai-camera/"><span class="tag other">Camera perception attacks</span></a>
+		<a href="https://doi.org/10.1109/cvpr52733.2024.02308">Physical 3D Adversarial Attacks against Monocular Depth Estimation in Autonomous Driving</a> <span class="note cites">&middot; 115 citations</span>
+		<br><span class="authors">Junhao Zheng, Chenhao Lin, Jiahao Sun, Zhengyu Zhao, Qian Li, Chao Shen</span>
+	</li>
+	<li id="ma2024slowtrack" data-c="62" data-d="202402">
+		<a class="tag-link" href="/awesome-adv-ml/llm-pai/conferences/aaai/"><span class="tag accepted">AAAI 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-pai/topics/pai-camera/"><span class="tag other">Camera perception attacks</span></a>
+		<a href="https://doi.org/10.1609/aaai.v38i5.28200">SlowTrack: Increasing the Latency of Camera-Based Perception in Autonomous Driving Using Adversarial Examples</a> <span class="note cites">&middot; 62 citations</span>
+		<br><span class="authors">Chen Ma, Ningfei Wang, Qi Alfred Chen, Chao Shen</span>
+	</li>
+	<li id="si2023two" data-c="13" data-d="202308">
+		<a class="tag-link" href="/awesome-adv-ml/llm-pai/conferences/uss/"><span class="tag accepted">USENIX Security 2023</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-pai/topics/backdoor/"><span class="tag other">Backdoors &amp; poisoning</span></a>
+		<a href="https://dblp.org/rec/conf/uss/Si00023">Two-in-One: A Model Hijacking Attack Against Text Generation Models</a> <span class="note cites">&middot; 13 citations</span>
+		<br><span class="authors">Wai Man Si, Michael Backes, Yang Zhang, Ahmed Salem</span>
+	</li>
+	<li id="si2022why" data-c="100" data-d="202211">
+		<a class="tag-link" href="/awesome-adv-ml/llm-pai/conferences/ccs/"><span class="tag accepted">CCS 2022</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-pai/topics/blackbox/"><span class="tag other">Black-box &amp; LLM-driven jailbreaks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-pai/topics/redteam/"><span class="tag own">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://doi.org/10.1145/3548606.3560599">Why So Toxic?: Measuring and Triggering Toxic Behavior in Open-Domain Chatbots</a> <span class="note cites">&middot; 100 citations</span>
+		<br><span class="authors">Wai Man Si, Michael Backes, Jeremy Blackburn, Emiliano De Cristofaro, Gianluca Stringhini, Savvas Zannettou, Yang Zhang</span>
+	</li>
+</ul>
+
+</article>
+</main>
+<footer>
+	Data from <a href="https://dblp.org">dblp</a> (CC0), 2017&ndash;2026, built 2026-12-03.
+	<a href="/awesome-adv-ml/llm-pai/about/">Sources and rules</a> &middot; <a href="https://github.com/dynaroars/awesome-adv-ml">Code and data</a>
+</footer>
+<script src="/awesome-adv-ml/site.js?v=ec36abd782" defer></script>
+</body>
+</html>

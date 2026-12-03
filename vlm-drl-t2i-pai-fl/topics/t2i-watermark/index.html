@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Watermark &amp; detector attacks | Awesome Adv-ML</title>
+	<link rel="icon" href="/awesome-adv-ml/favicon.svg" type="image/svg+xml">
+	<script>try { var t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+	<link rel="stylesheet" type="text/css" href="/awesome-adv-ml/style.css?v=70cf5d9ca2">
+	<meta name="description" content="Watermark & detector attacks: Removal and forgery attacks on watermarks of generated images and videos, and evasion of AI-generated-image detectors. 25 papers at top venues.">
+	<link rel="canonical" href="https://roars.dev/awesome-adv-ml/vlm-drl-t2i-pai-fl/topics/t2i-watermark/">
+	<meta property="og:site_name" content="Awesome Adv-ML">
+	<meta property="og:title" content="Watermark &amp; detector attacks">
+	<meta property="og:description" content="Watermark & detector attacks: Removal and forgery attacks on watermarks of generated images and videos, and evasion of AI-generated-image detectors. 25 papers at top venues.">
+	<meta property="og:url" content="https://roars.dev/awesome-adv-ml/vlm-drl-t2i-pai-fl/topics/t2i-watermark/">
+	<meta property="og:type" content="website">
+	<meta name="twitter:card" content="summary">
+	<meta name="robots" content="index, follow">
+</head>
+<body>
+<nav>
+	<span class="lang">
+<span class="area-view" role="group" aria-label="Areas shown"><span class="group-label">Areas:</span><a class="chip" href="/awesome-adv-ml/topics/t2i-watermark/" aria-pressed="false" title="Show LLM attacks">LLM</a><a class="chip" href="/awesome-adv-ml/drl-t2i-pai-fl/topics/t2i-watermark/" aria-pressed="true" title="Hide VLM attacks">VLM</a><a class="chip" href="/awesome-adv-ml/vlm-t2i-pai-fl/topics/t2i-watermark/" aria-pressed="true" title="Hide DRL attacks">DRL</a><a class="chip" href="/awesome-adv-ml/vlm-drl-pai-fl/topics/" aria-pressed="true" title="Hide T2I attacks">T2I</a><a class="chip" href="/awesome-adv-ml/vlm-drl-t2i-fl/topics/t2i-watermark/" aria-pressed="true" title="Hide PAI attacks">PAI</a><a class="chip" href="/awesome-adv-ml/vlm-drl-t2i-pai/topics/t2i-watermark/" aria-pressed="true" title="Hide FL attacks">FL</a>
+</span>
+<button class="theme" type="button" title="Switch light and dark mode" aria-label="Switch light and dark mode">🌙</button></span>
+	<a class="site" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/"><img class="site-logo" src="/awesome-adv-ml/favicon.svg" alt="" width="22" height="22">Awesome Adv-ML</a>
+	<span class="links">
+	<a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/">Groups</a>
+	<a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/topics/" class="current">Topics</a>
+	<a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/papers/">Papers</a>
+	<a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/conferences/">Conferences</a>
+	<a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/about/">About</a>
+	</span>
+</nav>
+<main>
+<header><h1>Watermark &amp; detector attacks</h1></header>
+<article>
+
+<p>Removal and forgery attacks on watermarks of generated images and videos, and evasion of AI-generated-image detectors.</p>
+<p>25 attack papers in this topic.</p>
+<div class="fig-row clear">
+<figure>
+<svg class="chart" viewBox="0 0 640 400" role="img" aria-label="Watermark &amp; detector attacks: attack papers per year by field"><defs><pattern id="pat-hash" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 3H6M3 0V6" class="pat-line"/></pattern><pattern id="pat-stripe" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V6" class="pat-line"/></pattern></defs><g class="key" data-series="ar-ml pat-hash" tabindex="0"><rect class="key-hit" x="31" y="3" width="36.8" height="18"/><rect class="ar-ml pat-hash" x="34" y="6" width="12" height="12"/><rect class="pat" x="34" y="6" width="12" height="12" fill="url(#pat-hash)"/><text x="52" y="16">ML</text></g><g class="key" data-series="ar-cv" tabindex="0"><rect class="key-hit" x="73.8" y="3" width="36.8" height="18"/><rect class="ar-cv" x="76.8" y="6" width="12" height="12"/><text x="94.8" y="16">CV</text></g><g class="key" data-series="ar-sec" tabindex="0"><rect class="key-hit" x="116.6" y="3" width="43.2" height="18"/><rect class="ar-sec" x="119.6" y="6" width="12" height="12"/><text x="137.6" y="16">Sec</text></g><g class="key" data-series="ar-ai pat-stripe" tabindex="0"><rect class="key-hit" x="165.8" y="3" width="36.8" height="18"/><rect class="ar-ai pat-stripe" x="168.8" y="6" width="12" height="12"/><rect class="pat" x="168.8" y="6" width="12" height="12" fill="url(#pat-stripe)"/><text x="186.8" y="16">AI</text></g><g class="key" data-series="ar-nlp" tabindex="0"><rect class="key-hit" x="208.60000000000002" y="3" width="43.2" height="18"/><rect class="ar-nlp" x="211.60000000000002" y="6" width="12" height="12"/><text x="229.60000000000002" y="16">NLP</text></g><g class="key" data-series="ar-ro" tabindex="0"><rect class="key-hit" x="257.8" y="3" width="43.2" height="18"/><rect class="ar-ro" x="260.8" y="6" width="12" height="12"/><text x="278.8" y="16">Rob</text></g><g class="key" data-series="ar-other" tabindex="0"><rect class="key-hit" x="307.0" y="3" width="88.0" height="18"/><rect class="ar-other" x="310.0" y="6" width="12" height="12"/><text x="328.0" y="16">Other (SE)</text></g><line class="axis" x1="34" y1="376.0" x2="630" y2="376.0"/><text x="28" y="380.0" text-anchor="end">0</text><line class="grid" x1="34" y1="262.0" x2="630" y2="262.0"/><text x="28" y="266.0" text-anchor="end">5</text><line class="grid" x1="34" y1="148.0" x2="630" y2="148.0"/><text x="28" y="152.0" text-anchor="end">10</text><line class="grid" x1="34" y1="34.0" x2="630" y2="34.0"/><text x="28" y="38.0" text-anchor="end">15</text><text x="63.8" y="393" text-anchor="middle">2017</text><text x="123.4" y="393" text-anchor="middle">2018</text><text x="183.0" y="393" text-anchor="middle">2019</text><text x="242.6" y="393" text-anchor="middle">2020</text><text x="302.2" y="393" text-anchor="middle">2021</text><text x="361.8" y="393" text-anchor="middle">2022</text><rect class="ar-cv seg" x="406.4" y="353.2" width="30.0" height="22.8"><title>2023, CV: 1 papers</title></rect><rect class="ar-sec seg" x="406.4" y="330.4" width="30.0" height="22.8"><title>2023, Sec: 1 papers</title></rect><text class="value" x="421.4" y="325.4" text-anchor="middle">2</text><text x="421.4" y="393" text-anchor="middle">2023</text><rect class="ar-ml pat-hash seg" x="466.0" y="284.8" width="30.0" height="91.2"><title>2024, ML: 4 papers</title></rect><rect class="pat" x="466.0" y="284.8" width="30.0" height="91.2" fill="url(#pat-hash)"/><rect class="ar-sec seg" x="466.0" y="239.2" width="30.0" height="45.6"><title>2024, Sec: 2 papers</title></rect><rect class="ar-ai pat-stripe seg" x="466.0" y="216.4" width="30.0" height="22.8"><title>2024, AI: 1 papers</title></rect><rect class="pat" x="466.0" y="216.4" width="30.0" height="22.8" fill="url(#pat-stripe)"/><text class="value" x="481.0" y="211.4" text-anchor="middle">7</text><text x="481.0" y="393" text-anchor="middle">2024</text><rect class="ar-ml pat-hash seg" x="525.6" y="239.2" width="30.0" height="136.8"><title>2025, ML: 6 papers</title></rect><rect class="pat" x="525.6" y="239.2" width="30.0" height="136.8" fill="url(#pat-hash)"/><rect class="ar-cv seg" x="525.6" y="216.4" width="30.0" height="22.8"><title>2025, CV: 1 papers</title></rect><rect class="ar-sec seg" x="525.6" y="125.2" width="30.0" height="91.2"><title>2025, Sec: 4 papers</title></rect><text class="value" x="540.6" y="120.2" text-anchor="middle">11</text><text x="540.6" y="393" text-anchor="middle">2025</text><rect class="ar-cv seg" x="585.2" y="353.2" width="30.0" height="22.8"><title>2026, CV: 1 papers</title></rect><rect class="ar-sec seg" x="585.2" y="284.8" width="30.0" height="68.4"><title>2026, Sec: 3 papers</title></rect><rect class="ar-ai pat-stripe seg" x="585.2" y="262.0" width="30.0" height="22.8"><title>2026, AI: 1 papers</title></rect><rect class="pat" x="585.2" y="262.0" width="30.0" height="22.8" fill="url(#pat-stripe)"/><text class="value" x="600.2" y="257.0" text-anchor="middle">5</text><text x="600.2" y="393" text-anchor="middle">2026</text></svg>
+<figcaption>Papers per year, by CSRankings field.</figcaption>
+</figure>
+<figure>
+<svg class="chart pie" viewBox="0 0 640 400" role="img" aria-label="Watermark &amp; detector attacks: attack papers of the leading groups"><a class="pie-item pie-g0" href="../../groups/neil-zhenqiang-gong/" aria-label="Neil Zhenqiang Gong group: 3 papers (12%)"><path class="slice" d="M320,200 L320.0,60.0 A140,140 0 0 1 415.8,97.9 Z"><title>Neil Zhenqiang Gong group: 3 papers (12%)</title></path><polyline class="leader" points="372.3,68.0 480.0,53.1 490.0,53.1"/><rect class="pie-hit" x="494.0" y="45.6" width="200" height="15.0"/><text class="pie-label" text-anchor="start"><tspan x="494.0" y="57.1">Neil Zhenqiang Gong group <tspan class="value">3 (12%)</tspan></tspan></text></a><a class="pie-item pie-g1" href="../../groups/yang-zhang/" aria-label="TrustAIRLab: 2 papers (8%)"><path class="slice" d="M320,200 L415.8,97.9 A140,140 0 0 1 453.1,156.7 Z"><title>TrustAIRLab: 2 papers (8%)</title></path><polyline class="leader" points="439.9,123.9 480.0,115.3 490.0,115.3"/><rect class="pie-hit" x="494.0" y="107.8" width="200" height="15.0"/><text class="pie-label" text-anchor="start"><tspan x="494.0" y="119.3">TrustAIRLab <tspan class="value">2 (8%)</tspan></tspan></text></a><a class="pie-item pie-g2" href="../../groups/nils-lukas/" aria-label="Nils Lukas group: 2 papers (8%)"><path class="slice" d="M320,200 L453.1,156.7 A140,140 0 0 1 457.5,226.2 Z"><title>Nils Lukas group: 2 papers (8%)</title></path><polyline class="leader" points="461.7,191.1 480.0,190.1 490.0,190.1"/><rect class="pie-hit" x="494.0" y="182.6" width="200" height="15.0"/><text class="pie-label" text-anchor="start"><tspan x="494.0" y="194.1">Nils Lukas group <tspan class="value">2 (8%)</tspan></tspan></text></a><a class="pie-item pie-rest" href="../" aria-label="Other groups: 18 papers (72%)"><path class="slice" d="M320,200 L457.5,226.2 A140,140 0 1 1 320.0,60.0 Z"><title>Other groups: 18 papers (72%)</title></path><polyline class="leader" points="210.6,290.5 160.0,300.7 150.0,300.7"/><rect class="pie-hit" x="-54.0" y="293.2" width="200" height="15.0"/><text class="pie-label" text-anchor="end"><tspan x="146.0" y="304.7">Other groups <tspan class="value">18 (72%)</tspan></tspan></text></a></svg>
+<figcaption>Papers by leading group, largest first (clockwise from the top).</figcaption>
+</figure>
+</div>
+<div class="fig-row">
+<div>
+<h2>Leading researchers</h2>
+<ol><li><a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/neil-zhenqiang-gong/">Neil Zhenqiang Gong</a> <span class="note">(Neil Zhenqiang Gong group)</span>: 2</li><li><a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/nils-lukas/">Nils Lukas</a> <span class="note">(Nils Lukas group)</span>: 2</li><li><a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/neil-zhenqiang-gong/">Zhengyuan Jiang</a> <span class="note">(Neil Zhenqiang Gong group)</span>: 2</li><li><a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/neil-zhenqiang-gong/">Jinghuai Zhang</a> <span class="note">(Neil Zhenqiang Gong group)</span>: 2</li></ol>
+</div>
+<div>
+<h2>Leading groups</h2>
+<ol><li><a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/neil-zhenqiang-gong/">Neil Zhenqiang Gong group</a>: 3</li><li><a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/yang-zhang/">TrustAIRLab</a>: 2</li><li><a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/nils-lukas/">Nils Lukas group</a>: 2</li></ol>
+</div>
+</div>
+<h2>Papers</h2>
+
+<p class="table-tools"><span class="graph-view aw-view" role="group" aria-label="Papers shown" data-for="paper-ul"><button type="button" data-a="0" aria-pressed="true">All papers (25)</button><button type="button" data-a="1" aria-pressed="false" title="Papers the conference chose for an oral, a spotlight or a highlight">Oral, spotlight or highlight 🎉 (3)</button></span><span class="graph-view sort-view" role="group" aria-label="Order" data-for="paper-ul"><button type="button" data-s="d" aria-pressed="true">Newest</button><button type="button" data-s="c" aria-pressed="false">Most cited</button></span></p>
+<ul class="papers" id="paper-ul">
+	<li id="cao2026marknull" data-c="3" data-d="202608">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/conferences/uss/"><span class="tag accepted">USENIX Security 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/topics/t2i-watermark/"><span class="tag other">Watermark &amp; detector attacks</span></a>
+		<a href="https://dblp.org/rec/conf/uss/CaoLZWLLN26">MarkNull: Model-Agnostic Watermark Removal in AI-Generated Images via On-Manifold Latent Manipulation</a> <span class="note">(<a href="https://arxiv.org/abs/2608.10166">arXiv</a>)</span> <span class="note cites">&middot; 3 citations</span>
+		<br><span class="authors">Jie Cao, Qi Li, Zelin Zhang, Xiaodong Wu, Lingshuang Liu, Xiangman Li, Jianbing Ni</span>
+	</li>
+	<li id="liu2026robust" data-c="-1" data-d="202608">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/conferences/uss/"><span class="tag accepted">USENIX Security 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/topics/t2i-watermark/"><span class="tag other">Watermark &amp; detector attacks</span></a><a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/topics/t2i-backdoor/"><span class="tag own">Backdoors &amp; poisoning</span></a>
+		<a href="https://dblp.org/rec/conf/uss/LiuCLWHWW26">Robust Watermarks Meet Backdoored Models: Evading Diffusion Semantic Watermarks via Stealthy Backdoor</a>
+		<br><span class="authors"><a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/xiaoyun-wang/">Jinyuan Liu</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/xiaoyun-wang/">Tianshuo Cong</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/xiaoyun-wang/">Pei Li</a>, Tianrui Wang, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/xinlei-he/">Xinlei He</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/xiaoyun-wang/">Anyu Wang</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/xiaoyun-wang/">Xiaoyun Wang</a></span>
+	</li>
+	<li id="shamshad2026raven" data-aw data-c="-1" data-d="202606">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/conferences/cvpr/"><span class="tag accepted">CVPR 2026</span></a> <span class="tag other">oral</span> 🎉
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/topics/t2i-watermark/"><span class="tag other">Watermark &amp; detector attacks</span></a>
+		<a href="https://dblp.org/rec/conf/cvpr/ShamshadLN26">RAVEN: Erasing Invisible Watermarks via Novel View Synthesis</a>
+		<br><span class="authors">Fahad Shamshad, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/nils-lukas/">Nils Lukas</a>, Karthik Nandakumar</span>
+	</li>
+	<li id="jiang2026wrath" data-c="-1" data-d="202605">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/conferences/sp/"><span class="tag accepted">S&amp;P 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/topics/t2i-watermark/"><span class="tag other">Watermark &amp; detector attacks</span></a>
+		<a href="https://doi.org/10.1109/sp63933.2026.00197">WRATH: Turning Watermark Robustness Against Itself via a Watermark-Agnostic Black-Box Invalidation Attack</a>
+		<br><span class="authors">Nan Jiang, Juan Hu, Bangjie Sun, Terence Sim, Jun Han</span>
+	</li>
+	<li id="an2026removing" data-c="-1" data-d="202601">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/conferences/aaai/"><span class="tag accepted">AAAI 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/topics/t2i-watermark/"><span class="tag other">Watermark &amp; detector attacks</span></a>
+		<a href="https://doi.org/10.1609/aaai.v40i24.39041">Removing Box-Free Watermarks for Image-to-Image Models via Query-Based Reverse Engineering</a>
+		<br><span class="authors">Haonan An, Guang Hua, Hangcheng Cao, Zhengru Fang, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/yuguang-fang/">Guowen Xu</a>, Susanto Rahardja, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/yuguang-fang/">Yuguang Fang</a></span>
+	</li>
+	<li id="dehdashtian2025polyjuice" data-c="-1" data-d="202512">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/conferences/neurips/"><span class="tag accepted">NeurIPS 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/topics/t2i-watermark/"><span class="tag other">Watermark &amp; detector attacks</span></a><a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/topics/t2i-redteam/"><span class="tag own">T2I red teaming &amp; benchmarks</span></a>
+		<a href="https://dblp.org/rec/conf/nips/DehdashtianMSBB25">PolyJuice Makes It Real: Black-Box, Universal Red Teaming for Synthetic Image Detectors</a>
+		<br><span class="authors">Sepehr Dehdashtian, Mashrur Mahmud Morshed, Jacob H. Seidman, Gaurav Bharaj, Vishnu Boddeti</span>
+	</li>
+	<li id="qiu2025future" data-c="7" data-d="202512">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/conferences/neurips/"><span class="tag accepted">NeurIPS 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/topics/t2i-watermark/"><span class="tag other">Watermark &amp; detector attacks</span></a>
+		<a href="https://dblp.org/rec/conf/nips/QiuWZZYY25">The Future Unmarked: Watermark Removal in AI-Generated Images via Next-Frame Prediction</a> <span class="note cites">&middot; 7 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/min-yang/">Huming Qiu</a>, Zhaoxiang Wang, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/min-yang/">Mi Zhang</a>, Xiaohan Zhang, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/min-yang/">Xiaoyu You</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/min-yang/">Min Yang</a></span>
+	</li>
+	<li id="soucek2025transferable" data-aw data-c="-1" data-d="202512">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/conferences/neurips/"><span class="tag accepted">NeurIPS 2025</span></a> <span class="tag other">spotlight</span> 🎉
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/topics/t2i-watermark/"><span class="tag other">Watermark &amp; detector attacks</span></a>
+		<a href="https://dblp.org/rec/conf/nips/SoucekRFJELTM25">Transferable Black-Box One-Shot Forging of Watermarks via Image Preference Models</a>
+		<br><span class="authors">Tomás Soucek, Sylvestre-Alvise Rebuffi, Pierre Fernandez, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/martin-t-vechev/">Nikola Jovanovic</a>, Hady Elsahar, Valeriu Lacatusu, Tuan Tran, Alexandre Mourachko</span>
+	</li>
+	<li id="dong2025wmcopier" data-c="-1" data-d="202512">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/conferences/neurips/"><span class="tag accepted">NeurIPS 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/topics/t2i-watermark/"><span class="tag other">Watermark &amp; detector attacks</span></a>
+		<a href="https://dblp.org/rec/conf/nips/DongSBCQWR25">WMCopier: Forging Invisible Watermarks on Arbitrary Images</a>
+		<br><span class="authors">Ziping Dong, Chao Shuai, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/kui-ren/">Zhongjie Ba</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/kui-ren/">Peng Cheng</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/zhan-qin/">Zhan Qin</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/kui-ren/">Qinglong Wang</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/kui-ren/">Kui Ren</a></span>
+	</li>
+	<li id="lee2025removal" data-c="12" data-d="202510">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/conferences/ccs/"><span class="tag accepted">CCS 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/topics/t2i-watermark/"><span class="tag other">Watermark &amp; detector attacks</span></a>
+		<a href="https://doi.org/10.1145/3719027.3765175">Removal Attack and Defense on AI-generated Content Latent-based Watermarking</a> <span class="note cites">&middot; 12 citations</span>
+		<br><span class="authors">De Zhang Lee, Han Fang, Hanyi Wang, Ee-Chien Chang</span>
+	</li>
+	<li id="lin2025crack" data-c="-1" data-d="202508">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/conferences/uss/"><span class="tag accepted">USENIX Security 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/topics/t2i-watermark/"><span class="tag other">Watermark &amp; detector attacks</span></a>
+		<a href="https://dblp.org/rec/conf/uss/LinJ25">A Crack in the Bark: Leveraging Public Knowledge to Remove Tree-Ring Watermarks</a>
+		<br><span class="authors">Junhua Lin, Marc Juarez</span>
+	</li>
+	<li id="park2025chimera" data-c="-1" data-d="202508">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/conferences/uss/"><span class="tag accepted">USENIX Security 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/topics/t2i-watermark/"><span class="tag other">Watermark &amp; detector attacks</span></a>
+		<a href="https://dblp.org/rec/conf/uss/ParkVZKTKS25">Chimera: Creating Digitally Signed Fake Photos by Fooling Image Recapture and Deepfake Detectors</a>
+		<br><span class="authors">Seongbin Park, Alexander Vilesov, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/neil-zhenqiang-gong/">Jinghuai Zhang</a>, Hossein Khalili, Yuan Tian, Achuta Kadambi, Nader Sehatbakhsh</span>
+	</li>
+	<li id="muller2025black" data-aw data-c="91" data-d="202506">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/conferences/cvpr/"><span class="tag accepted">CVPR 2025</span></a> <span class="tag other">oral</span> 🎉
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/topics/t2i-watermark/"><span class="tag other">Watermark &amp; detector attacks</span></a>
+		<a href="https://doi.org/10.1109/cvpr52734.2025.01950">Black-Box Forgery Attacks on Semantic Watermarks for Diffusion Models</a> <span class="note cites">&middot; 91 citations</span>
+		<br><span class="authors">Andreas Müller, Denis Lukovnikov, Jonas Thietke, Asja Fischer, Erwin Quiring</span>
+	</li>
+	<li id="hu2025transfer" data-c="-1" data-d="202505">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/conferences/iclr/"><span class="tag accepted">ICLR 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/topics/t2i-watermark/"><span class="tag other">Watermark &amp; detector attacks</span></a><a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/topics/t2i-formal/"><span class="tag own">T2I threat models &amp; formal definitions</span></a>
+		<a href="https://dblp.org/rec/conf/iclr/HuJGG25">A Transfer Attack to Image Watermarks</a>
+		<br><span class="authors"><a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/neil-zhenqiang-gong/">Yuepeng Hu</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/neil-zhenqiang-gong/">Zhengyuan Jiang</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/neil-zhenqiang-gong/">Moyang Guo</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/neil-zhenqiang-gong/">Neil Zhenqiang Gong</a></span>
+	</li>
+	<li id="liu2025image" data-c="-1" data-d="202505">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/conferences/iclr/"><span class="tag accepted">ICLR 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/topics/t2i-watermark/"><span class="tag other">Watermark &amp; detector attacks</span></a>
+		<a href="https://dblp.org/rec/conf/iclr/LiuSCZWSB25">Image Watermarks are Removable using Controllable Regeneration from Clean Noise</a>
+		<br><span class="authors">Yepeng Liu, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/mike-zheng-shou/">Yiren Song</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/mike-zheng-shou/">Hai Ci</a>, Yu Zhang, Haofan Wang, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/mike-zheng-shou/">Mike Zheng Shou</a>, Yuheng Bu</span>
+	</li>
+	<li id="kassis2025unmarker" data-c="-1" data-d="202505">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/conferences/sp/"><span class="tag accepted">S&amp;P 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/topics/t2i-watermark/"><span class="tag other">Watermark &amp; detector attacks</span></a>
+		<a href="https://doi.org/10.1109/sp61157.2025.00005">UnMarker: A Universal Attack on Defensive Image Watermarking</a>
+		<br><span class="authors">Andre Kassis, Urs Hengartner</span>
+	</li>
+	<li id="zhao2024invisible" data-c="-1" data-d="202412">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/conferences/neurips/"><span class="tag accepted">NeurIPS 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/topics/t2i-watermark/"><span class="tag other">Watermark &amp; detector attacks</span></a><a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/topics/t2i-formal/"><span class="tag own">T2I threat models &amp; formal definitions</span></a>
+		<a href="https://dblp.org/rec/conf/nips/ZhaoZSVGKVWL24">Invisible Image Watermarks Are Provably Removable Using Generative AI</a>
+		<br><span class="authors"><a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/lei-li/">Xuandong Zhao</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/lei-li/">Kexun Zhang</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/lei-li/">Zihao Su</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/lei-li/">Saastha Vasan</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/lei-li/">Ilya Grishchenko</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/giovanni-vigna/">Christopher Kruegel</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/giovanni-vigna/">Giovanni Vigna</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/lei-li/">Yu-Xiang Wang</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/lei-li/">Lei Li</a></span>
+	</li>
+	<li id="an2024waves" data-c="-1" data-d="202407">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/conferences/icml/"><span class="tag accepted">ICML 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/topics/t2i-watermark/"><span class="tag other">Watermark &amp; detector attacks</span></a><a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/topics/t2i-redteam/"><span class="tag own">T2I red teaming &amp; benchmarks</span></a>
+		<a href="https://dblp.org/rec/conf/icml/AnDRAXDZMWGH24">WAVES: Benchmarking the Robustness of Image Watermarks</a>
+		<br><span class="authors"><a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/furong-huang/">Bang An</a>, Mucong Ding, Tahseen Rabbani, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/furong-huang/">Aakriti Agrawal</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/furong-huang/">Yuancheng Xu</a>, Chenghao Deng, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/furong-huang/">Sicheng Zhu</a>, Abdirisak Mohamed, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/tom-goldstein/">Yuxin Wen</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/tom-goldstein/">Tom Goldstein</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/furong-huang/">Furong Huang</a></span>
+	</li>
+	<li id="lukas2024leveraging" data-c="-1" data-d="202405">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/conferences/iclr/"><span class="tag accepted">ICLR 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/topics/t2i-watermark/"><span class="tag other">Watermark &amp; detector attacks</span></a>
+		<a href="https://dblp.org/rec/conf/iclr/LukasDFK24">Leveraging Optimization for Adaptive Attacks on Image Watermarks</a>
+		<br><span class="authors"><a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/nils-lukas/">Nils Lukas</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/nils-lukas/">Abdulrahman Diaa</a>, Lucas Fenaux, Florian Kerschbaum</span>
+	</li>
+	<li id="saberi2024robustness" data-c="-1" data-d="202405">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/conferences/iclr/"><span class="tag accepted">ICLR 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/topics/t2i-watermark/"><span class="tag other">Watermark &amp; detector attacks</span></a><a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/topics/t2i-formal/"><span class="tag own">T2I threat models &amp; formal definitions</span></a>
+		<a href="https://dblp.org/rec/conf/iclr/SaberiSRKC0F24">Robustness of AI-Image Detectors: Fundamental Limits and Practical Attacks</a>
+		<br><span class="authors"><a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/soheil-feizi/">Mehrdad Saberi</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/soheil-feizi/">Vinu Sankar Sadasivan</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/soheil-feizi/">Keivan Rezaei</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/soheil-feizi/">Aounon Kumar</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/atoosa-malemir-chegini/">Atoosa Malemir Chegini</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/soheil-feizi/">Wenxiao Wang</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/soheil-feizi/">Soheil Feizi</a></span>
+	</li>
+	<li id="abdullah2024analysis" data-c="80" data-d="202405">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/conferences/sp/"><span class="tag accepted">S&amp;P 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/topics/t2i-watermark/"><span class="tag other">Watermark &amp; detector attacks</span></a>
+		<a href="https://doi.org/10.1109/sp54263.2024.00194">An Analysis of Recent Advances in Deepfake Image Detection in an Evolving Threat Landscape</a> <span class="note cites">&middot; 80 citations</span>
+		<br><span class="authors">Sifat Muhammad Abdullah, Aravind Cheruvu, Shravya Kanchi, Taejoong Chung, Peng Gao, Murtuza Jadliwala, Bimal Viswanath</span>
+	</li>
+	<li id="meng2024ava" data-c="36" data-d="202405">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/conferences/sp/"><span class="tag accepted">S&amp;P 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/topics/t2i-watermark/"><span class="tag other">Watermark &amp; detector attacks</span></a>
+		<a href="https://doi.org/10.1109/sp54263.2024.00155">AVA: Inconspicuous Attribute Variation-based Adversarial Attack bypassing DeepFake Detection</a> <span class="note cites">&middot; 36 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/yang-zhang/">Xiangtao Meng</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/yang-zhang/">Li Wang</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/yang-zhang/">Shanqing Guo</a>, Lei Ju, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/hongwei-li/">Qingchuan Zhao</a></span>
+	</li>
+	<li id="wu2024traceevader" data-c="19" data-d="202402">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/conferences/aaai/"><span class="tag accepted">AAAI 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/topics/t2i-watermark/"><span class="tag other">Watermark &amp; detector attacks</span></a>
+		<a href="https://doi.org/10.1609/aaai.v38i18.29973">TraceEvader: Making DeepFakes More Untraceable via Evading the Forgery Model Attribution</a> <span class="note cites">&middot; 19 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/kwok-yan-lam/">Mengjie Wu</a>, Jingui Ma, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/kwok-yan-lam/">Run Wang</a>, Sidan Zhang, Ziyou Liang, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/kwok-yan-lam/">Boheng Li</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/yang-zhang/">Chenhao Lin</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/kwok-yan-lam/">Liming Fang</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/kwok-yan-lam/">Lina Wang</a></span>
+	</li>
+	<li id="jiang2023evading" data-c="177" data-d="202311">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/conferences/ccs/"><span class="tag accepted">CCS 2023</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/topics/t2i-watermark/"><span class="tag other">Watermark &amp; detector attacks</span></a><a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/topics/t2i-formal/"><span class="tag own">T2I threat models &amp; formal definitions</span></a>
+		<a href="https://doi.org/10.1145/3576915.3623189">Evading Watermark based Detection of AI-Generated Content</a> <span class="note cites">&middot; 177 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/neil-zhenqiang-gong/">Zhengyuan Jiang</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/neil-zhenqiang-gong/">Jinghuai Zhang</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/neil-zhenqiang-gong/">Neil Zhenqiang Gong</a></span>
+	</li>
+	<li id="hou2023evading" data-c="124" data-d="202306">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/conferences/cvpr/"><span class="tag accepted">CVPR 2023</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/topics/t2i-watermark/"><span class="tag other">Watermark &amp; detector attacks</span></a>
+		<a href="https://doi.org/10.1109/cvpr52729.2023.01181">Evading DeepFake Detectors via Adversarial Statistical Consistency</a> <span class="note cites">&middot; 124 citations</span>
+		<br><span class="authors">Yang Hou, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/qing-guo/">Qing Guo</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/yang-liu/">Yihao Huang</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/yang-liu/">Xiaofei Xie</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/groups/yang-liu/">Lei Ma</a>, Jianjun Zhao</span>
+	</li>
+</ul>
+
+</article>
+</main>
+<footer>
+	Data from <a href="https://dblp.org">dblp</a> (CC0), 2017&ndash;2026, built 2026-12-03.
+	<a href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/about/">Sources and rules</a> &middot; <a href="https://github.com/dynaroars/awesome-adv-ml">Code and data</a>
+</footer>
+<script src="/awesome-adv-ml/site.js?v=ec36abd782" defer></script>
+</body>
+</html>

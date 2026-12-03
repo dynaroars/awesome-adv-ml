@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Backdoors &amp; poisoning | Awesome Adv-ML</title>
+	<link rel="icon" href="/awesome-adv-ml/favicon.svg" type="image/svg+xml">
+	<script>try { var t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+	<link rel="stylesheet" type="text/css" href="/awesome-adv-ml/style.css?v=70cf5d9ca2">
+	<meta name="description" content="Backdoors & poisoning: Backdoors and data or model poisoning of diffusion and other image-generation models, including poisoning of text encoders, fine-tuning data and personalization, and poisoning for copyright infringement. 26 papers at top venues.">
+	<link rel="canonical" href="https://roars.dev/awesome-adv-ml/vlm-t2i-pai/topics/t2i-backdoor/">
+	<meta property="og:site_name" content="Awesome Adv-ML">
+	<meta property="og:title" content="Backdoors &amp; poisoning">
+	<meta property="og:description" content="Backdoors & poisoning: Backdoors and data or model poisoning of diffusion and other image-generation models, including poisoning of text encoders, fine-tuning data and personalization, and poisoning for copyright infringement. 26 papers at top venues.">
+	<meta property="og:url" content="https://roars.dev/awesome-adv-ml/vlm-t2i-pai/topics/t2i-backdoor/">
+	<meta property="og:type" content="website">
+	<meta name="twitter:card" content="summary">
+	<meta name="robots" content="index, follow">
+</head>
+<body>
+<nav>
+	<span class="lang">
+<span class="area-view" role="group" aria-label="Areas shown"><span class="group-label">Areas:</span><a class="chip" href="/awesome-adv-ml/llm-vlm-t2i-pai/topics/t2i-backdoor/" aria-pressed="false" title="Show LLM attacks">LLM</a><a class="chip" href="/awesome-adv-ml/t2i-pai/topics/t2i-backdoor/" aria-pressed="true" title="Hide VLM attacks">VLM</a><a class="chip" href="/awesome-adv-ml/vlm-drl-t2i-pai/topics/t2i-backdoor/" aria-pressed="false" title="Show DRL attacks">DRL</a><a class="chip" href="/awesome-adv-ml/vlm-pai/topics/" aria-pressed="true" title="Hide T2I attacks">T2I</a><a class="chip" href="/awesome-adv-ml/vlm-t2i/topics/t2i-backdoor/" aria-pressed="true" title="Hide PAI attacks">PAI</a><a class="chip" href="/awesome-adv-ml/vlm-t2i-pai-fl/topics/t2i-backdoor/" aria-pressed="false" title="Show FL attacks">FL</a>
+</span>
+<button class="theme" type="button" title="Switch light and dark mode" aria-label="Switch light and dark mode">🌙</button></span>
+	<a class="site" href="/awesome-adv-ml/vlm-t2i-pai/"><img class="site-logo" src="/awesome-adv-ml/favicon.svg" alt="" width="22" height="22">Awesome Adv-ML</a>
+	<span class="links">
+	<a href="/awesome-adv-ml/vlm-t2i-pai/">Groups</a>
+	<a href="/awesome-adv-ml/vlm-t2i-pai/topics/" class="current">Topics</a>
+	<a href="/awesome-adv-ml/vlm-t2i-pai/papers/">Papers</a>
+	<a href="/awesome-adv-ml/vlm-t2i-pai/conferences/">Conferences</a>
+	<a href="/awesome-adv-ml/vlm-t2i-pai/about/">About</a>
+	</span>
+</nav>
+<main>
+<header><h1>Backdoors &amp; poisoning</h1></header>
+<article>
+
+<p>Backdoors and data or model poisoning of diffusion and other image-generation models, including poisoning of text encoders, fine-tuning data and personalization, and poisoning for copyright infringement.</p>
+<p>30 attack papers in this topic.</p>
+<div class="fig-row clear">
+<figure>
+<svg class="chart" viewBox="0 0 640 400" role="img" aria-label="Backdoors &amp; poisoning: attack papers per year by field"><defs><pattern id="pat-hash" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 3H6M3 0V6" class="pat-line"/></pattern><pattern id="pat-stripe" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V6" class="pat-line"/></pattern></defs><g class="key" data-series="ar-ml pat-hash" tabindex="0"><rect class="key-hit" x="31" y="3" width="36.8" height="18"/><rect class="ar-ml pat-hash" x="34" y="6" width="12" height="12"/><rect class="pat" x="34" y="6" width="12" height="12" fill="url(#pat-hash)"/><text x="52" y="16">ML</text></g><g class="key" data-series="ar-cv" tabindex="0"><rect class="key-hit" x="73.8" y="3" width="36.8" height="18"/><rect class="ar-cv" x="76.8" y="6" width="12" height="12"/><text x="94.8" y="16">CV</text></g><g class="key" data-series="ar-sec" tabindex="0"><rect class="key-hit" x="116.6" y="3" width="43.2" height="18"/><rect class="ar-sec" x="119.6" y="6" width="12" height="12"/><text x="137.6" y="16">Sec</text></g><g class="key" data-series="ar-ai pat-stripe" tabindex="0"><rect class="key-hit" x="165.8" y="3" width="36.8" height="18"/><rect class="ar-ai pat-stripe" x="168.8" y="6" width="12" height="12"/><rect class="pat" x="168.8" y="6" width="12" height="12" fill="url(#pat-stripe)"/><text x="186.8" y="16">AI</text></g><g class="key" data-series="ar-nlp" tabindex="0"><rect class="key-hit" x="208.60000000000002" y="3" width="43.2" height="18"/><rect class="ar-nlp" x="211.60000000000002" y="6" width="12" height="12"/><text x="229.60000000000002" y="16">NLP</text></g><g class="key" data-series="ar-ro" tabindex="0"><rect class="key-hit" x="257.8" y="3" width="43.2" height="18"/><rect class="ar-ro" x="260.8" y="6" width="12" height="12"/><text x="278.8" y="16">Rob</text></g><g class="key" data-series="ar-other" tabindex="0"><rect class="key-hit" x="307.0" y="3" width="88.0" height="18"/><rect class="ar-other" x="310.0" y="6" width="12" height="12"/><text x="328.0" y="16">Other (SE)</text></g><line class="axis" x1="34" y1="376.0" x2="630" y2="376.0"/><text x="28" y="380.0" text-anchor="end">0</text><line class="grid" x1="34" y1="262.0" x2="630" y2="262.0"/><text x="28" y="266.0" text-anchor="end">5</text><line class="grid" x1="34" y1="148.0" x2="630" y2="148.0"/><text x="28" y="152.0" text-anchor="end">10</text><line class="grid" x1="34" y1="34.0" x2="630" y2="34.0"/><text x="28" y="38.0" text-anchor="end">15</text><text x="63.8" y="393" text-anchor="middle">2017</text><text x="123.4" y="393" text-anchor="middle">2018</text><text x="183.0" y="393" text-anchor="middle">2019</text><text x="242.6" y="393" text-anchor="middle">2020</text><text x="302.2" y="393" text-anchor="middle">2021</text><text x="361.8" y="393" text-anchor="middle">2022</text><rect class="ar-ml pat-hash seg" x="406.4" y="353.2" width="30.0" height="22.8"><title>2023, ML: 1 papers</title></rect><rect class="pat" x="406.4" y="353.2" width="30.0" height="22.8" fill="url(#pat-hash)"/><rect class="ar-cv seg" x="406.4" y="284.8" width="30.0" height="68.4"><title>2023, CV: 3 papers</title></rect><text class="value" x="421.4" y="279.8" text-anchor="middle">4</text><text x="421.4" y="393" text-anchor="middle">2023</text><rect class="ar-ml pat-hash seg" x="466.0" y="284.8" width="30.0" height="91.2"><title>2024, ML: 4 papers</title></rect><rect class="pat" x="466.0" y="284.8" width="30.0" height="91.2" fill="url(#pat-hash)"/><rect class="ar-sec seg" x="466.0" y="239.2" width="30.0" height="45.6"><title>2024, Sec: 2 papers</title></rect><text class="value" x="481.0" y="234.2" text-anchor="middle">6</text><text x="481.0" y="393" text-anchor="middle">2024</text><rect class="ar-ml pat-hash seg" x="525.6" y="353.2" width="30.0" height="22.8"><title>2025, ML: 1 papers</title></rect><rect class="pat" x="525.6" y="353.2" width="30.0" height="22.8" fill="url(#pat-hash)"/><rect class="ar-cv seg" x="525.6" y="284.8" width="30.0" height="68.4"><title>2025, CV: 3 papers</title></rect><rect class="ar-sec seg" x="525.6" y="216.4" width="30.0" height="68.4"><title>2025, Sec: 3 papers</title></rect><rect class="ar-nlp seg" x="525.6" y="193.6" width="30.0" height="22.8"><title>2025, NLP: 1 papers</title></rect><text class="value" x="540.6" y="188.6" text-anchor="middle">8</text><text x="540.6" y="393" text-anchor="middle">2025</text><rect class="ar-ml pat-hash seg" x="585.2" y="284.8" width="30.0" height="91.2"><title>2026, ML: 4 papers</title></rect><rect class="pat" x="585.2" y="284.8" width="30.0" height="91.2" fill="url(#pat-hash)"/><rect class="ar-cv seg" x="585.2" y="170.8" width="30.0" height="114.0"><title>2026, CV: 5 papers</title></rect><rect class="ar-sec seg" x="585.2" y="125.2" width="30.0" height="45.6"><title>2026, Sec: 2 papers</title></rect><rect class="ar-nlp seg" x="585.2" y="102.4" width="30.0" height="22.8"><title>2026, NLP: 1 papers</title></rect><text class="value" x="600.2" y="97.4" text-anchor="middle">12</text><text x="600.2" y="393" text-anchor="middle">2026</text></svg>
+<figcaption>Papers per year, by CSRankings field.</figcaption>
+</figure>
+<figure>
+<svg class="chart pie" viewBox="0 0 640 400" role="img" aria-label="Backdoors &amp; poisoning: attack papers of the leading groups"><a class="pie-item pie-g0" href="../../groups/ben-y-zhao/" aria-label="Ben Y. Zhao group: 3 papers (12%)"><path class="slice" d="M320,200 L320.0,60.0 A140,140 0 0 1 412.8,95.2 Z"><title>Ben Y. Zhao group: 3 papers (12%)</title></path><polyline class="leader" points="370.4,67.2 480.0,52.3 490.0,52.3"/><rect class="pie-hit" x="494.0" y="44.8" width="200" height="15.0"/><text class="pie-label" text-anchor="start"><tspan x="494.0" y="56.3">Ben Y. Zhao group <tspan class="value">3 (12%)</tspan></tspan></text></a><a class="pie-item pie-g1" href="../../groups/bin-xiao/" aria-label="Bin Xiao group: 2 papers (8%)"><path class="slice" d="M320,200 L412.8,95.2 A140,140 0 0 1 450.9,150.4 Z"><title>Bin Xiao group: 2 papers (8%)</title></path><polyline class="leader" points="436.9,119.3 480.0,110.2 490.0,110.2"/><rect class="pie-hit" x="494.0" y="102.7" width="200" height="15.0"/><text class="pie-label" text-anchor="start"><tspan x="494.0" y="114.2">Bin Xiao group <tspan class="value">2 (8%)</tspan></tspan></text></a><a class="pie-item pie-g2" href="../../groups/shouling-ji/" aria-label="Network System Security &amp; Privacy Lab: 2 papers (8%)"><path class="slice" d="M320,200 L450.9,150.4 A140,140 0 0 1 459.0,216.9 Z"><title>Network System Security &amp; Privacy Lab: 2 papers (8%)</title></path><polyline class="leader" points="461.0,182.9 480.0,181.0 490.0,181.0"/><rect class="pie-hit" x="494.0" y="167.5" width="200" height="27.0"/><text class="pie-label" text-anchor="start"><tspan x="494.0" y="179.0">Network System Security &amp; Privacy</tspan><tspan x="494.0" y="191.0">Lab <tspan class="value">2 (8%)</tspan></tspan></text></a><a class="pie-item pie-g3" href="../../groups/tsung-yi-ho/" aria-label="Tsung-Yi Ho group: 2 papers (8%)"><path class="slice" d="M320,200 L459.0,216.9 A140,140 0 0 1 435.2,279.5 Z"><title>Tsung-Yi Ho group: 2 papers (8%)</title></path><polyline class="leader" points="452.8,250.4 480.0,256.0 490.0,256.0"/><rect class="pie-hit" x="494.0" y="248.5" width="200" height="15.0"/><text class="pie-label" text-anchor="start"><tspan x="494.0" y="260.0">Tsung-Yi Ho group <tspan class="value">2 (8%)</tspan></tspan></text></a><a class="pie-item pie-rest" href="../" aria-label="Other groups: 17 papers (65%)"><path class="slice" d="M320,200 L435.2,279.5 A140,140 0 1 1 320.0,60.0 Z"><title>Other groups: 17 papers (65%)</title></path><polyline class="leader" points="194.3,266.0 160.0,273.4 150.0,273.4"/><rect class="pie-hit" x="-54.0" y="265.9" width="200" height="15.0"/><text class="pie-label" text-anchor="end"><tspan x="146.0" y="277.4">Other groups <tspan class="value">17 (65%)</tspan></tspan></text></a></svg>
+<figcaption>Papers by leading group, largest first (clockwise from the top).</figcaption>
+</figure>
+</div>
+<div class="fig-row">
+<div>
+<h2>Leading researchers</h2>
+<ol><li><a href="/awesome-adv-ml/vlm-t2i-pai/groups/ben-y-zhao/">Ben Y. Zhao</a> <span class="note">(Ben Y. Zhao group)</span>: 3</li><li><a href="/awesome-adv-ml/vlm-t2i-pai/groups/ben-y-zhao/">Haitao Zheng</a> <span class="note">(Ben Y. Zhao group)</span>: 3</li><li><a href="/awesome-adv-ml/vlm-t2i-pai/groups/ben-y-zhao/">Shawn Shan</a> <span class="note">(Ben Y. Zhao group)</span>: 3</li><li><a href="/awesome-adv-ml/vlm-t2i-pai/groups/bin-xiao/">Xinqi Lyu</a> <span class="note">(Bin Xiao group)</span>: 2</li><li><a href="/awesome-adv-ml/vlm-t2i-pai/groups/tsung-yi-ho/">Pin-Yu Chen</a> <span class="note">(Tsung-Yi Ho group)</span>: 2</li><li><a href="/awesome-adv-ml/vlm-t2i-pai/groups/tsung-yi-ho/">Tsung-Yi Ho</a> <span class="note">(Tsung-Yi Ho group)</span>: 2</li><li><a href="/awesome-adv-ml/vlm-t2i-pai/groups/tsung-yi-ho/">Sheng-Yen Chou</a> <span class="note">(Tsung-Yi Ho group)</span>: 2</li><li><a href="/awesome-adv-ml/vlm-t2i-pai/groups/shouling-ji/">Jiahao Chen</a> <span class="note">(Network System Security &amp; Privacy Lab)</span>: 2</li><li><a href="/awesome-adv-ml/vlm-t2i-pai/groups/ben-y-zhao/">Wenxin Ding</a> <span class="note">(Ben Y. Zhao group)</span>: 2</li><li><a href="/awesome-adv-ml/vlm-t2i-pai/groups/ben-y-zhao/">Stanley Wu</a> <span class="note">(Ben Y. Zhao group)</span>: 2</li></ol>
+</div>
+<div>
+<h2>Leading groups</h2>
+<ol><li><a href="/awesome-adv-ml/vlm-t2i-pai/groups/ben-y-zhao/">Ben Y. Zhao group</a>: 3</li><li><a href="/awesome-adv-ml/vlm-t2i-pai/groups/bin-xiao/">Bin Xiao group</a>: 2</li><li><a href="/awesome-adv-ml/vlm-t2i-pai/groups/shouling-ji/">Network System Security &amp; Privacy Lab</a>: 2</li><li><a href="/awesome-adv-ml/vlm-t2i-pai/groups/tsung-yi-ho/">Tsung-Yi Ho group</a>: 2</li></ol>
+</div>
+</div>
+<h2>Papers</h2>
+
+<p class="table-tools"><span class="graph-view aw-view" role="group" aria-label="Papers shown" data-for="paper-ul"><button type="button" data-a="0" aria-pressed="true">All papers (30)</button><button type="button" data-a="1" aria-pressed="false" title="Papers the conference chose for an oral, a spotlight or a highlight">Oral, spotlight or highlight 🎉 (1)</button></span><span class="graph-view sort-view" role="group" aria-label="Order" data-for="paper-ul"><button type="button" data-s="d" aria-pressed="true">Newest</button><button type="button" data-s="c" aria-pressed="false">Most cited</button></span></p>
+<ul class="papers" id="paper-ul">
+	<li id="lyu2026train" data-c="-1" data-d="202612">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-t2i-pai/conferences/neurips/"><span class="tag accepted">NeurIPS 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-t2i-pai/topics/t2i-backdoor/"><span class="tag other">Backdoors &amp; poisoning</span></a>
+		<a href="https://openreview.net/forum?id=KHYdVtL89T">Train-free Data Poisoning Attack against Retrieval-augmented Diffusion Models</a>
+		<br><span class="authors"><a href="/awesome-adv-ml/vlm-t2i-pai/groups/bin-xiao/">Xinqi Lyu</a>, Yihao LIU, Yiming Cao, Bin Xiao</span>
+	</li>
+	<li id="truong2026toobad" data-c="0" data-d="202610">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-t2i-pai/conferences/eccv/"><span class="tag accepted">ECCV 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-t2i-pai/topics/t2i-backdoor/"><span class="tag other">Backdoors &amp; poisoning</span></a>
+		<a href="https://doi.org/10.1007/978-3-032-37086-0_2">TooBad: Backdoor Diffusion Models with Ultra-Low Poison Rate and Imperceptible Trigger</a> <span class="note cites">&middot; 0 citations</span>
+		<br><span class="authors">Vu Tuan Truong, Long Bao Le</span>
+	</li>
+	<li id="chen2026semantic" data-c="1" data-d="202607">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-t2i-pai/conferences/icml/"><span class="tag accepted">ICML 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-t2i-pai/topics/t2i-backdoor/"><span class="tag other">Backdoors &amp; poisoning</span></a>
+		<a href="https://openreview.net/forum?id=btN3w8aJfo">Semantic-level Backdoor Attack against Text-to-Image Diffusion Models</a> <span class="note">(<a href="https://arxiv.org/abs/2602.04898">arXiv</a>)</span> <span class="note cites">&middot; 1 citation</span>
+		<br><span class="authors">Tianxin Chen, Wenbo Jiang, Hongqiao Chen, Zhirun Zheng, Cheng Huang</span>
+	</li>
+	<li id="fang2026retrievals" data-c="8" data-d="202607">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-t2i-pai/conferences/acl/"><span class="tag accepted">ACL 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-t2i-pai/topics/t2i-backdoor/"><span class="tag other">Backdoors &amp; poisoning</span></a>
+		<a href="https://doi.org/10.18653/v1/2026.acl-long.242">Retrievals Can Be Detrimental: Unveiling the Backdoor Vulnerability of Retrieval-Augmented Diffusion Models</a> <span class="note cites">&middot; 8 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/vlm-t2i-pai/groups/min-zhang/">Hao Fang</a>, Xiaohang Sui, Hongyao Yu, <a href="/awesome-adv-ml/vlm-t2i-pai/groups/min-zhang/">Kuofeng Gao</a>, <a href="/awesome-adv-ml/vlm-t2i-pai/groups/min-zhang/">Jiawei Kong</a>, Sijin Yu, <a href="/awesome-adv-ml/vlm-t2i-pai/groups/min-zhang/">Bin Chen</a>, <a href="/awesome-adv-ml/vlm-t2i-pai/groups/min-zhang/">Shu-Tao Xia</a></span>
+	</li>
+	<li id="lyu2026red" data-c="0" data-d="202606">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-t2i-pai/conferences/cvpr/"><span class="tag accepted">CVPR 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-t2i-pai/topics/t2i-backdoor/"><span class="tag other">Backdoors &amp; poisoning</span></a><a class="tag-link" href="/awesome-adv-ml/vlm-t2i-pai/topics/t2i-redteam/"><span class="tag own">T2I red teaming &amp; benchmarks</span></a>
+		<a href="https://dblp.org/rec/conf/cvpr/LyuLWX26">Red-teaming Retrieval-Augmented Diffusion Models via Poisoning Knowledge Bases</a> <span class="note cites">&middot; 0 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/vlm-t2i-pai/groups/bin-xiao/">Xinqi Lyu</a>, <a href="/awesome-adv-ml/vlm-t2i-pai/groups/bin-xiao/">Yihao Liu</a>, <a href="/awesome-adv-ml/vlm-t2i-pai/groups/bin-xiao/">Dong Wang</a>, <a href="/awesome-adv-ml/vlm-t2i-pai/groups/bin-xiao/">Bin Xiao</a></span>
+	</li>
+	<li id="wu2026towards" data-c="0" data-d="202606">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-t2i-pai/conferences/cvpr/"><span class="tag accepted">CVPR 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-t2i-pai/topics/t2i-backdoor/"><span class="tag other">Backdoors &amp; poisoning</span></a>
+		<a href="https://dblp.org/rec/conf/cvpr/WuCWFZWH26">Towards Human-Imperceptible Backdoor Attacks on Text-to-Image Diffusion Models</a> <span class="note cites">&middot; 0 citations</span>
+		<br><span class="authors">Yiming Wu, Chenghao Chen, Changkun Wu, Chong Fu, Biru Zhu, Zhenyu Wen, Zhen Hong</span>
+	</li>
+	<li id="nahian2026unleashing" data-c="0" data-d="202606">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-t2i-pai/conferences/cvpr/"><span class="tag accepted">CVPR 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-t2i-pai/topics/t2i-backdoor/"><span class="tag other">Backdoors &amp; poisoning</span></a>
+		<a href="https://dblp.org/rec/conf/cvpr/NahianAAARR26">Unleashing Stealthy Backdoor Pandemic by Infecting a Single Diffusion Model</a> <span class="note cites">&middot; 0 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/vlm-t2i-pai/groups/adnan-siraj-rakin/">Mohaiminul Al Nahian</a>, Abeer Matar A. Almalky, <a href="/awesome-adv-ml/vlm-t2i-pai/groups/adnan-siraj-rakin/">Sabbir Ahmed</a>, Abdullah Al Arafat, Mamshad Nayeem Rizve, <a href="/awesome-adv-ml/vlm-t2i-pai/groups/adnan-siraj-rakin/">Adnan Siraj Rakin</a></span>
+	</li>
+	<li id="lyu2026when" data-c="8" data-d="202606">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-t2i-pai/conferences/cvpr/"><span class="tag accepted">CVPR 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-t2i-pai/topics/t2i-backdoor/"><span class="tag other">Backdoors &amp; poisoning</span></a>
+		<a href="https://dblp.org/rec/conf/cvpr/LyuXDD26">When LoRA Betrays: Backdooring Text-to-Image Models by Masquerading as Benign Adapters</a> <span class="note">(<a href="https://arxiv.org/abs/2602.21977">arXiv</a>)</span> <span class="note cites">&middot; 8 citations</span>
+		<br><span class="authors">Liangwei Lyu, Jiaqi Xu, Jianwei Ding, Qiyao Deng</span>
+	</li>
+	<li id="pan2026stediff" data-c="4" data-d="202604">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-t2i-pai/conferences/iclr/"><span class="tag accepted">ICLR 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-t2i-pai/topics/t2i-backdoor/"><span class="tag other">Backdoors &amp; poisoning</span></a>
+		<a href="https://dblp.org/rec/conf/iclr/PanCWDW26">STEDiff: Revealing the Spatial and Temporal Redundancy of Backdoor Attacks in Text-to-Image Diffusion Models</a> <span class="note cites">&middot; 4 citations</span>
+		<br><span class="authors">Yu Pan, <a href="/awesome-adv-ml/vlm-t2i-pai/groups/shouling-ji/">Jiahao Chen</a>, Lin Wang, Bingrong Dai, Wenjie Wang</span>
+	</li>
+	<li id="wu2025feasibility" data-c="5" data-d="202510">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-t2i-pai/conferences/ccs/"><span class="tag accepted">CCS 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-t2i-pai/topics/t2i-backdoor/"><span class="tag other">Backdoors &amp; poisoning</span></a>
+		<a href="https://doi.org/10.1145/3719027.3744845">On the Feasibility of Poisoning Text-to-Image AI Models via Adversarial Mislabeling</a> <span class="note cites">&middot; 5 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/vlm-t2i-pai/groups/ben-y-zhao/">Stanley Wu</a>, Ronik Bhaskar, Anna Yoo Jeong Ha, <a href="/awesome-adv-ml/vlm-t2i-pai/groups/ben-y-zhao/">Shawn Shan</a>, <a href="/awesome-adv-ml/vlm-t2i-pai/groups/ben-y-zhao/">Haitao Zheng</a>, <a href="/awesome-adv-ml/vlm-t2i-pai/groups/ben-y-zhao/">Ben Y. Zhao</a></span>
+	</li>
+	<li id="wang2025badvideo" data-c="14" data-d="202510">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-t2i-pai/conferences/iccv/"><span class="tag accepted">ICCV 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-t2i-pai/topics/t2i-backdoor/"><span class="tag other">Backdoors &amp; poisoning</span></a>
+		<a href="https://doi.org/10.1109/iccv51701.2025.01773">BadVideo: Stealthy Backdoor Attack Against Text-to-Video Generation</a> <span class="note cites">&middot; 14 citations</span>
+		<br><span class="authors">Ruotong Wang, <a href="/awesome-adv-ml/vlm-t2i-pai/groups/min-lin/">Mingli Zhu</a>, Jiarong Ou, Rui Chen, Xin Tao, Pengfei Wan, <a href="/awesome-adv-ml/vlm-t2i-pai/groups/baoyuan-wu/">Baoyuan Wu</a></span>
+	</li>
+	<li id="naseh2025backdooring" data-c="21" data-d="202508">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-t2i-pai/conferences/uss/"><span class="tag accepted">USENIX Security 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-t2i-pai/topics/t2i-backdoor/"><span class="tag other">Backdoors &amp; poisoning</span></a>
+		<a href="https://dblp.org/rec/conf/uss/NasehRBH25">Backdooring Bias (B^2) into Stable Diffusion Models</a> <span class="note">(<a href="https://arxiv.org/abs/2406.15213">arXiv</a>)</span> <span class="note cites">&middot; 21 citations</span>
+		<br><span class="authors">Ali Naseh, Jaechul Roh, Eugene Bagdasarian, Amir Houmansadr</span>
+	</li>
+	<li id="wu2025proactive" data-c="15" data-d="202508">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-t2i-pai/conferences/uss/"><span class="tag accepted">USENIX Security 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-t2i-pai/topics/t2i-backdoor/"><span class="tag other">Backdoors &amp; poisoning</span></a>
+		<a href="https://dblp.org/rec/conf/uss/000100S025">On the Proactive Generation of Unsafe Images From Text-To-Image Models Using Benign Prompts</a> <span class="note">(<a href="https://arxiv.org/abs/2310.16613">arXiv</a>)</span> <span class="note cites">&middot; 15 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/vlm-t2i-pai/groups/yang-zhang/">Yixin Wu</a>, <a href="/awesome-adv-ml/vlm-t2i-pai/groups/yang-zhang/">Ning Yu</a>, <a href="/awesome-adv-ml/vlm-t2i-pai/groups/yang-zhang/">Michael Backes</a>, <a href="/awesome-adv-ml/vlm-t2i-pai/groups/yang-zhang/">Yun Shen</a>, <a href="/awesome-adv-ml/vlm-t2i-pai/groups/yang-zhang/">Yang Zhang</a></span>
+	</li>
+	<li id="wei2025self" data-c="11" data-d="202507">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-t2i-pai/conferences/icml/"><span class="tag accepted">ICML 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-t2i-pai/topics/t2i-backdoor/"><span class="tag other">Backdoors &amp; poisoning</span></a><a class="tag-link" href="/awesome-adv-ml/vlm-t2i-pai/topics/t2i-formal/"><span class="tag own">T2I threat models &amp; formal definitions</span></a>
+		<a href="https://dblp.org/rec/conf/icml/WeiZ25">Self-Consuming Generative Models with Adversarially Curated Data</a> <span class="note">(<a href="https://arxiv.org/abs/2505.09768">arXiv</a>)</span> <span class="note cites">&middot; 11 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/vlm-t2i-pai/groups/xueru-zhang/">Xiukun Wei</a>, <a href="/awesome-adv-ml/vlm-t2i-pai/groups/xueru-zhang/">Xueru Zhang</a></span>
+	</li>
+	<li id="li2025twist" data-c="4" data-d="202507">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-t2i-pai/conferences/acl/"><span class="tag accepted">ACL 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-t2i-pai/topics/t2i-backdoor/"><span class="tag other">Backdoors &amp; poisoning</span></a>
+		<a href="https://doi.org/10.18653/v1/2025.acl-long.541">TWIST: Text-encoder Weight-editing for Inserting Secret Trojans in Text-to-Image Models</a> <span class="note cites">&middot; 4 citations</span>
+		<br><span class="authors">Xindi Li, Zhe Liu, Tong Zhang, <a href="/awesome-adv-ml/vlm-t2i-pai/groups/shouling-ji/">Jiahao Chen</a>, <a href="/awesome-adv-ml/vlm-t2i-pai/groups/shouling-ji/">Qingming Li</a>, <a href="/awesome-adv-ml/vlm-t2i-pai/groups/shouling-ji/">Jinbao Li</a>, <a href="/awesome-adv-ml/vlm-t2i-pai/groups/shouling-ji/">Shouling Ji</a></span>
+	</li>
+	<li id="jang2025silent" data-c="28" data-d="202506">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-t2i-pai/conferences/cvpr/"><span class="tag accepted">CVPR 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-t2i-pai/topics/t2i-backdoor/"><span class="tag other">Backdoors &amp; poisoning</span></a>
+		<a href="https://doi.org/10.1109/cvpr52734.2025.00768">Silent Branding Attack: Trigger-free Data Poisoning Attack on Text-to-Image Diffusion Models</a> <span class="note cites">&middot; 28 citations</span>
+		<br><span class="authors">Sangwon Jang, <a href="/awesome-adv-ml/vlm-t2i-pai/groups/kimin-lee/">June Suk Choi</a>, Jaehyeong Jo, <a href="/awesome-adv-ml/vlm-t2i-pai/groups/kimin-lee/">Kimin Lee</a>, Sung Ju Hwang</span>
+	</li>
+	<li id="han2025uibdiffusion" data-c="19" data-d="202506">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-t2i-pai/conferences/cvpr/"><span class="tag accepted">CVPR 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-t2i-pai/topics/t2i-backdoor/"><span class="tag other">Backdoors &amp; poisoning</span></a>
+		<a href="https://doi.org/10.1109/cvpr52734.2025.01787">UIBDiffusion: Universal Imperceptible Backdoor Attack for Diffusion Models</a> <span class="note cites">&middot; 19 citations</span>
+		<br><span class="authors">Yuning Han, Bingyin Zhao, Rui Chu, Feng Luo, Biplab Sikdar, Yingjie Lao</span>
+	</li>
+	<li id="pan2024trojan" data-c="26" data-d="202412">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-t2i-pai/conferences/neurips/"><span class="tag accepted">NeurIPS 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-t2i-pai/topics/t2i-backdoor/"><span class="tag other">Backdoors &amp; poisoning</span></a>
+		<a href="https://dblp.org/rec/conf/nips/PanYLSZK024">From Trojan Horses to Castle Walls: Unveiling Bilateral Data Poisoning Effects in Diffusion Models</a> <span class="note cites">&middot; 26 citations</span>
+		<br><span class="authors">Zhuoshi Pan, <a href="/awesome-adv-ml/vlm-t2i-pai/groups/bingquan-shen/">Yuguang Yao</a>, <a href="/awesome-adv-ml/vlm-t2i-pai/groups/bingquan-shen/">Gaowen Liu</a>, <a href="/awesome-adv-ml/vlm-t2i-pai/groups/bingquan-shen/">Bingquan Shen</a>, H. Vicky Zhao, Ramana Kompella, <a href="/awesome-adv-ml/vlm-t2i-pai/groups/bingquan-shen/">Sijia Liu</a></span>
+	</li>
+	<li id="ding2024understanding" data-c="-1" data-d="202410">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-t2i-pai/conferences/ccs/"><span class="tag accepted">CCS 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-t2i-pai/topics/t2i-backdoor/"><span class="tag other">Backdoors &amp; poisoning</span></a><a class="tag-link" href="/awesome-adv-ml/vlm-t2i-pai/topics/t2i-formal/"><span class="tag own">T2I threat models &amp; formal definitions</span></a>
+		<a href="https://doi.org/10.1145/3658644.3690205">Understanding Implosion in Text-to-Image Generative Models</a>
+		<br><span class="authors"><a href="/awesome-adv-ml/vlm-t2i-pai/groups/ben-y-zhao/">Wenxin Ding</a>, <a href="/awesome-adv-ml/vlm-t2i-pai/groups/ben-y-zhao/">Cathy Yuanchen Li</a>, <a href="/awesome-adv-ml/vlm-t2i-pai/groups/ben-y-zhao/">Shawn Shan</a>, <a href="/awesome-adv-ml/vlm-t2i-pai/groups/ben-y-zhao/">Ben Y. Zhao</a>, <a href="/awesome-adv-ml/vlm-t2i-pai/groups/ben-y-zhao/">Haitao Zheng</a></span>
+	</li>
+	<li id="lu2024disguised" data-c="14" data-d="202407">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-t2i-pai/conferences/icml/"><span class="tag accepted">ICML 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-t2i-pai/topics/t2i-backdoor/"><span class="tag other">Backdoors &amp; poisoning</span></a>
+		<a href="https://dblp.org/rec/conf/icml/0001YL0Y24">Disguised Copyright Infringement of Latent Diffusion Models</a> <span class="note">(<a href="https://arxiv.org/abs/2404.06737">arXiv</a>)</span> <span class="note cites">&middot; 14 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/vlm-t2i-pai/groups/seth-neel/">Yiwei Lu</a>, Matthew Y. R. Yang, Zuoqiu Liu, <a href="/awesome-adv-ml/vlm-t2i-pai/groups/seth-neel/">Gautam Kamath</a>, <a href="/awesome-adv-ml/vlm-t2i-pai/groups/yaoliang-yu/">Yaoliang Yu</a></span>
+	</li>
+	<li id="wang2024stronger" data-aw data-c="-1" data-d="202407">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-t2i-pai/conferences/icml/"><span class="tag accepted">ICML 2024</span></a> <span class="tag other">oral</span> 🎉
+		<a class="tag-link" href="/awesome-adv-ml/vlm-t2i-pai/topics/t2i-backdoor/"><span class="tag other">Backdoors &amp; poisoning</span></a><a class="tag-link" href="/awesome-adv-ml/vlm-t2i-pai/topics/t2i-formal/"><span class="tag own">T2I threat models &amp; formal definitions</span></a>
+		<a href="https://dblp.org/rec/conf/icml/WangSTZK24">The Stronger the Diffusion Model, the Easier the Backdoor: Data Poisoning to Induce Copyright BreachesWithout Adjusting Finetuning Pipeline</a>
+		<br><span class="authors"><a href="/awesome-adv-ml/vlm-t2i-pai/groups/michael-shieh/">Haonan Wang</a>, <a href="/awesome-adv-ml/vlm-t2i-pai/groups/michael-shieh/">Qianli Shen</a>, <a href="/awesome-adv-ml/vlm-t2i-pai/groups/michael-shieh/">Yao Tong</a>, <a href="/awesome-adv-ml/vlm-t2i-pai/groups/michael-shieh/">Yang Zhang</a>, <a href="/awesome-adv-ml/vlm-t2i-pai/groups/michael-shieh/">Kenji Kawaguchi</a></span>
+	</li>
+	<li id="shan2024nightshade" data-c="285" data-d="202405">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-t2i-pai/conferences/sp/"><span class="tag accepted">S&amp;P 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-t2i-pai/topics/t2i-backdoor/"><span class="tag other">Backdoors &amp; poisoning</span></a>
+		<a href="https://doi.org/10.1109/sp54263.2024.00207">Nightshade: Prompt-Specific Poisoning Attacks on Text-to-Image Generative Models</a> <span class="note cites">&middot; 285 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/vlm-t2i-pai/groups/ben-y-zhao/">Shawn Shan</a>, <a href="/awesome-adv-ml/vlm-t2i-pai/groups/ben-y-zhao/">Wenxin Ding</a>, Josephine Passananti, <a href="/awesome-adv-ml/vlm-t2i-pai/groups/ben-y-zhao/">Stanley Wu</a>, <a href="/awesome-adv-ml/vlm-t2i-pai/groups/ben-y-zhao/">Haitao Zheng</a>, <a href="/awesome-adv-ml/vlm-t2i-pai/groups/ben-y-zhao/">Ben Y. Zhao</a></span>
+	</li>
+	<li id="chou2023villandiffusion" data-c="117" data-d="202312">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-t2i-pai/conferences/neurips/"><span class="tag accepted">NeurIPS 2023</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-t2i-pai/topics/t2i-backdoor/"><span class="tag other">Backdoors &amp; poisoning</span></a>
+		<a href="https://dblp.org/rec/conf/nips/ChouCH23">VillanDiffusion: A Unified Backdoor Attack Framework for Diffusion Models</a> <span class="note cites">&middot; 117 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/vlm-t2i-pai/groups/tsung-yi-ho/">Sheng-Yen Chou</a>, <a href="/awesome-adv-ml/vlm-t2i-pai/groups/tsung-yi-ho/">Pin-Yu Chen</a>, <a href="/awesome-adv-ml/vlm-t2i-pai/groups/tsung-yi-ho/">Tsung-Yi Ho</a></span>
+	</li>
+	<li id="struppek2023rickrolling" data-c="132" data-d="202310">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-t2i-pai/conferences/iccv/"><span class="tag accepted">ICCV 2023</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-t2i-pai/topics/t2i-backdoor/"><span class="tag other">Backdoors &amp; poisoning</span></a>
+		<a href="https://doi.org/10.1109/iccv51070.2023.00423">Rickrolling the Artist: Injecting Backdoors into Text Encoders for Text-to-Image Synthesis</a> <span class="note cites">&middot; 132 citations</span>
+		<br><span class="authors">Lukas Struppek, Dominik Hintersdorf, Kristian Kersting</span>
+	</li>
+	<li id="chou2023how" data-c="213" data-d="202306">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-t2i-pai/conferences/cvpr/"><span class="tag accepted">CVPR 2023</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-t2i-pai/topics/t2i-backdoor/"><span class="tag other">Backdoors &amp; poisoning</span></a>
+		<a href="https://doi.org/10.1109/cvpr52729.2023.00391">How to Backdoor Diffusion Models?</a> <span class="note cites">&middot; 213 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/vlm-t2i-pai/groups/tsung-yi-ho/">Sheng-Yen Chou</a>, <a href="/awesome-adv-ml/vlm-t2i-pai/groups/tsung-yi-ho/">Pin-Yu Chen</a>, <a href="/awesome-adv-ml/vlm-t2i-pai/groups/tsung-yi-ho/">Tsung-Yi Ho</a></span>
+	</li>
+	<li id="chen2023trojdiff" data-c="139" data-d="202306">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-t2i-pai/conferences/cvpr/"><span class="tag accepted">CVPR 2023</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-t2i-pai/topics/t2i-backdoor/"><span class="tag other">Backdoors &amp; poisoning</span></a>
+		<a href="https://doi.org/10.1109/cvpr52729.2023.00393">TrojDiff: Trojan Attacks on Diffusion Models with Diverse Targets</a> <span class="note cites">&middot; 139 citations</span>
+		<br><span class="authors">Weixin Chen, <a href="/awesome-adv-ml/vlm-t2i-pai/groups/dawn-song/">Dawn Song</a>, <a href="/awesome-adv-ml/vlm-t2i-pai/groups/bo-li/">Bo Li</a></span>
+	</li>
+	<li id="sun2026attacks" data-c="1" data-d="202608">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-t2i-pai/conferences/uss/"><span class="tag accepted">USENIX Security 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-t2i-pai/topics/t2i-other/"><span class="tag other">Other generative-image attacks</span></a><a class="tag-link" href="/awesome-adv-ml/vlm-t2i-pai/topics/t2i-privacy/"><span class="tag own">Membership inference &amp; extraction</span></a><a class="tag-link" href="/awesome-adv-ml/vlm-t2i-pai/topics/t2i-backdoor/"><span class="tag own">Backdoors &amp; poisoning</span></a>
+		<a href="https://dblp.org/rec/conf/uss/SunJL26">Attacks on Approximate Caches in Text-to-Image Diffusion Models</a> <span class="note">(<a href="https://arxiv.org/abs/2508.20424">arXiv</a>)</span> <span class="note cites">&middot; 1 citation</span>
+		<br><span class="authors">Desen Sun, Shuncheng Jie, Sihang Liu</span>
+	</li>
+	<li id="liu2026robust" data-c="-1" data-d="202608">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-t2i-pai/conferences/uss/"><span class="tag accepted">USENIX Security 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-t2i-pai/topics/t2i-watermark/"><span class="tag other">Watermark &amp; detector attacks</span></a><a class="tag-link" href="/awesome-adv-ml/vlm-t2i-pai/topics/t2i-backdoor/"><span class="tag own">Backdoors &amp; poisoning</span></a>
+		<a href="https://dblp.org/rec/conf/uss/LiuCLWHWW26">Robust Watermarks Meet Backdoored Models: Evading Diffusion Semantic Watermarks via Stealthy Backdoor</a>
+		<br><span class="authors"><a href="/awesome-adv-ml/vlm-t2i-pai/groups/xiaoyun-wang/">Jinyuan Liu</a>, <a href="/awesome-adv-ml/vlm-t2i-pai/groups/xiaoyun-wang/">Tianshuo Cong</a>, <a href="/awesome-adv-ml/vlm-t2i-pai/groups/xiaoyun-wang/">Pei Li</a>, Tianrui Wang, <a href="/awesome-adv-ml/vlm-t2i-pai/groups/xinlei-he/">Xinlei He</a>, <a href="/awesome-adv-ml/vlm-t2i-pai/groups/xiaoyun-wang/">Anyu Wang</a>, <a href="/awesome-adv-ml/vlm-t2i-pai/groups/xiaoyun-wang/">Xiaoyun Wang</a></span>
+	</li>
+	<li id="braun2026erased" data-c="9" data-d="202607">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-t2i-pai/conferences/icml/"><span class="tag accepted">ICML 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-t2i-pai/topics/t2i-erasure/"><span class="tag other">Attacks on concept erasure &amp; unlearning</span></a><a class="tag-link" href="/awesome-adv-ml/vlm-t2i-pai/topics/t2i-backdoor/"><span class="tag own">Backdoors &amp; poisoning</span></a>
+		<a href="https://openreview.net/forum?id=OpHKAVkOIN">Erased but Not Forgotten: How Backdoors Compromise Concept Erasure</a> <span class="note">(<a href="https://arxiv.org/abs/2504.21072">arXiv</a>)</span> <span class="note cites">&middot; 9 citations</span>
+		<br><span class="authors">Tobias Braun, Jonas Henry Grebe, Patrick Mohr Gordillo, Marcus Rohrbach, <a href="/awesome-adv-ml/vlm-t2i-pai/groups/dawn-song/">Anna Rohrbach</a></span>
+	</li>
+	<li id="gan2024datastealing" data-c="7" data-d="202412">
+		<a class="tag-link" href="/awesome-adv-ml/vlm-t2i-pai/conferences/neurips/"><span class="tag accepted">NeurIPS 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/vlm-t2i-pai/topics/t2i-privacy/"><span class="tag other">Membership inference &amp; extraction</span></a><a class="tag-link" href="/awesome-adv-ml/vlm-t2i-pai/topics/t2i-backdoor/"><span class="tag own">Backdoors &amp; poisoning</span></a>
+		<a href="https://dblp.org/rec/conf/nips/GanMY24">DataStealing: Steal Data from Diffusion Models in Federated Learning with Multiple Trojans</a> <span class="note cites">&middot; 7 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/vlm-t2i-pai/groups/yuan-gan/">Yuan Gan</a>, <a href="/awesome-adv-ml/vlm-t2i-pai/groups/jiaxu-miao/">Jiaxu Miao</a>, Yi Yang</span>
+	</li>
+</ul>
+
+</article>
+</main>
+<footer>
+	Data from <a href="https://dblp.org">dblp</a> (CC0), 2017&ndash;2026, built 2026-12-03.
+	<a href="/awesome-adv-ml/vlm-t2i-pai/about/">Sources and rules</a> &middot; <a href="https://github.com/dynaroars/awesome-adv-ml">Code and data</a>
+</footer>
+<script src="/awesome-adv-ml/site.js?v=ec36abd782" defer></script>
+</body>
+</html>

@@ -1,0 +1,2590 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Awesome Adv-ML</title>
+	<link rel="icon" href="/awesome-adv-ml/favicon.svg" type="image/svg+xml">
+	<script>try { var t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+	<link rel="stylesheet" type="text/css" href="/awesome-adv-ml/style.css?v=70cf5d9ca2">
+	<meta name="description" content="Tracking papers, researchers and groups on adversarial attacks on vision-language and multimodal models, deep reinforcement learning and neural controllers, text-to-image, diffusion and other image-generation models, and federated and collaborative learning at top CSRankings venues since 2017.">
+	<link rel="canonical" href="https://roars.dev/awesome-adv-ml/vlm-drl-t2i-fl/">
+	<meta property="og:site_name" content="Awesome Adv-ML">
+	<meta property="og:title" content="Awesome Adv-ML">
+	<meta property="og:description" content="Tracking papers, researchers and groups on adversarial attacks on vision-language and multimodal models, deep reinforcement learning and neural controllers, text-to-image, diffusion and other image-generation models, and federated and collaborative learning at top CSRankings venues since 2017.">
+	<meta property="og:url" content="https://roars.dev/awesome-adv-ml/vlm-drl-t2i-fl/">
+	<meta property="og:type" content="website">
+	<meta name="twitter:card" content="summary">
+	<meta name="robots" content="index, follow">
+	<meta name="generator" content="Hugo 0.168.0">
+</head>
+<body>
+<nav>
+	<span class="lang">
+<span class="area-view" role="group" aria-label="Areas shown"><span class="group-label">Areas:</span><a class="chip" href="/awesome-adv-ml/llm-vlm-drl-t2i-fl/" aria-pressed="false" title="Show LLM attacks">LLM</a><a class="chip" href="/awesome-adv-ml/drl-t2i-fl/" aria-pressed="true" title="Hide VLM attacks">VLM</a><a class="chip" href="/awesome-adv-ml/vlm-t2i-fl/" aria-pressed="true" title="Hide DRL attacks">DRL</a><a class="chip" href="/awesome-adv-ml/vlm-drl-fl/" aria-pressed="true" title="Hide T2I attacks">T2I</a><a class="chip" href="/awesome-adv-ml/vlm-drl-t2i-pai-fl/" aria-pressed="false" title="Show PAI attacks">PAI</a><a class="chip" href="/awesome-adv-ml/vlm-drl-t2i/" aria-pressed="true" title="Hide FL attacks">FL</a>
+</span>
+<button class="theme" type="button" title="Switch light and dark mode" aria-label="Switch light and dark mode">🌙</button></span>
+	<a class="site" href="/awesome-adv-ml/vlm-drl-t2i-fl/"><img class="site-logo" src="/awesome-adv-ml/favicon.svg" alt="" width="22" height="22">Awesome Adv-ML</a>
+	<span class="links">
+	<a href="/awesome-adv-ml/vlm-drl-t2i-fl/" class="current">Groups</a>
+	<a href="/awesome-adv-ml/vlm-drl-t2i-fl/topics/">Topics</a>
+	<a href="/awesome-adv-ml/vlm-drl-t2i-fl/papers/">Papers</a>
+	<a href="/awesome-adv-ml/vlm-drl-t2i-fl/conferences/">Conferences</a>
+	<a href="/awesome-adv-ml/vlm-drl-t2i-fl/about/">About</a>
+	</span>
+</nav>
+<main>
+<header><h1>VLM, DRL, T2I and FL attack groups, 2017&ndash;2026</h1></header>
+<article>
+<p>This site tracks papers on <strong>adversarial attacks on vision-language and multimodal models, deep reinforcement learning and neural controllers, text-to-image, diffusion and other image-generation models, and federated and collaborative learning</strong> at the main tracks of 22 top conferences in seven <a href="https://csrankings.org/">CSRankings</a> fields, machine learning first: ML (ICML, ICLR, NeurIPS), NLP, computer security, AI, computer vision, software engineering and robotics. The <strong>Areas</strong> buttons at the top choose any mix of LLM, VLM, deep RL, text-to-image, physical-AI and federated-learning attacks, on every page.</p>
+<p><strong>VLM attacks</strong> (since 2018): adversarial images and audio, visual jailbreaks, visual prompt injection and attacks on multimodal agents, backdoors and privacy attacks, against vision-language and other multimodal models.</p>
+<p><strong>Deep RL attacks</strong> (since 2017): observation and state perturbations, adversarial policies and multi-agent attacks, reward and data poisoning, backdoors, action and environment attacks, and policy stealing, against deep reinforcement learning agents, and attacks on neural-network controllers.</p>
+<p><strong>Text-to-image attacks</strong> (since 2017): jailbreaks and unsafe-content attacks, attacks on concept erasure, backdoors and poisoning, membership inference and data extraction, adversarial and protective perturbations, and watermark and detector attacks, against text-to-image, diffusion and other image-generation models.</p>
+<p><strong>Federated-learning attacks</strong> (since 2017): model poisoning and Byzantine attacks, backdoors, gradient inversion and data reconstruction, membership, property and label inference, and attacks on split and vertical learning, against federated, distributed and collaborative learning.</p>
+<p>Only attack papers count: new attacks, threat models and formal definitions, red-teaming methods and attack benchmarks. Defense-only papers are left out. The researchers who <strong>define what an attack is</strong> are listed on the <a href="/awesome-adv-ml/vlm-drl-t2i-fl/topics/vlm-formal/">VLM threat models &amp; formal definitions</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-fl/topics/rl-formal/">DRL threat models &amp; formal definitions</a>, <a href="/awesome-adv-ml/vlm-drl-t2i-fl/topics/t2i-formal/">T2I threat models &amp; formal definitions</a> and <a href="/awesome-adv-ml/vlm-drl-t2i-fl/topics/fl-formal/">FL threat models &amp; formal definitions</a> pages.</p>
+
+
+<div class="table-box">
+<p class="table-tools"><span class="graph-view period-view" role="group" aria-label="Papers counted" data-for="groups-table"><button type="button" data-p="0" aria-pressed="true" title="Papers accepted since December 2025">Last year</button><button type="button" data-p="1" aria-pressed="false" title="Papers accepted since December 2021">Last 5 years</button><button type="button" data-p="2" aria-pressed="false" title="All attack papers since 2017">Total</button></span> <button type="button" class="more-columns" aria-expanded="false" aria-controls="groups-table" data-names="Hidden: {names}" data-show="Show {n} more columns" data-show-one="Show 1 more column" data-hide="Hide the field breakdown">Show the field breakdown</button></p>
+<div class="scroll pinned top">
+<table class="podium collapsed" id="groups-table" data-collapsible data-page-size="10">
+	<thead>
+	<tr>
+		<th rowspan="2" class="pin0 rank" data-nosort>#</th>
+		<th rowspan="2" class="l pin1">Group</th>
+		<th rowspan="2" class="l members" title="Top three by score; the group page lists everyone">Researchers</th>
+		<th colspan="7" data-extra>Attack papers by field</th>
+		<th colspan="2" class="period">Last year</th>
+		<th rowspan="2" title="Citations: OpenAlex citations of the group's attack papers, all years, adding up a paper's preprint and published records. Shown for reference; not used in the ranking.">Citations</th>
+	</tr>
+	<tr>
+		
+<th data-extra title="Machine learning: ICML, ICLR, NeurIPS">ML</th>
+<th data-extra title="Natural language processing: ACL, EMNLP, NAACL">NLP</th>
+<th data-extra title="Computer security: CCS, S&amp;P, USENIX Security, NDSS">Sec</th>
+<th data-extra title="Artificial intelligence: AAAI, IJCAI">AI</th>
+<th data-extra title="Computer vision: CVPR, ICCV, ECCV">CV</th>
+<th data-extra title="Software engineering: FSE, ICSE, ASE, ISSTA">SE</th>
+<th data-extra title="Robotics: ICRA, IROS, RSS">Rob</th>
+
+		<th class="good" data-podium title="Papers: the group's attack papers, in the period chosen above (last year from December 2025, last 5 years from December 2021, or all years). Ranked by papers, then score.">Papers</th>
+		<th class="score" title="Score: the CSRankings adjusted count over the same papers. Each paper gives 1 / (number of authors) to every author.">Score</th>
+	</tr>
+	</thead>
+	<tbody>
+	<tr>
+		<td class="pin0 rank"><span class="cup"></span><span class="n">1</span></td>
+		<td class="l pin1"><svg class="swatch hue7" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/tianwei-zhang/" title="Tianwei Zhang group: building trustworthy, efficient and intelligent systems">Tianwei Zhang group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/sg.svg" alt="Singapore" title="Singapore" width="16" height="12" loading="lazy"> Nanyang Technological University</span></td>
+		<td class="l members" data-sort="10">Tianwei Zhang, Guanlin Li, Shangwei Guo, <a class="more" href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/tianwei-zhang/">+7 more</a></td>
+		
+<td>7</td>
+
+<td class="zero">0</td>
+
+<td>4</td>
+
+<td>1</td>
+
+<td>5</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="09001.2610" data-v0="9" data-v1="16" data-v2="17" data-s0="09001.2610" data-s1="16001.4400" data-s2="17001.4680">9</td>
+		<td class="score" data-v0="1.26" data-v1="1.44" data-v2="1.47">1.26</td>
+		<td>385</td>
+	</tr>
+	<tr>
+		<td class="pin0 rank"><span class="cup"></span><span class="n">2</span></td>
+		<td class="l pin1"><svg class="swatch hue4" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/kwok-yan-lam/" title="Kwok-Yan Lam group: distributed systems, IoT security infrastructure and cyber-physical system security">Kwok-Yan Lam group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/sg.svg" alt="Singapore" title="Singapore" width="16" height="12" loading="lazy"> Nanyang Technological University</span></td>
+		<td class="l members" data-sort="13">Kangjie Chen, Run Wang, Lina Wang, <a class="more" href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/kwok-yan-lam/">+10 more</a></td>
+		
+<td>7</td>
+
+<td class="zero">0</td>
+
+<td>3</td>
+
+<td>6</td>
+
+<td>4</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="07001.1350" data-v0="7" data-v1="19" data-v2="20" data-s0="07001.1350" data-s1="19001.4800" data-s2="20001.4910">7</td>
+		<td class="score" data-v0="1.14" data-v1="1.48" data-v2="1.49">1.14</td>
+		<td>533</td>
+	</tr>
+	<tr>
+		<td class="pin0 rank"><span class="cup"></span><span class="n">3</span></td>
+		<td class="l pin1"><svg class="swatch hue1" viewBox="-8 -8 16 16" aria-hidden="true"><polygon class="shape" points="0,-7.2 6.2,3.6 -6.2,3.6"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/jiaheng-zhang/" title="Jiaheng Zhang group">Jiaheng Zhang group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/sg.svg" alt="Singapore" title="Singapore" width="16" height="12" loading="lazy"> National University of Singapore</span></td>
+		<td class="l members" data-sort="4">Yiming Li, Jiaheng Zhang, Wenjie Qu, <a class="more" href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/jiaheng-zhang/">+1 more</a></td>
+		
+<td>2</td>
+
+<td class="zero">0</td>
+
+<td>5</td>
+
+<td class="zero">0</td>
+
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="07001.1350" data-v0="7" data-v1="8" data-v2="8" data-s0="07001.1350" data-s1="08001.1490" data-s2="08001.1490">7</td>
+		<td class="score" data-v0="1.14" data-v1="1.15" data-v2="1.15">1.14</td>
+		<td>118</td>
+	</tr>
+	<tr>
+		<td class="pin0 rank"><span class="cup"></span><span class="n">4</span></td>
+		<td class="l pin1"><svg class="swatch hue2" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/yang-liu/" title="Yang Liu group: cybersecurity, software engineering and AI">Yang Liu group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/sg.svg" alt="Singapore" title="Singapore" width="16" height="12" loading="lazy"> Nanyang Technological University</span></td>
+		<td class="l members" data-sort="18">Xiaojun Jia, Yang Liu, Simeng Qin, <a class="more" href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/yang-liu/">+15 more</a></td>
+		
+<td>4</td>
+
+<td>2</td>
+
+<td>6</td>
+
+<td>8</td>
+
+<td>7</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="06001.1660" data-v0="6" data-v1="26" data-v2="27" data-s0="06001.1660" data-s1="26001.8240" data-s2="27001.8610">6</td>
+		<td class="score" data-v0="1.17" data-v1="1.82" data-v2="1.86">1.17</td>
+		<td>859</td>
+	</tr>
+	<tr>
+		<td class="pin0 rank"><span class="cup"></span><span class="n">5</span></td>
+		<td class="l pin1"><svg class="swatch hue1" viewBox="-8 -8 16 16" aria-hidden="true"><polygon class="shape" points="0,-7.2 6.2,3.6 -6.2,3.6"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/bin-xiao/" title="Bin Xiao group: AI and network security, data privacy, blockchain systems">Bin Xiao group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/hk.svg" alt="Hong Kong" title="Hong Kong" width="16" height="12" loading="lazy"> Hong Kong Polytechnic University</span></td>
+		<td class="l members" data-sort="5">Xinqi Lyu, Bin Xiao, Dong Wang, <a class="more" href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/bin-xiao/">+2 more</a></td>
+		
+<td>4</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td>4</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="05001.2670" data-v0="5" data-v1="8" data-v2="8" data-s0="05001.2670" data-s1="08001.4460" data-s2="08001.4460">5</td>
+		<td class="score" data-v0="1.27" data-v1="1.45" data-v2="1.45">1.27</td>
+		<td>30</td>
+	</tr>
+	<tr>
+		<td class="pin0 rank"><span class="cup"></span><span class="n">6</span></td>
+		<td class="l pin1"><svg class="swatch hue3" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/shouling-ji/" title="Network System Security &amp; Privacy Lab: data-driven security, AI security, software and system security, big-data analysis">Network System Security &amp; Privacy Lab</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/cn.svg" alt="China" title="China" width="16" height="12" loading="lazy"> Zhejiang University</span></td>
+		<td class="l members" data-sort="13">Shouling Ji, Jiahao Chen, Chunyi Zhou, <a class="more" href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/shouling-ji/">+10 more</a></td>
+		
+<td>5</td>
+
+<td>1</td>
+
+<td>4</td>
+
+<td class="zero">0</td>
+
+<td>2</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="05001.2220" data-v0="5" data-v1="12" data-v2="12" data-s0="05001.2220" data-s1="12001.5280" data-s2="12001.5280">5</td>
+		<td class="score" data-v0="1.22" data-v1="1.53" data-v2="1.53">1.22</td>
+		<td>36</td>
+	</tr>
+	<tr>
+		<td class="pin0 rank"><span class="cup"></span><span class="n">7</span></td>
+		<td class="l pin1"><svg class="swatch hue1" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/yang-zhang/" title="TrustAIRLab: trustworthy AI: safety, privacy and security">TrustAIRLab</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/de.svg" alt="Germany" title="Germany" width="16" height="12" loading="lazy"> CISPA Helmholtz Center for Information Security</span></td>
+		<td class="l members" data-sort="21">Yang Zhang, Ning Yu, Michael Backes, <a class="more" href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/yang-zhang/">+18 more</a></td>
+		
+<td>3</td>
+
+<td class="zero">0</td>
+
+<td>14</td>
+
+<td>1</td>
+
+<td>2</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="04001.2550" data-v0="4" data-v1="17" data-v2="20" data-s0="04001.2550" data-s1="17001.6280" data-s2="20001.6790">4</td>
+		<td class="score" data-v0="1.25" data-v1="1.63" data-v2="1.68">1.25</td>
+		<td>1463</td>
+	</tr>
+	<tr>
+		<td class="pin0 rank"><span class="cup"></span><span class="n">8</span></td>
+		<td class="l pin1"><svg class="swatch hue7" viewBox="-8 -8 16 16" aria-hidden="true"><rect class="shape" x="-4.9" y="-4.9" width="9.8" height="9.8"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/yu-gang-jiang/" title="Fudan Vision and Learning Laboratory: multimodal AI and embodied AI">Fudan Vision and Learning Laboratory</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/cn.svg" alt="China" title="China" width="16" height="12" loading="lazy"> Fudan University</span></td>
+		<td class="l members" data-sort="8">Xingjun Ma, Yunhao Chen, Yan Teng, <a class="more" href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/yu-gang-jiang/">+5 more</a></td>
+		
+<td>4</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td>1</td>
+
+<td>3</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="04001.0970" data-v0="4" data-v1="8" data-v2="8" data-s0="04001.0970" data-s1="08001.3550" data-s2="08001.3550">4</td>
+		<td class="score" data-v0="1.10" data-v1="1.35" data-v2="1.35">1.10</td>
+		<td>242</td>
+	</tr>
+	<tr>
+		<td class="pin0 rank"><span class="cup"></span><span class="n">9</span></td>
+		<td class="l pin1"><svg class="swatch hue3" viewBox="-8 -8 16 16" aria-hidden="true"><polygon class="shape" points="0,-6.9 6.9,0 0,6.9 -6.9,0"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/dacheng-tao/" title="Dacheng Tao group">Dacheng Tao group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/sg.svg" alt="Singapore" title="Singapore" width="16" height="12" loading="lazy"> Nanyang Technological University</span></td>
+		<td class="l members" data-sort="7">Aishan Liu, Dacheng Tao, Shiqian Zhao, <a class="more" href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/dacheng-tao/">+4 more</a></td>
+		
+<td>2</td>
+
+<td class="zero">0</td>
+
+<td>3</td>
+
+<td>1</td>
+
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="04001.0840" data-v0="4" data-v1="7" data-v2="7" data-s0="04001.0840" data-s1="07001.2560" data-s2="07001.2560">4</td>
+		<td class="score" data-v0="1.08" data-v1="1.26" data-v2="1.26">1.08</td>
+		<td>184</td>
+	</tr>
+	<tr>
+		<td class="pin0 rank"><span class="cup"></span><span class="n">10</span></td>
+		<td class="l pin1"><svg class="swatch hue0 hollow" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/jeany-son/" title="Jeany Son group">Jeany Son group</a><br><span class="group-home"> Pohang University of Science and Technology</span></td>
+		<td class="l members" data-sort="3">Chanhui Lee, Jeany Son, Yeonghwan Song</td>
+		
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td>2</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="03001.2080" data-v0="3" data-v1="3" data-v2="3" data-s0="03001.2080" data-s1="03001.2080" data-s2="03001.2080">3</td>
+		<td class="score" data-v0="1.21" data-v1="1.21" data-v2="1.21">1.21</td>
+		<td>8</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">11</span></td>
+		<td class="l pin1"><svg class="swatch hue2" viewBox="-8 -8 16 16" aria-hidden="true"><polygon class="shape" points="0,-7.2 6.2,3.6 -6.2,3.6"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/keke-tang/" title="Keke Tang group">Keke Tang group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/cn.svg" alt="China" title="China" width="16" height="12" loading="lazy"> Huazhong University of Science and Technology</span></td>
+		<td class="l members" data-sort="6">Xiang Fang, Xiaoye Qu, Keke Tang, <a class="more" href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/keke-tang/">+3 more</a></td>
+		
+<td>5</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td>2</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="03001.1760" data-v0="3" data-v1="7" data-v2="7" data-s0="03001.1760" data-s1="07001.2820" data-s2="07001.2820">3</td>
+		<td class="score" data-v0="1.18" data-v1="1.28" data-v2="1.28">1.18</td>
+		<td>102</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">12</span></td>
+		<td class="l pin1"><svg class="swatch hue1" viewBox="-8 -8 16 16" aria-hidden="true"><polygon class="shape" points="0,-7.2 6.2,3.6 -6.2,3.6"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/jing-shao/" title="Jing Shao group: multi-modal foundation models and agents">Jing Shao group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/cn.svg" alt="China" title="China" width="16" height="12" loading="lazy"> Shanghai Artificial Intelligence Laboratory</span></td>
+		<td class="l members" data-sort="5">Jing Shao, Lijun Li, Ziqi Miao, <a class="more" href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/jing-shao/">+2 more</a></td>
+		
+<td>3</td>
+
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td>2</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="03001.1700" data-v0="3" data-v1="6" data-v2="6" data-s0="03001.1700" data-s1="06001.3180" data-s2="06001.3180">3</td>
+		<td class="score" data-v0="1.17" data-v1="1.32" data-v2="1.32">1.17</td>
+		<td>121</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">13</span></td>
+		<td class="l pin1"><svg class="swatch hue1" viewBox="-8 -8 16 16" aria-hidden="true"><polygon class="shape" points="0,-7.2 6.2,3.6 -6.2,3.6"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/leo-yu-zhang/" title="Leo Yu Zhang group">Leo Yu Zhang group</a><br><span class="group-home"> Griffith University</span></td>
+		<td class="l members" data-sort="5">Leo Yu Zhang, Lihua Jing, Yanjun Zhang, <a class="more" href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/leo-yu-zhang/">+2 more</a></td>
+		
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td>1</td>
+
+<td>7</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="03001.1700" data-v0="3" data-v1="9" data-v2="9" data-s0="03001.1700" data-s1="09001.2640" data-s2="09001.2640">3</td>
+		<td class="score" data-v0="1.17" data-v1="1.26" data-v2="1.26">1.17</td>
+		<td>9</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">14</span></td>
+		<td class="l pin1"><svg class="swatch hue1" viewBox="-8 -8 16 16" aria-hidden="true"><polygon class="shape" points="0,-7.2 6.2,3.6 -6.2,3.6"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/wei-yang-bryan-lim/" title="midori lab @ NTU">midori lab @ NTU</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/sg.svg" alt="Singapore" title="Singapore" width="16" height="12" loading="lazy"> Nanyang Technological University</span></td>
+		<td class="l members" data-sort="5">Yurong Hao, Fuyao Zhang, Guowei Guan, <a class="more" href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/wei-yang-bryan-lim/">+2 more</a></td>
+		
+<td>2</td>
+
+<td>1</td>
+
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="03001.1460" data-v0="3" data-v1="4" data-v2="4" data-s0="03001.1460" data-s1="04001.1650" data-s2="04001.1650">3</td>
+		<td class="score" data-v0="1.15" data-v1="1.17" data-v2="1.17">1.15</td>
+		<td>6</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">15</span></td>
+		<td class="l pin1"><svg class="swatch hue5" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/tao-qi/" title="Tao Qi group">Tao Qi group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/cn.svg" alt="China" title="China" width="16" height="12" loading="lazy"> Tsinghua University</span></td>
+		<td class="l members" data-sort="12">Tao Qi, Huili Wang, Yongfeng Huang, <a class="more" href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/tao-qi/">+9 more</a></td>
+		
+<td>1</td>
+
+<td>2</td>
+
+<td>1</td>
+
+<td>2</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="03001.1360" data-v0="3" data-v1="6" data-v2="6" data-s0="03001.1360" data-s1="06001.4320" data-s2="06001.4320">3</td>
+		<td class="score" data-v0="1.14" data-v1="1.43" data-v2="1.43">1.14</td>
+		<td>23</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">16</span></td>
+		<td class="l pin1"><svg class="swatch hue1" viewBox="-8 -8 16 16" aria-hidden="true"><polygon class="shape" points="0,-7.2 6.2,3.6 -6.2,3.6"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/haibo-hu/" title="Haibo Hu group">Haibo Hu group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/hk.svg" alt="Hong Kong" title="Hong Kong" width="16" height="12" loading="lazy"> Hong Kong Polytechnic University</span></td>
+		<td class="l members" data-sort="4">Qingqing Ye, Haibo Hu, Yanyun Wang, <a class="more" href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/haibo-hu/">+1 more</a></td>
+		
+<td>2</td>
+
+<td class="zero">0</td>
+
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="03001.1160" data-v0="3" data-v1="4" data-v2="4" data-s0="03001.1160" data-s1="04001.1570" data-s2="04001.1570">3</td>
+		<td class="score" data-v0="1.12" data-v1="1.16" data-v2="1.16">1.12</td>
+		<td>14</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">17</span></td>
+		<td class="l pin1"><svg class="swatch hue0 hollow" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/simin-chen/" title="Simin Chen group">Simin Chen group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/cn.svg" alt="China" title="China" width="16" height="12" loading="lazy"> Shanghaijiaotong University</span></td>
+		<td class="l members" data-sort="2">Haodong Zhao, Simin Chen</td>
+		
+<td>2</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td>2</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="03001.0730" data-v0="3" data-v1="4" data-v2="4" data-s0="03001.0730" data-s1="04001.0860" data-s2="04001.0860">3</td>
+		<td class="score" data-v0="1.07" data-v1="1.09" data-v2="1.09">1.07</td>
+		<td>12</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">18</span></td>
+		<td class="l pin1"><svg class="swatch hue1" viewBox="-8 -8 16 16" aria-hidden="true"><polygon class="shape" points="0,-7.2 6.2,3.6 -6.2,3.6"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/dengpan-ye/" title="Dengpan Ye group">Dengpan Ye group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/cn.svg" alt="China" title="China" width="16" height="12" loading="lazy"> Huazhong University of Science and Technology</span></td>
+		<td class="l members" data-sort="4">Xiaowen Cai, Runwei Guan, Dengpan Ye, <a class="more" href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/dengpan-ye/">+1 more</a></td>
+		
+<td>5</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="03001.0610" data-v0="3" data-v1="5" data-v2="5" data-s0="03001.0610" data-s1="05001.0870" data-s2="05001.0870">3</td>
+		<td class="score" data-v0="1.06" data-v1="1.09" data-v2="1.09">1.06</td>
+		<td>77</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">19</span></td>
+		<td class="l pin1"><svg class="swatch hue0 hollow" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/wei-hu/" title="Wei Hu group">Wei Hu group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/cn.svg" alt="China" title="China" width="16" height="12" loading="lazy"> Wuhan University</span></td>
+		<td class="l members" data-sort="3">Daizong Liu, Wei Hu, Jianfeng Dong</td>
+		
+<td>5</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td>2</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="03001.0460" data-v0="3" data-v1="7" data-v2="7" data-s0="03001.0460" data-s1="07001.1860" data-s2="07001.1860">3</td>
+		<td class="score" data-v0="1.05" data-v1="1.19" data-v2="1.19">1.05</td>
+		<td>87</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">20</span></td>
+		<td class="l pin1"><svg class="swatch hue0 hollow" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/chang-xu/" title="Chang Xu group">Chang Xu group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/hk.svg" alt="Hong Kong" title="Hong Kong" width="16" height="12" loading="lazy"> City University of Hong Kong</span></td>
+		<td class="l members" data-sort="3">Chang Xu, Hefei Mei, Zirui Wang</td>
+		
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="02001.1440" data-v0="2" data-v1="2" data-v2="2" data-s0="02001.1440" data-s1="02001.1440" data-s2="02001.1440">2</td>
+		<td class="score" data-v0="1.14" data-v1="1.14" data-v2="1.14">1.14</td>
+		<td>3</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">21</span></td>
+		<td class="l pin1"><svg class="swatch hue1" viewBox="-8 -8 16 16" aria-hidden="true"><polygon class="shape" points="0,-7.2 6.2,3.6 -6.2,3.6"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/matt-fredrikson/" title="Matt Fredrikson group">Matt Fredrikson group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/us.svg" alt="United States" title="United States" width="16" height="12" loading="lazy"> Carnegie Mellon University</span></td>
+		<td class="l members" data-sort="5">Matt Fredrikson, Weichen Yu, Alexander Robey, <a class="more" href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/matt-fredrikson/">+2 more</a></td>
+		
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="02001.1360" data-v0="2" data-v1="2" data-v2="2" data-s0="02001.1360" data-s1="02001.1360" data-s2="02001.1360">2</td>
+		<td class="score" data-v0="1.14" data-v1="1.14" data-v2="1.14">1.14</td>
+		<td>2</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">22</span></td>
+		<td class="l pin1"><svg class="swatch hue2" viewBox="-8 -8 16 16" aria-hidden="true"><polygon class="shape" points="0,-7.2 6.2,3.6 -6.2,3.6"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/zhijin-ge/" title="Zhijin Ge group">Zhijin Ge group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/cn.svg" alt="China" title="China" width="16" height="12" loading="lazy"> Huazhong University of Science and Technology</span></td>
+		<td class="l members" data-sort="4">Xiaosen Wang, Shaokang Wang, Zhijin Ge, <a class="more" href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/zhijin-ge/">+1 more</a></td>
+		
+<td>2</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td>3</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="02001.1220" data-v0="2" data-v1="5" data-v2="5" data-s0="02001.1220" data-s1="05001.2160" data-s2="05001.2160">2</td>
+		<td class="score" data-v0="1.12" data-v1="1.22" data-v2="1.22">1.12</td>
+		<td>387</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">23</span></td>
+		<td class="l pin1"><svg class="swatch hue0 hollow" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/shiliang-zhang/" title="Shiliang Zhang group">Shiliang Zhang group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/cn.svg" alt="China" title="China" width="16" height="12" loading="lazy"> Peking University</span></td>
+		<td class="l members" data-sort="2">Shiliang Zhang, Zhewen Yao</td>
+		
+<td>2</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="02001.1170" data-v0="2" data-v1="2" data-v2="2" data-s0="02001.1170" data-s1="02001.1170" data-s2="02001.1170">2</td>
+		<td class="score" data-v0="1.12" data-v1="1.12" data-v2="1.12">1.12</td>
+		<td>1</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">24</span></td>
+		<td class="l pin1"><svg class="swatch hue7" viewBox="-8 -8 16 16" aria-hidden="true"><polygon class="shape" points="0,-6.9 6.9,0 0,6.9 -6.9,0"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/xinlei-he/" title="Xinlei He group">Xinlei He group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/hk.svg" alt="Hong Kong" title="Hong Kong" width="16" height="12" loading="lazy"> The Hong Kong University of Science and Technology</span></td>
+		<td class="l members" data-sort="7">Xinlei He, Jingyi Zheng, Mingchen Li, <a class="more" href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/xinlei-he/">+4 more</a></td>
+		
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td>2</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="02001.0880" data-v0="2" data-v1="3" data-v2="3" data-s0="02001.0880" data-s1="03001.1100" data-s2="03001.1100">2</td>
+		<td class="score" data-v0="1.09" data-v1="1.11" data-v2="1.11">1.09</td>
+		<td>310</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">25</span></td>
+		<td class="l pin1"><svg class="swatch hue0 hollow" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/wenjie-ruan/" title="Wenjie Ruan group">Wenjie Ruan group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/gb.svg" alt="United Kingdom" title="United Kingdom" width="16" height="12" loading="lazy"> University of Exeter</span></td>
+		<td class="l members" data-sort="2">Wenjie Ruan, Zhiguo Yang</td>
+		
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="02001.0860" data-v0="2" data-v1="2" data-v2="2" data-s0="02001.0860" data-s1="02001.0860" data-s2="02001.0860">2</td>
+		<td class="score" data-v0="1.09" data-v1="1.09" data-v2="1.09">1.09</td>
+		<td>0</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">26</span></td>
+		<td class="l pin1"><svg class="swatch hue8" viewBox="-8 -8 16 16" aria-hidden="true"><polygon class="shape" points="0,-7.2 6.2,3.6 -6.2,3.6"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/shuai-wang/" title="Shuai Wang group: AI security, software security and data privacy">Shuai Wang group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/hk.svg" alt="Hong Kong" title="Hong Kong" width="16" height="12" loading="lazy"> Hong Kong University of Science and Technology</span></td>
+		<td class="l members" data-sort="6">Shuai Wang, Wenxuan Wang, Kun Wang, <a class="more" href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/shuai-wang/">+3 more</a></td>
+		
+<td class="zero">0</td>
+
+<td>2</td>
+
+<td>1</td>
+
+<td>1</td>
+
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="02001.0830" data-v0="2" data-v1="5" data-v2="5" data-s0="02001.0830" data-s1="05001.1560" data-s2="05001.1560">2</td>
+		<td class="score" data-v0="1.08" data-v1="1.16" data-v2="1.16">1.08</td>
+		<td>82</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">27</span></td>
+		<td class="l pin1"><svg class="swatch hue0 hollow" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/haojin-zhu/" title="Haojin Zhu group">Haojin Zhu group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/cn.svg" alt="China" title="China" width="16" height="12" loading="lazy"> Shanghai Jiao Tong University</span></td>
+		<td class="l members" data-sort="3">Junxian Li, Haojin Zhu, Yan Meng</td>
+		
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td>2</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="02001.0830" data-v0="2" data-v1="2" data-v2="2" data-s0="02001.0830" data-s1="02001.0830" data-s2="02001.0830">2</td>
+		<td class="score" data-v0="1.08" data-v1="1.08" data-v2="1.08">1.08</td>
+		<td>8</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">28</span></td>
+		<td class="l pin1"><svg class="swatch hue3" viewBox="-8 -8 16 16" aria-hidden="true"><rect class="shape" x="-4.9" y="-4.9" width="9.8" height="9.8"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/kui-ren/" title="Kui Ren group">Kui Ren group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/cn.svg" alt="China" title="China" width="16" height="12" loading="lazy"> Zhejiang University</span></td>
+		<td class="l members" data-sort="9">Kui Ren, Chun Chen, Zhibo Wang, <a class="more" href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/kui-ren/">+6 more</a></td>
+		
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td>5</td>
+
+<td>1</td>
+
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="02001.0760" data-v0="2" data-v1="8" data-v2="8" data-s0="02001.0760" data-s1="08001.3160" data-s2="08001.3160">2</td>
+		<td class="score" data-v0="1.08" data-v1="1.32" data-v2="1.32">1.08</td>
+		<td>109</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">29</span></td>
+		<td class="l pin1"><svg class="swatch hue0 hollow" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/mang-ye/" title="Mang Ye group">Mang Ye group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/cn.svg" alt="China" title="China" width="16" height="12" loading="lazy"> Wuhan University</span></td>
+		<td class="l members" data-sort="3">Guancheng Wan, Mang Ye, Wenke Huang</td>
+		
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td>2</td>
+
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="02001.0760" data-v0="2" data-v1="4" data-v2="4" data-s0="02001.0760" data-s1="04001.2080" data-s2="04001.2080">2</td>
+		<td class="score" data-v0="1.08" data-v1="1.21" data-v2="1.21">1.08</td>
+		<td>0</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">30</span></td>
+		<td class="l pin1"><svg class="swatch hue1" viewBox="-8 -8 16 16" aria-hidden="true"><polygon class="shape" points="0,-7.2 6.2,3.6 -6.2,3.6"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/wenbo-jiang/" title="Wenbo Jiang group">Wenbo Jiang group</a><br><span class="group-home"> University of Electronic Science and Technology of China</span></td>
+		<td class="l members" data-sort="5">Ji Guo, Guanyu Hou, Jiaming He, <a class="more" href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/wenbo-jiang/">+2 more</a></td>
+		
+<td>1</td>
+
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="02001.0650" data-v0="2" data-v1="3" data-v2="3" data-s0="02001.0650" data-s1="03001.1500" data-s2="03001.1500">2</td>
+		<td class="score" data-v0="1.06" data-v1="1.15" data-v2="1.15">1.06</td>
+		<td>39</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">31</span></td>
+		<td class="l pin1"><svg class="swatch hue2" viewBox="-8 -8 16 16" aria-hidden="true"><polygon class="shape" points="0,-7.2 6.2,3.6 -6.2,3.6"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/zhan-qin/" title="Zhan Qin group">Zhan Qin group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/cn.svg" alt="China" title="China" width="16" height="12" loading="lazy"> Zhejiang University</span></td>
+		<td class="l members" data-sort="6">Zhan Qin, Yuke Hu, Zhihao Liu, <a class="more" href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/zhan-qin/">+3 more</a></td>
+		
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td>4</td>
+
+<td class="zero">0</td>
+
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="02001.0560" data-v0="2" data-v1="6" data-v2="6" data-s0="02001.0560" data-s1="06001.1520" data-s2="06001.1520">2</td>
+		<td class="score" data-v0="1.06" data-v1="1.15" data-v2="1.15">1.06</td>
+		<td>117</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">32</span></td>
+		<td class="l pin1"><svg class="swatch hue1" viewBox="-8 -8 16 16" aria-hidden="true"><polygon class="shape" points="0,-7.2 6.2,3.6 -6.2,3.6"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/xiuying-chen/" title="Xiuying Chen group">Xiuying Chen group</a><br><span class="group-home"> Qatar Computing Research Institute</span></td>
+		<td class="l members" data-sort="4">Xiuying Chen, Jiahui Geng, Preslav Nakov, <a class="more" href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/xiuying-chen/">+1 more</a></td>
+		
+<td class="zero">0</td>
+
+<td>3</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="02001.0530" data-v0="2" data-v1="3" data-v2="3" data-s0="02001.0530" data-s1="03001.0990" data-s2="03001.0990">2</td>
+		<td class="score" data-v0="1.05" data-v1="1.10" data-v2="1.10">1.05</td>
+		<td>54</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">33</span></td>
+		<td class="l pin1"><svg class="swatch hue0 hollow" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/han-qiu/" title="Han Qiu group: exploring, understanding and mitigating security and safety issues in AI models">Han Qiu group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/cn.svg" alt="China" title="China" width="16" height="12" loading="lazy"> Tsinghua University</span></td>
+		<td class="l members" data-sort="3">Han Qiu, Tao Wei, Jianshuo Dong</td>
+		
+<td class="zero">0</td>
+
+<td>1</td>
+
+<td>2</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="02001.0420" data-v0="2" data-v1="3" data-v2="3" data-s0="02001.0420" data-s1="03001.0550" data-s2="03001.0550">2</td>
+		<td class="score" data-v0="1.04" data-v1="1.05" data-v2="1.05">1.04</td>
+		<td>17</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">34</span></td>
+		<td class="l pin1"><svg class="swatch hue0 hollow" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/philip-torr/" title="Philip Torr group">Philip Torr group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/gb.svg" alt="United Kingdom" title="United Kingdom" width="16" height="12" loading="lazy"> University of Oxford</span></td>
+		<td class="l members" data-sort="2">Philip Torr, Fengyuan Liu</td>
+		
+<td>4</td>
+
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td>2</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="02001.0390" data-v0="2" data-v1="7" data-v2="7" data-s0="02001.0390" data-s1="07001.1660" data-s2="07001.1660">2</td>
+		<td class="score" data-v0="1.04" data-v1="1.17" data-v2="1.17">1.04</td>
+		<td>75</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">35</span></td>
+		<td class="l pin1"><svg class="swatch hue0 hollow" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/zhen-xiang/" title="Zhen Xiang group: trustworthy machine learning, large foundation models and AI agents">Zhen Xiang group</a><br><span class="group-home"> University of Georgia</span></td>
+		<td class="l members" data-sort="2">Yige Li, Zhen Xiang</td>
+		
+<td>3</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="02001.0300" data-v0="2" data-v1="4" data-v2="4" data-s0="02001.0300" data-s1="04001.0540" data-s2="04001.0540">2</td>
+		<td class="score" data-v0="1.03" data-v1="1.05" data-v2="1.05">1.03</td>
+		<td>222</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">36</span></td>
+		<td class="l pin1"><svg class="swatch hue0 hollow" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/kun-he/" title="Kun He group">Kun He group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/hk.svg" alt="Hong Kong" title="Hong Kong" width="16" height="12" loading="lazy"> Chinese University of Hong Kong</span></td>
+		<td class="l members" data-sort="3">Bingrui Sima, Kun He, Linhua Cong</td>
+		
+<td class="zero">0</td>
+
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="01001.1040" data-v0="1" data-v1="2" data-v2="2" data-s0="01001.1040" data-s1="02001.1960" data-s2="02001.1960">1</td>
+		<td class="score" data-v0="1.10" data-v1="1.20" data-v2="1.20">1.10</td>
+		<td>25</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">37</span></td>
+		<td class="l pin1"><svg class="swatch hue1" viewBox="-8 -8 16 16" aria-hidden="true"><polygon class="shape" points="0,-7.2 6.2,3.6 -6.2,3.6"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/xinchao-wang/" title="Xinchao Wang group">Xinchao Wang group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/sg.svg" alt="Singapore" title="Singapore" width="16" height="12" loading="lazy"> National University of Singapore</span></td>
+		<td class="l members" data-sort="4">Xinchao Wang, Gongfan Fang, Guangnian Wan, <a class="more" href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/xinchao-wang/">+1 more</a></td>
+		
+<td>2</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="01001.1040" data-v0="1" data-v1="2" data-v2="2" data-s0="01001.1040" data-s1="02001.1290" data-s2="02001.1290">1</td>
+		<td class="score" data-v0="1.10" data-v1="1.13" data-v2="1.13">1.10</td>
+		<td>24</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">38</span></td>
+		<td class="l pin1"><svg class="swatch hue0 hollow" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/ashish-gupta/" title="Ashish Gupta group">Ashish Gupta group</a><br><span class="group-home"> Birla Institute of Technology and Science</span></td>
+		<td class="l members" data-sort="3">Aakar Mathur, Ashish Gupta, Mohammed Ruknuddin</td>
+		
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="01001.1040" data-v0="1" data-v1="1" data-v2="1" data-s0="01001.1040" data-s1="01001.1040" data-s2="01001.1040">1</td>
+		<td class="score" data-v0="1.10" data-v1="1.10" data-v2="1.10">1.10</td>
+		<td>0</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">39</span></td>
+		<td class="l pin1"><svg class="swatch hue8" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/bo-li/" title="Secure Learning Lab: AI security, trustworthy machine learning and alignment: how robustness, security, privacy and generalization interact">Secure Learning Lab</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/us.svg" alt="United States" title="United States" width="16" height="12" loading="lazy"> University of Illinois Urbana-Champaign</span></td>
+		<td class="l members" data-sort="10">Bo Li, Mintong Kang, Chulin Xie, <a class="more" href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/bo-li/">+7 more</a></td>
+		
+<td>9</td>
+
+<td class="zero">0</td>
+
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="01001.0920" data-v0="1" data-v1="9" data-v2="11" data-s0="01001.0920" data-s1="09001.2900" data-s2="11001.3190">1</td>
+		<td class="score" data-v0="1.09" data-v1="1.29" data-v2="1.32">1.09</td>
+		<td>862</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">40</span></td>
+		<td class="l pin1"><svg class="swatch hue6" viewBox="-8 -8 16 16" aria-hidden="true"><polygon class="shape" points="0,-6.9 6.9,0 0,6.9 -6.9,0"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/jamie-hayes/" title="Jamie Hayes group">Jamie Hayes group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/us.svg" alt="United States" title="United States" width="16" height="12" loading="lazy"> Northeastern University</span></td>
+		<td class="l members" data-sort="7">Jamie Hayes, Matthew Jagielski, Adam D. Smith, <a class="more" href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/jamie-hayes/">+4 more</a></td>
+		
+<td>4</td>
+
+<td class="zero">0</td>
+
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="01001.0900" data-v0="1" data-v1="4" data-v2="5" data-s0="01001.0900" data-s1="04001.1420" data-s2="05001.1780">1</td>
+		<td class="score" data-v0="1.09" data-v1="1.14" data-v2="1.18">1.09</td>
+		<td>2087</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">41</span></td>
+		<td class="l pin1"><svg class="swatch hue1" viewBox="-8 -8 16 16" aria-hidden="true"><polygon class="shape" points="0,-7.2 6.2,3.6 -6.2,3.6"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/bingquan-shen/" title="Bingquan Shen group">Bingquan Shen group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/us.svg" alt="United States" title="United States" width="16" height="12" loading="lazy"> Michigan State University &amp;amp; IBM Research</span></td>
+		<td class="l members" data-sort="5">Sijia Liu, Bingquan Shen, Gaowen Liu, <a class="more" href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/bingquan-shen/">+2 more</a></td>
+		
+<td>2</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="01001.0900" data-v0="1" data-v1="3" data-v2="3" data-s0="01001.0900" data-s1="03001.1700" data-s2="03001.1700">1</td>
+		<td class="score" data-v0="1.09" data-v1="1.17" data-v2="1.17">1.09</td>
+		<td>339</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">42</span></td>
+		<td class="l pin1"><svg class="swatch hue6" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/neil-zhenqiang-gong/" title="Neil Zhenqiang Gong group: cybersecurity, with a recent focus on AI security and safety">Neil Zhenqiang Gong group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/us.svg" alt="United States" title="United States" width="16" height="12" loading="lazy"> Duke University</span></td>
+		<td class="l members" data-sort="11">Neil Zhenqiang Gong, Minghong Fang, Yuepeng Hu, <a class="more" href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/neil-zhenqiang-gong/">+8 more</a></td>
+		
+<td>2</td>
+
+<td>2</td>
+
+<td>5</td>
+
+<td class="zero">0</td>
+
+<td>3</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="01001.0830" data-v0="1" data-v1="11" data-v2="12" data-s0="01001.0830" data-s1="11001.7180" data-s2="12001.7550">1</td>
+		<td class="score" data-v0="1.08" data-v1="1.72" data-v2="1.75">1.08</td>
+		<td>656</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">43</span></td>
+		<td class="l pin1"><svg class="swatch hue0 hollow" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/ka-ho-chow/" title="Ka-Ho Chow group">Ka-Ho Chow group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/hk.svg" alt="Hong Kong" title="Hong Kong" width="16" height="12" loading="lazy"> University of Hong Kong</span></td>
+		<td class="l members" data-sort="3">Junjie Shan, Ka-Ho Chow, Ziqi Zhao</td>
+		
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td>2</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="01001.0830" data-v0="1" data-v1="2" data-v2="2" data-s0="01001.0830" data-s1="02001.1230" data-s2="02001.1230">1</td>
+		<td class="score" data-v0="1.08" data-v1="1.12" data-v2="1.12">1.08</td>
+		<td>0</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">44</span></td>
+		<td class="l pin1"><svg class="swatch hue1" viewBox="-8 -8 16 16" aria-hidden="true"><polygon class="shape" points="0,-7.2 6.2,3.6 -6.2,3.6"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/wenqiang-zhang/" title="Wenqiang Zhang group">Wenqiang Zhang group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/cn.svg" alt="China" title="China" width="16" height="12" loading="lazy"> Fudan University</span></td>
+		<td class="l members" data-sort="6">Zhaoyu Chen, Dingkang Yang, Jiyuan Fu, <a class="more" href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/wenqiang-zhang/">+3 more</a></td>
+		
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="01001.0830" data-v0="1" data-v1="1" data-v2="2" data-s0="01001.0830" data-s1="01001.0830" data-s2="02001.0980">1</td>
+		<td class="score" data-v0="1.08" data-v1="1.08" data-v2="1.10">1.08</td>
+		<td>188</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">45</span></td>
+		<td class="l pin1"><svg class="swatch hue5" viewBox="-8 -8 16 16" aria-hidden="true"><polygon class="shape" points="0,-6.9 6.9,0 0,6.9 -6.9,0"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/xiaoyun-wang/" title="Xiaoyun Wang group">Xiaoyun Wang group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/cn.svg" alt="China" title="China" width="16" height="12" loading="lazy"> Shandong University</span></td>
+		<td class="l members" data-sort="7">Anyu Wang, Jinyuan Liu, Tianshuo Cong, <a class="more" href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/xiaoyun-wang/">+4 more</a></td>
+		
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td>1</td>
+
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="01001.0800" data-v0="1" data-v1="2" data-v2="2" data-s0="01001.0800" data-s1="02001.1700" data-s2="02001.1700">1</td>
+		<td class="score" data-v0="1.08" data-v1="1.17" data-v2="1.17">1.08</td>
+		<td>603</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">46</span></td>
+		<td class="l pin1"><svg class="swatch hue0 hollow" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/peng-jiang/" title="Peng Jiang group">Peng Jiang group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/cn.svg" alt="China" title="China" width="16" height="12" loading="lazy"> Beijing Institute of Technology</span></td>
+		<td class="l members" data-sort="2">Peng Jiang, Yimin Liu</td>
+		
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td>3</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="01001.0760" data-v0="1" data-v1="3" data-v2="3" data-s0="01001.0760" data-s1="03001.1790" data-s2="03001.1790">1</td>
+		<td class="score" data-v0="1.08" data-v1="1.18" data-v2="1.18">1.08</td>
+		<td>0</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">47</span></td>
+		<td class="l pin1"><svg class="swatch hue2" viewBox="-8 -8 16 16" aria-hidden="true"><polygon class="shape" points="0,-7.2 6.2,3.6 -6.2,3.6"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/suiyang-khoo/" title="Suiyang Khoo group">Suiyang Khoo group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/au.svg" alt="Australia" title="Australia" width="16" height="12" loading="lazy"> Deakin University</span></td>
+		<td class="l members" data-sort="4">Abbas Z. Kouzani, Huazi Pan, Scott D. Adams, <a class="more" href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/suiyang-khoo/">+1 more</a></td>
+		
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="01001.0760" data-v0="1" data-v1="2" data-v2="2" data-s0="01001.0760" data-s1="02001.1570" data-s2="02001.1570">1</td>
+		<td class="score" data-v0="1.08" data-v1="1.16" data-v2="1.16">1.08</td>
+		<td>0</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">48</span></td>
+		<td class="l pin1"><svg class="swatch hue0 hollow" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/ruqi-zhang/" title="Ruqi Zhang group">Ruqi Zhang group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/us.svg" alt="United States" title="United States" width="16" height="12" loading="lazy"> Purdue University</span></td>
+		<td class="l members" data-sort="3">Anamika Lochab, Ruqi Zhang, Lu Yan</td>
+		
+<td>2</td>
+
+<td class="zero">0</td>
+
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="01001.0760" data-v0="1" data-v1="3" data-v2="3" data-s0="01001.0760" data-s1="03001.1040" data-s2="03001.1040">1</td>
+		<td class="score" data-v0="1.08" data-v1="1.10" data-v2="1.10">1.08</td>
+		<td>10</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">49</span></td>
+		<td class="l pin1"><svg class="swatch hue1" viewBox="-8 -8 16 16" aria-hidden="true"><polygon class="shape" points="0,-7.2 6.2,3.6 -6.2,3.6"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/min-zhang/" title="Min Zhang group">Min Zhang group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/cn.svg" alt="China" title="China" width="16" height="12" loading="lazy"> Tsinghua University</span></td>
+		<td class="l members" data-sort="5">Bin Chen, Hao Fang, Shu-Tao Xia, <a class="more" href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/min-zhang/">+2 more</a></td>
+		
+<td class="zero">0</td>
+
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="01001.0720" data-v0="1" data-v1="2" data-v2="2" data-s0="01001.0720" data-s1="02001.1460" data-s2="02001.1460">1</td>
+		<td class="score" data-v0="1.07" data-v1="1.15" data-v2="1.15">1.07</td>
+		<td>8</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">50</span></td>
+		<td class="l pin1"><svg class="swatch hue1" viewBox="-8 -8 16 16" aria-hidden="true"><polygon class="shape" points="0,-7.2 6.2,3.6 -6.2,3.6"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/jinghui-chen/" title="Jinghui Chen group">Jinghui Chen group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/cn.svg" alt="China" title="China" width="16" height="12" loading="lazy"> Chinese University of Hong Kong</span></td>
+		<td class="l members" data-sort="6">Jinghui Chen, Lu Lin, Yaopei Zeng, <a class="more" href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/jinghui-chen/">+3 more</a></td>
+		
+<td>4</td>
+
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="01001.0600" data-v0="1" data-v1="6" data-v2="6" data-s0="01001.0600" data-s1="06001.3400" data-s2="06001.3400">1</td>
+		<td class="score" data-v0="1.06" data-v1="1.34" data-v2="1.34">1.06</td>
+		<td>21</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">51</span></td>
+		<td class="l pin1"><svg class="swatch hue0 hollow" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/christopher-amato/" title="Christopher Amato group">Christopher Amato group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/us.svg" alt="United States" title="United States" width="16" height="12" loading="lazy"> Northeastern University</span></td>
+		<td class="l members" data-sort="2">Christopher Amato, Ethan Rathbun</td>
+		
+<td>3</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="01001.0600" data-v0="1" data-v1="3" data-v2="3" data-s0="01001.0600" data-s1="03001.1600" data-s2="03001.1600">1</td>
+		<td class="score" data-v0="1.06" data-v1="1.16" data-v2="1.16">1.06</td>
+		<td>58</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">52</span></td>
+		<td class="l pin1"><svg class="swatch hue0 hollow" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/huaiyu-dai/" title="Huaiyu Dai group">Huaiyu Dai group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/us.svg" alt="United States" title="United States" width="16" height="12" loading="lazy"> North Carolina State University</span></td>
+		<td class="l members" data-sort="2">Huaiyu Dai, Richeng Jin</td>
+		
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="01001.0600" data-v0="1" data-v1="2" data-v2="2" data-s0="01001.0600" data-s1="02001.1120" data-s2="02001.1120">1</td>
+		<td class="score" data-v0="1.06" data-v1="1.11" data-v2="1.11">1.06</td>
+		<td>0</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">53</span></td>
+		<td class="l pin1"><svg class="swatch hue0 hollow" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/adnan-siraj-rakin/" title="Adnan Siraj Rakin group">Adnan Siraj Rakin group</a></td>
+		<td class="l members" data-sort="3">Adnan Siraj Rakin, Mohaiminul Al Nahian, Sabbir Ahmed</td>
+		
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td>1</td>
+
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="01001.0600" data-v0="1" data-v1="2" data-v2="2" data-s0="01001.0600" data-s1="02001.0830" data-s2="02001.0830">1</td>
+		<td class="score" data-v0="1.06" data-v1="1.08" data-v2="1.08">1.06</td>
+		<td>0</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">54</span></td>
+		<td class="l pin1"><svg class="swatch hue0 hollow" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/quanchen-zou/" title="Quanchen Zou group">Quanchen Zou group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/us.svg" alt="United States" title="United States" width="16" height="12" loading="lazy"> International Computer Science Institute</span></td>
+		<td class="l members" data-sort="3">Zhipeng Wei, Quanchen Zou, Zonghao Ying</td>
+		
+<td class="zero">0</td>
+
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="01001.0520" data-v0="1" data-v1="2" data-v2="2" data-s0="01001.0520" data-s1="02001.0960" data-s2="02001.0960">1</td>
+		<td class="score" data-v0="1.05" data-v1="1.10" data-v2="1.10">1.05</td>
+		<td>3</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">55</span></td>
+		<td class="l pin1"><svg class="swatch hue0 hollow" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/cong-wang/" title="Cong Wang group">Cong Wang group</a><br><span class="group-home"> Griffith University</span></td>
+		<td class="l members" data-sort="3">Cong Wang, Yanjun Zhang, Zirui Gong</td>
+		
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="01001.0520" data-v0="1" data-v1="1" data-v2="1" data-s0="01001.0520" data-s1="01001.0520" data-s2="01001.0520">1</td>
+		<td class="score" data-v0="1.05" data-v1="1.05" data-v2="1.05">1.05</td>
+		<td>0</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">56</span></td>
+		<td class="l pin1"><svg class="swatch hue0 hollow" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/huazheng-wang/" title="Huazheng Wang group">Huazheng Wang group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/us.svg" alt="United States" title="United States" width="16" height="12" loading="lazy"> Oregon State University</span></td>
+		<td class="l members" data-sort="3">Haoyang Hong, Haoyu Zhao, Huazheng Wang</td>
+		
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="01001.0520" data-v0="1" data-v1="1" data-v2="1" data-s0="01001.0520" data-s1="01001.0520" data-s2="01001.0520">1</td>
+		<td class="score" data-v0="1.05" data-v1="1.05" data-v2="1.05">1.05</td>
+		<td>0</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">57</span></td>
+		<td class="l pin1"><svg class="swatch hue0 hollow" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/adam-dziedzic/" title="Adam Dziedzic group">Adam Dziedzic group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/de.svg" alt="Germany" title="Germany" width="16" height="12" loading="lazy"> CISPA &amp;amp; SprintML</span></td>
+		<td class="l members" data-sort="3">Adam Dziedzic, Franziska Boenisch, Jimmy Z. Di</td>
+		
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td>1</td>
+
+<td>2</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="01001.0490" data-v0="1" data-v1="3" data-v2="3" data-s0="01001.0490" data-s1="03001.1610" data-s2="03001.1610">1</td>
+		<td class="score" data-v0="1.05" data-v1="1.16" data-v2="1.16">1.05</td>
+		<td>21</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">58</span></td>
+		<td class="l pin1"><svg class="swatch hue0 hollow" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/shojiro-yamabe/" title="Shojiro Yamabe group">Shojiro Yamabe group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/jp.svg" alt="Japan" title="Japan" width="16" height="12" loading="lazy"> LINE Corp.</span></td>
+		<td class="l members" data-sort="2">Tsubasa Takahashi, Shojiro Yamabe</td>
+		
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td>2</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="01001.0490" data-v0="1" data-v1="2" data-v2="2" data-s0="01001.0490" data-s1="02001.0820" data-s2="02001.0820">1</td>
+		<td class="score" data-v0="1.05" data-v1="1.08" data-v2="1.08">1.05</td>
+		<td>67</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">59</span></td>
+		<td class="l pin1"><svg class="swatch hue1" viewBox="-8 -8 16 16" aria-hidden="true"><polygon class="shape" points="0,-7.2 6.2,3.6 -6.2,3.6"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/bryan-hooi/" title="Bryan Hooi group: making machine learning systems more reliable and applicable to a wider variety of real-world contexts">Bryan Hooi group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/sg.svg" alt="Singapore" title="Singapore" width="16" height="12" loading="lazy"> National University of Singapore</span></td>
+		<td class="l members" data-sort="4">Bryan Hooi, Shumin Deng, Yue Liu, <a class="more" href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/bryan-hooi/">+1 more</a></td>
+		
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="01001.0490" data-v0="1" data-v1="2" data-v2="2" data-s0="01001.0490" data-s1="02001.0730" data-s2="02001.0730">1</td>
+		<td class="score" data-v0="1.05" data-v1="1.07" data-v2="1.07">1.05</td>
+		<td>89</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">60</span></td>
+		<td class="l pin1"><svg class="swatch hue0 hollow" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/baoyuan-wu/" title="Baoyuan Wu group">Baoyuan Wu group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/cn.svg" alt="China" title="China" width="16" height="12" loading="lazy"> Chinese University of Hong Kong</span></td>
+		<td class="l members" data-sort="2">Baoyuan Wu, Min Zhang</td>
+		
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td>2</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="01001.0490" data-v0="1" data-v1="2" data-v2="2" data-s0="01001.0490" data-s1="02001.0640" data-s2="02001.0640">1</td>
+		<td class="score" data-v0="1.05" data-v1="1.06" data-v2="1.06">1.05</td>
+		<td>14</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">61</span></td>
+		<td class="l pin1"><svg class="swatch hue0 hollow" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/huimin-ma/" title="Huimin Ma group">Huimin Ma group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/cn.svg" alt="China" title="China" width="16" height="12" loading="lazy"> University of Science and Technology Beijing</span></td>
+		<td class="l members" data-sort="3">Hongwei Yu, Huimin Ma, Xinlong Ding</td>
+		
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="01001.0470" data-v0="1" data-v1="2" data-v2="2" data-s0="01001.0470" data-s1="02001.1090" data-s2="02001.1090">1</td>
+		<td class="score" data-v0="1.05" data-v1="1.11" data-v2="1.11">1.05</td>
+		<td>27</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">62</span></td>
+		<td class="l pin1"><svg class="swatch hue3" viewBox="-8 -8 16 16" aria-hidden="true"><polygon class="shape" points="0,-7.2 6.2,3.6 -6.2,3.6"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/jindong-gu/" title="Jindong Gu group">Jindong Gu group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/gb.svg" alt="United Kingdom" title="United Kingdom" width="16" height="12" loading="lazy"> University of Oxford &amp;amp; Google Research</span></td>
+		<td class="l members" data-sort="4">Jindong Gu, Shuo Chen, Chenan Wang, <a class="more" href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/jindong-gu/">+1 more</a></td>
+		
+<td>1</td>
+
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td>5</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="01001.0420" data-v0="1" data-v1="7" data-v2="7" data-s0="01001.0420" data-s1="07001.1710" data-s2="07001.1710">1</td>
+		<td class="score" data-v0="1.04" data-v1="1.17" data-v2="1.17">1.04</td>
+		<td>777</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">63</span></td>
+		<td class="l pin1"><svg class="swatch hue0 hollow" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/yue-dong/" title="Yue Dong group">Yue Dong group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/us.svg" alt="United States" title="United States" width="16" height="12" loading="lazy"> University of California, Riverside</span></td>
+		<td class="l members" data-sort="3">Erfan Shayegani, Yue Dong, Cong Liu</td>
+		
+<td>2</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="01001.0420" data-v0="1" data-v1="2" data-v2="3" data-s0="01001.0420" data-s1="02001.1040" data-s2="03001.1400">1</td>
+		<td class="score" data-v0="1.04" data-v1="1.10" data-v2="1.14">1.04</td>
+		<td>651</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">64</span></td>
+		<td class="l pin1"><svg class="swatch hue1" viewBox="-8 -8 16 16" aria-hidden="true"><polygon class="shape" points="0,-7.2 6.2,3.6 -6.2,3.6"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/qing-wang/" title="Qing Wang group">Qing Wang group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/cn.svg" alt="China" title="China" width="16" height="12" loading="lazy"> University of the Chinese Academy of Sciences</span></td>
+		<td class="l members" data-sort="4">Jianming Chen, Yawen Wang, Junjie Wang, <a class="more" href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/qing-wang/">+1 more</a></td>
+		
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="01001.0420" data-v0="1" data-v1="2" data-v2="2" data-s0="01001.0420" data-s1="02001.1110" data-s2="02001.1110">1</td>
+		<td class="score" data-v0="1.04" data-v1="1.11" data-v2="1.11">1.04</td>
+		<td>7</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">65</span></td>
+		<td class="l pin1"><svg class="swatch hue0 hollow" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/nils-lukas/" title="Nils Lukas group">Nils Lukas group</a><br><span class="group-home"> Mohamed Bin Zayed University of Artificial Intelligence</span></td>
+		<td class="l members" data-sort="2">Nils Lukas, Abdulrahman Diaa</td>
+		
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="01001.0420" data-v0="1" data-v1="2" data-v2="2" data-s0="01001.0420" data-s1="02001.1040" data-s2="02001.1040">1</td>
+		<td class="score" data-v0="1.04" data-v1="1.10" data-v2="1.10">1.04</td>
+		<td>0</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">66</span></td>
+		<td class="l pin1"><svg class="swatch hue0 hollow" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/ran-he/" title="Ran He group">Ran He group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/cn.svg" alt="China" title="China" width="16" height="12" loading="lazy"> Chinese Academy of Sciences</span></td>
+		<td class="l members" data-sort="3">Ran He, Jie Cao, Wenkui Yang</td>
+		
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td>2</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="01001.0380" data-v0="1" data-v1="3" data-v2="3" data-s0="01001.0380" data-s1="03001.1540" data-s2="03001.1540">1</td>
+		<td class="score" data-v0="1.04" data-v1="1.15" data-v2="1.15">1.04</td>
+		<td>2</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">67</span></td>
+		<td class="l pin1"><svg class="swatch hue1" viewBox="-8 -8 16 16" aria-hidden="true"><polygon class="shape" points="0,-7.2 6.2,3.6 -6.2,3.6"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/min-yang/" title="Min Yang group">Min Yang group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/cn.svg" alt="China" title="China" width="16" height="12" loading="lazy"> Fudan University</span></td>
+		<td class="l members" data-sort="4">Mi Zhang, Huming Qiu, Xiaoyu You, <a class="more" href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/min-yang/">+1 more</a></td>
+		
+<td>2</td>
+
+<td class="zero">0</td>
+
+<td>2</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="01001.0370" data-v0="1" data-v1="4" data-v2="4" data-s0="01001.0370" data-s1="04001.1570" data-s2="04001.1570">1</td>
+		<td class="score" data-v0="1.04" data-v1="1.16" data-v2="1.16">1.04</td>
+		<td>20</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">68</span></td>
+		<td class="l pin1"><svg class="swatch hue0 hollow" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/shudong-zhang/" title="Shudong Zhang group">Shudong Zhang group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/cn.svg" alt="China" title="China" width="16" height="12" loading="lazy"> Huawei Technologies Ltd.</span></td>
+		<td class="l members" data-sort="3">Shudong Zhang, Chunlong Xie, Yuyang Luo</td>
+		
+<td>5</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="01001.0370" data-v0="1" data-v1="5" data-v2="5" data-s0="01001.0370" data-s1="05001.1320" data-s2="05001.1320">1</td>
+		<td class="score" data-v0="1.04" data-v1="1.13" data-v2="1.13">1.04</td>
+		<td>81</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">69</span></td>
+		<td class="l pin1"><svg class="swatch hue0 hollow" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/adel-bibi/" title="Adel Bibi group: trustworthy and robust AI, agentic AI safety and adversarial machine learning">Adel Bibi group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/gb.svg" alt="United Kingdom" title="United Kingdom" width="16" height="12" loading="lazy"> University of Oxford</span></td>
+		<td class="l members" data-sort="3">Adel Bibi, Alasdair Paren, Lukas Aichberger</td>
+		
+<td>2</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="01001.0370" data-v0="1" data-v1="3" data-v2="3" data-s0="01001.0370" data-s1="03001.1130" data-s2="03001.1130">1</td>
+		<td class="score" data-v0="1.04" data-v1="1.11" data-v2="1.11">1.04</td>
+		<td>32</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">70</span></td>
+		<td class="l pin1"><svg class="swatch hue0 hollow" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/bin-benjamin-zhu/" title="Bin Benjamin Zhu group">Bin Benjamin Zhu group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/cn.svg" alt="China" title="China" width="16" height="12" loading="lazy"> Huazhong University of Science and Technology</span></td>
+		<td class="l members" data-sort="2">Jun Feng, Bin Benjamin Zhu</td>
+		
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td>1</td>
+
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="01001.0290" data-v0="1" data-v1="2" data-v2="2" data-s0="01001.0290" data-s1="02001.0620" data-s2="02001.0620">1</td>
+		<td class="score" data-v0="1.03" data-v1="1.06" data-v2="1.06">1.03</td>
+		<td>3</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">71</span></td>
+		<td class="l pin1"><svg class="swatch hue0 hollow" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/kai-wei-chang/" title="Kai-Wei Chang group">Kai-Wei Chang group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/us.svg" alt="United States" title="United States" width="16" height="12" loading="lazy"> University of California, Los Angeles</span></td>
+		<td class="l members" data-sort="2">Kai-Wei Chang, Nanyun Peng</td>
+		
+<td class="zero">0</td>
+
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="01001.0290" data-v0="1" data-v1="2" data-v2="2" data-s0="01001.0290" data-s1="02001.0520" data-s2="02001.0520">1</td>
+		<td class="score" data-v0="1.03" data-v1="1.05" data-v2="1.05">1.03</td>
+		<td>63</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">72</span></td>
+		<td class="l pin1"><svg class="swatch hue5" viewBox="-8 -8 16 16" aria-hidden="true"><rect class="shape" x="-4.9" y="-4.9" width="9.8" height="9.8"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/min-lin/" title="Min Lin group">Min Lin group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/cn.svg" alt="China" title="China" width="16" height="12" loading="lazy"> Tsinghua University</span></td>
+		<td class="l members" data-sort="9">Chao Du, Tianyu Pang, Xiao Yang, <a class="more" href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/min-lin/">+6 more</a></td>
+		
+<td>3</td>
+
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td>2</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="01001.0260" data-v0="1" data-v1="6" data-v2="6" data-s0="01001.0260" data-s1="06001.2520" data-s2="06001.2520">1</td>
+		<td class="score" data-v0="1.03" data-v1="1.25" data-v2="1.25">1.03</td>
+		<td>1045</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">73</span></td>
+		<td class="l pin1"><svg class="swatch hue2" viewBox="-8 -8 16 16" aria-hidden="true"><polygon class="shape" points="0,-7.2 6.2,3.6 -6.2,3.6"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/dawn-song/" title="Dawn Song group: AI safety and security, agentic AI, deep learning, decentralization, security and privacy">Dawn Song group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/us.svg" alt="United States" title="United States" width="16" height="12" loading="lazy"> University of California, Berkeley</span></td>
+		<td class="l members" data-sort="4">Wenbo Guo, Dawn Song, Anna Rohrbach, <a class="more" href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/dawn-song/">+1 more</a></td>
+		
+<td>3</td>
+
+<td class="zero">0</td>
+
+<td>1</td>
+
+<td>1</td>
+
+<td>2</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="01001.0260" data-v0="1" data-v1="3" data-v2="7" data-s0="01001.0260" data-s1="03001.0830" data-s2="07001.2500">1</td>
+		<td class="score" data-v0="1.03" data-v1="1.08" data-v2="1.25">1.03</td>
+		<td>520</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">74</span></td>
+		<td class="l pin1"><svg class="swatch hue0 hollow" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/songze-li/" title="Songze Li group">Songze Li group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/cn.svg" alt="China" title="China" width="16" height="12" loading="lazy"> Southeast University</span></td>
+		<td class="l members" data-sort="2">Songze Li, Yanbo Dai</td>
+		
+<td>2</td>
+
+<td class="zero">0</td>
+
+<td>2</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="01001.0260" data-v0="1" data-v1="4" data-v2="4" data-s0="01001.0260" data-s1="04001.1780" data-s2="04001.1780">1</td>
+		<td class="score" data-v0="1.03" data-v1="1.18" data-v2="1.18">1.03</td>
+		<td>12</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">75</span></td>
+		<td class="l pin1"><svg class="swatch hue0 hollow" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/chaowei-xiao/" title="Safe And secure Foundation mOdel systems Lab: safe and secure AI, with a focus on LLM security and AI agent security">Safe And secure Foundation mOdel systems Lab</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/us.svg" alt="United States" title="United States" width="16" height="12" loading="lazy"> Johns Hopkins University</span></td>
+		<td class="l members" data-sort="2">Chaowei Xiao, Xiaogeng Liu</td>
+		
+<td>2</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="01001.0240" data-v0="1" data-v1="1" data-v2="2" data-s0="01001.0240" data-s1="01001.0240" data-s2="02001.0410">1</td>
+		<td class="score" data-v0="1.02" data-v1="1.02" data-v2="1.04">1.02</td>
+		<td>541</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">76</span></td>
+		<td class="l pin1"><svg class="swatch hue1" viewBox="-8 -8 16 16" aria-hidden="true"><polygon class="shape" points="0,-7.2 6.2,3.6 -6.2,3.6"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/kaidi-xu/" title="Kaidi Xu group">Kaidi Xu group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/cn.svg" alt="China" title="China" width="16" height="12" loading="lazy"> University of Electronic Science and Technology of China</span></td>
+		<td class="l members" data-sort="5">Kaidi Xu, Jinhao Duan, Fei Kong, <a class="more" href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/kaidi-xu/">+2 more</a></td>
+		
+<td>3</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td>3</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="01001.0220" data-v0="1" data-v1="6" data-v2="6" data-s0="01001.0220" data-s1="06001.2290" data-s2="06001.2290">1</td>
+		<td class="score" data-v0="1.02" data-v1="1.23" data-v2="1.23">1.02</td>
+		<td>409</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">77</span></td>
+		<td class="l pin1"><svg class="swatch hue1" viewBox="-8 -8 16 16" aria-hidden="true"><polygon class="shape" points="0,-7.2 6.2,3.6 -6.2,3.6"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/tat-seng-chua/" title="Tat-Seng Chua group">Tat-Seng Chua group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/gb.svg" alt="United Kingdom" title="United Kingdom" width="16" height="12" loading="lazy"> University of Oxford</span></td>
+		<td class="l members" data-sort="4">Junlin Han, Chenhang Cui, An Zhang, <a class="more" href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/tat-seng-chua/">+1 more</a></td>
+		
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td>2</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="01001.0220" data-v0="1" data-v1="3" data-v2="3" data-s0="01001.0220" data-s1="03001.0970" data-s2="03001.0970">1</td>
+		<td class="score" data-v0="1.02" data-v1="1.10" data-v2="1.10">1.02</td>
+		<td>46</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">78</span></td>
+		<td class="l pin1"><svg class="swatch hue0 hollow" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/mohan-s-kankanhalli/" title="Mohan S. Kankanhalli group">Mohan S. Kankanhalli group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/cn.svg" alt="China" title="China" width="16" height="12" loading="lazy"> Harbin Institute of Technology</span></td>
+		<td class="l members" data-sort="2">Liqiang Nie, Mohan S. Kankanhalli</td>
+		
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="01001.0220" data-v0="1" data-v1="2" data-v2="2" data-s0="01001.0220" data-s1="02001.0830" data-s2="02001.0830">1</td>
+		<td class="score" data-v0="1.02" data-v1="1.08" data-v2="1.08">1.02</td>
+		<td>42</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">79</span></td>
+		<td class="l pin1"><svg class="swatch hue1" viewBox="-8 -8 16 16" aria-hidden="true"><polygon class="shape" points="0,-6.9 6.9,0 0,6.9 -6.9,0"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/qiaomin-xie/" title="Qiaomin Xie group">Qiaomin Xie group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/us.svg" alt="United States" title="United States" width="16" height="12" loading="lazy"> Princeton University</span></td>
+		<td class="l members" data-sort="7">Xiaojin Zhu, Jeremy McMahan, Qiaomin Xie, <a class="more" href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/qiaomin-xie/">+4 more</a></td>
+		
+<td>4</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td>4</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="01001.0190" data-v0="1" data-v1="5" data-v2="8" data-s0="01001.0190" data-s1="05001.2510" data-s2="08001.4420">1</td>
+		<td class="score" data-v0="1.02" data-v1="1.25" data-v2="1.44">1.02</td>
+		<td>543</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">80</span></td>
+		<td class="l pin1"><svg class="swatch hue0 hollow" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/jun-liu/" title="Jun Liu group">Jun Liu group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/au.svg" alt="Australia" title="Australia" width="16" height="12" loading="lazy"> Monash University</span></td>
+		<td class="l members" data-sort="2">Jun Liu, Qiuhong Ke</td>
+		
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td>2</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="01001.0170" data-v0="1" data-v1="3" data-v2="3" data-s0="01001.0170" data-s1="03001.1160" data-s2="03001.1160">1</td>
+		<td class="score" data-v0="1.02" data-v1="1.12" data-v2="1.12">1.02</td>
+		<td>23</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">81</span></td>
+		<td class="l pin1"><svg class="swatch hue0 hollow" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/zibin-zheng/" title="Zibin Zheng group">Zibin Zheng group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/cn.svg" alt="China" title="China" width="16" height="12" loading="lazy"> Sun Yat-sen University</span></td>
+		<td class="l members" data-sort="2">Zibin Zheng, Weibin Wu</td>
+		
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td>1</td>
+
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="01001.0170" data-v0="1" data-v1="2" data-v2="2" data-s0="01001.0170" data-s1="02001.0600" data-s2="02001.0600">1</td>
+		<td class="score" data-v0="1.02" data-v1="1.06" data-v2="1.06">1.02</td>
+		<td>0</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">82</span></td>
+		<td class="l pin1"><svg class="swatch hue0 hollow" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/xiaochun-cao/" title="Xiaochun Cao group">Xiaochun Cao group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/cn.svg" alt="China" title="China" width="16" height="12" loading="lazy"> Sun Yat-sen University</span></td>
+		<td class="l members" data-sort="2">Xiaochun Cao, Yang Cao</td>
+		
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td>2</td>
+
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="01001.0150" data-v0="1" data-v1="4" data-v2="4" data-s0="01001.0150" data-s1="04001.0970" data-s2="04001.0970">1</td>
+		<td class="score" data-v0="1.01" data-v1="1.10" data-v2="1.10">1.01</td>
+		<td>143</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">83</span></td>
+		<td class="l pin1"><svg class="swatch hue0 hollow" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/zhixuan-chu/" title="Zhixuan Chu group">Zhixuan Chu group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/cn.svg" alt="China" title="China" width="16" height="12" loading="lazy"> Zhejiang University</span></td>
+		<td class="l members" data-sort="2">Zhixuan Chu, Jialing Tao</td>
+		
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td>3</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="01001.0150" data-v0="1" data-v1="4" data-v2="4" data-s0="01001.0150" data-s1="04001.0580" data-s2="04001.0580">1</td>
+		<td class="score" data-v0="1.01" data-v1="1.06" data-v2="1.06">1.01</td>
+		<td>165</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">84</span></td>
+		<td class="l pin1"><svg class="swatch hue0 hollow" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/yuguang-fang/" title="Yuguang Fang group">Yuguang Fang group</a><br><span class="group-home"> University of Electronic Science and Technology of China</span></td>
+		<td class="l members" data-sort="2">Guowen Xu, Yuguang Fang</td>
+		
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td>1</td>
+
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="01001.0150" data-v0="1" data-v1="2" data-v2="2" data-s0="01001.0150" data-s1="02001.0520" data-s2="02001.0520">1</td>
+		<td class="score" data-v0="1.01" data-v1="1.05" data-v2="1.05">1.01</td>
+		<td>8</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">85</span></td>
+		<td class="l pin1"><svg class="swatch hue0 hollow" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/chengwei-pan/" title="Chengwei Pan group">Chengwei Pan group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/cn.svg" alt="China" title="China" width="16" height="12" loading="lazy"> Beihang University</span></td>
+		<td class="l members" data-sort="2">Chengwei Pan, Xinyuan Wang</td>
+		
+<td class="zero">0</td>
+
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="01001.0150" data-v0="1" data-v1="2" data-v2="2" data-s0="01001.0150" data-s1="02001.0450" data-s2="02001.0450">1</td>
+		<td class="score" data-v0="1.01" data-v1="1.04" data-v2="1.04">1.01</td>
+		<td>48</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">86</span></td>
+		<td class="l pin1"><svg class="swatch hue7" viewBox="-8 -8 16 16" aria-hidden="true"><polygon class="shape" points="0,-7.2 6.2,3.6 -6.2,3.6"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/lichao-sun/" title="Lehigh AI Research Lab: reliable, robust, efficient and interpretable ML and deep learning">Lehigh AI Research Lab</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/us.svg" alt="United States" title="United States" width="16" height="12" loading="lazy"> Lehigh University</span></td>
+		<td class="l members" data-sort="6">Lichao Sun, Yixin Liu, Zenghui Yuan, <a class="more" href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/lichao-sun/">+3 more</a></td>
+		
+<td>4</td>
+
+<td class="zero">0</td>
+
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td>3</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="01001.0130" data-v0="1" data-v1="8" data-v2="8" data-s0="01001.0130" data-s1="08001.2110" data-s2="08001.2110">1</td>
+		<td class="score" data-v0="1.01" data-v1="1.21" data-v2="1.21">1.01</td>
+		<td>268</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">87</span></td>
+		<td class="l pin1"><svg class="swatch hue1" viewBox="-8 -8 16 16" aria-hidden="true"><polygon class="shape" points="0,-7.2 6.2,3.6 -6.2,3.6"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/xianglong-liu/" title="Xianglong Liu group">Xianglong Liu group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/cn.svg" alt="China" title="China" width="16" height="12" loading="lazy"> Beijing University of Aeronautics and Astronautics</span></td>
+		<td class="l members" data-sort="5">Haojie Hao, Haotong Qin, Jiakai Wang, <a class="more" href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/xianglong-liu/">+2 more</a></td>
+		
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td>1</td>
+
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="01001.0090" data-v0="1" data-v1="3" data-v2="3" data-s0="01001.0090" data-s1="03001.1730" data-s2="03001.1730">1</td>
+		<td class="score" data-v0="1.01" data-v1="1.17" data-v2="1.17">1.01</td>
+		<td>3</td>
+	</tr>
+	</tbody>
+</table>
+</div>
+<nav class="pager" aria-controls="groups-table" aria-label="Pages" data-prev="Previous" data-next="Next" hidden></nav>
+<noscript><style>#groups-table tr.off-page { display: table-row ; }</style></noscript>
+</div>
+<aside class="callout"><p>Groups are named after their head, the researcher who is last author on most of the group's attack papers; lab names replace them once checked on the head's own pages. Each researcher belongs to one group, and their institution is shown on their own row.</p></aside>
+
+
+
+<h2 class="award-head">Oral, spotlight and highlight papers</h2>
+<p class="note">All years. Papers the conference chose for an oral, a spotlight or a highlight, from the ICLR, ICML, NeurIPS, CVPR and ECCV schedules and accepted-paper lists.</p>
+<div class="table-box">
+<div class="scroll pinned top">
+<table class="podium" id="award-groups" data-page-size="10">
+	<thead>
+	<tr>
+		<th class="pin0 rank" data-nosort>#</th>
+		<th class="l pin1">Group</th>
+		<th class="good" data-podium title="Oral, spotlight and highlight papers, all years">Total</th>
+		<th class="aw-o" title="Oral papers: about 1–5% of a conference's papers">Oral</th>
+		<th class="aw-s" title="Spotlight papers: about 4–16% of a conference's papers">Spotlight</th>
+		<th class="aw-h" title="Highlight papers (CVPR, ICCV): about 10–12% of a conference's papers">Highlight</th>
+	</tr>
+	</thead>
+	<tbody>
+	<tr>
+		<td class="pin0 rank"><span class="cup"></span><span class="n">1</span></td>
+		<td class="l pin1"><svg class="swatch hue7" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/tianwei-zhang/" title="Tianwei Zhang group">Tianwei Zhang group</a></td>
+		<td class="total good" data-sort="%!d(float64=0003)%!d(float64=0001)%!d(float64=0001)">3</td>
+		<td class="aw-o">1</td>
+		<td class="aw-s">1</td>
+		<td class="aw-h">1</td>
+	</tr>
+	<tr>
+		<td class="pin0 rank"><span class="cup"></span><span class="n">2</span></td>
+		<td class="l pin1"><svg class="swatch hue2" viewBox="-8 -8 16 16" aria-hidden="true"><polygon class="shape" points="0,-6.9 6.9,0 0,6.9 -6.9,0"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/haibing-guan/" title="Haibing Guan group">Haibing Guan group</a></td>
+		<td class="total good" data-sort="%!d(float64=0002)%!d(float64=0001)%!d(float64=0001)">2</td>
+		<td class="aw-o">1</td>
+		<td class="aw-s">1</td>
+		<td class="aw-h"><span class="na">&ndash;</span></td>
+	</tr>
+	<tr>
+		<td class="pin0 rank"><span class="cup"></span><span class="n">3</span></td>
+		<td class="l pin1"><svg class="swatch hue4" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/kwok-yan-lam/" title="Kwok-Yan Lam group">Kwok-Yan Lam group</a></td>
+		<td class="total good" data-sort="%!d(float64=0002)%!d(float64=0001)%!d(float64=0001)">2</td>
+		<td class="aw-o">1</td>
+		<td class="aw-s">1</td>
+		<td class="aw-h"><span class="na">&ndash;</span></td>
+	</tr>
+	<tr>
+		<td class="pin0 rank"><span class="cup"></span><span class="n">4</span></td>
+		<td class="l pin1"><svg class="swatch hue7" viewBox="-8 -8 16 16" aria-hidden="true"><polygon class="shape" points="0,-7.2 6.2,3.6 -6.2,3.6"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/lichao-sun/" title="Lehigh AI Research Lab">Lehigh AI Research Lab</a></td>
+		<td class="total good" data-sort="%!d(float64=0002)%!d(float64=0001)%!d(float64=0001)">2</td>
+		<td class="aw-o">1</td>
+		<td class="aw-s">1</td>
+		<td class="aw-h"><span class="na">&ndash;</span></td>
+	</tr>
+	<tr>
+		<td class="pin0 rank"><span class="cup"></span><span class="n">5</span></td>
+		<td class="l pin1"><svg class="swatch hue5" viewBox="-8 -8 16 16" aria-hidden="true"><polygon class="shape" points="0,-7.2 6.2,3.6 -6.2,3.6"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/michael-shieh/" title="Michael Shieh group">Michael Shieh group</a></td>
+		<td class="total good" data-sort="%!d(float64=0002)%!d(float64=0001)%!d(float64=0000)">2</td>
+		<td class="aw-o">1</td>
+		<td class="aw-s"><span class="na">&ndash;</span></td>
+		<td class="aw-h">1</td>
+	</tr>
+	<tr>
+		<td class="pin0 rank"><span class="cup"></span><span class="n">6</span></td>
+		<td class="l pin1"><svg class="swatch hue0 hollow" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/philip-torr/" title="Philip Torr group">Philip Torr group</a></td>
+		<td class="total good" data-sort="%!d(float64=0002)%!d(float64=0000)%!d(float64=0002)">2</td>
+		<td class="aw-o"><span class="na">&ndash;</span></td>
+		<td class="aw-s">2</td>
+		<td class="aw-h"><span class="na">&ndash;</span></td>
+	</tr>
+	<tr>
+		<td class="pin0 rank"><span class="cup"></span><span class="n">7</span></td>
+		<td class="l pin1"><svg class="swatch hue0 hollow" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/kate-saenko/" title="Kate Saenko group">Kate Saenko group</a></td>
+		<td class="total good" data-sort="%!d(float64=0001)%!d(float64=0001)%!d(float64=0000)">1</td>
+		<td class="aw-o">1</td>
+		<td class="aw-s"><span class="na">&ndash;</span></td>
+		<td class="aw-h"><span class="na">&ndash;</span></td>
+	</tr>
+	<tr>
+		<td class="pin0 rank"><span class="cup"></span><span class="n">8</span></td>
+		<td class="l pin1"><svg class="swatch hue0 hollow" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/nils-lukas/" title="Nils Lukas group">Nils Lukas group</a></td>
+		<td class="total good" data-sort="%!d(float64=0001)%!d(float64=0001)%!d(float64=0000)">1</td>
+		<td class="aw-o">1</td>
+		<td class="aw-s"><span class="na">&ndash;</span></td>
+		<td class="aw-h"><span class="na">&ndash;</span></td>
+	</tr>
+	<tr>
+		<td class="pin0 rank"><span class="cup"></span><span class="n">9</span></td>
+		<td class="l pin1"><svg class="swatch hue4" viewBox="-8 -8 16 16" aria-hidden="true"><polygon class="shape" points="0,-6.9 6.9,0 0,6.9 -6.9,0"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/scott-emmons/" title="Scott Emmons group">Scott Emmons group</a></td>
+		<td class="total good" data-sort="%!d(float64=0001)%!d(float64=0001)%!d(float64=0000)">1</td>
+		<td class="aw-o">1</td>
+		<td class="aw-s"><span class="na">&ndash;</span></td>
+		<td class="aw-h"><span class="na">&ndash;</span></td>
+	</tr>
+	<tr>
+		<td class="pin0 rank"><span class="cup"></span><span class="n">10</span></td>
+		<td class="l pin1"><svg class="swatch hue1" viewBox="-8 -8 16 16" aria-hidden="true"><polygon class="shape" points="0,-7.2 6.2,3.6 -6.2,3.6"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/steven-z-wu/" title="Steven Z. Wu group">Steven Z. Wu group</a></td>
+		<td class="total good" data-sort="%!d(float64=0001)%!d(float64=0001)%!d(float64=0000)">1</td>
+		<td class="aw-o">1</td>
+		<td class="aw-s"><span class="na">&ndash;</span></td>
+		<td class="aw-h"><span class="na">&ndash;</span></td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">11</span></td>
+		<td class="l pin1"><svg class="swatch hue1" viewBox="-8 -8 16 16" aria-hidden="true"><polygon class="shape" points="0,-7.2 6.2,3.6 -6.2,3.6"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/wenbo-jiang/" title="Wenbo Jiang group">Wenbo Jiang group</a></td>
+		<td class="total good" data-sort="%!d(float64=0001)%!d(float64=0001)%!d(float64=0000)">1</td>
+		<td class="aw-o">1</td>
+		<td class="aw-s"><span class="na">&ndash;</span></td>
+		<td class="aw-h"><span class="na">&ndash;</span></td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">12</span></td>
+		<td class="l pin1"><svg class="swatch hue0 hollow" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/yuguang-fang/" title="Yuguang Fang group">Yuguang Fang group</a></td>
+		<td class="total good" data-sort="%!d(float64=0001)%!d(float64=0001)%!d(float64=0000)">1</td>
+		<td class="aw-o">1</td>
+		<td class="aw-s"><span class="na">&ndash;</span></td>
+		<td class="aw-h"><span class="na">&ndash;</span></td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">13</span></td>
+		<td class="l pin1"><svg class="swatch hue0 hollow" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/adel-bibi/" title="Adel Bibi group">Adel Bibi group</a></td>
+		<td class="total good" data-sort="%!d(float64=0001)%!d(float64=0000)%!d(float64=0001)">1</td>
+		<td class="aw-o"><span class="na">&ndash;</span></td>
+		<td class="aw-s">1</td>
+		<td class="aw-h"><span class="na">&ndash;</span></td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">14</span></td>
+		<td class="l pin1"><svg class="swatch hue1" viewBox="-8 -8 16 16" aria-hidden="true"><polygon class="shape" points="0,-7.2 6.2,3.6 -6.2,3.6"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/dengpan-ye/" title="Dengpan Ye group">Dengpan Ye group</a></td>
+		<td class="total good" data-sort="%!d(float64=0001)%!d(float64=0000)%!d(float64=0001)">1</td>
+		<td class="aw-o"><span class="na">&ndash;</span></td>
+		<td class="aw-s">1</td>
+		<td class="aw-h"><span class="na">&ndash;</span></td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">15</span></td>
+		<td class="l pin1"><svg class="swatch hue1" viewBox="-8 -8 16 16" aria-hidden="true"><polygon class="shape" points="0,-7.2 6.2,3.6 -6.2,3.6"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/jakob-nicolaus-foerster/" title="Jakob Nicolaus Foerster group">Jakob Nicolaus Foerster group</a></td>
+		<td class="total good" data-sort="%!d(float64=0001)%!d(float64=0000)%!d(float64=0001)">1</td>
+		<td class="aw-o"><span class="na">&ndash;</span></td>
+		<td class="aw-s">1</td>
+		<td class="aw-h"><span class="na">&ndash;</span></td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">16</span></td>
+		<td class="l pin1"><svg class="swatch hue3" viewBox="-8 -8 16 16" aria-hidden="true"><polygon class="shape" points="0,-7.2 6.2,3.6 -6.2,3.6"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/jindong-gu/" title="Jindong Gu group">Jindong Gu group</a></td>
+		<td class="total good" data-sort="%!d(float64=0001)%!d(float64=0000)%!d(float64=0001)">1</td>
+		<td class="aw-o"><span class="na">&ndash;</span></td>
+		<td class="aw-s">1</td>
+		<td class="aw-h"><span class="na">&ndash;</span></td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">17</span></td>
+		<td class="l pin1"><svg class="swatch hue0 hollow" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/ka-ho-chow/" title="Ka-Ho Chow group">Ka-Ho Chow group</a></td>
+		<td class="total good" data-sort="%!d(float64=0001)%!d(float64=0000)%!d(float64=0001)">1</td>
+		<td class="aw-o"><span class="na">&ndash;</span></td>
+		<td class="aw-s">1</td>
+		<td class="aw-h"><span class="na">&ndash;</span></td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">18</span></td>
+		<td class="l pin1"><svg class="swatch hue2" viewBox="-8 -8 16 16" aria-hidden="true"><polygon class="shape" points="0,-7.2 6.2,3.6 -6.2,3.6"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/keke-tang/" title="Keke Tang group">Keke Tang group</a></td>
+		<td class="total good" data-sort="%!d(float64=0001)%!d(float64=0000)%!d(float64=0001)">1</td>
+		<td class="aw-o"><span class="na">&ndash;</span></td>
+		<td class="aw-s">1</td>
+		<td class="aw-h"><span class="na">&ndash;</span></td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">19</span></td>
+		<td class="l pin1"><svg class="swatch hue4" viewBox="-8 -8 16 16" aria-hidden="true"><rect class="shape" x="-4.9" y="-4.9" width="9.8" height="9.8"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/martin-t-vechev/" title="Martin T. Vechev group">Martin T. Vechev group</a></td>
+		<td class="total good" data-sort="%!d(float64=0001)%!d(float64=0000)%!d(float64=0001)">1</td>
+		<td class="aw-o"><span class="na">&ndash;</span></td>
+		<td class="aw-s">1</td>
+		<td class="aw-h"><span class="na">&ndash;</span></td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">20</span></td>
+		<td class="l pin1"><svg class="swatch hue0 hollow" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/florian-tramer/" title="SPY Lab">SPY Lab</a></td>
+		<td class="total good" data-sort="%!d(float64=0001)%!d(float64=0000)%!d(float64=0001)">1</td>
+		<td class="aw-o"><span class="na">&ndash;</span></td>
+		<td class="aw-s">1</td>
+		<td class="aw-h"><span class="na">&ndash;</span></td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">21</span></td>
+		<td class="l pin1"><svg class="swatch hue0 hollow" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/shudong-zhang/" title="Shudong Zhang group">Shudong Zhang group</a></td>
+		<td class="total good" data-sort="%!d(float64=0001)%!d(float64=0000)%!d(float64=0001)">1</td>
+		<td class="aw-o"><span class="na">&ndash;</span></td>
+		<td class="aw-s">1</td>
+		<td class="aw-h"><span class="na">&ndash;</span></td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">22</span></td>
+		<td class="l pin1"><svg class="swatch hue0 hollow" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/stephen-marcus-mcaleer/" title="Stephen Marcus McAleer group">Stephen Marcus McAleer group</a></td>
+		<td class="total good" data-sort="%!d(float64=0001)%!d(float64=0000)%!d(float64=0001)">1</td>
+		<td class="aw-o"><span class="na">&ndash;</span></td>
+		<td class="aw-s">1</td>
+		<td class="aw-h"><span class="na">&ndash;</span></td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">23</span></td>
+		<td class="l pin1"><svg class="swatch hue0 hollow" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/wei-hu/" title="Wei Hu group">Wei Hu group</a></td>
+		<td class="total good" data-sort="%!d(float64=0001)%!d(float64=0000)%!d(float64=0001)">1</td>
+		<td class="aw-o"><span class="na">&ndash;</span></td>
+		<td class="aw-s">1</td>
+		<td class="aw-h"><span class="na">&ndash;</span></td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">24</span></td>
+		<td class="l pin1"><svg class="swatch hue0 hollow" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/yarin-gal/" title="Yarin Gal group">Yarin Gal group</a></td>
+		<td class="total good" data-sort="%!d(float64=0001)%!d(float64=0000)%!d(float64=0001)">1</td>
+		<td class="aw-o"><span class="na">&ndash;</span></td>
+		<td class="aw-s">1</td>
+		<td class="aw-h"><span class="na">&ndash;</span></td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">25</span></td>
+		<td class="l pin1"><svg class="swatch hue0 hollow" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/yue-dong/" title="Yue Dong group">Yue Dong group</a></td>
+		<td class="total good" data-sort="%!d(float64=0001)%!d(float64=0000)%!d(float64=0001)">1</td>
+		<td class="aw-o"><span class="na">&ndash;</span></td>
+		<td class="aw-s">1</td>
+		<td class="aw-h"><span class="na">&ndash;</span></td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">26</span></td>
+		<td class="l pin1"><svg class="swatch hue1" viewBox="-8 -8 16 16" aria-hidden="true"><polygon class="shape" points="0,-7.2 6.2,3.6 -6.2,3.6"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/jiaheng-zhang/" title="Jiaheng Zhang group">Jiaheng Zhang group</a></td>
+		<td class="total good" data-sort="%!d(float64=0001)%!d(float64=0000)%!d(float64=0000)">1</td>
+		<td class="aw-o"><span class="na">&ndash;</span></td>
+		<td class="aw-s"><span class="na">&ndash;</span></td>
+		<td class="aw-h">1</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">27</span></td>
+		<td class="l pin1"><svg class="swatch hue0 hollow" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/mang-ye/" title="Mang Ye group">Mang Ye group</a></td>
+		<td class="total good" data-sort="%!d(float64=0001)%!d(float64=0000)%!d(float64=0000)">1</td>
+		<td class="aw-o"><span class="na">&ndash;</span></td>
+		<td class="aw-s"><span class="na">&ndash;</span></td>
+		<td class="aw-h">1</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">28</span></td>
+		<td class="l pin1"><svg class="swatch hue0 hollow" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/mike-zheng-shou/" title="Mike Zheng Shou group">Mike Zheng Shou group</a></td>
+		<td class="total good" data-sort="%!d(float64=0001)%!d(float64=0000)%!d(float64=0000)">1</td>
+		<td class="aw-o"><span class="na">&ndash;</span></td>
+		<td class="aw-s"><span class="na">&ndash;</span></td>
+		<td class="aw-h">1</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">29</span></td>
+		<td class="l pin1"><svg class="swatch hue8" viewBox="-8 -8 16 16" aria-hidden="true"><rect class="shape" x="-4.9" y="-4.9" width="9.8" height="9.8"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/minhui-xue/" title="Minhui Xue group">Minhui Xue group</a></td>
+		<td class="total good" data-sort="%!d(float64=0001)%!d(float64=0000)%!d(float64=0000)">1</td>
+		<td class="aw-o"><span class="na">&ndash;</span></td>
+		<td class="aw-s"><span class="na">&ndash;</span></td>
+		<td class="aw-h">1</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">30</span></td>
+		<td class="l pin1"><svg class="swatch hue0 hollow" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/qing-guo/" title="Qing Guo group">Qing Guo group</a></td>
+		<td class="total good" data-sort="%!d(float64=0001)%!d(float64=0000)%!d(float64=0000)">1</td>
+		<td class="aw-o"><span class="na">&ndash;</span></td>
+		<td class="aw-s"><span class="na">&ndash;</span></td>
+		<td class="aw-h">1</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">31</span></td>
+		<td class="l pin1"><svg class="swatch hue0 hollow" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/ran-he/" title="Ran He group">Ran He group</a></td>
+		<td class="total good" data-sort="%!d(float64=0001)%!d(float64=0000)%!d(float64=0000)">1</td>
+		<td class="aw-o"><span class="na">&ndash;</span></td>
+		<td class="aw-s"><span class="na">&ndash;</span></td>
+		<td class="aw-h">1</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">32</span></td>
+		<td class="l pin1"><svg class="swatch hue2" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/vlm-drl-t2i-fl/groups/yang-liu/" title="Yang Liu group">Yang Liu group</a></td>
+		<td class="total good" data-sort="%!d(float64=0001)%!d(float64=0000)%!d(float64=0000)">1</td>
+		<td class="aw-o"><span class="na">&ndash;</span></td>
+		<td class="aw-s"><span class="na">&ndash;</span></td>
+		<td class="aw-h">1</td>
+	</tr>
+	</tbody>
+</table>
+</div>
+<nav class="pager" aria-controls="award-groups" aria-label="Pages" data-prev="Previous" data-next="Next" hidden></nav>
+<noscript><style>#award-groups tr.off-page { display: table-row ; }</style></noscript>
+</div>
+
+<div class="fig-row">
+<figure>
+<svg class="chart" viewBox="0 0 640 400" role="img" aria-label="attack papers per year by field"><defs><pattern id="pat-hash" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 3H6M3 0V6" class="pat-line"/></pattern><pattern id="pat-stripe" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V6" class="pat-line"/></pattern></defs><g class="key" data-series="ar-ml pat-hash" tabindex="0"><rect class="key-hit" x="31" y="3" width="36.8" height="18"/><rect class="ar-ml pat-hash" x="34" y="6" width="12" height="12"/><rect class="pat" x="34" y="6" width="12" height="12" fill="url(#pat-hash)"/><text x="52" y="16">ML</text></g><g class="key" data-series="ar-cv" tabindex="0"><rect class="key-hit" x="73.8" y="3" width="36.8" height="18"/><rect class="ar-cv" x="76.8" y="6" width="12" height="12"/><text x="94.8" y="16">CV</text></g><g class="key" data-series="ar-ai pat-stripe" tabindex="0"><rect class="key-hit" x="116.6" y="3" width="36.8" height="18"/><rect class="ar-ai pat-stripe" x="119.6" y="6" width="12" height="12"/><rect class="pat" x="119.6" y="6" width="12" height="12" fill="url(#pat-stripe)"/><text x="137.6" y="16">AI</text></g><g class="key" data-series="ar-sec" tabindex="0"><rect class="key-hit" x="159.39999999999998" y="3" width="43.2" height="18"/><rect class="ar-sec" x="162.39999999999998" y="6" width="12" height="12"/><text x="180.39999999999998" y="16">Sec</text></g><g class="key" data-series="ar-nlp" tabindex="0"><rect class="key-hit" x="208.59999999999997" y="3" width="43.2" height="18"/><rect class="ar-nlp" x="211.59999999999997" y="6" width="12" height="12"/><text x="229.59999999999997" y="16">NLP</text></g><g class="key" data-series="ar-other" tabindex="0"><rect class="key-hit" x="257.79999999999995" y="3" width="120.0" height="18"/><rect class="ar-other" x="260.79999999999995" y="6" width="12" height="12"/><text x="278.79999999999995" y="16">Other (Rob, SE)</text></g><line class="axis" x1="34" y1="376.0" x2="630" y2="376.0"/><text x="28" y="380.0" text-anchor="end">0</text><line class="grid" x1="34" y1="307.6" x2="630" y2="307.6"/><text x="28" y="311.6" text-anchor="end">50</text><line class="grid" x1="34" y1="239.2" x2="630" y2="239.2"/><text x="28" y="243.2" text-anchor="end">100</text><line class="grid" x1="34" y1="170.8" x2="630" y2="170.8"/><text x="28" y="174.8" text-anchor="end">150</text><line class="grid" x1="34" y1="102.4" x2="630" y2="102.4"/><text x="28" y="106.4" text-anchor="end">200</text><line class="grid" x1="34" y1="34.0" x2="630" y2="34.0"/><text x="28" y="38.0" text-anchor="end">250</text><rect class="ar-ai pat-stripe seg" x="48.8" y="374.6" width="30.0" height="1.4"><title>2017, AI: 1 papers</title></rect><rect class="pat" x="48.8" y="374.6" width="30.0" height="1.4" fill="url(#pat-stripe)"/><rect class="ar-sec seg" x="48.8" y="373.3" width="30.0" height="1.4"><title>2017, Sec: 1 papers</title></rect><text class="value" x="63.8" y="368.3" text-anchor="middle">2</text><text x="63.8" y="393" text-anchor="middle">2017</text><rect class="ar-ml pat-hash seg" x="108.4" y="373.3" width="30.0" height="2.7"><title>2018, ML: 2 papers</title></rect><rect class="pat" x="108.4" y="373.3" width="30.0" height="2.7" fill="url(#pat-hash)"/><rect class="ar-cv seg" x="108.4" y="371.9" width="30.0" height="1.4"><title>2018, CV: 1 papers</title></rect><text class="value" x="123.4" y="366.9" text-anchor="middle">3</text><text x="123.4" y="393" text-anchor="middle">2018</text><rect class="ar-ml pat-hash seg" x="168.0" y="367.8" width="30.0" height="8.2"><title>2019, ML: 6 papers</title></rect><rect class="pat" x="168.0" y="367.8" width="30.0" height="8.2" fill="url(#pat-hash)"/><rect class="ar-sec seg" x="168.0" y="365.1" width="30.0" height="2.7"><title>2019, Sec: 2 papers</title></rect><text class="value" x="183.0" y="360.1" text-anchor="middle">8</text><text x="183.0" y="393" text-anchor="middle">2019</text><rect class="ar-ml pat-hash seg" x="227.6" y="363.7" width="30.0" height="12.3"><title>2020, ML: 9 papers</title></rect><rect class="pat" x="227.6" y="363.7" width="30.0" height="12.3" fill="url(#pat-hash)"/><rect class="ar-cv seg" x="227.6" y="362.3" width="30.0" height="1.4"><title>2020, CV: 1 papers</title></rect><rect class="ar-ai pat-stripe seg" x="227.6" y="359.6" width="30.0" height="2.7"><title>2020, AI: 2 papers</title></rect><rect class="pat" x="227.6" y="359.6" width="30.0" height="2.7" fill="url(#pat-stripe)"/><rect class="ar-sec seg" x="227.6" y="356.8" width="30.0" height="2.7"><title>2020, Sec: 2 papers</title></rect><rect class="ar-other seg" x="227.6" y="355.5" width="30.0" height="1.4"><title>2020, Other (Rob, SE): 1 papers</title></rect><text class="value" x="242.6" y="350.5" text-anchor="middle">15</text><text x="242.6" y="393" text-anchor="middle">2020</text><rect class="ar-ml pat-hash seg" x="287.2" y="363.7" width="30.0" height="12.3"><title>2021, ML: 9 papers</title></rect><rect class="pat" x="287.2" y="363.7" width="30.0" height="12.3" fill="url(#pat-hash)"/><rect class="ar-cv seg" x="287.2" y="361.0" width="30.0" height="2.7"><title>2021, CV: 2 papers</title></rect><rect class="ar-ai pat-stripe seg" x="287.2" y="358.2" width="30.0" height="2.7"><title>2021, AI: 2 papers</title></rect><rect class="pat" x="287.2" y="358.2" width="30.0" height="2.7" fill="url(#pat-stripe)"/><rect class="ar-sec seg" x="287.2" y="352.7" width="30.0" height="5.5"><title>2021, Sec: 4 papers</title></rect><text class="value" x="302.2" y="347.7" text-anchor="middle">17</text><text x="302.2" y="393" text-anchor="middle">2021</text><rect class="ar-ml pat-hash seg" x="346.8" y="361.0" width="30.0" height="15.0"><title>2022, ML: 11 papers</title></rect><rect class="pat" x="346.8" y="361.0" width="30.0" height="15.0" fill="url(#pat-hash)"/><rect class="ar-cv seg" x="346.8" y="358.2" width="30.0" height="2.7"><title>2022, CV: 2 papers</title></rect><rect class="ar-ai pat-stripe seg" x="346.8" y="347.3" width="30.0" height="10.9"><title>2022, AI: 8 papers</title></rect><rect class="pat" x="346.8" y="347.3" width="30.0" height="10.9" fill="url(#pat-stripe)"/><rect class="ar-sec seg" x="346.8" y="340.4" width="30.0" height="6.8"><title>2022, Sec: 5 papers</title></rect><rect class="ar-nlp seg" x="346.8" y="339.1" width="30.0" height="1.4"><title>2022, NLP: 1 papers</title></rect><rect class="ar-other seg" x="346.8" y="337.7" width="30.0" height="1.4"><title>2022, Other (Rob, SE): 1 papers</title></rect><text class="value" x="361.8" y="332.7" text-anchor="middle">28</text><text x="361.8" y="393" text-anchor="middle">2022</text><rect class="ar-ml pat-hash seg" x="406.4" y="344.5" width="30.0" height="31.5"><title>2023, ML: 23 papers</title></rect><rect class="pat" x="406.4" y="344.5" width="30.0" height="31.5" fill="url(#pat-hash)"/><rect class="ar-cv seg" x="406.4" y="329.5" width="30.0" height="15.0"><title>2023, CV: 11 papers</title></rect><rect class="ar-ai pat-stripe seg" x="406.4" y="318.5" width="30.0" height="10.9"><title>2023, AI: 8 papers</title></rect><rect class="pat" x="406.4" y="318.5" width="30.0" height="10.9" fill="url(#pat-stripe)"/><rect class="ar-sec seg" x="406.4" y="303.5" width="30.0" height="15.0"><title>2023, Sec: 11 papers</title></rect><text class="value" x="421.4" y="298.5" text-anchor="middle">53</text><text x="421.4" y="393" text-anchor="middle">2023</text><rect class="ar-ml pat-hash seg" x="466.0" y="317.2" width="30.0" height="58.8"><title>2024, ML: 43 papers</title></rect><rect class="pat" x="466.0" y="317.2" width="30.0" height="58.8" fill="url(#pat-hash)"/><rect class="ar-cv seg" x="466.0" y="288.4" width="30.0" height="28.7"><title>2024, CV: 21 papers</title></rect><rect class="ar-ai pat-stripe seg" x="466.0" y="267.9" width="30.0" height="20.5"><title>2024, AI: 15 papers</title></rect><rect class="pat" x="466.0" y="267.9" width="30.0" height="20.5" fill="url(#pat-stripe)"/><rect class="ar-sec seg" x="466.0" y="241.9" width="30.0" height="26.0"><title>2024, Sec: 19 papers</title></rect><rect class="ar-nlp seg" x="466.0" y="239.2" width="30.0" height="2.7"><title>2024, NLP: 2 papers</title></rect><rect class="ar-other seg" x="466.0" y="237.8" width="30.0" height="1.4"><title>2024, Other (Rob, SE): 1 papers</title></rect><text class="value" x="481.0" y="232.8" text-anchor="middle">101</text><text x="481.0" y="393" text-anchor="middle">2024</text><rect class="ar-ml pat-hash seg" x="525.6" y="300.8" width="30.0" height="75.2"><title>2025, ML: 55 papers</title></rect><rect class="pat" x="525.6" y="300.8" width="30.0" height="75.2" fill="url(#pat-hash)"/><rect class="ar-cv seg" x="525.6" y="236.5" width="30.0" height="64.3"><title>2025, CV: 47 papers</title></rect><rect class="ar-ai pat-stripe seg" x="525.6" y="207.7" width="30.0" height="28.7"><title>2025, AI: 21 papers</title></rect><rect class="pat" x="525.6" y="207.7" width="30.0" height="28.7" fill="url(#pat-stripe)"/><rect class="ar-sec seg" x="525.6" y="172.2" width="30.0" height="35.6"><title>2025, Sec: 26 papers</title></rect><rect class="ar-nlp seg" x="525.6" y="146.2" width="30.0" height="26.0"><title>2025, NLP: 19 papers</title></rect><rect class="ar-other seg" x="525.6" y="144.8" width="30.0" height="1.4"><title>2025, Other (Rob, SE): 1 papers</title></rect><text class="value" x="540.6" y="139.8" text-anchor="middle">169</text><text x="540.6" y="393" text-anchor="middle">2025</text><rect class="ar-ml pat-hash seg" x="585.2" y="263.8" width="30.0" height="112.2"><title>2026, ML: 82 papers</title></rect><rect class="pat" x="585.2" y="263.8" width="30.0" height="112.2" fill="url(#pat-hash)"/><rect class="ar-cv seg" x="585.2" y="191.3" width="30.0" height="72.5"><title>2026, CV: 53 papers</title></rect><rect class="ar-ai pat-stripe seg" x="585.2" y="139.3" width="30.0" height="52.0"><title>2026, AI: 38 papers</title></rect><rect class="pat" x="585.2" y="139.3" width="30.0" height="52.0" fill="url(#pat-stripe)"/><rect class="ar-sec seg" x="585.2" y="118.8" width="30.0" height="20.5"><title>2026, Sec: 15 papers</title></rect><rect class="ar-nlp seg" x="585.2" y="91.5" width="30.0" height="27.4"><title>2026, NLP: 20 papers</title></rect><rect class="ar-other seg" x="585.2" y="88.7" width="30.0" height="2.7"><title>2026, Other (Rob, SE): 2 papers</title></rect><text class="value" x="600.2" y="83.7" text-anchor="middle">210</text><text x="600.2" y="393" text-anchor="middle">2026</text></svg>
+<figcaption>Attack papers per year across all 22 conferences, broken down by field (includes all authors, not just listed researchers).</figcaption>
+</figure>
+<figure>
+<svg class="chart pie" viewBox="0 0 640 400" role="img" aria-label="attack papers per area"><a class="pie-item pie-t2i" href="../t2i/" aria-label="T2I: 193 papers (32%)"><path class="slice" d="M320,200 L320.0,88.0 A112,112 0 0 1 421.8,246.7 Z"><title>T2I: 193 papers (32%)</title></path><polyline class="leader" points="416.0,138.5 452.0,129.8 462.0,129.8"/><rect class="pie-hit" x="466.0" y="122.3" width="200" height="15.0"/><text class="pie-label" text-anchor="start"><tspan x="466.0" y="133.8">T2I <tspan class="value">193 (32%)</tspan></tspan></text></a><a class="pie-item pie-vlm" href="../vlm/" aria-label="VLM: 191 papers (32%)"><path class="slice" d="M320,200 L421.8,246.7 A112,112 0 0 1 236.6,274.8 Z"><title>VLM: 191 papers (32%)</title></path><polyline class="leader" points="337.1,312.7 452.0,328.5 462.0,328.5"/><rect class="pie-hit" x="466.0" y="321.0" width="200" height="15.0"/><text class="pie-label" text-anchor="start"><tspan x="466.0" y="332.5">VLM <tspan class="value">191 (32%)</tspan></tspan></text></a><a class="pie-item pie-fl" href="../fl/" aria-label="FL: 157 papers (26%)"><path class="slice" d="M320,200 L236.6,274.8 A112,112 0 0 1 250.1,112.5 Z"><title>FL: 157 papers (26%)</title></path><polyline class="leader" points="206.4,190.6 188.0,189.2 178.0,189.2"/><rect class="pie-hit" x="-26.0" y="181.7" width="200" height="15.0"/><text class="pie-label" text-anchor="end"><tspan x="174.0" y="193.2">FL <tspan class="value">157 (26%)</tspan></tspan></text></a><a class="pie-item pie-drl" href="../drl/" aria-label="DRL: 65 papers (11%)"><path class="slice" d="M320,200 L250.1,112.5 A112,112 0 0 1 320.0,88.0 Z"><title>DRL: 65 papers (11%)</title></path><polyline class="leader" points="282.3,92.4 188.0,77.3 178.0,77.3"/><rect class="pie-hit" x="-26.0" y="69.8" width="200" height="15.0"/><text class="pie-label" text-anchor="end"><tspan x="174.0" y="81.3">DRL <tspan class="value">65 (11%)</tspan></tspan></text></a></svg>
+<figcaption>All attack papers by area, largest first (clockwise from the top).</figcaption>
+</figure>
+</div>
+</article>
+</main>
+<footer>
+	Data from <a href="https://dblp.org">dblp</a> (CC0), 2017&ndash;2026, built 2026-12-03.
+	<a href="/awesome-adv-ml/vlm-drl-t2i-fl/about/">Sources and rules</a> &middot; <a href="https://github.com/dynaroars/awesome-adv-ml">Code and data</a>
+</footer>
+<script src="/awesome-adv-ml/site.js?v=ec36abd782" defer></script>
+</body>
+</html>

@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Adversarial-input jailbreaks | Awesome Adv-ML</title>
+	<link rel="icon" href="/awesome-adv-ml/favicon.svg" type="image/svg+xml">
+	<script>try { var t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+	<link rel="stylesheet" type="text/css" href="/awesome-adv-ml/style.css?v=70cf5d9ca2">
+	<meta name="description" content="Adversarial-input jailbreaks: White-box and transfer attacks that optimize the image, video or audio input of a multimodal model: adversarial images and audio, universal perturbations, embedding-space attacks. 57 papers at top venues.">
+	<link rel="canonical" href="https://roars.dev/awesome-adv-ml/llm-vlm-pai/topics/vlm-optimization/">
+	<meta property="og:site_name" content="Awesome Adv-ML">
+	<meta property="og:title" content="Adversarial-input jailbreaks">
+	<meta property="og:description" content="Adversarial-input jailbreaks: White-box and transfer attacks that optimize the image, video or audio input of a multimodal model: adversarial images and audio, universal perturbations, embedding-space attacks. 57 papers at top venues.">
+	<meta property="og:url" content="https://roars.dev/awesome-adv-ml/llm-vlm-pai/topics/vlm-optimization/">
+	<meta property="og:type" content="website">
+	<meta name="twitter:card" content="summary">
+	<meta name="robots" content="index, follow">
+</head>
+<body>
+<nav>
+	<span class="lang">
+<span class="area-view" role="group" aria-label="Areas shown"><span class="group-label">Areas:</span><a class="chip" href="/awesome-adv-ml/vlm-pai/topics/vlm-optimization/" aria-pressed="true" title="Hide LLM attacks">LLM</a><a class="chip" href="/awesome-adv-ml/llm-pai/topics/" aria-pressed="true" title="Hide VLM attacks">VLM</a><a class="chip" href="/awesome-adv-ml/llm-vlm-drl-pai/topics/vlm-optimization/" aria-pressed="false" title="Show DRL attacks">DRL</a><a class="chip" href="/awesome-adv-ml/llm-vlm-t2i-pai/topics/vlm-optimization/" aria-pressed="false" title="Show T2I attacks">T2I</a><a class="chip" href="/awesome-adv-ml/llm-vlm/topics/vlm-optimization/" aria-pressed="true" title="Hide PAI attacks">PAI</a><a class="chip" href="/awesome-adv-ml/llm-vlm-pai-fl/topics/vlm-optimization/" aria-pressed="false" title="Show FL attacks">FL</a>
+</span>
+<button class="theme" type="button" title="Switch light and dark mode" aria-label="Switch light and dark mode">🌙</button></span>
+	<a class="site" href="/awesome-adv-ml/llm-vlm-pai/"><img class="site-logo" src="/awesome-adv-ml/favicon.svg" alt="" width="22" height="22">Awesome Adv-ML</a>
+	<span class="links">
+	<a href="/awesome-adv-ml/llm-vlm-pai/">Groups</a>
+	<a href="/awesome-adv-ml/llm-vlm-pai/topics/" class="current">Topics</a>
+	<a href="/awesome-adv-ml/llm-vlm-pai/papers/">Papers</a>
+	<a href="/awesome-adv-ml/llm-vlm-pai/conferences/">Conferences</a>
+	<a href="/awesome-adv-ml/llm-vlm-pai/about/">About</a>
+	</span>
+</nav>
+<main>
+<header><h1>Adversarial-input jailbreaks</h1></header>
+<article>
+
+<p>White-box and transfer attacks that optimize the image, video or audio input of a multimodal model: adversarial images and audio, universal perturbations, embedding-space attacks.</p>
+<p>68 attack papers in this topic.</p>
+<div class="fig-row clear">
+<figure>
+<svg class="chart" viewBox="0 0 640 400" role="img" aria-label="Adversarial-input jailbreaks: attack papers per year by field"><defs><pattern id="pat-hash" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 3H6M3 0V6" class="pat-line"/></pattern><pattern id="pat-stripe" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V6" class="pat-line"/></pattern></defs><g class="key" data-series="ar-ml pat-hash" tabindex="0"><rect class="key-hit" x="31" y="3" width="36.8" height="18"/><rect class="ar-ml pat-hash" x="34" y="6" width="12" height="12"/><rect class="pat" x="34" y="6" width="12" height="12" fill="url(#pat-hash)"/><text x="52" y="16">ML</text></g><g class="key" data-series="ar-nlp" tabindex="0"><rect class="key-hit" x="73.8" y="3" width="43.2" height="18"/><rect class="ar-nlp" x="76.8" y="6" width="12" height="12"/><text x="94.8" y="16">NLP</text></g><g class="key" data-series="ar-sec" tabindex="0"><rect class="key-hit" x="123.0" y="3" width="43.2" height="18"/><rect class="ar-sec" x="126.0" y="6" width="12" height="12"/><text x="144.0" y="16">Sec</text></g><g class="key" data-series="ar-cv" tabindex="0"><rect class="key-hit" x="172.2" y="3" width="36.8" height="18"/><rect class="ar-cv" x="175.2" y="6" width="12" height="12"/><text x="193.2" y="16">CV</text></g><g class="key" data-series="ar-ai pat-stripe" tabindex="0"><rect class="key-hit" x="215.0" y="3" width="36.8" height="18"/><rect class="ar-ai pat-stripe" x="218.0" y="6" width="12" height="12"/><rect class="pat" x="218.0" y="6" width="12" height="12" fill="url(#pat-stripe)"/><text x="236.0" y="16">AI</text></g><g class="key" data-series="ar-se" tabindex="0"><rect class="key-hit" x="257.8" y="3" width="36.8" height="18"/><rect class="ar-se" x="260.8" y="6" width="12" height="12"/><text x="278.8" y="16">SE</text></g><g class="key" data-series="ar-ro" tabindex="0"><rect class="key-hit" x="300.6" y="3" width="43.2" height="18"/><rect class="ar-ro" x="303.6" y="6" width="12" height="12"/><text x="321.6" y="16">Rob</text></g><line class="axis" x1="34" y1="376.0" x2="630" y2="376.0"/><text x="28" y="380.0" text-anchor="end">0</text><line class="grid" x1="34" y1="290.5" x2="630" y2="290.5"/><text x="28" y="294.5" text-anchor="end">10</text><line class="grid" x1="34" y1="205.0" x2="630" y2="205.0"/><text x="28" y="209.0" text-anchor="end">20</text><line class="grid" x1="34" y1="119.5" x2="630" y2="119.5"/><text x="28" y="123.5" text-anchor="end">30</text><line class="grid" x1="34" y1="34.0" x2="630" y2="34.0"/><text x="28" y="38.0" text-anchor="end">40</text><text x="63.8" y="393" text-anchor="middle">2017</text><rect class="ar-cv seg" x="108.4" y="367.4" width="30.0" height="8.6"><title>2018, CV: 1 papers</title></rect><text class="value" x="123.4" y="362.4" text-anchor="middle">1</text><text x="123.4" y="393" text-anchor="middle">2018</text><text x="183.0" y="393" text-anchor="middle">2019</text><text x="242.6" y="393" text-anchor="middle">2020</text><text x="302.2" y="393" text-anchor="middle">2021</text><text x="361.8" y="393" text-anchor="middle">2022</text><rect class="ar-ml pat-hash seg" x="406.4" y="358.9" width="30.0" height="17.1"><title>2023, ML: 2 papers</title></rect><rect class="pat" x="406.4" y="358.9" width="30.0" height="17.1" fill="url(#pat-hash)"/><text class="value" x="421.4" y="353.9" text-anchor="middle">2</text><text x="421.4" y="393" text-anchor="middle">2023</text><rect class="ar-ml pat-hash seg" x="466.0" y="333.2" width="30.0" height="42.8"><title>2024, ML: 5 papers</title></rect><rect class="pat" x="466.0" y="333.2" width="30.0" height="42.8" fill="url(#pat-hash)"/><rect class="ar-cv seg" x="466.0" y="324.7" width="30.0" height="8.6"><title>2024, CV: 1 papers</title></rect><text class="value" x="481.0" y="319.7" text-anchor="middle">6</text><text x="481.0" y="393" text-anchor="middle">2024</text><rect class="ar-ml pat-hash seg" x="525.6" y="299.1" width="30.0" height="77.0"><title>2025, ML: 9 papers</title></rect><rect class="pat" x="525.6" y="299.1" width="30.0" height="77.0" fill="url(#pat-hash)"/><rect class="ar-nlp seg" x="525.6" y="256.3" width="30.0" height="42.8"><title>2025, NLP: 5 papers</title></rect><rect class="ar-cv seg" x="525.6" y="222.1" width="30.0" height="34.2"><title>2025, CV: 4 papers</title></rect><rect class="ar-ai pat-stripe seg" x="525.6" y="213.6" width="30.0" height="8.6"><title>2025, AI: 1 papers</title></rect><rect class="pat" x="525.6" y="213.6" width="30.0" height="8.6" fill="url(#pat-stripe)"/><text class="value" x="540.6" y="208.6" text-anchor="middle">19</text><text x="540.6" y="393" text-anchor="middle">2025</text><rect class="ar-ml pat-hash seg" x="585.2" y="247.8" width="30.0" height="128.2"><title>2026, ML: 15 papers</title></rect><rect class="pat" x="585.2" y="247.8" width="30.0" height="128.2" fill="url(#pat-hash)"/><rect class="ar-nlp seg" x="585.2" y="222.1" width="30.0" height="25.6"><title>2026, NLP: 3 papers</title></rect><rect class="ar-sec seg" x="585.2" y="205.0" width="30.0" height="17.1"><title>2026, Sec: 2 papers</title></rect><rect class="ar-cv seg" x="585.2" y="128.1" width="30.0" height="77.0"><title>2026, CV: 9 papers</title></rect><rect class="ar-ai pat-stripe seg" x="585.2" y="42.6" width="30.0" height="85.5"><title>2026, AI: 10 papers</title></rect><rect class="pat" x="585.2" y="42.6" width="30.0" height="85.5" fill="url(#pat-stripe)"/><rect class="ar-se seg" x="585.2" y="34.0" width="30.0" height="8.6"><title>2026, SE: 1 papers</title></rect><text class="value" x="600.2" y="29.0" text-anchor="middle">40</text><text x="600.2" y="393" text-anchor="middle">2026</text></svg>
+<figcaption>Papers per year, by CSRankings field.</figcaption>
+</figure>
+<figure>
+<svg class="chart pie" viewBox="0 0 640 400" role="img" aria-label="Adversarial-input jailbreaks: attack papers of the leading groups"><a class="pie-item pie-g0" href="../../groups/keke-tang/" aria-label="Keke Tang group: 6 papers (8%)"><path class="slice" d="M320,200 L320.0,60.0 A140,140 0 0 1 387.4,77.3 Z"><title>Keke Tang group: 6 papers (8%)</title></path><polyline class="leader" points="355.3,62.5 480.0,47.0 490.0,47.0"/><rect class="pie-hit" x="494.0" y="39.5" width="200" height="15.0"/><text class="pie-label" text-anchor="start"><tspan x="494.0" y="51.0">Keke Tang group <tspan class="value">6 (8%)</tspan></tspan></text></a><a class="pie-item pie-g1" href="../../groups/wei-hu/" aria-label="Wei Hu group: 5 papers (7%)"><path class="slice" d="M320,200 L387.4,77.3 A140,140 0 0 1 431.5,115.4 Z"><title>Wei Hu group: 5 papers (7%)</title></path><polyline class="leader" points="412.8,92.5 480.0,80.4 490.0,80.4"/><rect class="pie-hit" x="494.0" y="72.9" width="200" height="15.0"/><text class="pie-label" text-anchor="start"><tspan x="494.0" y="84.4">Wei Hu group <tspan class="value">5 (7%)</tspan></tspan></text></a><a class="pie-item pie-g2" href="../../groups/yang-liu/" aria-label="Yang Liu group: 4 papers (5%)"><path class="slice" d="M320,200 L431.5,115.4 A140,140 0 0 1 453.1,156.7 Z"><title>Yang Liu group: 4 papers (5%)</title></path><polyline class="leader" points="445.8,134.2 480.0,126.8 490.0,126.8"/><rect class="pie-hit" x="494.0" y="119.3" width="200" height="15.0"/><text class="pie-label" text-anchor="start"><tspan x="494.0" y="130.8">Yang Liu group <tspan class="value">4 (5%)</tspan></tspan></text></a><a class="pie-item pie-g3" href="../../groups/lichao-sun/" aria-label="Lehigh AI Research Lab: 4 papers (5%)"><path class="slice" d="M320,200 L453.1,156.7 A140,140 0 0 1 460.0,202.9 Z"><title>Lehigh AI Research Lab: 4 papers (5%)</title></path><polyline class="leader" points="460.5,179.3 480.0,176.9 490.0,176.9"/><rect class="pie-hit" x="494.0" y="169.4" width="200" height="15.0"/><text class="pie-label" text-anchor="start"><tspan x="494.0" y="180.9">Lehigh AI Research Lab <tspan class="value">4 (5%)</tspan></tspan></text></a><a class="pie-item pie-g4" href="../../groups/dengpan-ye/" aria-label="Dengpan Ye group: 4 papers (5%)"><path class="slice" d="M320,200 L460.0,202.9 A140,140 0 0 1 451.2,248.8 Z"><title>Dengpan Ye group: 4 papers (5%)</title></path><polyline class="leader" points="459.5,226.6 480.0,229.6 490.0,229.6"/><rect class="pie-hit" x="494.0" y="222.1" width="200" height="15.0"/><text class="pie-label" text-anchor="start"><tspan x="494.0" y="233.6">Dengpan Ye group <tspan class="value">4 (5%)</tspan></tspan></text></a><a class="pie-item pie-g5" href="../../groups/tianwei-zhang/" aria-label="Tianwei Zhang group: 3 papers (4%)"><path class="slice" d="M320,200 L451.2,248.8 A140,140 0 0 1 435.0,279.9 Z"><title>Tianwei Zhang group: 3 papers (4%)</title></path><polyline class="leader" points="445.8,265.8 480.0,273.2 490.0,273.2"/><rect class="pie-hit" x="494.0" y="265.7" width="200" height="15.0"/><text class="pie-label" text-anchor="start"><tspan x="494.0" y="277.2">Tianwei Zhang group <tspan class="value">3 (4%)</tspan></tspan></text></a><a class="pie-item pie-g6" href="../../groups/pan-zhou/" aria-label="Native Secure World Model Laboratory: 3 papers (4%)"><path class="slice" d="M320,200 L435.0,279.9 A140,140 0 0 1 411.5,306.0 Z"><title>Native Secure World Model Laboratory: 3 papers (4%)</title></path><polyline class="leader" points="425.5,295.0 480.0,305.7 490.0,305.7"/><rect class="pie-hit" x="494.0" y="292.2" width="200" height="27.0"/><text class="pie-label" text-anchor="start"><tspan x="494.0" y="303.7">Native Secure World Model</tspan><tspan x="494.0" y="315.7">Laboratory <tspan class="value">3 (4%)</tspan></tspan></text></a><a class="pie-item pie-g7" href="../../groups/yu-gang-jiang/" aria-label="Fudan Vision and Learning Laboratory: 3 papers (4%)"><path class="slice" d="M320,200 L411.5,306.0 A140,140 0 0 1 382.2,325.4 Z"><title>Fudan Vision and Learning Laboratory: 3 papers (4%)</title></path><polyline class="leader" points="398.6,318.3 480.0,332.7 490.0,332.7"/><rect class="pie-hit" x="494.0" y="319.2" width="200" height="27.0"/><text class="pie-label" text-anchor="start"><tspan x="494.0" y="330.7">Fudan Vision and Learning</tspan><tspan x="494.0" y="342.7">Laboratory <tspan class="value">3 (4%)</tspan></tspan></text></a><a class="pie-item pie-g8" href="../../groups/bo-li/" aria-label="Secure Learning Lab: 2 papers (3%)"><path class="slice" d="M320,200 L382.2,325.4 A140,140 0 0 1 360.5,334.0 Z"><title>Secure Learning Lab: 2 papers (3%)</title></path><polyline class="leader" points="372.3,332.0 480.0,353.7 490.0,353.7"/><rect class="pie-hit" x="494.0" y="346.2" width="200" height="15.0"/><text class="pie-label" text-anchor="start"><tspan x="494.0" y="357.7">Secure Learning Lab <tspan class="value">2 (3%)</tspan></tspan></text></a><a class="pie-item pie-g9" href="../../groups/kwok-yan-lam/" aria-label="Kwok-Yan Lam group: 2 papers (3%)"><path class="slice" d="M320,200 L360.5,334.0 A140,140 0 0 1 337.5,338.9 Z"><title>Kwok-Yan Lam group: 2 papers (3%)</title></path><polyline class="leader" points="349.5,338.9 480.0,368.7 490.0,368.7"/><rect class="pie-hit" x="494.0" y="361.2" width="200" height="15.0"/><text class="pie-label" text-anchor="start"><tspan x="494.0" y="372.7">Kwok-Yan Lam group <tspan class="value">2 (3%)</tspan></tspan></text></a><a class="pie-item pie-rest" href="../" aria-label="Other groups: 39 papers (52%)"><path class="slice" d="M320,200 L337.5,338.9 A140,140 0 1 1 320.0,60.0 Z"><title>Other groups: 39 papers (52%)</title></path><polyline class="leader" points="178.3,208.9 160.0,209.9 150.0,209.9"/><rect class="pie-hit" x="-54.0" y="202.4" width="200" height="15.0"/><text class="pie-label" text-anchor="end"><tspan x="146.0" y="213.9">Other groups <tspan class="value">39 (52%)</tspan></tspan></text></a></svg>
+<figcaption>Papers by leading group, largest first (clockwise from the top).</figcaption>
+</figure>
+</div>
+<div class="fig-row">
+<div>
+<h2>Leading researchers</h2>
+<ol><li><a href="/awesome-adv-ml/llm-vlm-pai/groups/keke-tang/">Xiang Fang</a> <span class="note">(Keke Tang group)</span>: 6</li><li><a href="/awesome-adv-ml/llm-vlm-pai/groups/wei-hu/">Daizong Liu</a> <span class="note">(Wei Hu group)</span>: 5</li><li><a href="/awesome-adv-ml/llm-vlm-pai/groups/keke-tang/">Xiaoye Qu</a> <span class="note">(Keke Tang group)</span>: 4</li><li><a href="/awesome-adv-ml/llm-vlm-pai/groups/dengpan-ye/">Xiaowen Cai</a> <span class="note">(Dengpan Ye group)</span>: 4</li><li><a href="/awesome-adv-ml/llm-vlm-pai/groups/pan-zhou/">Pan Zhou</a> <span class="note">(Native Secure World Model Laboratory)</span>: 3</li><li><a href="/awesome-adv-ml/llm-vlm-pai/groups/yu-gang-jiang/">Xingjun Ma</a> <span class="note">(Fudan Vision and Learning Laboratory)</span>: 3</li><li><a href="/awesome-adv-ml/llm-vlm-pai/groups/bo-li/">Bo Li</a> <span class="note">(Secure Learning Lab)</span>: 2</li><li><a href="/awesome-adv-ml/llm-vlm-pai/groups/yang-liu/">Xiaojun Jia</a> <span class="note">(Yang Liu group)</span>: 2</li><li><a href="/awesome-adv-ml/llm-vlm-pai/groups/yang-liu/">Yang Liu</a> <span class="note">(Yang Liu group)</span>: 2</li><li><a href="/awesome-adv-ml/llm-vlm-pai/groups/philip-torr/">Philip Torr</a> <span class="note">(Philip Torr group)</span>: 2</li></ol>
+</div>
+<div>
+<h2>Leading groups</h2>
+<ol><li><a href="/awesome-adv-ml/llm-vlm-pai/groups/keke-tang/">Keke Tang group</a>: 6</li><li><a href="/awesome-adv-ml/llm-vlm-pai/groups/wei-hu/">Wei Hu group</a>: 5</li><li><a href="/awesome-adv-ml/llm-vlm-pai/groups/yang-liu/">Yang Liu group</a>: 4</li><li><a href="/awesome-adv-ml/llm-vlm-pai/groups/lichao-sun/">Lehigh AI Research Lab</a>: 4</li><li><a href="/awesome-adv-ml/llm-vlm-pai/groups/dengpan-ye/">Dengpan Ye group</a>: 4</li><li><a href="/awesome-adv-ml/llm-vlm-pai/groups/tianwei-zhang/">Tianwei Zhang group</a>: 3</li><li><a href="/awesome-adv-ml/llm-vlm-pai/groups/pan-zhou/">Native Secure World Model Laboratory</a>: 3</li><li><a href="/awesome-adv-ml/llm-vlm-pai/groups/yu-gang-jiang/">Fudan Vision and Learning Laboratory</a>: 3</li><li><a href="/awesome-adv-ml/llm-vlm-pai/groups/bo-li/">Secure Learning Lab</a>: 2</li><li><a href="/awesome-adv-ml/llm-vlm-pai/groups/kwok-yan-lam/">Kwok-Yan Lam group</a>: 2</li></ol>
+</div>
+</div>
+<h2>Papers</h2>
+
+<p class="table-tools"><span class="graph-view aw-view" role="group" aria-label="Papers shown" data-for="paper-ul"><button type="button" data-a="0" aria-pressed="true">All papers (68)</button><button type="button" data-a="1" aria-pressed="false" title="Papers the conference chose for an oral, a spotlight or a highlight">Oral, spotlight or highlight 🎉 (5)</button></span><span class="graph-view sort-view" role="group" aria-label="Order" data-for="paper-ul"><button type="button" data-s="d" aria-pressed="true">Newest</button><button type="button" data-s="c" aria-pressed="false">Most cited</button></span></p>
+<ul class="papers" id="paper-ul">
+	<li id="yang2026cross" data-c="-1" data-d="202612">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/conferences/neurips/"><span class="tag accepted">NeurIPS 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-optimization/"><span class="tag other">Adversarial-input jailbreaks</span></a>
+		<a href="https://openreview.net/forum?id=58sBKazXRE">Cross-Model Transfer Attacks against Large Vision-Language Models via Model Diversity Enrichment and Stochastic Parameter Sampling</a>
+		<br><span class="authors">Zhenze Yang, <a href="/awesome-adv-ml/llm-vlm-pai/groups/dengpan-ye/">Xiaowen Cai</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/keke-tang/">Junhao Dong</a>, Guangke Chen, <a href="/awesome-adv-ml/llm-vlm-pai/groups/lichao-sun/">Guiyao Tie</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/wei-hu/">Daizong Liu</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/keke-tang/">Hongyang He</a>, Zhiyuan Ma, <a href="/awesome-adv-ml/llm-vlm-pai/groups/keke-tang/">Xiang Fang</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/dengpan-ye/">Dengpan Ye</a>, Jing Zhang</span>
+	</li>
+	<li id="han2026dual" data-c="-1" data-d="202612">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/conferences/neurips/"><span class="tag accepted">NeurIPS 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-optimization/"><span class="tag other">Adversarial-input jailbreaks</span></a>
+		<a href="https://openreview.net/forum?id=mDkwBzaZHL">Dual Feature-Relational Alignment for Transferable Targeted Attacks on MLLMs</a>
+		<br><span class="authors">Dongshen Han, Xiaorong Tian, Sheng Zheng, Zishan Huang, Boyu Deng, Wei Dong, Zhijie Li, Yang Yang, Chaoning Zhang</span>
+	</li>
+	<li id="liu2026forced" data-c="2" data-d="202612">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/conferences/neurips/"><span class="tag accepted">NeurIPS 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-optimization/"><span class="tag other">Adversarial-input jailbreaks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-other/"><span class="tag own">Other multimodal attacks</span></a>
+		<a href="https://openreview.net/forum?id=eR0oPowDF7">Forced Deferral: Manipulating Routing Decisions in Multimodal LLM Cascades</a> <span class="note">(<a href="https://arxiv.org/abs/2606.15308">arXiv</a>)</span> <span class="note cites">&middot; 2 citations</span>
+		<br><span class="authors">Zhongye Liu, <a href="/awesome-adv-ml/llm-vlm-pai/groups/jinghui-chen/">Yaopei Zeng</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/jinghui-chen/">Yurui Chang</a>, Lu Lin</span>
+	</li>
+	<li id="zhang2026speech" data-c="0" data-d="202612">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/conferences/neurips/"><span class="tag accepted">NeurIPS 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-optimization/"><span class="tag other">Adversarial-input jailbreaks</span></a>
+		<a href="https://openreview.net/forum?id=oVx8Urehhw">Speech Tokenizers are Vulnerable:  Transferable Semantic Attack and Robust Tokenizer</a> <span class="note">(<a href="https://arxiv.org/abs/2611.14929">arXiv</a>)</span> <span class="note cites">&middot; 0 citations</span>
+		<br><span class="authors">Zhisheng Zhang, YIFAN MI, Yixuan Zhou, Haiyun Li, Shengbo Cai, dongfu song, Ziang Xu, Jie Hao, Zhiyong Wu</span>
+	</li>
+	<li id="kwak2026stage" data-c="1" data-d="202612">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/conferences/neurips/"><span class="tag accepted">NeurIPS 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-optimization/"><span class="tag other">Adversarial-input jailbreaks</span></a>
+		<a href="https://openreview.net/forum?id=smKuw27bpk">Stage-wise Attention-Guided Region Sequencing for Adversarial Attacks on Large Vision-Language Models</a> <span class="note">(<a href="https://arxiv.org/abs/2602.04356">arXiv</a>)</span> <span class="note cites">&middot; 1 citation</span>
+		<br><span class="authors">Jaehyun Kwak, Nam Cao, Boryeong Cho, Segyu Lee, Sumyeong Ahn, Se-Young Yun</span>
+	</li>
+	<li id="yao2026surrogate" data-c="-1" data-d="202612">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/conferences/neurips/"><span class="tag accepted">NeurIPS 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-optimization/"><span class="tag other">Adversarial-input jailbreaks</span></a>
+		<a href="https://openreview.net/forum?id=Nla00lCEuD">Surrogate Calibration for Transferable Adversarial Attacks against Black-Box MLLMs</a>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-pai/groups/shiliang-zhang/">Zhewen Yao</a>, Yao Zhu, Xiangyang Ji, <a href="/awesome-adv-ml/llm-vlm-pai/groups/shiliang-zhang/">Shiliang Zhang</a></span>
+	</li>
+	<li id="zhu2026co" data-c="0" data-d="202610">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/conferences/eccv/"><span class="tag accepted">ECCV 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-optimization/"><span class="tag other">Adversarial-input jailbreaks</span></a>
+		<a href="https://doi.org/10.1007/978-3-032-37225-3_14">Co-steer: Cross-Modal Collaborative Steering for Jailbreaking MLLMs</a> <span class="note cites">&middot; 0 citations</span>
+		<br><span class="authors">Jingmin Zhu, Rollin Omari, Tamas Abraham, Junae Kim, Amardeep Kaur, Trung Le, Dinh Q. Phung, <a href="/awesome-adv-ml/llm-vlm-pai/groups/jun-liu/">Qiuhong Ke</a></span>
+	</li>
+	<li id="li2026evaluating" data-c="3" data-d="202608">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/conferences/uss/"><span class="tag accepted">USENIX Security 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-optimization/"><span class="tag other">Adversarial-input jailbreaks</span></a>
+		<a href="https://dblp.org/rec/conf/uss/LiYWXLWRC26">On Evaluating the Robustness of Large Vision-Language Models via Untargeted Modality Alignment Breaking Adversarial Attack</a> <span class="note cites">&middot; 3 citations</span>
+		<br><span class="authors">Zhichao Li, Hongshan Yang, <a href="/awesome-adv-ml/llm-vlm-pai/groups/kui-ren/">Zhibo Wang</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/kui-ren/">Huiyu Xu</a>, Junhong Lai, Yaopeng Wang, <a href="/awesome-adv-ml/llm-vlm-pai/groups/kui-ren/">Kui Ren</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/kui-ren/">Chun Chen</a></span>
+	</li>
+	<li id="liu2026attacking" data-c="12" data-d="202607">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/conferences/icml/"><span class="tag accepted">ICML 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-optimization/"><span class="tag other">Adversarial-input jailbreaks</span></a>
+		<a href="https://openreview.net/forum?id=4ZDhekZMBt">Attacking Gray-Box Large Vision-Language Models with Adaptive SVD-Structured Adversarial Alignment</a> <span class="note cites">&middot; 12 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-pai/groups/wei-hu/">Daizong Liu</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/dengpan-ye/">Xiaowen Cai</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/keke-tang/">Junhao Dong</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/keke-tang/">Zhongliang Guo</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/keke-tang/">Xiaoye Qu</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/dengpan-ye/">Runwei Guan</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/keke-tang/">Xiang Fang</a>, Dengpan Ye</span>
+	</li>
+	<li id="hu2026dart" data-c="0" data-d="202607">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/conferences/icml/"><span class="tag accepted">ICML 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-optimization/"><span class="tag other">Adversarial-input jailbreaks</span></a>
+		<a href="https://openreview.net/forum?id=ETPsJre8pn">DART: Distribution-Aware Adaptive Relational Transfer for Adversarial Attacks against Closed-Source MLLMs</a> <span class="note cites">&middot; 0 citations</span>
+		<br><span class="authors">Kaidi Hu, Guancheng Wan, Xiao Luo, Ruigang Yang</span>
+	</li>
+	<li id="xie2026dissecting" data-c="0" data-d="202607">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/conferences/icml/"><span class="tag accepted">ICML 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-optimization/"><span class="tag other">Adversarial-input jailbreaks</span></a>
+		<a href="https://openreview.net/forum?id=tf1o7E0jjf">Dissecting the Safety Circuit: Neuronal Intervention for Transferable Adversarial Attacks on VLMs</a> <span class="note cites">&middot; 0 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-pai/groups/shudong-zhang/">Chunlong Xie</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/kwok-yan-lam/">Kangjie Chen</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/tianwei-zhang/">Shangwei Guo</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/shudong-zhang/">Shudong Zhang</a>, Jiamou Liu, Tianwei Zhang, Tao Xiang</span>
+	</li>
+	<li id="zhang2026adversarial" data-c="10" data-d="202607">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/conferences/icml/"><span class="tag accepted">ICML 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-optimization/"><span class="tag other">Adversarial-input jailbreaks</span></a>
+		<a href="https://openreview.net/forum?id=q5sBPXOuHC">On the Adversarial Robustness of Large Vision-Language Models under Visual Token Compression</a> <span class="note">(<a href="https://arxiv.org/abs/2601.21531">arXiv</a>)</span> <span class="note cites">&middot; 10 citations</span>
+		<br><span class="authors">Xinwei Zhang, <a href="/awesome-adv-ml/llm-vlm-pai/groups/kwok-yan-lam/">Hangcheng Liu</a>, Li Bai, Hao Wang, <a href="/awesome-adv-ml/llm-vlm-pai/groups/haibo-hu/">Qingqing Ye</a>, Tianwei Zhang, Haibo Hu</span>
+	</li>
+	<li id="li2026semantic" data-c="0" data-d="202607">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/conferences/icml/"><span class="tag accepted">ICML 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-optimization/"><span class="tag other">Adversarial-input jailbreaks</span></a>
+		<a href="https://openreview.net/forum?id=FjWZrbabBX">Semantic Router: On the Feasibility of Hijacking MLLMs via a Single Adversarial Perturbation</a> <span class="note">(<a href="https://arxiv.org/abs/2511.20002">arXiv</a>)</span> <span class="note cites">&middot; 0 citations</span>
+		<br><span class="authors">Changyue Li, Jiaying Li, <a href="/awesome-adv-ml/llm-vlm-pai/groups/pinjia-he/">Youliang Yuan</a>, Jiaming He, <a href="/awesome-adv-ml/llm-vlm-pai/groups/tianwei-zhang/">Zhicong Huang</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/pinjia-he/">Pinjia He</a></span>
+	</li>
+	<li id="fang2026sparse" data-c="2" data-d="202607">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/conferences/icml/"><span class="tag accepted">ICML 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-optimization/"><span class="tag other">Adversarial-input jailbreaks</span></a>
+		<a href="https://openreview.net/forum?id=BLnxPR2QB2">Sparse Tokens Suffice: Jailbreaking Audio Language Models via Token-Aware Gradient Optimization</a> <span class="note">(<a href="https://arxiv.org/abs/2605.04700">arXiv</a>)</span> <span class="note cites">&middot; 2 citations</span>
+		<br><span class="authors">Zheng Fang, <a href="/awesome-adv-ml/llm-vlm-pai/groups/zhijin-ge/">Xiaosen Wang</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/yang-zhang/">Shenyi Zhang</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/zhijin-ge/">Shaokang Wang</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/zhijin-ge/">Zhijin Ge</a></span>
+	</li>
+	<li id="li2026seeing" data-c="3" data-d="202607">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/conferences/acl/"><span class="tag accepted">ACL 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-optimization/"><span class="tag other">Adversarial-input jailbreaks</span></a>
+		<a href="https://doi.org/10.18653/v1/2026.acl-long.833">Seeing No Evil: Blinding Large Vision-Language Models to Safety Instructions via Adversarial Attention Hijacking</a> <span class="note cites">&middot; 3 citations</span>
+		<br><span class="authors">Jingru Li, Wei Ren, <a href="/awesome-adv-ml/llm-vlm-pai/groups/tianqing-zhu/">Tianqing Zhu</a></span>
+	</li>
+	<li id="ghosh2026when" data-c="2" data-d="202607">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/conferences/acl/"><span class="tag accepted">ACL 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-optimization/"><span class="tag other">Adversarial-input jailbreaks</span></a>
+		<a href="https://doi.org/10.18653/v1/2026.acl-long.1768">When Background Matters: Breaking Medical Vision Language Models by Transferable Attack</a> <span class="note cites">&middot; 2 citations</span>
+		<br><span class="authors">Akash Ghosh, Subhadip Baidya, Sriparna Saha, <a href="/awesome-adv-ml/llm-vlm-pai/groups/xiuying-chen/">Xiuying Chen</a></span>
+	</li>
+	<li id="luo2026adversarial" data-aw data-c="6" data-d="202606">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/conferences/cvpr/"><span class="tag accepted">CVPR 2026</span></a> <span class="tag other">oral</span> 🎉
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-optimization/"><span class="tag other">Adversarial-input jailbreaks</span></a>
+		<a href="https://dblp.org/rec/conf/cvpr/LuoGYD26">Adversarial Style Optimization: Enhancing VLM Jailbreaks by GRPO-based Stylistic Triggers Optimization</a> <span class="note">(<a href="https://arxiv.org/abs/2607.21619">arXiv</a>)</span> <span class="note cites">&middot; 6 citations</span>
+		<br><span class="authors">Bingjun Luo, Jialin Guo, Yue Yao, Xinpeng Ding</span>
+	</li>
+	<li id="lin2026force" data-c="-1" data-d="202606">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/conferences/cvpr/"><span class="tag accepted">CVPR 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-optimization/"><span class="tag other">Adversarial-input jailbreaks</span></a>
+		<a href="https://dblp.org/rec/conf/cvpr/LinPYLTBL26">FORCE: Transferable Visual Jailbreaking Attacks via Feature Over-Reliance CorrEction</a>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-pai/groups/tongliang-liu/">Runqi Lin</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/adel-bibi/">Alasdair Paren</a>, Suqin Yuan, <a href="/awesome-adv-ml/llm-vlm-pai/groups/tianwei-zhang/">Muyang Li</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/philip-torr/">Philip Torr</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/adel-bibi/">Adel Bibi</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/tongliang-liu/">Tongliang Liu</a></span>
+	</li>
+	<li id="pi2026jailbreaking" data-c="0" data-d="202606">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/conferences/cvpr/"><span class="tag accepted">CVPR 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-optimization/"><span class="tag other">Adversarial-input jailbreaks</span></a>
+		<a href="https://dblp.org/rec/conf/cvpr/PiYHXZR26">Jailbreaking Vision-Language Models via Dissonance-Guided Suffix Optimization and Image-Phrase Injection</a> <span class="note cites">&middot; 0 citations</span>
+		<br><span class="authors">Jiacheng Pi, Zhiguo Yang, Xingxing Huang, Dongsheng Xu, Ruizhi Zhong, Wenjie Ruan</span>
+	</li>
+	<li id="li2026multi" data-c="8" data-d="202606">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/conferences/cvpr/"><span class="tag accepted">CVPR 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-optimization/"><span class="tag other">Adversarial-input jailbreaks</span></a>
+		<a href="https://dblp.org/rec/conf/cvpr/LiXHZWK26">Multi-Paradigm Collaborative Adversarial Attack Against Multi-Modal Large Language Models</a> <span class="note">(<a href="https://arxiv.org/abs/2603.04846">arXiv</a>)</span> <span class="note cites">&middot; 8 citations</span>
+		<br><span class="authors">Yuanbo Li, Tianyang Xu, Cong Hu, Tao Zhou, Xiao-Jun Wu, Josef Kittler</span>
+	</li>
+	<li id="mei2026pa" data-c="3" data-d="202606">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/conferences/cvpr/"><span class="tag accepted">CVPR 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-optimization/"><span class="tag other">Adversarial-input jailbreaks</span></a>
+		<a href="https://dblp.org/rec/conf/cvpr/MeiWXGD26">PA-Attack: Guiding Gray-Box Attacks on LVLM Vision Encoders with Prototypes and Attention</a> <span class="note">(<a href="https://arxiv.org/abs/2602.19418">arXiv</a>)</span> <span class="note cites">&middot; 3 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-pai/groups/chang-xu/">Hefei Mei</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/chang-xu/">Zirui Wang</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/chang-xu/">Chang Xu</a>, Jianyuan Guo, <a href="/awesome-adv-ml/llm-vlm-pai/groups/minjing-dong/">Minjing Dong</a></span>
+	</li>
+	<li id="cao2026pureproof" data-c="0" data-d="202606">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/conferences/cvpr/"><span class="tag accepted">CVPR 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-optimization/"><span class="tag other">Adversarial-input jailbreaks</span></a>
+		<a href="https://dblp.org/rec/conf/cvpr/CaoWLX26">PureProof: Diffusion-Resistant Black-box Targeted Attack on Large Vision-Language Models</a> <span class="note cites">&middot; 0 citations</span>
+		<br><span class="authors">Yiming Cao, <a href="/awesome-adv-ml/llm-vlm-pai/groups/bin-xiao/">Dong Wang</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/bin-xiao/">Xinqi Lyu</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/bin-xiao/">Bin Xiao</a></span>
+	</li>
+	<li id="nie2026v" data-c="16" data-d="202606">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/conferences/cvpr/"><span class="tag accepted">CVPR 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-optimization/"><span class="tag other">Adversarial-input jailbreaks</span></a>
+		<a href="https://dblp.org/rec/conf/cvpr/NieZYSC26">V-Attack: Targeting Disentangled Value Features for Controllable Adversarial Attacks on LVLMs</a> <span class="note">(<a href="https://arxiv.org/abs/2511.20223">arXiv</a>)</span> <span class="note cites">&middot; 16 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-pai/groups/yang-liu/">Sen Nie</a>, Jie Zhang, Jianxin Yan, Shiguang Shan, Xilin Chen</span>
+	</li>
+	<li id="zhao2026vcp" data-c="0" data-d="202606">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/conferences/cvpr/"><span class="tag accepted">CVPR 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-optimization/"><span class="tag other">Adversarial-input jailbreaks</span></a>
+		<a href="https://dblp.org/rec/conf/cvpr/ZhaoDQWXH26">VCP-Attack: Visual-Contrastive Projection for Transferable Black-Box Targeted Attacks on Large Vision-Language Models</a> <span class="note cites">&middot; 0 citations</span>
+		<br><span class="authors">Jiawei Zhao, Minjie Du, Zihan Qin, Zhuoran Wang, Lizhe Xie, Yining Hu</span>
+	</li>
+	<li id="cui2026toward" data-c="10" data-d="202604">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/conferences/iclr/"><span class="tag accepted">ICLR 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-optimization/"><span class="tag other">Adversarial-input jailbreaks</span></a>
+		<a href="https://dblp.org/rec/conf/iclr/CuiLWMELH26">Toward Universal and Transferable Jailbreak Attacks on Vision-Language Models</a> <span class="note">(<a href="https://arxiv.org/abs/2602.01025">arXiv</a>)</span> <span class="note cites">&middot; 10 citations</span>
+		<br><span class="authors">Kaiyuan Cui, <a href="/awesome-adv-ml/llm-vlm-pai/groups/zhen-xiang/">Yige Li</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/hanxun-huang/">Yutao Wu</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/yu-gang-jiang/">Xingjun Ma</a>, Sarah M. Erfani, Christopher Leckie, <a href="/awesome-adv-ml/llm-vlm-pai/groups/hanxun-huang/">Hanxun Huang</a></span>
+	</li>
+	<li id="yao2026transferable" data-c="1" data-d="202604">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/conferences/iclr/"><span class="tag accepted">ICLR 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-optimization/"><span class="tag other">Adversarial-input jailbreaks</span></a>
+		<a href="https://dblp.org/rec/conf/iclr/YaoZZ26">Transferable and Stealthy Adversarial Attacks on Large Vision-Language Models</a> <span class="note cites">&middot; 1 citation</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-pai/groups/shiliang-zhang/">Zhewen Yao</a>, Yao Zhu, <a href="/awesome-adv-ml/llm-vlm-pai/groups/shiliang-zhang/">Shiliang Zhang</a></span>
+	</li>
+	<li id="mei2026veattack" data-c="-1" data-d="202604">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/conferences/iclr/"><span class="tag accepted">ICLR 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-optimization/"><span class="tag other">Adversarial-input jailbreaks</span></a>
+		<a href="https://dblp.org/rec/conf/iclr/MeiWYDX26">VEAttack: Downstream-agnostic Vision Encoder Attack against Large Vision Language Models</a>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-pai/groups/chang-xu/">Hefei Mei</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/chang-xu/">Zirui Wang</a>, Shen You, <a href="/awesome-adv-ml/llm-vlm-pai/groups/minjing-dong/">Minjing Dong</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/chang-xu/">Chang Xu</a></span>
+	</li>
+	<li id="hao2026activation" data-c="3" data-d="202601">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/conferences/aaai/"><span class="tag accepted">AAAI 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-optimization/"><span class="tag other">Adversarial-input jailbreaks</span></a>
+		<a href="https://doi.org/10.1609/aaai.v40i42.40858">Activation Manipulation Attack: Penetrating and Harmful Jailbreak Attack Against Large Vision-Language Models</a> <span class="note cites">&middot; 3 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-pai/groups/xianglong-liu/">Haojie Hao</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/xianglong-liu/">Jiakai Wang</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/dacheng-tao/">Aishan Liu</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/xianglong-liu/">Yuqing Ma</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/xianglong-liu/">Haotong Qin</a>, Yuanfang Guo, <a href="/awesome-adv-ml/llm-vlm-pai/groups/xianglong-liu/">Xianglong Liu</a></span>
+	</li>
+	<li id="ji2026efficient" data-c="4" data-d="202601">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/conferences/aaai/"><span class="tag accepted">AAAI 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-optimization/"><span class="tag other">Adversarial-input jailbreaks</span></a>
+		<a href="https://doi.org/10.1609/aaai.v40i42.40863">Efficient LLM-Jailbreaking via Multimodal-LLM Jailbreak</a> <span class="note cites">&middot; 4 citations</span>
+		<br><span class="authors">Haoxuan Ji, Zheng Lin, Zhenxing Niu, Xinbo Gao, Gang Hua</span>
+	</li>
+	<li id="ishmam2026lamp" data-c="1" data-d="202601">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/conferences/aaai/"><span class="tag accepted">AAAI 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-optimization/"><span class="tag other">Adversarial-input jailbreaks</span></a>
+		<a href="https://doi.org/10.1609/aaai.v40i7.37442">LAMP: Learning Universal Adversarial Perturbations for Multi-Image Tasks via Pre-trained Models</a> <span class="note">(<a href="https://arxiv.org/abs/2601.21220">arXiv</a>)</span> <span class="note cites">&middot; 1 citation</span>
+		<br><span class="authors">Alvi Md. Ishmam, Najibul Haque Sarker, Zaber Ibn Abdul Hakim, Chris Thomas</span>
+	</li>
+	<li id="guo2026physpatch" data-c="6" data-d="202601">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/conferences/aaai/"><span class="tag accepted">AAAI 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-optimization/"><span class="tag other">Adversarial-input jailbreaks</span></a>
+		<a href="https://doi.org/10.1609/aaai.v40i6.42439">PhysPatch: A Physically Realizable and Transferable Adversarial Patch Attack for Multimodal Large Language Models-based Autonomous Driving Systems</a> <span class="note cites">&middot; 6 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-pai/groups/qing-guo/">Qi Guo</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/yang-liu/">Xiaojun Jia</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/qing-guo/">Shanmin Pang</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/yang-liu/">Simeng Qin</a>, Lin Wang, Ju Jia, <a href="/awesome-adv-ml/llm-vlm-pai/groups/yang-liu/">Yang Liu</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/qing-guo/">Qing Guo</a></span>
+	</li>
+	<li id="huang2026text" data-c="1" data-d="202601">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/conferences/aaai/"><span class="tag accepted">AAAI 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-optimization/"><span class="tag other">Adversarial-input jailbreaks</span></a>
+		<a href="https://doi.org/10.1609/aaai.v40i7.37436">Text-Guided Gradient Refinement: Resolving Multimodal Gradient Conflicts to Boost Adversarial Attacks on Vision-Language Models</a> <span class="note cites">&middot; 1 citation</span>
+		<br><span class="authors">Yuyang Huang, Tianzuo Luo, Hengyuan Guo, Yuren Zhang</span>
+	</li>
+	<li id="huang2026transferability" data-c="11" data-d="202601">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/conferences/aaai/"><span class="tag accepted">AAAI 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-optimization/"><span class="tag other">Adversarial-input jailbreaks</span></a>
+		<a href="https://doi.org/10.1609/aaai.v40i7.37420">Transferability of Adversarial Attacks in Video-based MLLMs: A Cross-modal Image-to-Video Approach</a> <span class="note cites">&middot; 11 citations</span>
+		<br><span class="authors">Linhao Huang, Xue Jiang, <a href="/awesome-adv-ml/llm-vlm-pai/groups/yang-liu/">Zhiqiang Wang</a>, Wentao Mo, Xi Xiao, Yong-Jie Yin, <a href="/awesome-adv-ml/llm-vlm-pai/groups/bo-han/">Bo Han</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/feng-zheng/">Feng Zheng</a></span>
+	</li>
+	<li id="fang2026unveiling" data-c="25" data-d="202601">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/conferences/aaai/"><span class="tag accepted">AAAI 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-optimization/"><span class="tag other">Adversarial-input jailbreaks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-blackbox/"><span class="tag own">Black-box &amp; visual-prompt jailbreaks</span></a>
+		<a href="https://doi.org/10.1609/aaai.v40i5.37388">Unveiling the Fragility of Vision-Language Models: Multi-Modal Adversarial Synergy via Texture-Constrained Perturbations and Cross-Modal Optimization</a> <span class="note">(<a href="https://arxiv.org/abs/2605.26501">arXiv</a>)</span> <span class="note cites">&middot; 25 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-pai/groups/keke-tang/">Xiang Fang</a>, Wanlong Fang, Changshuo Wang</span>
+	</li>
+	<li id="li2025frustratingly" data-c="-1" data-d="202512">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/conferences/neurips/"><span class="tag accepted">NeurIPS 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-optimization/"><span class="tag other">Adversarial-input jailbreaks</span></a>
+		<a href="https://dblp.org/rec/conf/nips/LiZWCS25">A Frustratingly Simple Yet Highly Effective Attack Baseline: Over 90% Success Rate Against the Strong Black-box Models of GPT-4.5/4o/o1</a>
+		<br><span class="authors">Zhaoyi Li, Xiaohan Zhao, Dong-Dong Wu, Jiacheng Cui, <a href="/awesome-adv-ml/llm-vlm-pai/groups/zhiqiang-shen/">Zhiqiang Shen</a></span>
+	</li>
+	<li id="jia2025adversarial" data-c="64" data-d="202512">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/conferences/neurips/"><span class="tag accepted">NeurIPS 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-optimization/"><span class="tag other">Adversarial-input jailbreaks</span></a>
+		<a href="https://dblp.org/rec/conf/nips/JiaGQPDHLLLL25">Adversarial Attacks against Closed-Source MLLMs via Feature Optimal Alignment</a> <span class="note cites">&middot; 64 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-pai/groups/yang-liu/">Xiaojun Jia</a>, Sensen Gao, <a href="/awesome-adv-ml/llm-vlm-pai/groups/yang-liu/">Simeng Qin</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/min-lin/">Tianyu Pang</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/min-lin/">Chao Du</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/yang-liu/">Yihao Huang</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/yang-liu/">Xinfeng Li</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/jiaheng-zhang/">Yiming Li</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/bo-li/">Bo Li</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/yang-liu/">Yang Liu</a></span>
+	</li>
+	<li id="wang2025attention" data-c="14" data-d="202512">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/conferences/neurips/"><span class="tag accepted">NeurIPS 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-optimization/"><span class="tag other">Adversarial-input jailbreaks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-formal/"><span class="tag own">VLM threat models &amp; formal definitions</span></a>
+		<a href="https://dblp.org/rec/conf/nips/WangWGLZ25">Attention! Your Vision Language Model Could Be Maliciously Manipulated</a> <span class="note cites">&middot; 14 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-pai/groups/zhijin-ge/">Xiaosen Wang</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/zhijin-ge/">Shaokang Wang</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/zhijin-ge/">Zhijin Ge</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/shudong-zhang/">Yuyang Luo</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/shudong-zhang/">Shudong Zhang</a></span>
+	</li>
+	<li id="yan2025fit" data-c="32" data-d="202512">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/conferences/neurips/"><span class="tag accepted">NeurIPS 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-optimization/"><span class="tag other">Adversarial-input jailbreaks</span></a>
+		<a href="https://dblp.org/rec/conf/nips/YanMCLYQDGFHXZ25">Fit the Distribution: Cross-Image/Prompt Adversarial Attacks on Multimodal Large Language Models</a> <span class="note cites">&middot; 32 citations</span>
+		<br><span class="authors">Hai Yan, Haijian Ma, <a href="/awesome-adv-ml/llm-vlm-pai/groups/dengpan-ye/">Xiaowen Cai</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/wei-hu/">Daizong Liu</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/lichao-sun/">Zenghui Yuan</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/keke-tang/">Xiaoye Qu</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/wei-hu/">Jianfeng Dong</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/dengpan-ye/">Runwei Guan</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/keke-tang/">Xiang Fang</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/keke-tang/">Hongyang He</a>, Yulai Xie, <a href="/awesome-adv-ml/llm-vlm-pai/groups/pan-zhou/">Pan Zhou</a></span>
+	</li>
+	<li id="song2025jailbound" data-c="17" data-d="202512">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/conferences/neurips/"><span class="tag accepted">NeurIPS 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-optimization/"><span class="tag other">Adversarial-input jailbreaks</span></a>
+		<a href="https://dblp.org/rec/conf/nips/SongWLTYTMW25">JailBound: Jailbreaking Internal Safety Boundaries of Vision-Language Models</a> <span class="note cites">&middot; 17 citations</span>
+		<br><span class="authors">Jiaxin Song, <a href="/awesome-adv-ml/llm-vlm-pai/groups/yu-gang-jiang/">Yixu Wang</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/jing-shao/">Jie Li</a>, Xuan Tong, Rui Yu, <a href="/awesome-adv-ml/llm-vlm-pai/groups/yu-gang-jiang/">Yan Teng</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/yu-gang-jiang/">Xingjun Ma</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/yu-gang-jiang/">Yingchun Wang</a></span>
+	</li>
+	<li id="cai2025towards" data-aw data-c="33" data-d="202512">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/conferences/neurips/"><span class="tag accepted">NeurIPS 2025</span></a> <span class="tag other">spotlight</span> 🎉
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-optimization/"><span class="tag other">Adversarial-input jailbreaks</span></a>
+		<a href="https://dblp.org/rec/conf/nips/CaiLQFDTZSH25">Towards Building Model/Prompt-Transferable Attackers against Large Vision-Language Models</a> <span class="note cites">&middot; 33 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-pai/groups/dengpan-ye/">Xiaowen Cai</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/wei-hu/">Daizong Liu</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/keke-tang/">Xiaoye Qu</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/keke-tang/">Xiang Fang</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/wei-hu/">Jianfeng Dong</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/keke-tang/">Keke Tang</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/pan-zhou/">Pan Zhou</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/lichao-sun/">Lichao Sun</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/wei-hu/">Wei Hu</a></span>
+	</li>
+	<li id="lan2025phi" data-c="2" data-d="202511">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/conferences/emnlp/"><span class="tag accepted">EMNLP 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-optimization/"><span class="tag other">Adversarial-input jailbreaks</span></a>
+		<a href="https://doi.org/10.18653/v1/2025.emnlp-main.901">Phi: Preference Hijacking in Multi-modal Large Language Models at Inference Time</a> <span class="note cites">&middot; 2 citations</span>
+		<br><span class="authors">Yifan Lan, <a href="/awesome-adv-ml/llm-vlm-pai/groups/jinghui-chen/">Yuanpu Cao</a>, Weitong Zhang, <a href="/awesome-adv-ml/llm-vlm-pai/groups/jinghui-chen/">Lu Lin</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/jinghui-chen/">Jinghui Chen</a></span>
+	</li>
+	<li id="liu2025when" data-c="18" data-d="202510">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/conferences/iccv/"><span class="tag accepted">ICCV 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-optimization/"><span class="tag other">Adversarial-input jailbreaks</span></a>
+		<a href="https://doi.org/10.1109/iccv51701.2025.00976">When Lighting Deceives: Exposing Vision-Language Models&#39; Illumination Vulnerability Through Illumination Transformation Attack</a> <span class="note cites">&middot; 18 citations</span>
+		<br><span class="authors">Hanqing Liu, <a href="/awesome-adv-ml/llm-vlm-pai/groups/xingxing-wei/">Shouwei Ruan</a>, Yao Huang, <a href="/awesome-adv-ml/llm-vlm-pai/groups/xingxing-wei/">Shiji Zhao</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/xingxing-wei/">Xingxing Wei</a></span>
+	</li>
+	<li id="geng2025mathsfcon" data-c="13" data-d="202507">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/conferences/acl/"><span class="tag accepted">ACL 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-optimization/"><span class="tag other">Adversarial-input jailbreaks</span></a>
+		<a href="https://doi.org/10.18653/v1/2025.acl-long.146">\mathsfCon Instruction: Universal Jailbreaking of Multimodal Large Language Models via Non-Textual Modalities</a> <span class="note cites">&middot; 13 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-pai/groups/xiuying-chen/">Jiahui Geng</a>, Thy Thy Tran, <a href="/awesome-adv-ml/llm-vlm-pai/groups/xiuying-chen/">Preslav Nakov</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/iryna-gurevych/">Iryna Gurevych</a></span>
+	</li>
+	<li id="zhang2025anyattack" data-c="134" data-d="202506">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/conferences/cvpr/"><span class="tag accepted">CVPR 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-optimization/"><span class="tag other">Adversarial-input jailbreaks</span></a>
+		<a href="https://doi.org/10.1109/cvpr52734.2025.01853">Anyattack: Towards Large-scale Self-supervised Adversarial Attacks on Vision-language Models</a> <span class="note cites">&middot; 134 citations</span>
+		<br><span class="authors">Jiaming Zhang, Junhong Ye, <a href="/awesome-adv-ml/llm-vlm-pai/groups/yu-gang-jiang/">Xingjun Ma</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/zhen-xiang/">Yige Li</a>, Yunfan Yang, <a href="/awesome-adv-ml/llm-vlm-pai/groups/yu-gang-jiang/">Yunhao Chen</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/jitao-sang/">Jitao Sang</a>, Dit-Yan Yeung</span>
+	</li>
+	<li id="xie2025chain" data-c="73" data-d="202506">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/conferences/cvpr/"><span class="tag accepted">CVPR 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-optimization/"><span class="tag other">Adversarial-input jailbreaks</span></a>
+		<a href="https://doi.org/10.1109/cvpr52734.2025.01368">Chain of Attack: On the Robustness of Vision-Language Models Against Transfer-Based Adversarial Attacks</a> <span class="note cites">&middot; 73 citations</span>
+		<br><span class="authors">Peng Xie, Yequan Bie, Jianda Mao, <a href="/awesome-adv-ml/llm-vlm-pai/groups/yangqiu-song/">Yangqiu Song</a>, Yang Wang, Hao Chen, Kani Chen</span>
+	</li>
+	<li id="hao2025exploring" data-c="23" data-d="202506">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/conferences/cvpr/"><span class="tag accepted">CVPR 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-optimization/"><span class="tag other">Adversarial-input jailbreaks</span></a>
+		<a href="https://doi.org/10.1109/cvpr52734.2025.01852">Exploring Visual Vulnerabilities via Multi-Loss Adversarial Search for Jailbreaking Vision-Language Models</a> <span class="note cites">&middot; 23 citations</span>
+		<br><span class="authors">Shuyang Hao, <a href="/awesome-adv-ml/llm-vlm-pai/groups/bryan-hooi/">Bryan Hooi</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/jun-liu/">Jun Liu</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/kai-wei-chang/">Kai-Wei Chang</a>, Zi Huang, <a href="/awesome-adv-ml/llm-vlm-pai/groups/yujun-cai/">Yujun Cai</a></span>
+	</li>
+	<li id="kang2025advwave" data-c="62" data-d="202505">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/conferences/iclr/"><span class="tag accepted">ICLR 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-optimization/"><span class="tag other">Adversarial-input jailbreaks</span></a>
+		<a href="https://dblp.org/rec/conf/iclr/KangXL25">AdvWave: Stealthy Adversarial Jailbreak Attack against Large Audio-Language Models</a> <span class="note">(<a href="https://arxiv.org/abs/2412.08608">arXiv</a>)</span> <span class="note cites">&middot; 62 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-pai/groups/bo-li/">Mintong Kang</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/bo-li/">Chejian Xu</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/bo-li/">Bo Li</a></span>
+	</li>
+	<li id="schaeffer2025failures" data-c="58" data-d="202505">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/conferences/iclr/"><span class="tag accepted">ICLR 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-optimization/"><span class="tag other">Adversarial-input jailbreaks</span></a>
+		<a href="https://dblp.org/rec/conf/iclr/SchaefferVBCEDB25">Failures to Find Transferable Image Jailbreaks Between Vision-Language Models</a> <span class="note">(<a href="https://arxiv.org/abs/2407.15211">arXiv</a>)</span> <span class="note cites">&middot; 58 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-pai/groups/krishnamurthy-dj-dvijotham/">Rylan Schaeffer</a>, Dan Valentine, <a href="/awesome-adv-ml/llm-vlm-pai/groups/scott-emmons/">Luke Bailey</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/owain-evans/">James Chua</a>, Cristóbal Eyzaguirre, Zane Durante, <a href="/awesome-adv-ml/llm-vlm-pai/groups/joe-benton/">Joe Benton</a>, Brando Miranda, <a href="/awesome-adv-ml/llm-vlm-pai/groups/henry-sleight/">Henry Sleight</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/jacob-steinhardt/">Tony Tong Wang</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/erik-jones/">John Hughes</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/rajashree-agrawal/">Rajashree Agrawal</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/erik-jones/">Mrinank Sharma</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/scott-emmons/">Scott Emmons</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/krishnamurthy-dj-dvijotham/">Sanmi Koyejo</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/ethan-perez/">Ethan Perez</a></span>
+	</li>
+	<li id="zhang2025qava" data-c="12" data-d="202504">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/conferences/naacl/"><span class="tag accepted">NAACL 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-optimization/"><span class="tag other">Adversarial-input jailbreaks</span></a>
+		<a href="https://doi.org/10.18653/v1/2025.naacl-long.512">QAVA: Query-Agnostic Visual Attack to Large Vision-Language Models</a> <span class="note">(<a href="https://arxiv.org/abs/2504.11038">arXiv</a>)</span> <span class="note cites">&middot; 12 citations</span>
+		<br><span class="authors">Yudong Zhang, Ruobing Xie, Jiansheng Chen, Xingwu Sun, Zhanhui Kang, Yu Wang</span>
+	</li>
+	<li id="huang2025medical" data-c="42" data-d="202502">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/conferences/aaai/"><span class="tag accepted">AAAI 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-optimization/"><span class="tag other">Adversarial-input jailbreaks</span></a>
+		<a href="https://doi.org/10.1609/aaai.v39i4.32396">Medical MLLM Is Vulnerable: Cross-Modality Jailbreak and Mismatched Attacks on Medical Multimodal Large Language Models</a> <span class="note cites">&middot; 42 citations</span>
+		<br><span class="authors">Xijie Huang, <a href="/awesome-adv-ml/llm-vlm-pai/groups/chengwei-pan/">Xinyuan Wang</a>, Hantao Zhang, Yinghao Zhu, Jiawen Xi, Jingkun An, <a href="/awesome-adv-ml/llm-vlm-pai/groups/lei-sha/">Hao Wang</a>, Hao Liang, <a href="/awesome-adv-ml/llm-vlm-pai/groups/chengwei-pan/">Chengwei Pan</a></span>
+	</li>
+	<li id="liu2024pandora" data-c="-1" data-d="202412">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/conferences/neurips/"><span class="tag accepted">NeurIPS 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-optimization/"><span class="tag other">Adversarial-input jailbreaks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-blackbox/"><span class="tag own">Black-box &amp; visual-prompt jailbreaks</span></a>
+		<a href="https://dblp.org/rec/conf/nips/LiuYQ0FT0024">Pandora&#39;s Box: Towards Building Universal Attackers against Real-World Large Vision-Language Models</a>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-pai/groups/wei-hu/">Daizong Liu</a>, Mingyu Yang, <a href="/awesome-adv-ml/llm-vlm-pai/groups/keke-tang/">Xiaoye Qu</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/pan-zhou/">Pan Zhou</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/keke-tang/">Xiang Fang</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/keke-tang/">Keke Tang</a>, Yao Wan, <a href="/awesome-adv-ml/llm-vlm-pai/groups/lichao-sun/">Lichao Sun</a></span>
+	</li>
+	<li id="li2024images" data-aw data-c="304" data-d="202409">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/conferences/eccv/"><span class="tag accepted">ECCV 2024</span></a> <span class="tag other">oral</span> 🎉
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-optimization/"><span class="tag other">Adversarial-input jailbreaks</span></a>
+		<a href="https://doi.org/10.1007/978-3-031-73464-9_11">Images are Achilles&#39; Heel of Alignment: Exploiting Visual Vulnerabilities for Jailbreaking Multimodal Large Language Models</a> <span class="note cites">&middot; 304 citations</span>
+		<br><span class="authors">Yifan Li, Hangyu Guo, Kun Zhou, Wayne Xin Zhao, Ji-Rong Wen</span>
+	</li>
+	<li id="luo2024image" data-aw data-c="-1" data-d="202405">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/conferences/iclr/"><span class="tag accepted">ICLR 2024</span></a> <span class="tag other">spotlight</span> 🎉
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-optimization/"><span class="tag other">Adversarial-input jailbreaks</span></a>
+		<a href="https://dblp.org/rec/conf/iclr/LuoGL024">An Image Is Worth 1000 Lies: Transferability of Adversarial Images across Prompts on Vision-Language Models</a>
+		<br><span class="authors">Haochen Luo, <a href="/awesome-adv-ml/llm-vlm-pai/groups/jindong-gu/">Jindong Gu</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/philip-torr/">Fengyuan Liu</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/philip-torr/">Philip Torr</a></span>
+	</li>
+	<li id="shayegani2024jailbreak" data-aw data-c="429" data-d="202405">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/conferences/iclr/"><span class="tag accepted">ICLR 2024</span></a> <span class="tag other">spotlight</span> 🎉
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-optimization/"><span class="tag other">Adversarial-input jailbreaks</span></a>
+		<a href="https://dblp.org/rec/conf/iclr/Shayegani0A24">Jailbreak in pieces: Compositional Adversarial Attacks on Multi-Modal Language Models</a> <span class="note">(<a href="https://arxiv.org/abs/2307.14539">arXiv</a>)</span> <span class="note cites">&middot; 429 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-pai/groups/yue-dong/">Erfan Shayegani</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/yue-dong/">Yue Dong</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/nael-b-abu-ghazaleh/">Nael B. Abu-Ghazaleh</a></span>
+	</li>
+	<li id="carlini2023aligned" data-c="606" data-d="202312">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/conferences/neurips/"><span class="tag accepted">NeurIPS 2023</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-optimization/"><span class="tag other">Adversarial-input jailbreaks</span></a>
+		<a href="https://dblp.org/rec/conf/nips/CarliniNCJGKITS23">Are aligned neural networks adversarially aligned?</a> <span class="note cites">&middot; 606 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-pai/groups/nicholas-carlini/">Nicholas Carlini</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/milad-nasr/">Milad Nasr</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/prateek-mittal/">Christopher A. Choquette-Choo</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/jamie-hayes/">Matthew Jagielski</a>, Irena Gao, Pang Wei Koh, <a href="/awesome-adv-ml/llm-vlm-pai/groups/daphne-ippolito/">Daphne Ippolito</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/florian-tramer/">Florian Tramèr</a>, Ludwig Schmidt</span>
+	</li>
+	<li id="zhao2023evaluating" data-c="602" data-d="202312">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/conferences/neurips/"><span class="tag accepted">NeurIPS 2023</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-optimization/"><span class="tag other">Adversarial-input jailbreaks</span></a>
+		<a href="https://dblp.org/rec/conf/nips/ZhaoPDYLCL23">On Evaluating Adversarial Robustness of Large Vision-Language Models</a> <span class="note cites">&middot; 602 citations</span>
+		<br><span class="authors">Yunqing Zhao, <a href="/awesome-adv-ml/llm-vlm-pai/groups/min-lin/">Tianyu Pang</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/min-lin/">Chao Du</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/min-lin/">Xiao Yang</a>, Chongxuan Li, <a href="/awesome-adv-ml/llm-vlm-pai/groups/ngai-man-cheung/">Ngai-Man Cheung</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/min-lin/">Min Lin</a></span>
+	</li>
+	<li id="xu2018fooling" data-c="123" data-d="201806">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/conferences/cvpr/"><span class="tag accepted">CVPR 2018</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-optimization/"><span class="tag other">Adversarial-input jailbreaks</span></a>
+		<a href="https://doi.org/10.1109/cvpr.2018.00520">Fooling Vision and Language Models Despite Localization and Attention Mechanism</a> <span class="note cites">&middot; 123 citations</span>
+		<br><span class="authors">Xiaojun Xu, <a href="/awesome-adv-ml/llm-vlm-pai/groups/dawn-song/">Xinyun Chen</a>, Chang Liu, <a href="/awesome-adv-ml/llm-vlm-pai/groups/dawn-song/">Anna Rohrbach</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/scott-emmons/">Trevor Darrell</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/dawn-song/">Dawn Song</a></span>
+	</li>
+	<li id="liu2026adversarial" data-c="0" data-d="202608">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/conferences/ijcai/"><span class="tag accepted">IJCAI 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-privacy/"><span class="tag other">Multimodal privacy &amp; extraction</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-optimization/"><span class="tag own">Adversarial-input jailbreaks</span></a>
+		<a href="https://doi.org/10.24963/ijcai.2026/510">Adversarial Attack Framework Against Vision-Language Model Unlearning</a> <span class="note cites">&middot; 0 citations</span>
+		<br><span class="authors">Yimin Liu, Peng Jiang, Yajie Wang</span>
+	</li>
+	<li id="liu2026understanding" data-c="0" data-d="202608">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/conferences/ijcai/"><span class="tag accepted">IJCAI 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-backdoor/"><span class="tag other">Multimodal backdoors &amp; poisoning</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-optimization/"><span class="tag own">Adversarial-input jailbreaks</span></a>
+		<a href="https://doi.org/10.24963/ijcai.2026/159">Understanding and Exploiting Phase Sensitivity for Attacking Large Vision-Language Models</a> <span class="note cites">&middot; 0 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-pai/groups/wei-hu/">Daizong Liu</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/keke-tang/">Junhao Dong</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/keke-tang/">Xiang Fang</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/keke-tang/">Hongyang He</a>, Keyan Jin, <a href="/awesome-adv-ml/llm-vlm-pai/groups/keke-tang/">Zhongliang Guo</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/keke-tang/">Xiaoye Qu</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/keke-tang/">Keke Tang</a></span>
+	</li>
+	<li id="shao2026leave" data-c="6" data-d="202607">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/conferences/acl/"><span class="tag accepted">ACL 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-injection/"><span class="tag other">Visual prompt injection &amp; multimodal agents</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-optimization/"><span class="tag own">Adversarial-input jailbreaks</span></a>
+		<a href="https://doi.org/10.18653/v1/2026.acl-long.72">Leave My Images Alone: Preventing Multi-Modal Large Language Models from Analyzing Images via Visual Prompt Injection</a> <span class="note cites">&middot; 6 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-pai/groups/neil-zhenqiang-gong/">Zedian Shao</a>, Hongbin Liu, <a href="/awesome-adv-ml/llm-vlm-pai/groups/neil-zhenqiang-gong/">Yuepeng Hu</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/neil-zhenqiang-gong/">Neil Zhenqiang Gong</a></span>
+	</li>
+	<li id="zhang2026environmental" data-c="15" data-d="202607">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/conferences/issta/"><span class="tag accepted">ISSTA 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-injection/"><span class="tag other">Visual prompt injection &amp; multimodal agents</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-optimization/"><span class="tag own">Adversarial-input jailbreaks</span></a>
+		<a href="https://conf.researchr.org/track/issta-2026/issta-2026-research-papers">Environmental Injection Attacks against GUI Agents in Realistic Dynamic Environments</a> <span class="note cites">&middot; 15 citations</span>
+		<br><span class="authors">Yitong Zhang, Ximo Li, Liyi Cai, Jia Li</span>
+	</li>
+	<li id="chen2026hijacking" data-c="10" data-d="202605">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/conferences/sp/"><span class="tag accepted">S&amp;P 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-injection/"><span class="tag other">Visual prompt injection &amp; multimodal agents</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-optimization/"><span class="tag own">Adversarial-input jailbreaks</span></a>
+		<a href="https://doi.org/10.1109/sp63933.2026.00214">Hijacking Large Audio-Language Models via Context-Agnostic and Imperceptible Auditory Prompt Injection</a> <span class="note cites">&middot; 10 citations</span>
+		<br><span class="authors">Meng Chen, Kun Wang, Li Lu, <a href="/awesome-adv-ml/llm-vlm-pai/groups/jiaheng-zhang/">Jiaheng Zhang</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/tianwei-zhang/">Tianwei Zhang</a></span>
+	</li>
+	<li id="liu2026geoshield" data-c="13" data-d="202601">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/conferences/aaai/"><span class="tag accepted">AAAI 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-privacy/"><span class="tag other">Multimodal privacy &amp; extraction</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-optimization/"><span class="tag own">Adversarial-input jailbreaks</span></a>
+		<a href="https://doi.org/10.1609/aaai.v40i42.40877">GeoShield: Safeguarding Geolocation Privacy from Vision-Language Models via Adversarial Perturbations</a> <span class="note cites">&middot; 13 citations</span>
+		<br><span class="authors">Xinwei Liu, <a href="/awesome-adv-ml/llm-vlm-pai/groups/yang-liu/">Xiaojun Jia</a>, Yuan Xun, <a href="/awesome-adv-ml/llm-vlm-pai/groups/yang-liu/">Simeng Qin</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/xiaochun-cao/">Xiaochun Cao</a></span>
+	</li>
+	<li id="aichberger2025mip" data-c="11" data-d="202512">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/conferences/neurips/"><span class="tag accepted">NeurIPS 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-injection/"><span class="tag other">Visual prompt injection &amp; multimodal agents</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-optimization/"><span class="tag own">Adversarial-input jailbreaks</span></a>
+		<a href="https://dblp.org/rec/conf/nips/AichbergerPLTGB25">MIP against Agent: Malicious Image Patches Hijacking Multimodal OS Agents</a> <span class="note cites">&middot; 11 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-pai/groups/adel-bibi/">Lukas Aichberger</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/adel-bibi/">Alasdair Paren</a>, Guohao Li, <a href="/awesome-adv-ml/llm-vlm-pai/groups/philip-torr/">Philip Torr</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/yarin-gal/">Yarin Gal</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/adel-bibi/">Adel Bibi</a></span>
+	</li>
+	<li id="zhang2025sua" data-c="14" data-d="202511">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/conferences/emnlp/"><span class="tag accepted">EMNLP 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-privacy/"><span class="tag other">Multimodal privacy &amp; extraction</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-optimization/"><span class="tag own">Adversarial-input jailbreaks</span></a>
+		<a href="https://doi.org/10.18653/v1/2025.emnlp-main.565">SUA: Stealthy Multimodal Large Language Model Unlearning Attack</a> <span class="note cites">&middot; 14 citations</span>
+		<br><span class="authors">Xianren Zhang, <a href="/awesome-adv-ml/llm-vlm-pai/groups/yi-chang/">Hui Liu</a>, Delvin Ce Zhang, <a href="/awesome-adv-ml/llm-vlm-pai/groups/yi-chang/">Xianfeng Tang</a>, Qi He, <a href="/awesome-adv-ml/llm-vlm-pai/groups/suhang-wang/">Dongwon Lee</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/suhang-wang/">Suhang Wang</a></span>
+	</li>
+	<li id="wang2025webinject" data-c="102" data-d="202511">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/conferences/emnlp/"><span class="tag accepted">EMNLP 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-injection/"><span class="tag other">Visual prompt injection &amp; multimodal agents</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-optimization/"><span class="tag own">Adversarial-input jailbreaks</span></a>
+		<a href="https://doi.org/10.18653/v1/2025.emnlp-main.104">WebInject: Prompt Injection Attack to Web Agents</a> <span class="note cites">&middot; 102 citations</span>
+		<br><span class="authors">Xilong Wang, John Bloch, <a href="/awesome-adv-ml/llm-vlm-pai/groups/neil-zhenqiang-gong/">Zedian Shao</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/neil-zhenqiang-gong/">Yuepeng Hu</a>, Shuyan Zhou, <a href="/awesome-adv-ml/llm-vlm-pai/groups/neil-zhenqiang-gong/">Neil Zhenqiang Gong</a></span>
+	</li>
+	<li id="gu2024agent" data-c="237" data-d="202407">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/conferences/icml/"><span class="tag accepted">ICML 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-injection/"><span class="tag other">Visual prompt injection &amp; multimodal agents</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-optimization/"><span class="tag own">Adversarial-input jailbreaks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-formal/"><span class="tag own">VLM threat models &amp; formal definitions</span></a>
+		<a href="https://dblp.org/rec/conf/icml/GuZPDL00L24">Agent Smith: A Single Image Can Jailbreak One Million Multimodal LLM Agents Exponentially Fast</a> <span class="note">(<a href="https://arxiv.org/abs/2402.08567">arXiv</a>)</span> <span class="note cites">&middot; 237 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-pai/groups/jamie-hayes/">Xiangming Gu</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/min-lin/">Xiaosen Zheng</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/min-lin/">Tianyu Pang</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/min-lin/">Chao Du</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/min-lin/">Qian Liu</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/min-lin/">Ye Wang</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/min-lin/">Jing Jiang</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/min-lin/">Min Lin</a></span>
+	</li>
+	<li id="bailey2024image" data-c="267" data-d="202407">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/conferences/icml/"><span class="tag accepted">ICML 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-injection/"><span class="tag other">Visual prompt injection &amp; multimodal agents</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-pai/topics/vlm-optimization/"><span class="tag own">Adversarial-input jailbreaks</span></a>
+		<a href="https://dblp.org/rec/conf/icml/BaileyO0E24">Image Hijacks: Adversarial Images can Control Generative Models at Runtime</a> <span class="note">(<a href="https://arxiv.org/abs/2309.00236">arXiv</a>)</span> <span class="note cites">&middot; 267 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-pai/groups/scott-emmons/">Luke Bailey</a>, Euan Ong, <a href="/awesome-adv-ml/llm-vlm-pai/groups/scott-emmons/">Stuart Russell</a>, <a href="/awesome-adv-ml/llm-vlm-pai/groups/scott-emmons/">Scott Emmons</a></span>
+	</li>
+</ul>
+
+</article>
+</main>
+<footer>
+	Data from <a href="https://dblp.org">dblp</a> (CC0), 2017&ndash;2026, built 2026-12-03.
+	<a href="/awesome-adv-ml/llm-vlm-pai/about/">Sources and rules</a> &middot; <a href="https://github.com/dynaroars/awesome-adv-ml">Code and data</a>
+</footer>
+<script src="/awesome-adv-ml/site.js?v=ec36abd782" defer></script>
+</body>
+</html>

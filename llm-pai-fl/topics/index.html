@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Topics | Awesome Adv-ML</title>
+	<link rel="icon" href="/awesome-adv-ml/favicon.svg" type="image/svg+xml">
+	<script>try { var t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+	<link rel="stylesheet" type="text/css" href="/awesome-adv-ml/style.css?v=70cf5d9ca2">
+	<meta name="description" content="Tracking papers, researchers and groups on adversarial attacks on large language models, physical-AI models: robot policies, autonomous-vehicle perception and world models, and federated and collaborative learning at top CSRankings venues since 2017.">
+	<link rel="canonical" href="https://roars.dev/awesome-adv-ml/llm-pai-fl/topics/">
+	<meta property="og:site_name" content="Awesome Adv-ML">
+	<meta property="og:title" content="Topics">
+	<meta property="og:description" content="Tracking papers, researchers and groups on adversarial attacks on large language models, physical-AI models: robot policies, autonomous-vehicle perception and world models, and federated and collaborative learning at top CSRankings venues since 2017.">
+	<meta property="og:url" content="https://roars.dev/awesome-adv-ml/llm-pai-fl/topics/">
+	<meta property="og:type" content="website">
+	<meta name="twitter:card" content="summary">
+	<meta name="robots" content="index, follow">
+</head>
+<body>
+<nav>
+	<span class="lang">
+<span class="area-view" role="group" aria-label="Areas shown"><span class="group-label">Areas:</span><a class="chip" href="/awesome-adv-ml/pai-fl/topics/" aria-pressed="true" title="Hide LLM attacks">LLM</a><a class="chip" href="/awesome-adv-ml/llm-vlm-pai-fl/topics/" aria-pressed="false" title="Show VLM attacks">VLM</a><a class="chip" href="/awesome-adv-ml/llm-drl-pai-fl/topics/" aria-pressed="false" title="Show DRL attacks">DRL</a><a class="chip" href="/awesome-adv-ml/llm-t2i-pai-fl/topics/" aria-pressed="false" title="Show T2I attacks">T2I</a><a class="chip" href="/awesome-adv-ml/llm-fl/topics/" aria-pressed="true" title="Hide PAI attacks">PAI</a><a class="chip" href="/awesome-adv-ml/llm-pai/topics/" aria-pressed="true" title="Hide FL attacks">FL</a>
+</span>
+<button class="theme" type="button" title="Switch light and dark mode" aria-label="Switch light and dark mode">🌙</button></span>
+	<a class="site" href="/awesome-adv-ml/llm-pai-fl/"><img class="site-logo" src="/awesome-adv-ml/favicon.svg" alt="" width="22" height="22">Awesome Adv-ML</a>
+	<span class="links">
+	<a href="/awesome-adv-ml/llm-pai-fl/">Groups</a>
+	<a href="/awesome-adv-ml/llm-pai-fl/topics/" class="current">Topics</a>
+	<a href="/awesome-adv-ml/llm-pai-fl/papers/">Papers</a>
+	<a href="/awesome-adv-ml/llm-pai-fl/conferences/">Conferences</a>
+	<a href="/awesome-adv-ml/llm-pai-fl/about/">About</a>
+	</span>
+</nav>
+<main class="wider">
+<article>
+<div class="areas-row">
+<div class="areas-side">
+<header><h1>Topics</h1></header>
+<p>Papers grouped by the kind of attack, within each area. The first topic of each area, <strong>threat models &amp; formal definitions</strong>, collects the papers that define what an attack is; its leaders count every paper of that area tagged <code>formal</code> as well. Every paper has one area, one primary topic and may also have secondary tags.</p>
+
+<figure>
+<svg class="chart lines" viewBox="0 0 880 480" role="img" aria-label="attack papers per year by area"><line class="axis" x1="34" y1="454.0" x2="580" y2="454.0"/><text x="28" y="458.0" text-anchor="end">0</text><line class="grid" x1="34" y1="344.0" x2="580" y2="344.0"/><text x="28" y="348.0" text-anchor="end">100</text><line class="grid" x1="34" y1="234.0" x2="580" y2="234.0"/><text x="28" y="238.0" text-anchor="end">200</text><line class="grid" x1="34" y1="124.0" x2="580" y2="124.0"/><text x="28" y="128.0" text-anchor="end">300</text><line class="grid" x1="34" y1="14.0" x2="580" y2="14.0"/><text x="28" y="18.0" text-anchor="end">400</text><text x="34.0" y="471" text-anchor="middle">2017</text><text x="94.7" y="471" text-anchor="middle">2018</text><text x="155.3" y="471" text-anchor="middle">2019</text><text x="216.0" y="471" text-anchor="middle">2020</text><text x="276.7" y="471" text-anchor="middle">2021</text><text x="337.3" y="471" text-anchor="middle">2022</text><text x="398.0" y="471" text-anchor="middle">2023</text><text x="458.7" y="471" text-anchor="middle">2024</text><text x="519.3" y="471" text-anchor="middle">2025</text><text x="580.0" y="471" text-anchor="middle">2026</text><g class="series hue1 solid" data-key="llm" tabindex="0"><polyline class="trend-hit" points="34.0,454.0 94.7,454.0 155.3,452.9 216.0,452.9 276.7,451.8 337.3,448.5 398.0,433.1 458.7,315.4 519.3,194.4 580.0,75.6"/><polyline class="trend" points="34.0,454.0 94.7,454.0 155.3,452.9 216.0,452.9 276.7,451.8 337.3,448.5 398.0,433.1 458.7,315.4 519.3,194.4 580.0,75.6"/><circle class="trend-dot" cx="34.0" cy="454.0" r="4"><title>LLM, 2017: 0 papers</title></circle><circle class="trend-dot" cx="94.7" cy="454.0" r="4"><title>LLM, 2018: 0 papers</title></circle><circle class="trend-dot" cx="155.3" cy="452.9" r="4"><title>LLM, 2019: 1 papers</title></circle><circle class="trend-dot" cx="216.0" cy="452.9" r="4"><title>LLM, 2020: 1 papers</title></circle><circle class="trend-dot" cx="276.7" cy="451.8" r="4"><title>LLM, 2021: 2 papers</title></circle><circle class="trend-dot" cx="337.3" cy="448.5" r="4"><title>LLM, 2022: 5 papers</title></circle><circle class="trend-dot" cx="398.0" cy="433.1" r="4"><title>LLM, 2023: 19 papers</title></circle><circle class="trend-dot" cx="458.7" cy="315.4" r="4"><title>LLM, 2024: 126 papers</title></circle><circle class="trend-dot" cx="519.3" cy="194.4" r="4"><title>LLM, 2025: 236 papers</title></circle><circle class="trend-dot" cx="580.0" cy="75.6" r="4"><title>LLM, 2026: 344 papers</title></circle><line class="trend trend-key" x1="592.0" y1="75.6" x2="616.0" y2="75.6"/><text class="trend-label" x="622.0" y="79.6">LLM</text><rect class="trend-label-hit" x="588.0" y="67.6" width="284" height="16"/></g><g class="series hue5 solid" data-key="pai" tabindex="0"><polyline class="trend-hit" points="34.0,454.0 94.7,454.0 155.3,450.7 216.0,449.6 276.7,445.2 337.3,447.4 398.0,446.3 458.7,432.0 519.3,430.9 580.0,424.3"/><polyline class="trend" points="34.0,454.0 94.7,454.0 155.3,450.7 216.0,449.6 276.7,445.2 337.3,447.4 398.0,446.3 458.7,432.0 519.3,430.9 580.0,424.3"/><circle class="trend-dot" cx="34.0" cy="454.0" r="4"><title>PAI, 2017: 0 papers</title></circle><circle class="trend-dot" cx="94.7" cy="454.0" r="4"><title>PAI, 2018: 0 papers</title></circle><circle class="trend-dot" cx="155.3" cy="450.7" r="4"><title>PAI, 2019: 3 papers</title></circle><circle class="trend-dot" cx="216.0" cy="449.6" r="4"><title>PAI, 2020: 4 papers</title></circle><circle class="trend-dot" cx="276.7" cy="445.2" r="4"><title>PAI, 2021: 8 papers</title></circle><circle class="trend-dot" cx="337.3" cy="447.4" r="4"><title>PAI, 2022: 6 papers</title></circle><circle class="trend-dot" cx="398.0" cy="446.3" r="4"><title>PAI, 2023: 7 papers</title></circle><circle class="trend-dot" cx="458.7" cy="432.0" r="4"><title>PAI, 2024: 20 papers</title></circle><circle class="trend-dot" cx="519.3" cy="430.9" r="4"><title>PAI, 2025: 21 papers</title></circle><circle class="trend-dot" cx="580.0" cy="424.3" r="4"><title>PAI, 2026: 27 papers</title></circle><line class="trend trend-key" x1="592.0" y1="424.3" x2="616.0" y2="424.3"/><text class="trend-label" x="622.0" y="428.3">PAI</text><rect class="trend-label-hit" x="588.0" y="416.3" width="284" height="16"/></g><g class="series hue6 solid" data-key="fl" tabindex="0"><polyline class="trend-hit" points="34.0,452.9 94.7,451.8 155.3,447.4 216.0,449.6 276.7,443.0 337.3,435.3 398.0,423.2 458.7,422.1 519.3,414.4 580.0,427.6"/><polyline class="trend" points="34.0,452.9 94.7,451.8 155.3,447.4 216.0,449.6 276.7,443.0 337.3,435.3 398.0,423.2 458.7,422.1 519.3,414.4 580.0,427.6"/><circle class="trend-dot" cx="34.0" cy="452.9" r="4"><title>FL, 2017: 1 papers</title></circle><circle class="trend-dot" cx="94.7" cy="451.8" r="4"><title>FL, 2018: 2 papers</title></circle><circle class="trend-dot" cx="155.3" cy="447.4" r="4"><title>FL, 2019: 6 papers</title></circle><circle class="trend-dot" cx="216.0" cy="449.6" r="4"><title>FL, 2020: 4 papers</title></circle><circle class="trend-dot" cx="276.7" cy="443.0" r="4"><title>FL, 2021: 10 papers</title></circle><circle class="trend-dot" cx="337.3" cy="435.3" r="4"><title>FL, 2022: 17 papers</title></circle><circle class="trend-dot" cx="398.0" cy="423.2" r="4"><title>FL, 2023: 28 papers</title></circle><circle class="trend-dot" cx="458.7" cy="422.1" r="4"><title>FL, 2024: 29 papers</title></circle><circle class="trend-dot" cx="519.3" cy="414.4" r="4"><title>FL, 2025: 36 papers</title></circle><circle class="trend-dot" cx="580.0" cy="427.6" r="4"><title>FL, 2026: 24 papers</title></circle><line class="trend trend-key" x1="592.0" y1="440.3" x2="616.0" y2="440.3"/><text class="trend-label" x="622.0" y="444.3">FL</text><rect class="trend-label-hit" x="588.0" y="432.3" width="284" height="16"/></g></svg>
+<figcaption>Attack papers per year in each area. Choose one area with the buttons at the top to see its topics as lines.</figcaption>
+</figure>
+</div>
+<div class="scroll">
+<table class="areas-table">
+	<thead>
+	<tr>
+		<th class="l">Area</th><th class="l">Topic</th>
+		<th class="l" data-nosort>What it covers</th>
+		<th class="l" data-nosort>Leading groups</th>
+		<th class="good" title="attack papers in this topic, as their main topic or as a secondary tag">Papers</th>
+	</tr>
+	</thead>
+	<tbody>
+	<tr data-area="llm">
+		<td class="l">LLM</td>
+		<td class="l"><a href="/awesome-adv-ml/llm-pai-fl/topics/privacy/">Privacy &amp; extraction attacks</a></td>
+		<td class="l wrap-cell">Training-data extraction, membership and attribute inference, system-prompt and secret leakage, and model stealing from LLMs.</td>
+		<td class="l wrap-cell"><a href="/awesome-adv-ml/llm-pai-fl/groups/jamie-hayes/">Jamie Hayes group</a> (8), <a href="/awesome-adv-ml/llm-pai-fl/groups/yang-zhang/">TrustAIRLab</a> (7), <a href="/awesome-adv-ml/llm-pai-fl/groups/prateek-mittal/">Prateek Mittal group</a> (7)</td>
+		<td class="total good">177</td>
+	</tr>
+	<tr data-area="llm">
+		<td class="l">LLM</td>
+		<td class="l"><a href="/awesome-adv-ml/llm-pai-fl/topics/blackbox/">Black-box &amp; LLM-driven jailbreaks</a></td>
+		<td class="l wrap-cell">Query-only jailbreaks: attacker LLMs (PAIR, TAP), genetic and fuzzing search, persuasion, role play, ciphers, low-resource languages, many-shot and multi-turn attacks.</td>
+		<td class="l wrap-cell"><a href="/awesome-adv-ml/llm-pai-fl/groups/yang-liu/">Yang Liu group</a> (7), <a href="/awesome-adv-ml/llm-pai-fl/groups/kwok-yan-lam/">Kwok-Yan Lam group</a> (4), <a href="/awesome-adv-ml/llm-pai-fl/groups/yang-zhang/">TrustAIRLab</a> (3), <a href="/awesome-adv-ml/llm-pai-fl/groups/xiangyu-zhang/">Xiangyu Zhang group</a> (3), <a href="/awesome-adv-ml/llm-pai-fl/groups/chaowei-xiao/">Safe And secure Foundation mOdel systems Lab</a> (3), <a href="/awesome-adv-ml/llm-pai-fl/groups/bo-li/">Secure Learning Lab</a> (3), <a href="/awesome-adv-ml/llm-pai-fl/groups/jing-shao/">Jing Shao group</a> (3), <a href="/awesome-adv-ml/llm-pai-fl/groups/zhen-xiang/">Zhen Xiang group</a> (3)</td>
+		<td class="total good">175</td>
+	</tr>
+	<tr data-area="llm">
+		<td class="l">LLM</td>
+		<td class="l"><a href="/awesome-adv-ml/llm-pai-fl/topics/redteam/">Red teaming &amp; attack benchmarks</a></td>
+		<td class="l wrap-cell">Automated red teaming, attack benchmarks and evaluation frameworks (HarmBench, JailbreakBench and the like), and large-scale studies of attacks in the wild.</td>
+		<td class="l wrap-cell"><a href="/awesome-adv-ml/llm-pai-fl/groups/dawn-song/">Dawn Song group</a> (5), <a href="/awesome-adv-ml/llm-pai-fl/groups/bo-li/">Secure Learning Lab</a> (4), <a href="/awesome-adv-ml/llm-pai-fl/groups/yang-zhang/">TrustAIRLab</a> (3), <a href="/awesome-adv-ml/llm-pai-fl/groups/florian-tramer/">SPY Lab</a> (3), <a href="/awesome-adv-ml/llm-pai-fl/groups/yarin-gal/">Yarin Gal group</a> (3), <a href="/awesome-adv-ml/llm-pai-fl/groups/matt-fredrikson/">Matt Fredrikson group</a> (3)</td>
+		<td class="total good">167</td>
+	</tr>
+	<tr data-area="llm">
+		<td class="l">LLM</td>
+		<td class="l"><a href="/awesome-adv-ml/llm-pai-fl/topics/injection/">Prompt injection &amp; agent attacks</a></td>
+		<td class="l wrap-cell">Direct and indirect prompt injection, attacks on LLM-integrated applications, RAG pipelines, tool-using and web agents, and multi-agent systems.</td>
+		<td class="l wrap-cell"><a href="/awesome-adv-ml/llm-pai-fl/groups/neil-zhenqiang-gong/">Neil Zhenqiang Gong group</a> (5), <a href="/awesome-adv-ml/llm-pai-fl/groups/bo-li/">Secure Learning Lab</a> (4), <a href="/awesome-adv-ml/llm-pai-fl/groups/shouling-ji/">Network System Security &amp; Privacy Lab</a> (3), <a href="/awesome-adv-ml/llm-pai-fl/groups/huan-sun/">Huan Sun group</a> (3)</td>
+		<td class="total good">154</td>
+	</tr>
+	<tr data-area="llm">
+		<td class="l">LLM</td>
+		<td class="l"><a href="/awesome-adv-ml/llm-pai-fl/topics/backdoor/">Backdoors &amp; poisoning</a></td>
+		<td class="l wrap-cell">Trojans and poisoning of pre-training, instruction-tuning, RLHF, preference and retrieval data, and backdoored LLM agents.</td>
+		<td class="l wrap-cell"><a href="/awesome-adv-ml/llm-pai-fl/groups/chaowei-xiao/">Safe And secure Foundation mOdel systems Lab</a> (4), <a href="/awesome-adv-ml/llm-pai-fl/groups/florian-tramer/">SPY Lab</a> (4), <a href="/awesome-adv-ml/llm-pai-fl/groups/kwok-yan-lam/">Kwok-Yan Lam group</a> (3), <a href="/awesome-adv-ml/llm-pai-fl/groups/bo-li-34021/">Bo Li (HKUST) group</a> (3), <a href="/awesome-adv-ml/llm-pai-fl/groups/nicholas-carlini/">Nicholas Carlini group</a> (3), <a href="/awesome-adv-ml/llm-pai-fl/groups/bo-han/">Bo Han group</a> (3)</td>
+		<td class="total good">107</td>
+	</tr>
+	<tr data-area="llm">
+		<td class="l">LLM</td>
+		<td class="l"><a href="/awesome-adv-ml/llm-pai-fl/topics/other/">Other attacks</a></td>
+		<td class="l wrap-cell">Other adversarial attacks on LLMs: hallucination and misinformation induction, denial of service and resource exhaustion, watermark removal, attacks on LLM-generated-text detectors and on code LLMs.</td>
+		<td class="l wrap-cell"><a href="/awesome-adv-ml/llm-pai-fl/groups/martin-t-vechev/">Martin T. Vechev group</a> (3), <a href="/awesome-adv-ml/llm-pai-fl/groups/yang-liu/">Yang Liu group</a> (2), <a href="/awesome-adv-ml/llm-pai-fl/groups/kwok-yan-lam/">Kwok-Yan Lam group</a> (2), <a href="/awesome-adv-ml/llm-pai-fl/groups/kai-chen/">Kai Chen group</a> (2), <a href="/awesome-adv-ml/llm-pai-fl/groups/tianwei-zhang/">Tianwei Zhang group</a> (2), <a href="/awesome-adv-ml/llm-pai-fl/groups/bryan-hooi/">Bryan Hooi group</a> (2), <a href="/awesome-adv-ml/llm-pai-fl/groups/xiaodan-zhu/">Xiaodan Zhu group</a> (2), <a href="/awesome-adv-ml/llm-pai-fl/groups/rene-vidal/">René Vidal group</a> (2), <a href="/awesome-adv-ml/llm-pai-fl/groups/min-yen-kan/">Min-Yen Kan group</a> (2), <a href="/awesome-adv-ml/llm-pai-fl/groups/xiyang-hu/">Xiyang Hu group</a> (2)</td>
+		<td class="total good">102</td>
+	</tr>
+	<tr data-area="llm">
+		<td class="l">LLM</td>
+		<td class="l"><a href="/awesome-adv-ml/llm-pai-fl/topics/optimization/">Optimization-based jailbreaks</a></td>
+		<td class="l wrap-cell">White-box and transfer jailbreaks found by optimizing the input: adversarial suffixes (GCG and its successors), gradient and discrete token search, embedding-space and soft-prompt attacks.</td>
+		<td class="l wrap-cell"><a href="/awesome-adv-ml/llm-pai-fl/groups/stephan-gunnemann/">Data Analytics and Machine Learning</a> (3), <a href="/awesome-adv-ml/llm-pai-fl/groups/minlie-huang/">Conversational AI Group</a> (2), <a href="/awesome-adv-ml/llm-pai-fl/groups/somesh-jha/">Somesh Jha group</a> (2), <a href="/awesome-adv-ml/llm-pai-fl/groups/maksym-andriushchenko/">Maksym Andriushchenko group</a> (2), <a href="/awesome-adv-ml/llm-pai-fl/groups/yuandong-tian/">Yuandong Tian group</a> (2), <a href="/awesome-adv-ml/llm-pai-fl/groups/chuan-guo/">Chuan Guo group</a> (2), <a href="/awesome-adv-ml/llm-pai-fl/groups/david-a-wagner/">David A. Wagner group</a> (2)</td>
+		<td class="total good">91</td>
+	</tr>
+	<tr data-area="llm">
+		<td class="l">LLM</td>
+		<td class="l"><a href="/awesome-adv-ml/llm-pai-fl/topics/finetuning/">Fine-tuning &amp; weight attacks</a></td>
+		<td class="l wrap-cell">Removing or bypassing safety through the weights: harmful fine-tuning, fine-tuning APIs, refusal-direction ablation, model editing and decoding-time attacks.</td>
+		<td class="l wrap-cell"><a href="/awesome-adv-ml/llm-pai-fl/groups/tsung-yi-ho/">Tsung-Yi Ho group</a> (4), <a href="/awesome-adv-ml/llm-pai-fl/groups/owain-evans/">Truthful AI</a> (4), <a href="/awesome-adv-ml/llm-pai-fl/groups/dawn-song/">Dawn Song group</a> (3), <a href="/awesome-adv-ml/llm-pai-fl/groups/prateek-mittal/">Prateek Mittal group</a> (3)</td>
+		<td class="total good">83</td>
+	</tr>
+	<tr data-area="llm">
+		<td class="l">LLM</td>
+		<td class="l"><a href="/awesome-adv-ml/llm-pai-fl/topics/formal/">Threat models &amp; formal definitions</a></td>
+		<td class="l wrap-cell">Papers whose main contribution is to define an attack: formal threat models and attack objectives, theory of why attacks succeed, impossibility and provable-vulnerability results, and taxonomies that fix what counts as a successful attack.</td>
+		<td class="l wrap-cell"><a href="/awesome-adv-ml/llm-pai-fl/groups/peter-kairouz/">Peter Kairouz group</a> (2), <a href="/awesome-adv-ml/llm-pai-fl/groups/jinyuan-jia/">Jinyuan Jia group</a> (1), <a href="/awesome-adv-ml/llm-pai-fl/groups/neil-zhenqiang-gong/">Neil Zhenqiang Gong group</a> (1), <a href="/awesome-adv-ml/llm-pai-fl/groups/amnon-shashua/">Amnon Shashua group</a> (1), <a href="/awesome-adv-ml/llm-pai-fl/groups/emanuele-rodola/">Emanuele Rodolà group</a> (1), <a href="/awesome-adv-ml/llm-pai-fl/groups/karen-ullrich/">Karen Ullrich group</a> (1), <a href="/awesome-adv-ml/llm-pai-fl/groups/guy-n-rothblum/">Guy N. Rothblum group</a> (1), <a href="/awesome-adv-ml/llm-pai-fl/groups/jonas-geiping/">Jonas Geiping group</a> (1), <a href="/awesome-adv-ml/llm-pai-fl/groups/amin-karbasi/">Amin Karbasi group</a> (1), <a href="/awesome-adv-ml/llm-pai-fl/groups/manolis-zampetakis/">Manolis Zampetakis group</a> (1), <a href="/awesome-adv-ml/llm-pai-fl/groups/aleksandra-korolova/">Aleksandra Korolova group</a> (1), <a href="/awesome-adv-ml/llm-pai-fl/groups/jianfeng-gao/">Jianfeng Gao group</a> (1), <a href="/awesome-adv-ml/llm-pai-fl/groups/timothy-baldwin/">Timothy Baldwin group</a> (1), <a href="/awesome-adv-ml/llm-pai-fl/groups/aurelien-bellet/">Aurélien Bellet group</a> (1), <a href="/awesome-adv-ml/llm-pai-fl/groups/li-xiong/">Li Xiong group</a> (1), <a href="/awesome-adv-ml/llm-pai-fl/groups/boaz-barak/">Boaz Barak group</a> (1), <a href="/awesome-adv-ml/llm-pai-fl/groups/debdeep-mukhopadhyay/">Debdeep Mukhopadhyay group</a> (1), <a href="/awesome-adv-ml/llm-pai-fl/groups/haohan-wang/">Haohan Wang group</a> (1), <a href="/awesome-adv-ml/llm-pai-fl/groups/truyen-tran/">Truyen Tran group</a> (1), <a href="/awesome-adv-ml/llm-pai-fl/groups/jacob-steinhardt/">Jacob Steinhardt group</a> (1), <a href="/awesome-adv-ml/llm-pai-fl/groups/yongfeng-zhang/">Yongfeng Zhang group</a> (1), <a href="/awesome-adv-ml/llm-pai-fl/groups/ahmed-salem/">Ahmed Salem group</a> (1), <a href="/awesome-adv-ml/llm-pai-fl/groups/nils-lukas/">Nils Lukas group</a> (1), <a href="/awesome-adv-ml/llm-pai-fl/groups/santiago-zanella-beguelin/">Santiago Zanella-Béguelin group</a> (1), <a href="/awesome-adv-ml/llm-pai-fl/groups/bin-hu/">Bin Hu group</a> (1), <a href="/awesome-adv-ml/llm-pai-fl/groups/xu-sun/">Xu Sun group</a> (1)</td>
+		<td class="total good">64</td>
+	</tr>
+	<tr data-area="pai">
+		<td class="l">PAI</td>
+		<td class="l"><a href="/awesome-adv-ml/llm-pai-fl/topics/pai-camera/">Camera perception attacks</a></td>
+		<td class="l wrap-cell">Physical and digital adversarial examples against camera-based perception of autonomous vehicles, drones and robots: object, traffic-sign and lane detection, depth and optical-flow estimation, tracking, and latency attacks.</td>
+		<td class="l wrap-cell"><a href="/awesome-adv-ml/llm-pai-fl/groups/qi-alfred-chen/">Qi Alfred Chen group</a> (7), <a href="/awesome-adv-ml/llm-pai-fl/groups/yang-zhang/">TrustAIRLab</a> (3), <a href="/awesome-adv-ml/llm-pai-fl/groups/kaidi-xu/">Kaidi Xu group</a> (3)</td>
+		<td class="total good">31</td>
+	</tr>
+	<tr data-area="pai">
+		<td class="l">PAI</td>
+		<td class="l"><a href="/awesome-adv-ml/llm-pai-fl/topics/pai-robot/">Attacks on VLA models &amp; robot policies</a></td>
+		<td class="l wrap-cell">Adversarial patches, objects, lighting, viewpoints and sensor perturbations against vision-language-action models, embodied and navigation agents, imitation-learned and diffusion robot policies and grasping models.</td>
+		<td class="l wrap-cell"></td>
+		<td class="total good">23</td>
+	</tr>
+	<tr data-area="pai">
+		<td class="l">PAI</td>
+		<td class="l"><a href="/awesome-adv-ml/llm-pai-fl/topics/pai-lidar/">LiDAR, radar &amp; sensor-fusion attacks</a></td>
+		<td class="l wrap-cell">Spoofing, physical adversarial objects and removal attacks against learned LiDAR, radar and camera-LiDAR fusion perception.</td>
+		<td class="l wrap-cell"><a href="/awesome-adv-ml/llm-pai-fl/groups/qi-alfred-chen/">Qi Alfred Chen group</a> (5), <a href="/awesome-adv-ml/llm-pai-fl/groups/chaowei-xiao/">Safe And secure Foundation mOdel systems Lab</a> (5), <a href="/awesome-adv-ml/llm-pai-fl/groups/kui-ren/">Kui Ren group</a> (2)</td>
+		<td class="total good">20</td>
+	</tr>
+	<tr data-area="pai">
+		<td class="l">PAI</td>
+		<td class="l"><a href="/awesome-adv-ml/llm-pai-fl/topics/pai-prediction/">Prediction, planning &amp; localization attacks</a></td>
+		<td class="l wrap-cell">Attacks on learned trajectory prediction, planning, map construction, localization, odometry and place recognition, and on cooperative (V2X) perception.</td>
+		<td class="l wrap-cell"><a href="/awesome-adv-ml/llm-pai-fl/groups/kui-ren/">Kui Ren group</a> (2), <a href="/awesome-adv-ml/llm-pai-fl/groups/ming-li/">Ming Li group</a> (2)</td>
+		<td class="total good">13</td>
+	</tr>
+	<tr data-area="pai">
+		<td class="l">PAI</td>
+		<td class="l"><a href="/awesome-adv-ml/llm-pai-fl/topics/pai-backdoor/">Backdoors &amp; poisoning</a></td>
+		<td class="l wrap-cell">Backdoors and data poisoning of VLA models, embodied agents, driving perception and prediction models, and world models; the target is kept as a tag.</td>
+		<td class="l wrap-cell"><a href="/awesome-adv-ml/llm-pai-fl/groups/lan-zhang/">Lan Zhang group</a> (2), <a href="/awesome-adv-ml/llm-pai-fl/groups/xiaoyong-yuan/">Xiaoyong Yuan group</a> (2)</td>
+		<td class="total good">11</td>
+	</tr>
+	<tr data-area="pai">
+		<td class="l">PAI</td>
+		<td class="l"><a href="/awesome-adv-ml/llm-pai-fl/topics/pai-jailbreak/">Jailbreaks &amp; red teaming of embodied agents</a></td>
+		<td class="l wrap-cell">Jailbreaks, malicious instructions, red teaming and unsafe-action attacks on LLM- and VLM-controlled robots, VLA models and multi-robot systems.</td>
+		<td class="l wrap-cell"><a href="/awesome-adv-ml/llm-pai-fl/groups/furong-huang/">Furong Huang group</a> (2)</td>
+		<td class="total good">8</td>
+	</tr>
+	<tr data-area="pai">
+		<td class="l">PAI</td>
+		<td class="l"><a href="/awesome-adv-ml/llm-pai-fl/topics/pai-formal/">Physical-AI threat models &amp; formal definitions</a></td>
+		<td class="l wrap-cell">Papers whose main contribution is to define an attack on physical-AI models: formal threat models for robots, autonomous vehicles and world models, theory of why physical attacks succeed, provable limits.</td>
+		<td class="l wrap-cell"><a href="/awesome-adv-ml/llm-pai-fl/groups/furong-huang/">Furong Huang group</a> (1)</td>
+		<td class="total good">1</td>
+	</tr>
+	<tr data-area="pai">
+		<td class="l">PAI</td>
+		<td class="l"><a href="/awesome-adv-ml/llm-pai-fl/topics/pai-world/">JEPA &amp; world-model attacks</a></td>
+		<td class="l wrap-cell">Attacks on joint-embedding predictive architectures (I-JEPA, V-JEPA) and other learned world models used for perception and planning.</td>
+		<td class="l wrap-cell"></td>
+		<td class="total good">1</td>
+	</tr>
+	<tr data-area="fl">
+		<td class="l">FL</td>
+		<td class="l"><a href="/awesome-adv-ml/llm-pai-fl/topics/fl-inversion/">Gradient inversion &amp; data reconstruction</a></td>
+		<td class="l wrap-cell">Reconstruction of clients&#39; training data from shared gradients and model updates, by honest-but-curious or malicious servers (modified models, broken secure aggregation).</td>
+		<td class="l wrap-cell"><a href="/awesome-adv-ml/llm-pai-fl/groups/martin-t-vechev/">Martin T. Vechev group</a> (5), <a href="/awesome-adv-ml/llm-pai-fl/groups/jonas-geiping/">Jonas Geiping group</a> (4), <a href="/awesome-adv-ml/llm-pai-fl/groups/tom-goldstein/">Tom Goldstein group</a> (3), <a href="/awesome-adv-ml/llm-pai-fl/groups/saurabh-bagchi/">Saurabh Bagchi group</a> (3)</td>
+		<td class="total good">66</td>
+	</tr>
+	<tr data-area="fl">
+		<td class="l">FL</td>
+		<td class="l"><a href="/awesome-adv-ml/llm-pai-fl/topics/fl-backdoor/">Backdoors &amp; targeted poisoning</a></td>
+		<td class="l wrap-cell">Backdoors and targeted poisoning planted through client updates in federated, decentralized and multi-party learning.</td>
+		<td class="l wrap-cell"><a href="/awesome-adv-ml/llm-pai-fl/groups/shichao-pei/">Shichao Pei group</a> (2), <a href="/awesome-adv-ml/llm-pai-fl/groups/prateek-mittal/">Prateek Mittal group</a> (2), <a href="/awesome-adv-ml/llm-pai-fl/groups/jinyuan-jia/">Jinyuan Jia group</a> (2), <a href="/awesome-adv-ml/llm-pai-fl/groups/jinghui-chen/">Jinghui Chen group</a> (2), <a href="/awesome-adv-ml/llm-pai-fl/groups/haibing-guan/">Haibing Guan group</a> (2), <a href="/awesome-adv-ml/llm-pai-fl/groups/wei-wang-weiwang12/">Wei Wang group</a> (2), <a href="/awesome-adv-ml/llm-pai-fl/groups/tsung-yi-ho/">Tsung-Yi Ho group</a> (2), <a href="/awesome-adv-ml/llm-pai-fl/groups/jiale-zhang/">Jiale Zhang group</a> (2)</td>
+		<td class="total good">40</td>
+	</tr>
+	<tr data-area="fl">
+		<td class="l">FL</td>
+		<td class="l"><a href="/awesome-adv-ml/llm-pai-fl/topics/fl-poisoning/">Model poisoning &amp; Byzantine attacks</a></td>
+		<td class="l wrap-cell">Untargeted data and model poisoning by malicious clients, Byzantine attacks on aggregation and attacks that get around Byzantine-robust aggregators.</td>
+		<td class="l wrap-cell"><a href="/awesome-adv-ml/llm-pai-fl/groups/neil-zhenqiang-gong/">Neil Zhenqiang Gong group</a> (2), <a href="/awesome-adv-ml/llm-pai-fl/groups/kui-ren/">Kui Ren group</a> (2), <a href="/awesome-adv-ml/llm-pai-fl/groups/amir-houmansadr/">Amir Houmansadr group</a> (2), <a href="/awesome-adv-ml/llm-pai-fl/groups/leo-yu-zhang/">Leo Yu Zhang group</a> (2), <a href="/awesome-adv-ml/llm-pai-fl/groups/dejing-dou/">Dejing Dou group</a> (2), <a href="/awesome-adv-ml/llm-pai-fl/groups/suiyang-khoo/">Suiyang Khoo group</a> (2)</td>
+		<td class="total good">31</td>
+	</tr>
+	<tr data-area="fl">
+		<td class="l">FL</td>
+		<td class="l"><a href="/awesome-adv-ml/llm-pai-fl/topics/fl-inference/">Membership, property &amp; label inference</a></td>
+		<td class="l wrap-cell">Membership, property, attribute, label and source inference from updates or shared outputs in collaborative learning, and model stealing in federated settings.</td>
+		<td class="l wrap-cell"><a href="/awesome-adv-ml/llm-pai-fl/groups/yang-liu/">Yang Liu group</a> (2)</td>
+		<td class="total good">29</td>
+	</tr>
+	<tr data-area="fl">
+		<td class="l">FL</td>
+		<td class="l"><a href="/awesome-adv-ml/llm-pai-fl/topics/fl-split/">Split &amp; vertical FL attacks</a></td>
+		<td class="l wrap-cell">Any attack on split learning or vertical federated learning: label leakage, feature and data reconstruction, model hijacking, backdoors; the attack kind is kept as a tag.</td>
+		<td class="l wrap-cell"><a href="/awesome-adv-ml/llm-pai-fl/groups/yang-zhang/">TrustAIRLab</a> (2), <a href="/awesome-adv-ml/llm-pai-fl/groups/kwok-yan-lam/">Kwok-Yan Lam group</a> (2), <a href="/awesome-adv-ml/llm-pai-fl/groups/bo-li-34021/">Bo Li (HKUST) group</a> (2), <a href="/awesome-adv-ml/llm-pai-fl/groups/songze-li/">Songze Li group</a> (2), <a href="/awesome-adv-ml/llm-pai-fl/groups/peng-jiang/">Peng Jiang group</a> (2)</td>
+		<td class="total good">19</td>
+	</tr>
+	<tr data-area="fl">
+		<td class="l">FL</td>
+		<td class="l"><a href="/awesome-adv-ml/llm-pai-fl/topics/fl-formal/">FL threat models &amp; formal definitions</a></td>
+		<td class="l wrap-cell">Papers whose main contribution is to define an attack on federated or collaborative learning: formal threat models, provable poisoning and leakage results, impossibility of robust aggregation, Bayes-optimal adversaries.</td>
+		<td class="l wrap-cell"><a href="/awesome-adv-ml/llm-pai-fl/groups/martin-t-vechev/">Martin T. Vechev group</a> (2), <a href="/awesome-adv-ml/llm-pai-fl/groups/my-t-thai/">My T. Thai group</a> (1), <a href="/awesome-adv-ml/llm-pai-fl/groups/oscar-villemaud/">Oscar Villemaud group</a> (1), <a href="/awesome-adv-ml/llm-pai-fl/groups/shichao-pei/">Shichao Pei group</a> (1), <a href="/awesome-adv-ml/llm-pai-fl/groups/wei-wang-weiwang12/">Wei Wang group</a> (1), <a href="/awesome-adv-ml/llm-pai-fl/groups/ashish-gupta/">Ashish Gupta group</a> (1), <a href="/awesome-adv-ml/llm-pai-fl/groups/bo-li-34021/">Bo Li (HKUST) group</a> (1), <a href="/awesome-adv-ml/llm-pai-fl/groups/cong-wang/">Cong Wang group</a> (1), <a href="/awesome-adv-ml/llm-pai-fl/groups/dimitris-s-papailiopoulos/">Dimitris S. Papailiopoulos group</a> (1), <a href="/awesome-adv-ml/llm-pai-fl/groups/guolong-zheng/">Guolong Zheng group</a> (1), <a href="/awesome-adv-ml/llm-pai-fl/groups/jamie-hayes/">Jamie Hayes group</a> (1), <a href="/awesome-adv-ml/llm-pai-fl/groups/jin-liu/">Jin Liu group</a> (1), <a href="/awesome-adv-ml/llm-pai-fl/groups/jonas-geiping/">Jonas Geiping group</a> (1), <a href="/awesome-adv-ml/llm-pai-fl/groups/jungseul-ok/">Jungseul Ok group</a> (1), <a href="/awesome-adv-ml/llm-pai-fl/groups/matthew-b-blaschko/">Matthew B. Blaschko group</a> (1), <a href="/awesome-adv-ml/llm-pai-fl/groups/michael-moeller/">Michael Moeller group</a> (1), <a href="/awesome-adv-ml/llm-pai-fl/groups/min-yang/">Min Yang group</a> (1), <a href="/awesome-adv-ml/llm-pai-fl/groups/neil-zhenqiang-gong/">Neil Zhenqiang Gong group</a> (1), <a href="/awesome-adv-ml/llm-pai-fl/groups/alina-oprea/">Network and Distributed Systems Security (NDS2) Lab</a> (1), <a href="/awesome-adv-ml/llm-pai-fl/groups/shirui-pan/">Shirui Pan group</a> (1), <a href="/awesome-adv-ml/llm-pai-fl/groups/shuai-wang/">Shuai Wang group</a> (1), <a href="/awesome-adv-ml/llm-pai-fl/groups/songze-li/">Songze Li group</a> (1), <a href="/awesome-adv-ml/llm-pai-fl/groups/suiyang-khoo/">Suiyang Khoo group</a> (1), <a href="/awesome-adv-ml/llm-pai-fl/groups/tianqing-zhu/">Tianqing Zhu group</a> (1), <a href="/awesome-adv-ml/llm-pai-fl/groups/wenting-zheng/">Wenting Zheng group</a> (1), <a href="/awesome-adv-ml/llm-pai-fl/groups/yang-xiang/">Yang Xiang group</a> (1), <a href="/awesome-adv-ml/llm-pai-fl/groups/yuan-zhang/">Yuan Zhang group</a> (1), <a href="/awesome-adv-ml/llm-pai-fl/groups/zhemin-yang/">Zhemin Yang group</a> (1), <a href="/awesome-adv-ml/llm-pai-fl/groups/zizhan-zheng/">Zizhan Zheng group</a> (1)</td>
+		<td class="total good">18</td>
+	</tr>
+	<tr data-area="fl">
+		<td class="l">FL</td>
+		<td class="l"><a href="/awesome-adv-ml/llm-pai-fl/topics/fl-other/">Other federated-learning attacks</a></td>
+		<td class="l wrap-cell">Other attacks on collaborative learning: free-riding, contribution and incentive manipulation, fairness attacks, attacks on federated unlearning and competitive-advantage attacks.</td>
+		<td class="l wrap-cell"></td>
+		<td class="total good">11</td>
+	</tr>
+	</tbody>
+</table>
+</div>
+</div>
+</article>
+</main>
+<footer>
+	Data from <a href="https://dblp.org">dblp</a> (CC0), 2017&ndash;2026, built 2026-12-03.
+	<a href="/awesome-adv-ml/llm-pai-fl/about/">Sources and rules</a> &middot; <a href="https://github.com/dynaroars/awesome-adv-ml">Code and data</a>
+</footer>
+<script src="/awesome-adv-ml/site.js?v=ec36abd782" defer></script>
+</body>
+</html>

@@ -1,0 +1,1078 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Red teaming &amp; attack benchmarks | Awesome Adv-ML</title>
+	<link rel="icon" href="/awesome-adv-ml/favicon.svg" type="image/svg+xml">
+	<script>try { var t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+	<link rel="stylesheet" type="text/css" href="/awesome-adv-ml/style.css?v=70cf5d9ca2">
+	<meta name="description" content="Red teaming & attack benchmarks: Automated red teaming, attack benchmarks and evaluation frameworks (HarmBench, JailbreakBench and the like), and large-scale studies of attacks in the wild. 103 papers at top venues.">
+	<link rel="canonical" href="https://roars.dev/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/">
+	<meta property="og:site_name" content="Awesome Adv-ML">
+	<meta property="og:title" content="Red teaming &amp; attack benchmarks">
+	<meta property="og:description" content="Red teaming & attack benchmarks: Automated red teaming, attack benchmarks and evaluation frameworks (HarmBench, JailbreakBench and the like), and large-scale studies of attacks in the wild. 103 papers at top venues.">
+	<meta property="og:url" content="https://roars.dev/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/">
+	<meta property="og:type" content="website">
+	<meta name="twitter:card" content="summary">
+	<meta name="robots" content="index, follow">
+</head>
+<body>
+<nav>
+	<span class="lang">
+<span class="area-view" role="group" aria-label="Areas shown"><span class="group-label">Areas:</span><a class="chip" href="/awesome-adv-ml/vlm-drl-pai-fl/topics/" aria-pressed="true" title="Hide LLM attacks">LLM</a><a class="chip" href="/awesome-adv-ml/llm-drl-pai-fl/topics/redteam/" aria-pressed="true" title="Hide VLM attacks">VLM</a><a class="chip" href="/awesome-adv-ml/llm-vlm-pai-fl/topics/redteam/" aria-pressed="true" title="Hide DRL attacks">DRL</a><a class="chip" href="/awesome-adv-ml/topics/redteam/" aria-pressed="false" title="Show T2I attacks">T2I</a><a class="chip" href="/awesome-adv-ml/llm-vlm-drl-fl/topics/redteam/" aria-pressed="true" title="Hide PAI attacks">PAI</a><a class="chip" href="/awesome-adv-ml/llm-vlm-drl-pai/topics/redteam/" aria-pressed="true" title="Hide FL attacks">FL</a>
+</span>
+<button class="theme" type="button" title="Switch light and dark mode" aria-label="Switch light and dark mode">🌙</button></span>
+	<a class="site" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/"><img class="site-logo" src="/awesome-adv-ml/favicon.svg" alt="" width="22" height="22">Awesome Adv-ML</a>
+	<span class="links">
+	<a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/">Groups</a>
+	<a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/" class="current">Topics</a>
+	<a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/papers/">Papers</a>
+	<a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/">Conferences</a>
+	<a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/about/">About</a>
+	</span>
+</nav>
+<main>
+<header><h1>Red teaming &amp; attack benchmarks</h1></header>
+<article>
+
+<p>Automated red teaming, attack benchmarks and evaluation frameworks (HarmBench, JailbreakBench and the like), and large-scale studies of attacks in the wild.</p>
+<p>167 attack papers in this topic.</p>
+<div class="fig-row clear">
+<figure>
+<svg class="chart" viewBox="0 0 640 400" role="img" aria-label="Red teaming &amp; attack benchmarks: attack papers per year by field"><defs><pattern id="pat-hash" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 3H6M3 0V6" class="pat-line"/></pattern><pattern id="pat-stripe" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V6" class="pat-line"/></pattern></defs><g class="key" data-series="ar-ml pat-hash" tabindex="0"><rect class="key-hit" x="31" y="3" width="36.8" height="18"/><rect class="ar-ml pat-hash" x="34" y="6" width="12" height="12"/><rect class="pat" x="34" y="6" width="12" height="12" fill="url(#pat-hash)"/><text x="52" y="16">ML</text></g><g class="key" data-series="ar-nlp" tabindex="0"><rect class="key-hit" x="73.8" y="3" width="43.2" height="18"/><rect class="ar-nlp" x="76.8" y="6" width="12" height="12"/><text x="94.8" y="16">NLP</text></g><g class="key" data-series="ar-sec" tabindex="0"><rect class="key-hit" x="123.0" y="3" width="43.2" height="18"/><rect class="ar-sec" x="126.0" y="6" width="12" height="12"/><text x="144.0" y="16">Sec</text></g><g class="key" data-series="ar-ai pat-stripe" tabindex="0"><rect class="key-hit" x="172.2" y="3" width="36.8" height="18"/><rect class="ar-ai pat-stripe" x="175.2" y="6" width="12" height="12"/><rect class="pat" x="175.2" y="6" width="12" height="12" fill="url(#pat-stripe)"/><text x="193.2" y="16">AI</text></g><g class="key" data-series="ar-cv" tabindex="0"><rect class="key-hit" x="215.0" y="3" width="36.8" height="18"/><rect class="ar-cv" x="218.0" y="6" width="12" height="12"/><text x="236.0" y="16">CV</text></g><g class="key" data-series="ar-se" tabindex="0"><rect class="key-hit" x="257.8" y="3" width="36.8" height="18"/><rect class="ar-se" x="260.8" y="6" width="12" height="12"/><text x="278.8" y="16">SE</text></g><g class="key" data-series="ar-ro" tabindex="0"><rect class="key-hit" x="300.6" y="3" width="43.2" height="18"/><rect class="ar-ro" x="303.6" y="6" width="12" height="12"/><text x="321.6" y="16">Rob</text></g><line class="axis" x1="34" y1="376.0" x2="630" y2="376.0"/><text x="28" y="380.0" text-anchor="end">0</text><line class="grid" x1="34" y1="307.6" x2="630" y2="307.6"/><text x="28" y="311.6" text-anchor="end">20</text><line class="grid" x1="34" y1="239.2" x2="630" y2="239.2"/><text x="28" y="243.2" text-anchor="end">40</text><line class="grid" x1="34" y1="170.8" x2="630" y2="170.8"/><text x="28" y="174.8" text-anchor="end">60</text><line class="grid" x1="34" y1="102.4" x2="630" y2="102.4"/><text x="28" y="106.4" text-anchor="end">80</text><line class="grid" x1="34" y1="34.0" x2="630" y2="34.0"/><text x="28" y="38.0" text-anchor="end">100</text><text x="63.8" y="393" text-anchor="middle">2017</text><text x="123.4" y="393" text-anchor="middle">2018</text><text x="183.0" y="393" text-anchor="middle">2019</text><text x="242.6" y="393" text-anchor="middle">2020</text><text x="302.2" y="393" text-anchor="middle">2021</text><rect class="ar-nlp seg" x="346.8" y="372.6" width="30.0" height="3.4"><title>2022, NLP: 1 papers</title></rect><rect class="ar-sec seg" x="346.8" y="369.2" width="30.0" height="3.4"><title>2022, Sec: 1 papers</title></rect><text class="value" x="361.8" y="364.2" text-anchor="middle">2</text><text x="361.8" y="393" text-anchor="middle">2022</text><rect class="ar-nlp seg" x="406.4" y="369.2" width="30.0" height="6.8"><title>2023, NLP: 2 papers</title></rect><text class="value" x="421.4" y="364.2" text-anchor="middle">2</text><text x="421.4" y="393" text-anchor="middle">2023</text><rect class="ar-ml pat-hash seg" x="466.0" y="358.9" width="30.0" height="17.1"><title>2024, ML: 5 papers</title></rect><rect class="pat" x="466.0" y="358.9" width="30.0" height="17.1" fill="url(#pat-hash)"/><rect class="ar-nlp seg" x="466.0" y="335.0" width="30.0" height="23.9"><title>2024, NLP: 7 papers</title></rect><rect class="ar-sec seg" x="466.0" y="317.9" width="30.0" height="17.1"><title>2024, Sec: 5 papers</title></rect><rect class="ar-se seg" x="466.0" y="311.0" width="30.0" height="6.8"><title>2024, SE: 2 papers</title></rect><text class="value" x="481.0" y="306.0" text-anchor="middle">19</text><text x="481.0" y="393" text-anchor="middle">2024</text><rect class="ar-ml pat-hash seg" x="525.6" y="317.9" width="30.0" height="58.1"><title>2025, ML: 17 papers</title></rect><rect class="pat" x="525.6" y="317.9" width="30.0" height="58.1" fill="url(#pat-hash)"/><rect class="ar-nlp seg" x="525.6" y="256.3" width="30.0" height="61.6"><title>2025, NLP: 18 papers</title></rect><rect class="ar-sec seg" x="525.6" y="235.8" width="30.0" height="20.5"><title>2025, Sec: 6 papers</title></rect><rect class="ar-ai pat-stripe seg" x="525.6" y="228.9" width="30.0" height="6.8"><title>2025, AI: 2 papers</title></rect><rect class="pat" x="525.6" y="228.9" width="30.0" height="6.8" fill="url(#pat-stripe)"/><rect class="ar-se seg" x="525.6" y="218.7" width="30.0" height="10.3"><title>2025, SE: 3 papers</title></rect><text class="value" x="540.6" y="213.7" text-anchor="middle">46</text><text x="540.6" y="393" text-anchor="middle">2025</text><rect class="ar-ml pat-hash seg" x="585.2" y="187.9" width="30.0" height="188.1"><title>2026, ML: 55 papers</title></rect><rect class="pat" x="585.2" y="187.9" width="30.0" height="188.1" fill="url(#pat-hash)"/><rect class="ar-nlp seg" x="585.2" y="109.2" width="30.0" height="78.7"><title>2026, NLP: 23 papers</title></rect><rect class="ar-sec seg" x="585.2" y="68.2" width="30.0" height="41.0"><title>2026, Sec: 12 papers</title></rect><rect class="ar-ai pat-stripe seg" x="585.2" y="61.4" width="30.0" height="6.8"><title>2026, AI: 2 papers</title></rect><rect class="pat" x="585.2" y="61.4" width="30.0" height="6.8" fill="url(#pat-stripe)"/><rect class="ar-se seg" x="585.2" y="40.8" width="30.0" height="20.5"><title>2026, SE: 6 papers</title></rect><text class="value" x="600.2" y="35.8" text-anchor="middle">98</text><text x="600.2" y="393" text-anchor="middle">2026</text></svg>
+<figcaption>Papers per year, by CSRankings field.</figcaption>
+</figure>
+<figure>
+<svg class="chart pie" viewBox="0 0 640 400" role="img" aria-label="Red teaming &amp; attack benchmarks: attack papers of the leading groups"><a class="pie-item pie-g0" href="../../groups/dawn-song/" aria-label="Dawn Song group: 5 papers (5%)"><path class="slice" d="M320,200 L320.0,60.0 A140,140 0 0 1 359.4,65.7 Z"><title>Dawn Song group: 5 papers (5%)</title></path><polyline class="leader" points="340.2,59.4 480.0,43.6 490.0,43.6"/><rect class="pie-hit" x="494.0" y="36.1" width="200" height="15.0"/><text class="pie-label" text-anchor="start"><tspan x="494.0" y="47.6">Dawn Song group <tspan class="value">5 (5%)</tspan></tspan></text></a><a class="pie-item pie-g1" href="../../groups/bo-li/" aria-label="Secure Learning Lab: 4 papers (4%)"><path class="slice" d="M320,200 L359.4,65.7 A140,140 0 0 1 388.8,78.1 Z"><title>Secure Learning Lab: 4 papers (4%)</title></path><polyline class="leader" points="375.3,69.2 480.0,58.6 490.0,58.6"/><rect class="pie-hit" x="494.0" y="51.1" width="200" height="15.0"/><text class="pie-label" text-anchor="start"><tspan x="494.0" y="62.6">Secure Learning Lab <tspan class="value">4 (4%)</tspan></tspan></text></a><a class="pie-item pie-g2" href="../../groups/yang-zhang/" aria-label="TrustAIRLab: 3 papers (3%)"><path class="slice" d="M320,200 L388.8,78.1 A140,140 0 0 1 408.6,91.6 Z"><title>TrustAIRLab: 3 papers (3%)</title></path><polyline class="leader" points="400.2,82.8 480.0,73.6 490.0,73.6"/><rect class="pie-hit" x="494.0" y="66.1" width="200" height="15.0"/><text class="pie-label" text-anchor="start"><tspan x="494.0" y="77.6">TrustAIRLab <tspan class="value">3 (3%)</tspan></tspan></text></a><a class="pie-item pie-g3" href="../../groups/florian-tramer/" aria-label="SPY Lab: 3 papers (3%)"><path class="slice" d="M320,200 L408.6,91.6 A140,140 0 0 1 425.8,108.3 Z"><title>SPY Lab: 3 papers (3%)</title></path><polyline class="leader" points="419.0,98.2 480.0,88.6 490.0,88.6"/><rect class="pie-hit" x="494.0" y="81.1" width="200" height="15.0"/><text class="pie-label" text-anchor="start"><tspan x="494.0" y="92.6">SPY Lab <tspan class="value">3 (3%)</tspan></tspan></text></a><a class="pie-item pie-g4" href="../../groups/matt-fredrikson/" aria-label="Matt Fredrikson group: 3 papers (3%)"><path class="slice" d="M320,200 L425.8,108.3 A140,140 0 0 1 439.9,127.7 Z"><title>Matt Fredrikson group: 3 papers (3%)</title></path><polyline class="leader" points="434.9,116.5 480.0,107.1 490.0,107.1"/><rect class="pie-hit" x="494.0" y="99.6" width="200" height="15.0"/><text class="pie-label" text-anchor="start"><tspan x="494.0" y="111.1">Matt Fredrikson group <tspan class="value">3 (3%)</tspan></tspan></text></a><a class="pie-item pie-g5" href="../../groups/yarin-gal/" aria-label="Yarin Gal group: 3 papers (3%)"><path class="slice" d="M320,200 L439.9,127.7 A140,140 0 0 1 450.5,149.2 Z"><title>Yarin Gal group: 3 papers (3%)</title></path><polyline class="leader" points="447.4,137.3 480.0,130.3 490.0,130.3"/><rect class="pie-hit" x="494.0" y="122.8" width="200" height="15.0"/><text class="pie-label" text-anchor="start"><tspan x="494.0" y="134.3">Yarin Gal group <tspan class="value">3 (3%)</tspan></tspan></text></a><a class="pie-item pie-g6" href="../../groups/yang-liu/" aria-label="Yang Liu group: 2 papers (2%)"><path class="slice" d="M320,200 L450.5,149.2 A140,140 0 0 1 455.4,164.4 Z"><title>Yang Liu group: 2 papers (2%)</title></path><polyline class="leader" points="455.1,156.1 480.0,151.2 490.0,151.2"/><rect class="pie-hit" x="494.0" y="143.7" width="200" height="15.0"/><text class="pie-label" text-anchor="start"><tspan x="494.0" y="155.2">Yang Liu group <tspan class="value">2 (2%)</tspan></tspan></text></a><a class="pie-item pie-g7" href="../../groups/xiangyu-zhang/" aria-label="Xiangyu Zhang group: 2 papers (2%)"><path class="slice" d="M320,200 L455.4,164.4 A140,140 0 0 1 458.6,180.1 Z"><title>Xiangyu Zhang group: 2 papers (2%)</title></path><polyline class="leader" points="459.2,171.8 480.0,168.6 490.0,168.6"/><rect class="pie-hit" x="494.0" y="161.1" width="200" height="15.0"/><text class="pie-label" text-anchor="start"><tspan x="494.0" y="172.6">Xiangyu Zhang group <tspan class="value">2 (2%)</tspan></tspan></text></a><a class="pie-item pie-g8" href="../../groups/kwok-yan-lam/" aria-label="Kwok-Yan Lam group: 2 papers (2%)"><path class="slice" d="M320,200 L458.6,180.1 A140,140 0 0 1 459.9,196.0 Z"><title>Kwok-Yan Lam group: 2 papers (2%)</title></path><polyline class="leader" points="461.5,187.8 480.0,186.5 490.0,186.5"/><rect class="pie-hit" x="494.0" y="179.0" width="200" height="15.0"/><text class="pie-label" text-anchor="start"><tspan x="494.0" y="190.5">Kwok-Yan Lam group <tspan class="value">2 (2%)</tspan></tspan></text></a><a class="pie-item pie-g9" href="../../groups/stephan-gunnemann/" aria-label="Data Analytics and Machine Learning: 2 papers (2%)"><path class="slice" d="M320,200 L459.9,196.0 A140,140 0 0 1 459.5,212.0 Z"><title>Data Analytics and Machine Learning: 2 papers (2%)</title></path><polyline class="leader" points="461.9,204.1 480.0,207.5 490.0,207.5"/><rect class="pie-hit" x="494.0" y="194.0" width="200" height="27.0"/><text class="pie-label" text-anchor="start"><tspan x="494.0" y="205.5">Data Analytics and Machine</tspan><tspan x="494.0" y="217.5">Learning <tspan class="value">2 (2%)</tspan></tspan></text></a><a class="pie-item pie-rest" href="../" aria-label="Other groups: 81 papers (74%)"><path class="slice" d="M320,200 L459.5,212.0 A140,140 0 1 1 320.0,60.0 Z"><title>Other groups: 81 papers (74%)</title></path><polyline class="leader" points="215.4,296.0 160.0,306.8 150.0,306.8"/><rect class="pie-hit" x="-54.0" y="299.3" width="200" height="15.0"/><text class="pie-label" text-anchor="end"><tspan x="146.0" y="310.8">Other groups <tspan class="value">81 (74%)</tspan></tspan></text></a></svg>
+<figcaption>Papers by leading group, largest first (clockwise from the top).</figcaption>
+</figure>
+</div>
+<div class="fig-row">
+<div>
+<h2>Leading researchers</h2>
+<ol><li><a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/bo-li/">Bo Li</a> <span class="note">(Secure Learning Lab)</span>: 3</li><li><a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/yang-zhang/">Michael Backes</a> <span class="note">(TrustAIRLab)</span>: 3</li><li><a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/yang-zhang/">Yang Zhang</a> <span class="note">(TrustAIRLab)</span>: 3</li><li><a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/dawn-song/">Dawn Song</a> <span class="note">(Dawn Song group)</span>: 3</li><li><a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/yang-zhang/">Xinyue Shen</a> <span class="note">(TrustAIRLab)</span>: 3</li><li><a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/dawn-song/">Yoshua Bengio</a> <span class="note">(Dawn Song group)</span>: 3</li><li><a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/florian-tramer/">Florian Tramèr</a> <span class="note">(SPY Lab)</span>: 2</li><li><a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/maksym-andriushchenko/">Maksym Andriushchenko</a> <span class="note">(Maksym Andriushchenko group)</span>: 2</li><li><a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/yang-liu/">Yihao Huang</a> <span class="note">(Yang Liu group)</span>: 2</li><li><a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/yang-zhang/">Yun Shen</a> <span class="note">(TrustAIRLab)</span>: 2</li></ol>
+</div>
+<div>
+<h2>Leading groups</h2>
+<ol><li><a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/dawn-song/">Dawn Song group</a>: 5</li><li><a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/bo-li/">Secure Learning Lab</a>: 4</li><li><a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/yang-zhang/">TrustAIRLab</a>: 3</li><li><a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/florian-tramer/">SPY Lab</a>: 3</li><li><a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/matt-fredrikson/">Matt Fredrikson group</a>: 3</li><li><a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/yarin-gal/">Yarin Gal group</a>: 3</li><li><a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/yang-liu/">Yang Liu group</a>: 2</li><li><a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/xiangyu-zhang/">Xiangyu Zhang group</a>: 2</li><li><a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/kwok-yan-lam/">Kwok-Yan Lam group</a>: 2</li><li><a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/stephan-gunnemann/">Data Analytics and Machine Learning</a>: 2</li></ol>
+</div>
+</div>
+<h2>Papers</h2>
+
+<p class="table-tools"><span class="graph-view aw-view" role="group" aria-label="Papers shown" data-for="paper-ul"><button type="button" data-a="0" aria-pressed="true">All papers (167)</button><button type="button" data-a="1" aria-pressed="false" title="Papers the conference chose for an oral, a spotlight or a highlight">Oral, spotlight or highlight 🎉 (7)</button></span><span class="graph-view sort-view" role="group" aria-label="Order" data-for="paper-ul"><button type="button" data-s="d" aria-pressed="true">Newest</button><button type="button" data-s="c" aria-pressed="false">Most cited</button></span></p>
+<ul class="papers" id="paper-ul">
+	<li id="smith2026inter" data-c="0" data-d="202612">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/neurips/"><span class="tag accepted">NeurIPS 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/injection/"><span class="tag own">Prompt injection &amp; agent attacks</span></a>
+		<a href="https://openreview.net/forum?id=ziYeGq8OOt">Inter-Agent Influence: Evaluating Persuasion, Deception and Coercion in Multi-Agent Systems</a> <span class="note">(<a href="https://arxiv.org/abs/2611.04556">arXiv</a>)</span> <span class="note cites">&middot; 0 citations</span>
+		<br><span class="authors">Chandler Smith, Qi Guo, Cecilia E Tilli, Sophia Hatz, David Demitri Africa, Patricia Paskov, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/yarin-gal/">Christian Schroeder de Witt</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/philip-torr/">Philip Torr</a>, Lewis Hammond</span>
+	</li>
+	<li id="wu2026jailbound" data-c="0" data-d="202612">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/neurips/"><span class="tag accepted">NeurIPS 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/optimization/"><span class="tag own">Optimization-based jailbreaks</span></a>
+		<a href="https://openreview.net/forum?id=MkFYo6dOiL">JailBound: FOL-Guided Jailbreak Evaluation for Exploring LLM Behavioral Boundaries</a> <span class="note">(<a href="https://arxiv.org/abs/2611.07530">arXiv</a>)</span> <span class="note cites">&middot; 0 citations</span>
+		<br><span class="authors">Fazong Wu, Xin Wang, Ming Yang, Zhenyong Zhang, Xiaoming Wu</span>
+	</li>
+	<li id="helm2026jailbreak" data-c="0" data-d="202612">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/neurips/"><span class="tag accepted">NeurIPS 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://openreview.net/forum?id=OVDc1PePIP">Jailbreak susceptibility prediction and mitigation via the behavioral geometry of models</a> <span class="note">(<a href="https://arxiv.org/abs/2605.26409">arXiv</a>)</span> <span class="note cites">&middot; 0 citations</span>
+		<br><span class="authors">Hayden Helm, Xiaodong Liu, Weiwei Yang</span>
+	</li>
+	<li id="zhang2026litmus" data-aw data-c="10" data-d="202612">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/neurips/"><span class="tag accepted">NeurIPS 2026</span></a> <span class="tag other">oral</span> 🎉
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/injection/"><span class="tag own">Prompt injection &amp; agent attacks</span></a>
+		<a href="https://openreview.net/forum?id=iCXoa3VMy0">LITMUS: Benchmarking Behavioral Jailbreaks of LLM Agents in Real OS Environments</a> <span class="note">(<a href="https://arxiv.org/abs/2605.10779">arXiv</a>)</span> <span class="note cites">&middot; 10 citations</span>
+		<br><span class="authors">Chiyu Zhang, Lu Zhou, Xiaogang Xu, Huiqin Yang, Bendong Jiang, Xiaolei Zhang, Yiran Zhao, Ruyi Chen, Jiafei Wu, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/kwok-yan-lam/">Liming Fang</a>, Zhe Liu</span>
+	</li>
+	<li id="huang2026stress" data-c="0" data-d="202612">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/neurips/"><span class="tag accepted">NeurIPS 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/other/"><span class="tag own">Other attacks</span></a>
+		<a href="https://openreview.net/forum?id=747gaY76Ke">Stress Testing Chain-of-Thought Monitoring Against Covert Misalignment</a> <span class="note">(<a href="https://arxiv.org/abs/2611.07586">arXiv</a>)</span> <span class="note cites">&middot; 0 citations</span>
+		<br><span class="authors">Yao Huang, Yifan Wang, Yitong Sun, Yichi Zhang, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/yinpeng-dong/">Yinpeng Dong</a></span>
+	</li>
+	<li id="wang2026systematic" data-c="2" data-d="202612">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/neurips/"><span class="tag accepted">NeurIPS 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://openreview.net/forum?id=pIEAacruEN">Systematic Scaling Analysis of Jailbreak Attacks in Large Language Models</a> <span class="note">(<a href="https://arxiv.org/abs/2603.11149">arXiv</a>)</span> <span class="note cites">&middot; 2 citations</span>
+		<br><span class="authors">Xiangwen Wang, Ananth Balashankar, Varun Chandrasekaran</span>
+	</li>
+	<li id="belaire2026there" data-c="-1" data-d="202612">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/neurips/"><span class="tag accepted">NeurIPS 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/blackbox/"><span class="tag own">Black-box &amp; LLM-driven jailbreaks</span></a>
+		<a href="https://openreview.net/forum?id=MgRh8Pu9er">There are Levels to It: Red Teaming LLMs with Hierarchical Reinforcement Learning</a>
+		<br><span class="authors">Roman Belaire, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/arunesh-sinha/">Arunesh Sinha</a>, Pradeep Varakantham</span>
+	</li>
+	<li id="ying2026delegated" data-c="0" data-d="202611">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/emnlp/"><span class="tag accepted">EMNLP 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/injection/"><span class="tag own">Prompt injection &amp; agent attacks</span></a>
+		<a href="https://dblp.org/rec/conf/emnlp/YingYLZLL26">Delegated Misalignment: How Multi-Agent Structures Amplify LLM Safety Risks</a> <span class="note cites">&middot; 0 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/quanchen-zou/">Zonghao Ying</a>, Jiaqi Yan, Huize Luo, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/quanchen-zou/">Quanchen Zou</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/dacheng-tao/">Aishan Liu</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/xianglong-liu/">Xianglong Liu</a></span>
+	</li>
+	<li id="lee2026t" data-c="9" data-d="202611">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/emnlp/"><span class="tag accepted">EMNLP 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/injection/"><span class="tag own">Prompt injection &amp; agent attacks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/blackbox/"><span class="tag own">Black-box &amp; LLM-driven jailbreaks</span></a>
+		<a href="https://dblp.org/rec/conf/emnlp/LeePCALH26">T-MAP: Red-Teaming LLM Agents with Trajectory-aware Evolutionary Search</a> <span class="note cites">&middot; 9 citations</span>
+		<br><span class="authors">Hyomin Lee, Sangwoo Park, Yumin Choi, Sohyun An, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/sung-ju-hwang/">Seanie Lee</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/sung-ju-hwang/">Sung Ju Hwang</a></span>
+	</li>
+	<li id="he2026jailbreakscope" data-c="0" data-d="202608">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/uss/"><span class="tag accepted">USENIX Security 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://dblp.org/rec/conf/uss/HeWCXZWZ26">JailbreakScope: Interpreting Jailbreak Mechanism through Representation and Circuit Analyses</a> <span class="note cites">&middot; 0 citations</span>
+		<br><span class="authors">Zeqing He, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/kui-ren/">Zhibo Wang</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/zhixuan-chu/">Zhixuan Chu</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/kui-ren/">Huiyu Xu</a>, Wenhui Zhang, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/kui-ren/">Qinglong Wang</a>, Rui Zheng</span>
+	</li>
+	<li id="liu2026quantifying" data-c="2" data-d="202608">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/uss/"><span class="tag accepted">USENIX Security 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://dblp.org/rec/conf/uss/LiuHYCXHHZHSGW26">Quantifying Large Language Model Attacks Through the Lens of Model Cognition</a> <span class="note cites">&middot; 2 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/xiuming-liu/">Xiuming Liu</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/chaoxiang-he/">Chaoxiang He</a>, Xuanran Yu, Jichen Chai, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/feiyue-xu/">Feiyue Xu</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/sheng-hang/">Sheng Hang</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/hanqing-hu/">Hanqing Hu</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/bin-benjamin-zhu/">Bin Benjamin Zhu</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/hongsheng-hu/">Hongsheng Hu</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/shifeng-sun/">Shifeng Sun</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/dawu-gu/">Dawu Gu</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/shuo-wang/">Shuo Wang</a></span>
+	</li>
+	<li id="nasr2026attacker" data-c="244" data-d="202608">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/uss/"><span class="tag accepted">USENIX Security 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/optimization/"><span class="tag own">Optimization-based jailbreaks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/injection/"><span class="tag own">Prompt injection &amp; agent attacks</span></a>
+		<a href="https://dblp.org/rec/conf/uss/NasrCSSHIPSCSTX26">The Attacker Moves Second: Stronger Adaptive Attacks Bypass Defenses Against LLM Jailbreaks and Prompt Injections</a> <span class="note">(<a href="https://arxiv.org/abs/2510.09023">arXiv</a>)</span> <span class="note cites">&middot; 244 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/milad-nasr/">Milad Nasr</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/nicholas-carlini/">Nicholas Carlini</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/chawin-sitawarin/">Chawin Sitawarin</a>, Sander V. Schulhoff, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/jamie-hayes/">Jamie Hayes</a>, Michael Ilie, Juliette Pluto, Shuang Song, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/alina-oprea/">Harsh Chaudhari</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/jamie-hayes/">Ilia Shumailov</a>, Abhradeep Guha Thakurta, Kai Yuanqing Xiao, Andreas Terzis, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/florian-tramer/">Florian Tramèr</a></span>
+	</li>
+	<li id="schwinn2026coin" data-c="29" data-d="202607">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/icml/"><span class="tag accepted">ICML 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://openreview.net/forum?id=RgnoWsmYBM">A Coin Flip for Safety: LLM Judges Fail to Reliably Measure Adversarial Robustness</a> <span class="note">(<a href="https://arxiv.org/abs/2603.06594">arXiv</a>)</span> <span class="note cites">&middot; 29 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/stephan-gunnemann/">Leo Schwinn</a>, Moritz Ladenburger, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/stephan-gunnemann/">Tim Beyer</a>, Mehrnaz Mofakhami, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/stephan-gunnemann/">Gauthier Gidel</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/stephan-gunnemann/">Stephan Günnemann</a></span>
+	</li>
+	<li id="yun2026active" data-c="-1" data-d="202607">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/icml/"><span class="tag accepted">ICML 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://openreview.net/forum?id=IBGRi5HkB4">Active Attacks: Red-teaming LLMs via Adaptive Environments</a>
+		<br><span class="authors">Taeyoung Yun, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/dawn-song/">Pierre-Luc St-Charles</a>, Jinkyoo Park, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/dawn-song/">Yoshua Bengio</a>, Minsu Kim</span>
+	</li>
+	<li id="song2026anchor" data-c="2" data-d="202607">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/icml/"><span class="tag accepted">ICML 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/blackbox/"><span class="tag own">Black-box &amp; LLM-driven jailbreaks</span></a>
+		<a href="https://openreview.net/forum?id=YqTodSrPPB">ANCHOR: Automated Alignment Auditing for CLI Agents on Real-World Harm</a> <span class="note">(<a href="https://arxiv.org/abs/2607.10455">arXiv</a>)</span> <span class="note cites">&middot; 2 citations</span>
+		<br><span class="authors">Kefan Song, Yanjun Qi</span>
+	</li>
+	<li id="fang2026jailbreak" data-aw data-c="6" data-d="202607">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/icml/"><span class="tag accepted">ICML 2026</span></a> <span class="tag other">oral</span> 🎉
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://openreview.net/forum?id=BSi2mfMDsx">Jailbreak Foundry: From Papers to Runnable Attacks for Reproducible Benchmarking</a> <span class="note">(<a href="https://arxiv.org/abs/2602.24009">arXiv</a>)</span> <span class="note cites">&middot; 6 citations</span>
+		<br><span class="authors">Zhicheng Fang, Jingjie Zheng, Chenxu Fu, Wei Xu</span>
+	</li>
+	<li id="song2026multibreak" data-c="19" data-d="202607">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/icml/"><span class="tag accepted">ICML 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/blackbox/"><span class="tag own">Black-box &amp; LLM-driven jailbreaks</span></a>
+		<a href="https://openreview.net/forum?id=WR1IcmCjbl">MultiBreak: A Scalable and Diverse Multi-turn Jailbreak Benchmark for Evaluating LLM Safety</a> <span class="note">(<a href="https://arxiv.org/abs/2605.01687">arXiv</a>)</span> <span class="note cites">&middot; 19 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/jianfeng-gao/">Jialin Song</a>, Xiaodong Liu, Weiwei Yang, Wuyang Chen, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/jianfeng-gao/">Mingqian Feng</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/jianfeng-gao/">Xuekai Zhu</a>, Jianfeng Gao</span>
+	</li>
+	<li id="yang2026profiling" data-c="0" data-d="202607">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/icml/"><span class="tag accepted">ICML 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/blackbox/"><span class="tag own">Black-box &amp; LLM-driven jailbreaks</span></a>
+		<a href="https://openreview.net/forum?id=MC5rKHKnzX">Profiling the Irrational Agent: Cognitive Modeling of LLM Behaviors in Sequential Jailbreaks</a> <span class="note cites">&middot; 0 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/songlin-hu/">Xikang Yang</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/songlin-hu/">Biyu Zhou</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/songlin-hu/">Xuehai Tang</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/songlin-hu/">Jizhong Han</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/songlin-hu/">Songlin Hu</a></span>
+	</li>
+	<li id="tiwari2026reward" data-c="16" data-d="202607">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/icml/"><span class="tag accepted">ICML 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/optimization/"><span class="tag own">Optimization-based jailbreaks</span></a>
+		<a href="https://openreview.net/forum?id=phHnze3Nfm">Reward Under Attack: Analyzing the Robustness and Hackability of Process Reward Models</a> <span class="note">(<a href="https://arxiv.org/abs/2603.06621">arXiv</a>)</span> <span class="note cites">&middot; 16 citations</span>
+		<br><span class="authors">Rishabh Tiwari, Aditya Tomar, Udbhav Bamba, Monishwaran Maheswaran, Heng Yang, Michael Mahoney, Kurt Keutzer, Amir Gholaminejad</span>
+	</li>
+	<li id="dong2026safesearch" data-c="-1" data-d="202607">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/icml/"><span class="tag accepted">ICML 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/injection/"><span class="tag own">Prompt injection &amp; agent attacks</span></a>
+		<a href="https://openreview.net/forum?id=95VVL0TJNH">SafeSearch: Automated Red-Teaming of LLM-Based Search Agents</a>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/han-qiu/">Jianshuo Dong</a>, Sheng Guo, Hao Wang, Xun Chen, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/shiyu-liang/">Zhuotao Liu</a>, Tianwei Zhang, Ke Xu, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/minlie-huang/">Minlie Huang</a>, Han Qiu</span>
+	</li>
+	<li id="chen2026scam2prompt" data-c="3" data-d="202607">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/icml/"><span class="tag accepted">ICML 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/backdoor/"><span class="tag own">Backdoors &amp; poisoning</span></a>
+		<a href="https://openreview.net/forum?id=jEQQBE30m1">Scam2Prompt: A Scalable Framework for Auditing Malicious Scam Endpoints in Production LLMs</a> <span class="note">(<a href="https://arxiv.org/abs/2509.02372">arXiv</a>)</span> <span class="note cites">&middot; 3 citations</span>
+		<br><span class="authors">Zhiyang Chen, Tara Saba, Xun Deng, Xujie Si, Fan Long</span>
+	</li>
+	<li id="kwon2026stable" data-aw data-c="3" data-d="202607">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/icml/"><span class="tag accepted">ICML 2026</span></a> <span class="tag other">spotlight</span> 🎉
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://openreview.net/forum?id=OyPE1ganBR">Stable-GFlowNet: Toward Diverse and Robust LLM Red-Teaming via Contrastive Trajectory Balance</a> <span class="note">(<a href="https://arxiv.org/abs/2605.00553">arXiv</a>)</span> <span class="note cites">&middot; 3 citations</span>
+		<br><span class="authors">Minchan Kwon, Sung Hyun Baek, Minseo Kim, Jaemyung Yu, Dongyoon Han, Junmo Kim</span>
+	</li>
+	<li id="li2026unsafer" data-c="40" data-d="202607">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/icml/"><span class="tag accepted">ICML 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/injection/"><span class="tag own">Prompt injection &amp; agent attacks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/blackbox/"><span class="tag own">Black-box &amp; LLM-driven jailbreaks</span></a>
+		<a href="https://openreview.net/forum?id=iSuqYRmG4A">Unsafer in Many Turns: Benchmarking and Defending Multi-Turn Safety Risks in Tool-Using Agents</a> <span class="note">(<a href="https://arxiv.org/abs/2602.13379">arXiv</a>)</span> <span class="note cites">&middot; 40 citations</span>
+		<br><span class="authors">Xu Li, Simon Yu, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/bo-li/">Minzhou Pan</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/dawn-song/">Yiyou Sun</a>, Bo Li, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/dawn-song/">Dawn Song</a>, Xue Lin, Weiyan Shi</span>
+	</li>
+	<li id="jones2026when" data-c="22" data-d="202607">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/icml/"><span class="tag accepted">ICML 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/injection/"><span class="tag own">Prompt injection &amp; agent attacks</span></a>
+		<a href="https://openreview.net/forum?id=PbXNvEE0jA">When Benign Inputs Lead to Severe Harms: Eliciting Unsafe Unintended Behaviors of Computer-Use Agents</a> <span class="note">(<a href="https://arxiv.org/abs/2602.08235">arXiv</a>)</span> <span class="note cites">&middot; 22 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/huan-sun/">Jaylen Jones</a>, Zhehao Zhang, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/huan-sun/">Yuting Ning</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/huan-sun/">Eric Fosler-Lussier</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/dawn-song/">Pierre-Luc St-Charles</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/dawn-song/">Yoshua Bengio</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/dawn-song/">Dawn Song</a>, Yu Su, Huan Sun</span>
+	</li>
+	<li id="ou2026when" data-c="5" data-d="202607">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/icml/"><span class="tag accepted">ICML 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/injection/"><span class="tag own">Prompt injection &amp; agent attacks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/blackbox/"><span class="tag own">Black-box &amp; LLM-driven jailbreaks</span></a>
+		<a href="https://openreview.net/forum?id=CUURF3uF5M">When Search Goes Wrong: Red-Teaming Web-Augmented Large Language Models</a> <span class="note">(<a href="https://arxiv.org/abs/2510.09689">arXiv</a>)</span> <span class="note cites">&middot; 5 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/kwok-yan-lam/">Haoran Ou</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/kwok-yan-lam/">Kangjie Chen</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/kwok-yan-lam/">Xingshuo Han</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/kwok-yan-lam/">Gelei Deng</a>, Jie Zhang, Han Qiu, Tianwei Zhang, Kwok Yan Lam</span>
+	</li>
+	<li id="zymet2026adaptive" data-c="4" data-d="202607">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/acl/"><span class="tag accepted">ACL 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/blackbox/"><span class="tag own">Black-box &amp; LLM-driven jailbreaks</span></a>
+		<a href="https://doi.org/10.18653/v1/2026.acl-long.2174">Adaptive Instruction Composition for Automated LLM Red-Teaming</a> <span class="note cites">&middot; 4 citations</span>
+		<br><span class="authors">Jesse Zymet, Andy Luo, Swapnil Shinde, Sahil Wadhwa, Emily Chen</span>
+	</li>
+	<li id="liang2026ares" data-c="2" data-d="202607">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/acl/"><span class="tag accepted">ACL 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://doi.org/10.18653/v1/2026.acl-long.1985">ARES: Adaptive Red-Teaming and End-to-End Repair of Policy-Reward System</a> <span class="note cites">&middot; 2 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/kai-wei-chang/">Jiacheng Liang</a>, Yao Ma, Tharindu Kumarage, Satyapriya Krishna, Rahul Gupta, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/kai-wei-chang/">Kai-Wei Chang</a>, Aram Galstyan, Charith Peris</span>
+	</li>
+	<li id="zhao2026evaluating" data-c="12" data-d="202607">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/acl/"><span class="tag accepted">ACL 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/blackbox/"><span class="tag own">Black-box &amp; LLM-driven jailbreaks</span></a>
+		<a href="https://doi.org/10.18653/v1/2026.acl-long.1412">Evaluating Answer Leakage Robustness of LLM Tutors against Adversarial Student Attacks</a> <span class="note cites">&middot; 12 citations</span>
+		<br><span class="authors">Jin Zhao, Marta Knezevic, Tanja Käser</span>
+	</li>
+	<li id="kim2026hardbench" data-c="0" data-d="202607">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/acl/"><span class="tag accepted">ACL 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/blackbox/"><span class="tag own">Black-box &amp; LLM-driven jailbreaks</span></a>
+		<a href="https://doi.org/10.18653/v1/2026.acl-long.1893">HarDBench: A Benchmark for Draft-Based Co-Authoring Jailbreak Attacks for Safe Human-LLM Collaborative Writing</a> <span class="note cites">&middot; 0 citations</span>
+		<br><span class="authors">Euntae Kim, Soomin Han, Buru Chang</span>
+	</li>
+	<li id="hu2026jailbreak" data-c="4" data-d="202607">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/acl/"><span class="tag accepted">ACL 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/blackbox/"><span class="tag own">Black-box &amp; LLM-driven jailbreaks</span></a>
+		<a href="https://doi.org/10.18653/v1/2026.acl-long.2167">Jailbreak-Zero: A Path to Pareto Optimal Red Teaming for Large Language Models</a> <span class="note cites">&middot; 4 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/matt-fredrikson/">Kai Hu</a>, Abhinav Aggarwal, Mehran Khodabandeh, David Zhang, Eric Hsin, Li Chen, Ankit Jain, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/matt-fredrikson/">Matt Fredrikson</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/akash-bharadwaj/">Akash Bharadwaj</a></span>
+	</li>
+	<li id="cheng2026learning" data-c="11" data-d="202607">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/acl/"><span class="tag accepted">ACL 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/blackbox/"><span class="tag own">Black-box &amp; LLM-driven jailbreaks</span></a>
+		<a href="https://doi.org/10.18653/v1/2026.acl-long.1903">Learning to Conceal Risk: Controllable Multi-turn Red Teaming for LLMs in the Financial Domain</a> <span class="note cites">&middot; 11 citations</span>
+		<br><span class="authors">Gang Cheng, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/haohan-wang/">Haibo Jin</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/xiaoyong-yuan/">Wenbin Zhang</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/haohan-wang/">Haohan Wang</a>, Jun Zhuang</span>
+	</li>
+	<li id="geng2026piarena" data-c="30" data-d="202607">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/acl/"><span class="tag accepted">ACL 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/injection/"><span class="tag own">Prompt injection &amp; agent attacks</span></a>
+		<a href="https://doi.org/10.18653/v1/2026.acl-long.1533">PIArena: A Platform for Prompt Injection Evaluation</a> <span class="note cites">&middot; 30 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/jinyuan-jia/">Runpeng Geng</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/xiangyu-zhang/">Chenlong Yin</a>, Yanting Wang, Ying Chen, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/jinyuan-jia/">Jinyuan Jia</a></span>
+	</li>
+	<li id="chen2026red" data-c="11" data-d="202607">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/acl/"><span class="tag accepted">ACL 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://doi.org/10.18653/v1/2026.acl-long.1034">Red Teaming Large Reasoning Models</a> <span class="note cites">&middot; 11 citations</span>
+		<br><span class="authors">Jiawei Chen, Yang Yang, Chao Yu, Yu Tian, Zhi Cao, Xue Yang, Linghao Li, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/yinpeng-dong/">Hang Su</a>, Zhaoxia Yin</span>
+	</li>
+	<li id="ziakas2026red" data-c="10" data-d="202607">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/acl/"><span class="tag accepted">ACL 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://doi.org/10.18653/v1/2026.acl-long.2156">Red-Bandit: Test-Time Adaptation for LLM Red-Teaming via Bandit-Guided LoRA Experts</a> <span class="note cites">&middot; 10 citations</span>
+		<br><span class="authors">Christos Ziakas, Nicholas Loo, Nishita Jain, Alessandra Russo</span>
+	</li>
+	<li id="mo2026redcoder" data-c="15" data-d="202607">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/acl/"><span class="tag accepted">ACL 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/other/"><span class="tag own">Other attacks</span></a>
+		<a href="https://doi.org/10.18653/v1/2026.acl-long.1531">RedCoder: Automated Multi-Turn Red Teaming for Code LLMs</a> <span class="note cites">&middot; 15 citations</span>
+		<br><span class="authors">Wenjie Jacky Mo, Qin Liu, Xiaofei Wen, Dongwon Jung, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/muhao-chen/">Hadi Askari</a>, Wenxuan Zhou, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/muhao-chen/">Zhe Zhao</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/muhao-chen/">Muhao Chen</a></span>
+	</li>
+	<li id="zheng2026stealthgraph" data-c="4" data-d="202607">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/acl/"><span class="tag accepted">ACL 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/blackbox/"><span class="tag own">Black-box &amp; LLM-driven jailbreaks</span></a>
+		<a href="https://doi.org/10.18653/v1/2026.acl-long.295">StealthGraph: Exposing Domain-Specific Risks in LLMs through Knowledge-Graph-Guided Harmful Prompt Generation</a> <span class="note cites">&middot; 4 citations</span>
+		<br><span class="authors">Huawei Zheng, Xinqi Jiang, Sen Yang, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/shouling-ji/">Shouling Ji</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/shouling-ji/">Yingcai Wu</a>, Dazhen Deng</span>
+	</li>
+	<li id="kavathekar2026tamas" data-c="50" data-d="202607">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/acl/"><span class="tag accepted">ACL 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/injection/"><span class="tag own">Prompt injection &amp; agent attacks</span></a>
+		<a href="https://doi.org/10.18653/v1/2026.acl-long.1442">TAMAS: Benchmarking Adversarial Risks in Multi-Agent LLM Systems</a> <span class="note cites">&middot; 50 citations</span>
+		<br><span class="authors">Ishan Kavathekar, Hemang Jain, Ameya Rathod, Ponnurangam Kumaraguru, Tanuja Ganu</span>
+	</li>
+	<li id="ma2026when" data-c="5" data-d="202607">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/acl/"><span class="tag accepted">ACL 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://doi.org/10.18653/v1/2026.acl-long.1123">When Efficiency Meets Safety: A Benchmark Security Analysis of KV Cache Compression in Large Language Models</a> <span class="note cites">&middot; 5 citations</span>
+		<br><span class="authors">Xiaoxiao Ma, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/min-zhang/">Kuofeng Gao</a>, Zeyi Lu, Wenxi Jiang, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/min-zhang/">Hao Fang</a>, Hao Wu, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/min-zhang/">Bin Chen</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/min-zhang/">Shu-Tao Xia</a></span>
+	</li>
+	<li id="guo2026when" data-c="13" data-d="202607">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/acl/"><span class="tag accepted">ACL 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://doi.org/10.18653/v1/2026.acl-long.1260">When Personalization Legitimizes Risks: Uncovering Safety Vulnerabilities in Personalized Dialogue Agents</a> <span class="note cites">&middot; 13 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/jiahe-guo/">Jiahe Guo</a>, Xiangran Guo, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/yulin-hu/">Yulin Hu</a>, Zimo Long, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/xingyu-sui/">Xingyu Sui</a>, Xuda Zhi, Yongbo Huang, Hao He, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/weixiang-zhao/">Weixiang Zhao</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/yanyan-zhao/">Yanyan Zhao</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/bing-qin/">Bing Qin</a></span>
+	</li>
+	<li id="yuan2026red" data-c="2" data-d="202607">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/fse/"><span class="tag accepted">FSE 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/blackbox/"><span class="tag own">Black-box &amp; LLM-driven jailbreaks</span></a>
+		<a href="https://doi.org/10.1145/3808204">Red Teaming LLMs via Linguistic-Aware Fuzzing</a> <span class="note cites">&middot; 2 citations</span>
+		<br><span class="authors">Shuai Yuan, Nian Luo, Jingling Sun, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/yang-liu/">Yihao Huang</a>, Chengyu Zhang</span>
+	</li>
+	<li id="yan2026cast" data-c="1" data-d="202607">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/issta/"><span class="tag accepted">ISSTA 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/blackbox/"><span class="tag own">Black-box &amp; LLM-driven jailbreaks</span></a>
+		<a href="https://conf.researchr.org/track/issta-2026/issta-2026-research-papers">CAST: A Compiler-Based Framework for Systematically Testing LLM Compositional Safety</a> <span class="note cites">&middot; 1 citation</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/ruqi-zhang/">Lu Yan</a>, Zhuo Zhang, Xiangzhe Xu, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/xiangyu-zhang/">Shengwei An</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/xiangyu-zhang/">Guangyu Shen</a>, Zhou Xuan, Xuan Chen, Xiangyu Zhang</span>
+	</li>
+	<li id="shao2026datura" data-c="1" data-d="202607">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/issta/"><span class="tag accepted">ISSTA 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/injection/"><span class="tag own">Prompt injection &amp; agent attacks</span></a>
+		<a href="https://conf.researchr.org/track/issta-2026/issta-2026-research-papers">Datura: Progressive Red Teaming Testing for Tool Invocation Chain in LLM Agents</a> <span class="note cites">&middot; 1 citation</span>
+		<br><span class="authors">Yuchen Shao, Ziqun Bao, Yuheng Huang, Yuling Shi, Mingyu Weng, Yiwen Sun, Long Yang, Lei Ma, Ting Su, Chengcheng Wan</span>
+	</li>
+	<li id="xu2026sok" data-c="10" data-d="202605">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/sp/"><span class="tag accepted">S&amp;P 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://doi.org/10.1109/sp63933.2026.00107">SoK: Robustness in Large Language Models against Jailbreak Attacks</a> <span class="note cites">&middot; 10 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/feiyue-xu/">Feiyue Xu</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/hongsheng-hu/">Hongsheng Hu</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/chaoxiang-he/">Chaoxiang He</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/sheng-hang/">Sheng Hang</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/hanqing-hu/">Hanqing Hu</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/xiuming-liu/">Xiuming Liu</a>, Yubo Zhao, Zhengyan Zhou, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/bin-benjamin-zhu/">Bin Benjamin Zhu</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/shifeng-sun/">Shifeng Sun</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/dawu-gu/">Dawu Gu</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/shuo-wang/">Shuo Wang</a></span>
+	</li>
+	<li id="li2026a2asecbench" data-c="14" data-d="202604">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/iclr/"><span class="tag accepted">ICLR 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/injection/"><span class="tag own">Prompt injection &amp; agent attacks</span></a>
+		<a href="https://dblp.org/rec/conf/iclr/LiCZZGX26">A2ASecBench: A Protocol-Aware Security Benchmark for Agent-to-Agent Multi-Agent Systems</a> <span class="note cites">&middot; 14 citations</span>
+		<br><span class="authors">Tianhao Li, Chuangxin Chu, Yujia Zheng, Bohan Zhang, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/neil-zhenqiang-gong/">Neil Zhenqiang Gong</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/chaowei-xiao/">Chaowei Xiao</a></span>
+	</li>
+	<li id="liu2026auto" data-c="20" data-d="202604">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/iclr/"><span class="tag accepted">ICLR 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/blackbox/"><span class="tag own">Black-box &amp; LLM-driven jailbreaks</span></a>
+		<a href="https://dblp.org/rec/conf/iclr/LiuZLZWLHHS26">Auto-RT: Automatic Jailbreak Strategy Exploration for Red-Teaming Large Language Models</a> <span class="note">(<a href="https://arxiv.org/abs/2501.01830">arXiv</a>)</span> <span class="note cites">&middot; 20 citations</span>
+		<br><span class="authors">Yanjiang Liu, Shuheng Zhou, Yaojie Lu, Huijia Zhu, Weiqiang Wang, Hongyu Lin, Ben He, Xianpei Han, Le Sun</span>
+	</li>
+	<li id="kim2026cage" data-c="4" data-d="202604">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/iclr/"><span class="tag accepted">ICLR 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://dblp.org/rec/conf/iclr/KimLKKK26">CAGE: A Framework for Culturally Adaptive Red-Teaming Benchmark Generation</a> <span class="note">(<a href="https://arxiv.org/abs/2602.20170">arXiv</a>)</span> <span class="note cites">&middot; 4 citations</span>
+		<br><span class="authors">Chaeyun Kim, YongTaek Lim, Kihyun Kim, Junghwan Kim, Minwoo Kim</span>
+	</li>
+	<li id="panfilov2026capability" data-c="10" data-d="202604">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/iclr/"><span class="tag accepted">ICLR 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/blackbox/"><span class="tag own">Black-box &amp; LLM-driven jailbreaks</span></a>
+		<a href="https://dblp.org/rec/conf/iclr/PanfilovKAG26">Capability-Based Scaling Trends for LLM-Based Red-Teaming</a> <span class="note">(<a href="https://arxiv.org/abs/2505.20162">arXiv</a>)</span> <span class="note cites">&middot; 10 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/jonas-geiping/">Alexander Panfilov</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/amin-karbasi/">Paul Kassianik</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/maksym-andriushchenko/">Maksym Andriushchenko</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/jonas-geiping/">Jonas Geiping</a></span>
+	</li>
+	<li id="huang2026guidedbench" data-c="26" data-d="202604">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/iclr/"><span class="tag accepted">ICLR 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://dblp.org/rec/conf/iclr/HuangWLWW26">GuidedBench: Measuring and Mitigating the Evaluation Discrepancies of In-the-wild LLM Jailbreak Methods</a> <span class="note">(<a href="https://arxiv.org/abs/2502.16903">arXiv</a>)</span> <span class="note cites">&middot; 26 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/shuai-wang/">Ruixuan Huang</a>, Xunguang Wang, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/shuai-wang/">Zongjie Li</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/shuai-wang/">Daoyuan Wu</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/shuai-wang/">Shuai Wang</a></span>
+	</li>
+	<li id="angell2026jailbreak" data-c="13" data-d="202604">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/iclr/"><span class="tag accepted">ICLR 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/optimization/"><span class="tag own">Optimization-based jailbreaks</span></a>
+		<a href="https://dblp.org/rec/conf/iclr/AngellBH26">Jailbreak Transferability Emerges from Shared Representations</a> <span class="note">(<a href="https://arxiv.org/abs/2506.12913">arXiv</a>)</span> <span class="note cites">&middot; 13 citations</span>
+		<br><span class="authors">Rico Angell, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/jannik-brinkmann/">Jannik Brinkmann</a>, He He</span>
+	</li>
+	<li id="kaneko2026jailnewsbench" data-c="10" data-d="202604">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/iclr/"><span class="tag accepted">ICLR 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/blackbox/"><span class="tag own">Black-box &amp; LLM-driven jailbreaks</span></a>
+		<a href="https://dblp.org/rec/conf/iclr/KanekoNB26">JailNewsBench: Multi-Lingual and Regional Benchmark for Fake News Generation under Jailbreak Attacks</a> <span class="note">(<a href="https://arxiv.org/abs/2603.01291">arXiv</a>)</span> <span class="note cites">&middot; 10 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/timothy-baldwin/">Masahiro Kaneko</a>, Ayana Niwa, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/timothy-baldwin/">Timothy Baldwin</a></span>
+	</li>
+	<li id="zong2026mcp" data-c="47" data-d="202604">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/iclr/"><span class="tag accepted">ICLR 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/injection/"><span class="tag own">Prompt injection &amp; agent attacks</span></a>
+		<a href="https://dblp.org/rec/conf/iclr/ZongSWLY26">MCP-SafetyBench: A Benchmark for Safety Evaluation of Large Language Models with Real-World MCP Servers</a> <span class="note">(<a href="https://arxiv.org/abs/2512.15163">arXiv</a>)</span> <span class="note cites">&middot; 47 citations</span>
+		<br><span class="authors">Xuanjun Zong, Zhiqi Shen, Lei Wang, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/yu-qiao/">Yunshi Lan</a>, Chao Yang</span>
+	</li>
+	<li id="vijayvargiya2026openagentsafety" data-c="122" data-d="202604">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/iclr/"><span class="tag accepted">ICLR 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/injection/"><span class="tag own">Prompt injection &amp; agent attacks</span></a>
+		<a href="https://dblp.org/rec/conf/iclr/VijayvargiyaSZW26">OpenAgentSafety: A Comprehensive Framework For Evaluating Real-World AI Agent Safety</a> <span class="note">(<a href="https://arxiv.org/abs/2507.06134">arXiv</a>)</span> <span class="note cites">&middot; 122 citations</span>
+		<br><span class="authors">Sanidhya Vijayvargiya, Aditya Bharat Soni, Xuhui Zhou, Zora Zhiruo Wang, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/maarten-sap/">Nouha Dziri</a>, Graham Neubig, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/maarten-sap/">Maarten Sap</a></span>
+	</li>
+	<li id="guo2026redcodeagent" data-c="22" data-d="202604">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/iclr/"><span class="tag accepted">ICLR 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/other/"><span class="tag own">Other attacks</span></a>
+		<a href="https://dblp.org/rec/conf/iclr/GuoXYCLDGSL26">RedCodeAgent: Automatic Red-teaming Agent against Diverse Code Agents</a> <span class="note">(<a href="https://arxiv.org/abs/2510.02609">arXiv</a>)</span> <span class="note cites">&middot; 22 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/bo-li/">Chengquan Guo</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/bo-li/">Chulin Xie</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/bo-li/">Yu Yang</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/bo-li/">Zhaorun Chen</a>, Zinan Lin, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/yarin-gal/">Xander Davies</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/yarin-gal/">Yarin Gal</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/dawn-song/">Dawn Song</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/bo-li/">Bo Li</a></span>
+	</li>
+	<li id="cao2026safedialbench" data-c="60" data-d="202604">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/iclr/"><span class="tag accepted">ICLR 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/blackbox/"><span class="tag own">Black-box &amp; LLM-driven jailbreaks</span></a>
+		<a href="https://dblp.org/rec/conf/iclr/CaoJWPBCFFLWYHG26">SafeDialBench: A Fine-Grained Safety Evaluation Benchmark for Large Language Models in Multi-Turn Dialogues with Diverse Jailbreak Attacks</a> <span class="note">(<a href="https://arxiv.org/abs/2502.11090">arXiv</a>)</span> <span class="note cites">&middot; 60 citations</span>
+		<br><span class="authors">Hongye Cao, Sijia Jing, Yanming Wang, Ziyue Peng, Zhixin Bai, Zhe Cao, Meng Fang, Fan Feng, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/yu-qiao/">Jiaheng Liu</a>, Boyan Wang, Tianpei Yang, Jing Huo, Yang Gao, Fanyu Meng, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/yangqiu-song/">Xi Yang</a>, Chao Deng, Junlan Feng</span>
+	</li>
+	<li id="pandey2026socialharmbench" data-c="10" data-d="202604">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/iclr/"><span class="tag accepted">ICLR 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://dblp.org/rec/conf/iclr/PandeySBJ26">SocialHarmBench: Revealing LLM Vulnerabilities to Socially Harmful Requests</a> <span class="note">(<a href="https://arxiv.org/abs/2510.04891">arXiv</a>)</span> <span class="note cites">&middot; 10 citations</span>
+		<br><span class="authors">Punya Syon Pandey, Hai Son Le, Devansh Bhardwaj, Zhijing Jin</span>
+	</li>
+	<li id="li2026time" data-c="8" data-d="202604">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/iclr/"><span class="tag accepted">ICLR 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://dblp.org/rec/conf/iclr/LiKP26">Time-To-Inconsistency: A Survival Analysis of Large Language Model Robustness to Adversarial Attacks</a> <span class="note">(<a href="https://arxiv.org/abs/2510.02712">arXiv</a>)</span> <span class="note cites">&middot; 8 citations</span>
+		<br><span class="authors">Yubo Li, Ramayya Krishnan, Rema Padman</span>
+	</li>
+	<li id="guo2026tree" data-c="14" data-d="202604">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/iclr/"><span class="tag accepted">ICLR 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/blackbox/"><span class="tag own">Black-box &amp; LLM-driven jailbreaks</span></a>
+		<a href="https://dblp.org/rec/conf/iclr/GuoOSBRR26">Tree-based Dialogue Reinforced Policy Optimization for Red-Teaming Attacks</a> <span class="note">(<a href="https://arxiv.org/abs/2510.02286">arXiv</a>)</span> <span class="note cites">&middot; 14 citations</span>
+		<br><span class="authors">Ruohao Guo, Afshin Oroojlooyjadid, Roshan Sridhar, Miguel Ballesteros, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/alan-ritter/">Alan Ritter</a>, Dan Roth</span>
+	</li>
+	<li id="zhang2026beyondb" data-c="0" data-d="202602">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/ndss/"><span class="tag accepted">NDSS 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/injection/"><span class="tag own">Prompt injection &amp; agent attacks</span></a>
+		<a href="https://dblp.org/rec/conf/ndss/ZhangCLYZSZ26">Beyond Jailbreak: Unveiling Risks in LLM Applications Arising from Blurred Capability Boundaries</a> <span class="note cites">&middot; 0 citations</span>
+		<br><span class="authors">Yunyi Zhang, Shibo Cui, Baojun Liu, Jingkai Yu, Min Zhang, Fan Shi, Han Zheng</span>
+	</li>
+	<li id="jiang2026eduguardbench" data-c="7" data-d="202601">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/aaai/"><span class="tag accepted">AAAI 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/blackbox/"><span class="tag own">Black-box &amp; LLM-driven jailbreaks</span></a>
+		<a href="https://doi.org/10.1609/aaai.v40i37.40399">EduGuardBench: A Holistic Benchmark for Evaluating the Pedagogical Fidelity and Adversarial Safety of LLMs as Simulated Teachers</a> <span class="note">(<a href="https://arxiv.org/abs/2511.06890">arXiv</a>)</span> <span class="note cites">&middot; 7 citations</span>
+		<br><span class="authors">Yilin Jiang, Mingzi Zhang, Xuanyu Yin, Sheng Jin, Suyu Lu, Zuocan Ying, Zengyi Yu, Xiangjie Kong</span>
+	</li>
+	<li id="jiang2026scenejaileval" data-c="4" data-d="202601">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/aaai/"><span class="tag accepted">AAAI 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://doi.org/10.1609/aaai.v40i42.40866">SceneJailEval: A Scenario-Adaptive Multi-Dimensional Framework for Jailbreak Evaluation</a> <span class="note cites">&middot; 4 citations</span>
+		<br><span class="authors">Lai Jiang, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/yuekang-li/">Yuekang Li</a>, Xiaohan Zhang, Youtao Ding, Li Pan</span>
+	</li>
+	<li id="zhou2025autoredteamer" data-c="83" data-d="202512">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/neurips/"><span class="tag accepted">NeurIPS 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/blackbox/"><span class="tag own">Black-box &amp; LLM-driven jailbreaks</span></a>
+		<a href="https://dblp.org/rec/conf/nips/ZhouWPCZYYKZL25">AutoRedTeamer: Autonomous Red Teaming with Lifelong Attack Integration</a> <span class="note cites">&middot; 83 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/haohan-wang/">Andy Zhou</a>, Kevin Wu, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/florian-tramer/">Francesco Pinto</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/bo-li/">Zhaorun Chen</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/peter-henderson/">Yi Zeng</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/bo-li/">Yu Yang</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/bo-li/">Shuang Yang</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/krishnamurthy-dj-dvijotham/">Sanmi Koyejo</a>, James Y. Zou, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/bo-li/">Bo Li</a></span>
+	</li>
+	<li id="cuevas2025anecdoctoring" data-c="4" data-d="202511">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/emnlp/"><span class="tag accepted">EMNLP 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/blackbox/"><span class="tag own">Black-box &amp; LLM-driven jailbreaks</span></a>
+		<a href="https://doi.org/10.18653/v1/2025.emnlp-main.964">Anecdoctoring: Automated Red-Teaming Across Language and Place</a> <span class="note cites">&middot; 4 citations</span>
+		<br><span class="authors">Alejandro Cuevas, Saloni Dash, Bharat Kumar Nayak, Dan Vann, Madeleine I. G. Daepp</span>
+	</li>
+	<li id="nakash2025effective" data-c="19" data-d="202511">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/emnlp/"><span class="tag accepted">EMNLP 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/injection/"><span class="tag own">Prompt injection &amp; agent attacks</span></a>
+		<a href="https://doi.org/10.18653/v1/2025.emnlp-main.114">Effective Red-Teaming of Policy-Adherent Agents</a> <span class="note cites">&middot; 19 citations</span>
+		<br><span class="authors">Itay Nakash, George Kour, Koren Lazar, Matan Vetzler, Guy Uziel, Ateret Anaby-Tavor</span>
+	</li>
+	<li id="chang2025keep" data-c="9" data-d="202511">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/emnlp/"><span class="tag accepted">EMNLP 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/injection/"><span class="tag own">Prompt injection &amp; agent attacks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/privacy/"><span class="tag own">Privacy &amp; extraction attacks</span></a>
+		<a href="https://doi.org/10.18653/v1/2025.emnlp-main.345">Keep Security! Benchmarking Security Policy Preservation in Large Language Model Contexts Against Indirect Attacks in Question Answering</a> <span class="note cites">&middot; 9 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/hwanhee-lee/">Hwan Chang</a>, Yumin Kim, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/hwanhee-lee/">Yonghyun Jun</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/hwanhee-lee/">Hwanhee Lee</a></span>
+	</li>
+	<li id="yan2025muse" data-c="20" data-d="202511">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/emnlp/"><span class="tag accepted">EMNLP 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/blackbox/"><span class="tag own">Black-box &amp; LLM-driven jailbreaks</span></a>
+		<a href="https://doi.org/10.18653/v1/2025.emnlp-main.1080">MUSE: MCTS-Driven Red Teaming Framework for Enhanced Multi-Turn Dialogue Safety in Large Language Models</a> <span class="note">(<a href="https://arxiv.org/abs/2509.14651">arXiv</a>)</span> <span class="note cites">&middot; 20 citations</span>
+		<br><span class="authors">Siyu Yan, Long Zeng, Xuecheng Wu, Chengcheng Han, Kongcheng Zhang, Chong Peng, Xuezhi Cao, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/xunliang-cai/">Xunliang Cai</a>, Chenjuan Guo</span>
+	</li>
+	<li id="han2025nullspace" data-c="2" data-d="202511">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/emnlp/"><span class="tag accepted">EMNLP 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://doi.org/10.18653/v1/2025.emnlp-main.1083">Nullspace Disentanglement for Red Teaming Language Models</a> <span class="note cites">&middot; 2 citations</span>
+		<br><span class="authors">Yi Han, Yuanxing Liu, Weinan Zhang, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/ting-liu/">Ting Liu</a></span>
+	</li>
+	<li id="chen2025refusal" data-c="3" data-d="202511">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/emnlp/"><span class="tag accepted">EMNLP 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://doi.org/10.18653/v1/2025.emnlp-main.49">Refusal-Aware Red Teaming: Exposing Inconsistency in Safety Evaluations</a> <span class="note cites">&middot; 3 citations</span>
+		<br><span class="authors">Yongkang Chen, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/jie-shi/">Xiaohu Du</a>, Xiaotian Zou, Chongyang Zhao, Huan Deng, Hu Li, Xiaohui Kuang</span>
+	</li>
+	<li id="hu2025toxicity" data-c="15" data-d="202511">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/emnlp/"><span class="tag accepted">EMNLP 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://doi.org/10.18653/v1/2025.emnlp-main.612">Toxicity Red-Teaming: Benchmarking LLM Safety in Singapore&#39;s Low-Resource Languages</a> <span class="note cites">&middot; 15 citations</span>
+		<br><span class="authors">Yujia Hu, Ming Shan Hee, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/xiuying-chen/">Preslav Nakov</a>, Roy Ka-Wei Lee</span>
+	</li>
+	<li id="tan2025coverage" data-c="5" data-d="202511">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/ase/"><span class="tag accepted">ASE 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/other/"><span class="tag own">Other attacks</span></a>
+		<a href="https://doi.org/10.1109/ase63991.2025.00086">Coverage-Based Harmfulness Testing for LLM Code Transformation</a> <span class="note cites">&middot; 5 citations</span>
+		<br><span class="authors">Honghao Tan, Haibo Wang, Diany Pressato, Yisen Xu, Shin Hwei Tan</span>
+	</li>
+	<li id="shen2025security" data-c="8" data-d="202511">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/ase/"><span class="tag accepted">ASE 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/injection/"><span class="tag own">Prompt injection &amp; agent attacks</span></a>
+		<a href="https://doi.org/10.1109/ase63991.2025.00053">Security Debt in LLM Agent Applications: A Measurement Study of Vulnerabilities and Mitigation Trade-offs</a> <span class="note cites">&middot; 8 citations</span>
+		<br><span class="authors">Zhuoxiang Shen, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/yuan-zhang/">Jiarun Dai</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/yuan-zhang/">Yuan Zhang</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/min-yang/">Min Yang</a></span>
+	</li>
+	<li id="luo2025unsafe" data-c="27" data-d="202508">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/uss/"><span class="tag accepted">USENIX Security 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/injection/"><span class="tag own">Prompt injection &amp; agent attacks</span></a>
+		<a href="https://dblp.org/rec/conf/uss/LuoPL0LZ025">Unsafe LLM-Based Search: Quantitative Analysis and Mitigation of Safety Risks in AI Web Search</a> <span class="note">(<a href="https://arxiv.org/abs/2502.04951">arXiv</a>)</span> <span class="note cites">&middot; 27 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/xinlei-he/">Zeren Luo</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/xinlei-he/">Zifan Peng</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/xinlei-he/">Yule Liu</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/xinlei-he/">Zhen Sun</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/xinlei-he/">Mingchen Li</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/xinlei-he/">Jingyi Zheng</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/xinlei-he/">Xinlei He</a></span>
+	</li>
+	<li id="pavlova2025automated" data-c="83" data-d="202507">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/icml/"><span class="tag accepted">ICML 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/blackbox/"><span class="tag own">Black-box &amp; LLM-driven jailbreaks</span></a>
+		<a href="https://dblp.org/rec/conf/icml/PavlovaBIABNFEG25">Automated Red Teaming with GOAT: the Generative Offensive Agent Tester</a> <span class="note">(<a href="https://arxiv.org/abs/2410.01606">arXiv</a>)</span> <span class="note cites">&middot; 83 citations</span>
+		<br><span class="authors">Maya Pavlova, Erik Brinkman, Krithika Iyer, Vítor Albiero, Joanna Bitton, Hailey Nguyen, Cristian Canton Ferrer, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/ivan-evtimov/">Ivan Evtimov</a>, Aaron Grattafiori</span>
+	</li>
+	<li id="pfister2025gandalf" data-c="26" data-d="202507">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/icml/"><span class="tag accepted">ICML 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/injection/"><span class="tag own">Prompt injection &amp; agent attacks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/formal/"><span class="tag own">Threat models &amp; formal definitions</span></a>
+		<a href="https://dblp.org/rec/conf/icml/PfisterV0ABBCDD25">Gandalf the Red: Adaptive Security for LLMs</a> <span class="note">(<a href="https://arxiv.org/abs/2501.07927">arXiv</a>)</span> <span class="note cites">&middot; 26 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/niklas-pfister/">Niklas Pfister</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/vaclav-volhejn/">Václav Volhejn</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/manuel-knott/">Manuel Knott</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/santiago-arias/">Santiago Arias</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/niklas-pfister/">Julia Bazinska</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/mykhailo-bichurin/">Mykhailo Bichurin</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/alan-y-commike/">Alan Y. Commike</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/janet-darling/">Janet Darling</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/peter-dienes/">Peter Dienes</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/matthew-fiedler/">Matthew Fiedler</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/david-haber/">David Haber</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/matthias-kraft/">Matthias Kraft</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/marco-lancini/">Marco Lancini</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/niklas-pfister/">Max Mathys</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/damian-pascual-ortiz/">Damián Pascual-Ortiz</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/jakub-podolak/">Jakub Podolak</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/adria-romero-lopez/">Adrià Romero-López</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/kyriacos-shiarlis/">Kyriacos Shiarlis</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/andreas-signer/">Andreas Signer</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/zsolt-terek/">Zsolt Terek</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/athanasios-theocharis/">Athanasios Theocharis</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/daniel-timbrell/">Daniel Timbrell</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/samuel-trautwein/">Samuel Trautwein</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/samuel-watts/">Samuel Watts</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/yun-han-wu/">Yun-Han Wu</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/niklas-pfister/">Mateo Rojas-Carulla</a></span>
+	</li>
+	<li id="tur2025safearena" data-c="-1" data-d="202507">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/icml/"><span class="tag accepted">ICML 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/injection/"><span class="tag own">Prompt injection &amp; agent attacks</span></a>
+		<a href="https://dblp.org/rec/conf/icml/TurMLZPDGSR25">SafeArena: Evaluating the Safety of Autonomous Web Agents</a>
+		<br><span class="authors">Ada Defne Tur, Nicholas Meade, Xing Han Lù, Alejandra Zambrano, Arkil Patel, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/esin-durmus/">Esin Durmus</a>, Spandana Gella, Karolina Stanczak, Siva Reddy</span>
+	</li>
+	<li id="nikolic2025jailbreak" data-aw data-c="36" data-d="202507">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/icml/"><span class="tag accepted">ICML 2025</span></a> <span class="tag other">spotlight</span> 🎉
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://dblp.org/rec/conf/icml/NikolicS0T25">The Jailbreak Tax: How Useful are Your Jailbreak Outputs?</a> <span class="note">(<a href="https://arxiv.org/abs/2504.10694">arXiv</a>)</span> <span class="note cites">&middot; 36 citations</span>
+		<br><span class="authors">Kristina Nikolic, Luze Sun, Jie Zhang, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/florian-tramer/">Florian Tramèr</a></span>
+	</li>
+	<li id="yoo2025code" data-c="68" data-d="202507">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/acl/"><span class="tag accepted">ACL 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/blackbox/"><span class="tag own">Black-box &amp; LLM-driven jailbreaks</span></a>
+		<a href="https://doi.org/10.18653/v1/2025.acl-long.657">Code-Switching Red-Teaming: LLM Evaluation for Safety and Multilingual Understanding</a> <span class="note cites">&middot; 68 citations</span>
+		<br><span class="authors">Haneul Yoo, Yongjin Yang, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/hwaran-lee/">Hwaran Lee</a></span>
+	</li>
+	<li id="zugecova2025evaluation" data-c="41" data-d="202507">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/acl/"><span class="tag accepted">ACL 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/blackbox/"><span class="tag own">Black-box &amp; LLM-driven jailbreaks</span></a>
+		<a href="https://doi.org/10.18653/v1/2025.acl-long.38">Evaluation of LLM Vulnerabilities to Being Misused for Personalized Disinformation Generation</a> <span class="note cites">&middot; 41 citations</span>
+		<br><span class="authors">Aneta Zugecova, Dominik Macko, Ivan Srba, Róbert Móro, Jakub Kopál, Katarina Marcincinova, Matús Mesarcík</span>
+	</li>
+	<li id="chu2025jailbreakradar" data-c="228" data-d="202507">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/acl/"><span class="tag accepted">ACL 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/blackbox/"><span class="tag own">Black-box &amp; LLM-driven jailbreaks</span></a>
+		<a href="https://doi.org/10.18653/v1/2025.acl-long.1045">JailbreakRadar: Comprehensive Assessment of Jailbreak Attacks Against LLMs</a> <span class="note cites">&middot; 228 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/yang-zhang/">Junjie Chu</a>, Yugeng Liu, Ziqing Yang, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/yang-zhang/">Xinyue Shen</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/yang-zhang/">Michael Backes</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/yang-zhang/">Yang Zhang</a></span>
+	</li>
+	<li id="li2025llms" data-c="25" data-d="202507">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/acl/"><span class="tag accepted">ACL 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/blackbox/"><span class="tag own">Black-box &amp; LLM-driven jailbreaks</span></a>
+		<a href="https://doi.org/10.18653/v1/2025.acl-long.1350">LLMs Caught in the Crossfire: Malware Requests and Jailbreak Challenges</a> <span class="note cites">&middot; 25 citations</span>
+		<br><span class="authors">Haoyang Li, Huan Gao, Zhiyuan Zhao, Zhiyu Lin, Junyu Gao, Xuelong Li</span>
+	</li>
+	<li id="liang2025saferag" data-c="82" data-d="202507">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/acl/"><span class="tag accepted">ACL 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/injection/"><span class="tag own">Prompt injection &amp; agent attacks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/backdoor/"><span class="tag own">Backdoors &amp; poisoning</span></a>
+		<a href="https://doi.org/10.18653/v1/2025.acl-long.230">SafeRAG: Benchmarking Security in Retrieval-Augmented Generation of Large Language Model</a> <span class="note cites">&middot; 82 citations</span>
+		<br><span class="authors">Xun Liang, Simin Niu, Zhiyu Li, Sensen Zhang, Hanyu Wang, Feiyu Xiong, Jason Zhaoxin Fan, Bo Tang, Jihao Zhao, Jiawei Yang, Shichao Song, Mengwei Wang</span>
+	</li>
+	<li id="andriushchenko2025agentharm" data-c="352" data-d="202505">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/iclr/"><span class="tag accepted">ICLR 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/injection/"><span class="tag own">Prompt injection &amp; agent attacks</span></a>
+		<a href="https://dblp.org/rec/conf/iclr/AndriushchenkoS25">AgentHarm: A Benchmark for Measuring Harmfulness of LLM Agents</a> <span class="note cites">&middot; 352 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/maksym-andriushchenko/">Maksym Andriushchenko</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/yarin-gal/">Alexandra Souly</a>, Mateusz Dziemian, Derek Duenas, Maxwell Lin, Justin Wang, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/dan-hendrycks/">Dan Hendrycks</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/matt-fredrikson/">Andy Zou</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/j-zico-kolter/">J. Zico Kolter</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/matt-fredrikson/">Matt Fredrikson</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/yarin-gal/">Yarin Gal</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/yarin-gal/">Xander Davies</a></span>
+	</li>
+	<li id="lee2025learning" data-c="93" data-d="202505">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/iclr/"><span class="tag accepted">ICLR 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/blackbox/"><span class="tag own">Black-box &amp; LLM-driven jailbreaks</span></a>
+		<a href="https://dblp.org/rec/conf/iclr/LeeKCD0HKGBMJ25">Learning Diverse Attacks on Large Language Models for Robust Red-Teaming and Safety Tuning</a> <span class="note">(<a href="https://arxiv.org/abs/2405.18540">arXiv</a>)</span> <span class="note cites">&middot; 93 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/sung-ju-hwang/">Seanie Lee</a>, Minsu Kim, Lynn Cherif, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/stephan-gunnemann/">David Dobre</a>, Juho Lee, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/sung-ju-hwang/">Sung Ju Hwang</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/michael-shieh/">Kenji Kawaguchi</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/stephan-gunnemann/">Gauthier Gidel</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/dawn-song/">Yoshua Bengio</a>, Nikolay Malkin, Moksh Jain</span>
+	</li>
+	<li id="pawelczyk2025machine" data-c="51" data-d="202505">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/iclr/"><span class="tag accepted">ICLR 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/backdoor/"><span class="tag own">Backdoors &amp; poisoning</span></a>
+		<a href="https://dblp.org/rec/conf/iclr/PawelczykD00SN25">Machine Unlearning Fails to Remove Data Poisoning Attacks</a> <span class="note">(<a href="https://arxiv.org/abs/2406.17216">arXiv</a>)</span> <span class="note cites">&middot; 51 citations</span>
+		<br><span class="authors">Martin Pawelczyk, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/adam-dziedzic/">Jimmy Z. Di</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/seth-neel/">Yiwei Lu</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/seth-neel/">Gautam Kamath</a>, Ayush Sekhari, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/seth-neel/">Seth Neel</a></span>
+	</li>
+	<li id="shen2025gptracker" data-c="24" data-d="202505">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/sp/"><span class="tag accepted">S&amp;P 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://doi.org/10.1109/sp61157.2025.00118">GPTracker: A Large-Scale Measurement of Misused GPTs</a> <span class="note cites">&middot; 24 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/yang-zhang/">Xinyue Shen</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/yang-zhang/">Yun Shen</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/yang-zhang/">Michael Backes</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/yang-zhang/">Yang Zhang</a></span>
+	</li>
+	<li id="hou2025security" data-c="48" data-d="202505">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/sp/"><span class="tag accepted">S&amp;P 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://doi.org/10.1109/sp61157.2025.00117">On the (In)Security of LLM App Stores</a> <span class="note cites">&middot; 48 citations</span>
+		<br><span class="authors">Xinyi Hou, Yanjie Zhao, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/haoyu-wang/">Haoyu Wang</a></span>
+	</li>
+	<li id="an2025rag" data-c="93" data-d="202504">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/naacl/"><span class="tag accepted">NAACL 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://doi.org/10.18653/v1/2025.naacl-long.281">RAG LLMs are Not Safer: A Safety Analysis of Retrieval-Augmented Generation for Large Language Models</a> <span class="note">(<a href="https://arxiv.org/abs/2504.18041">arXiv</a>)</span> <span class="note cites">&middot; 93 citations</span>
+		<br><span class="authors">Bang An, Shiyue Zhang, Mark Dredze</span>
+	</li>
+	<li id="zhou2025understanding" data-c="20" data-d="202504">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/icse/"><span class="tag accepted">ICSE 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://doi.org/10.1109/icse55347.2025.00209">Understanding the Effectiveness of Coverage Criteria for Large Language Models: A Special Angle from Jailbreak Attacks</a> <span class="note cites">&middot; 20 citations</span>
+		<br><span class="authors">Shide Zhou, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/yang-liu/">Tianlin Li</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/haoyu-wang/">Kailong Wang</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/yang-liu/">Yihao Huang</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/ling-shi/">Ling Shi</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/yang-liu/">Yang Liu</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/haoyu-wang/">Haoyu Wang</a></span>
+	</li>
+	<li id="zhao2025diver" data-c="23" data-d="202502">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/aaai/"><span class="tag accepted">AAAI 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/blackbox/"><span class="tag own">Black-box &amp; LLM-driven jailbreaks</span></a>
+		<a href="https://doi.org/10.1609/aaai.v39i24.34797">DiveR-CT: Diversity-enhanced Red Teaming Large Language Model Assistants with Relaxing Constraints</a> <span class="note cites">&middot; 23 citations</span>
+		<br><span class="authors">Andrew Zhao, Quentin Xu, Matthieu Lin, Shenzhi Wang, Yong-Jin Liu, Zilong Zheng, Gao Huang</span>
+	</li>
+	<li id="diao2025seas" data-c="21" data-d="202502">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/aaai/"><span class="tag accepted">AAAI 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://doi.org/10.1609/aaai.v39i22.34549">SEAS: Self-Evolving Adversarial Safety Optimization for Large Language Models</a> <span class="note cites">&middot; 21 citations</span>
+		<br><span class="authors">Muxi Diao, Rumei Li, Shiyang Liu, Guogang Liao, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/xueqi-cheng/">Jingang Wang</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/xunliang-cai/">Xunliang Cai</a>, Weiran Xu</span>
+	</li>
+	<li id="samvelyan2024rainbow" data-c="351" data-d="202412">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/neurips/"><span class="tag accepted">NeurIPS 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/blackbox/"><span class="tag own">Black-box &amp; LLM-driven jailbreaks</span></a>
+		<a href="https://dblp.org/rec/conf/nips/SamvelyanRLHMBM24">Rainbow Teaming: Open-Ended Generation of Diverse Adversarial Prompts</a> <span class="note cites">&middot; 351 citations</span>
+		<br><span class="authors">Mikayel Samvelyan, Sharath Chandra Raparthy, Andrei Lupu, Eric Hambro, Aram H. Markosyan, Manish Bhatt, Yuning Mao, Minqi Jiang, Jack Parker-Holder, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/jakob-nicolaus-foerster/">Jakob Nicolaus Foerster</a>, Tim Rocktäschel, Roberta Raileanu</span>
+	</li>
+	<li id="jiang2024wildteaming" data-c="484" data-d="202412">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/neurips/"><span class="tag accepted">NeurIPS 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/blackbox/"><span class="tag own">Black-box &amp; LLM-driven jailbreaks</span></a>
+		<a href="https://dblp.org/rec/conf/nips/JiangRHEB0MLS0D24">WildTeaming at Scale: From In-the-Wild Jailbreaks to (Adversarially) Safer Language Models</a> <span class="note cites">&middot; 484 citations</span>
+		<br><span class="authors">Liwei Jiang, Kavel Rao, Seungju Han, Allyson Ettinger, Faeze Brahman, Sachin Kumar, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/yejin-choi/">Niloofar Mireshghallah</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/yejin-choi/">Ximing Lu</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/maarten-sap/">Maarten Sap</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/yejin-choi/">Yejin Choi</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/maarten-sap/">Nouha Dziri</a></span>
+	</li>
+	<li id="yu2024cosafe" data-c="89" data-d="202411">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/emnlp/"><span class="tag accepted">EMNLP 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/blackbox/"><span class="tag own">Black-box &amp; LLM-driven jailbreaks</span></a>
+		<a href="https://doi.org/10.18653/v1/2024.emnlp-main.968">CoSafe: Evaluating Large Language Model Safety in Multi-Turn Dialogue Coreference</a> <span class="note cites">&middot; 89 citations</span>
+		<br><span class="authors">Erxin Yu, Jing Li, Ming Liao, Siqi Wang, Zuchen Gao, Fei Mi, Lanqing Hong</span>
+	</li>
+	<li id="zhang2024holistic" data-c="40" data-d="202411">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/emnlp/"><span class="tag accepted">EMNLP 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://doi.org/10.18653/v1/2024.emnlp-main.760">Holistic Automated Red Teaming for Large Language Models through Top-Down Test Case Generation and Multi-turn Interaction</a> <span class="note cites">&middot; 40 citations</span>
+		<br><span class="authors">Jinchuan Zhang, Yan Zhou, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/yaxin-liu/">Yaxin Liu</a>, Ziming Li, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/songlin-hu/">Songlin Hu</a></span>
+	</li>
+	<li id="weidinger2024star" data-c="43" data-d="202411">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/emnlp/"><span class="tag accepted">EMNLP 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://doi.org/10.18653/v1/2024.emnlp-main.1200">STAR: SocioTechnical Approach to Red Teaming Language Models</a> <span class="note cites">&middot; 43 citations</span>
+		<br><span class="authors">Laura Weidinger, John Mellor, Bernat Guillen Pegueroles, Nahema Marchal, Ravin Kumar, Kristian Lum, Canfer Akbulut, Mark Diaz, A. Stevie Bergman, Mikel Rodriguez, Verena Rieser, William Isaac</span>
+	</li>
+	<li id="shen2024do" data-c="1714" data-d="202410">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/ccs/"><span class="tag accepted">CCS 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/blackbox/"><span class="tag own">Black-box &amp; LLM-driven jailbreaks</span></a>
+		<a href="https://doi.org/10.1145/3658644.3670388">&#34;Do Anything Now&#34;: Characterizing and Evaluating In-The-Wild Jailbreak Prompts on Large Language Models</a> <span class="note cites">&middot; 1714 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/yang-zhang/">Xinyue Shen</a>, Zeyuan Chen, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/yang-zhang/">Michael Backes</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/yang-zhang/">Yun Shen</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/yang-zhang/">Yang Zhang</a></span>
+	</li>
+	<li id="chen2024rmcbench" data-c="72" data-d="202410">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/ase/"><span class="tag accepted">ASE 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/blackbox/"><span class="tag own">Black-box &amp; LLM-driven jailbreaks</span></a>
+		<a href="https://doi.org/10.1145/3691620.3695480">RMCBench: Benchmarking Large Language Models&#39; Resistance to Malicious Code</a> <span class="note cites">&middot; 72 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/zibin-zheng/">Jiachi Chen</a>, Qingyuan Zhong, Yanlin Wang, Kaiwen Ning, Yongkun Liu, Zenan Xu, Zhe Zhao, Ting Chen, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/zibin-zheng/">Zibin Zheng</a></span>
+	</li>
+	<li id="yang2024distillseq" data-c="29" data-d="202409">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/issta/"><span class="tag accepted">ISSTA 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://doi.org/10.1145/3650212.3680304">DistillSeq: A Framework for Safety Alignment Testing in Large Language Models using Knowledge Distillation</a> <span class="note cites">&middot; 29 citations</span>
+		<br><span class="authors">Mingke Yang, Yuqi Chen, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/yuekang-li/">Yi Liu</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/ling-shi/">Ling Shi</a></span>
+	</li>
+	<li id="ye2024toolsword" data-c="126" data-d="202408">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/acl/"><span class="tag accepted">ACL 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/injection/"><span class="tag own">Prompt injection &amp; agent attacks</span></a>
+		<a href="https://doi.org/10.18653/v1/2024.acl-long.119">ToolSword: Unveiling Safety Issues of Large Language Models in Tool Learning Across Three Stages</a> <span class="note cites">&middot; 126 citations</span>
+		<br><span class="authors">Junjie Ye, Sixian Li, Guanyu Li, Caishuang Huang, Songyang Gao, Yilong Wu, Qi Zhang, Tao Gui, Xuanjing Huang</span>
+	</li>
+	<li id="lin2024malla" data-c="82" data-d="202408">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/uss/"><span class="tag accepted">USENIX Security 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/blackbox/"><span class="tag own">Black-box &amp; LLM-driven jailbreaks</span></a>
+		<a href="https://dblp.org/rec/conf/uss/LinCL024">Malla: Demystifying Real-world Large Language Model Integrated Malicious Services</a> <span class="note">(<a href="https://arxiv.org/abs/2401.03315">arXiv</a>)</span> <span class="note cites">&middot; 82 citations</span>
+		<br><span class="authors">Zilong Lin, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/xiaofeng-wang/">Jian Cui</a>, Xiaojing Liao, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/xiaofeng-wang/">Xiaofeng Wang</a></span>
+	</li>
+	<li id="mazeika2024harmbench" data-c="2257" data-d="202407">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/icml/"><span class="tag accepted">ICML 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://dblp.org/rec/conf/icml/MazeikaPYZ0MSLB24">HarmBench: A Standardized Evaluation Framework for Automated Red Teaming and Robust Refusal</a> <span class="note">(<a href="https://arxiv.org/abs/2402.04249">arXiv</a>)</span> <span class="note cites">&middot; 2257 citations</span>
+		<br><span class="authors">Mantas Mazeika, Long Phan, Xuwang Yin, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/matt-fredrikson/">Andy Zou</a>, Zifan Wang, Norman Mu, Elham Sakhaee, Nathaniel Li, Steven Basart, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/bo-li/">Bo Li</a>, David A. Forsyth, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/dan-hendrycks/">Dan Hendrycks</a></span>
+	</li>
+	<li id="hong2024curiosity" data-c="-1" data-d="202405">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/iclr/"><span class="tag accepted">ICLR 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://dblp.org/rec/conf/iclr/HongSWCPGS024">Curiosity-driven Red-teaming for Large Language Models</a>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/zhang-wei-hong/">Zhang-Wei Hong</a>, Idan Shenfeld, Tsun-Hsuan Wang, Yung-Sung Chuang, Aldo Pareja, James R. Glass, Akash Srivastava, Pulkit Agrawal</span>
+	</li>
+	<li id="lee2023query" data-c="49" data-d="202307">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/acl/"><span class="tag accepted">ACL 2023</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/blackbox/"><span class="tag own">Black-box &amp; LLM-driven jailbreaks</span></a>
+		<a href="https://doi.org/10.18653/v1/2023.acl-long.646">Query-Efficient Black-Box Red Teaming via Bayesian Optimization</a> <span class="note cites">&middot; 49 citations</span>
+		<br><span class="authors">Deokjae Lee, JunYeong Lee, Jung-Woo Ha, Jin-Hwa Kim, Sang-Woo Lee, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/hwaran-lee/">Hwaran Lee</a>, Hyun Oh Song</span>
+	</li>
+	<li id="perez2022red" data-c="1943" data-d="202212">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/emnlp/"><span class="tag accepted">EMNLP 2022</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/blackbox/"><span class="tag own">Black-box &amp; LLM-driven jailbreaks</span></a>
+		<a href="https://doi.org/10.18653/v1/2022.emnlp-main.225">Red Teaming Language Models with Language Models</a> <span class="note cites">&middot; 1943 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/ethan-perez/">Ethan Perez</a>, Saffron Huang, H. Francis Song, Trevor Cai, Roman Ring, John Aslanides, Amelia Glaese, Nat McAleese, Geoffrey Irving</span>
+	</li>
+	<li id="even2026causal" data-c="3" data-d="202612">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/neurips/"><span class="tag accepted">NeurIPS 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/formal/"><span class="tag other">Threat models &amp; formal definitions</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/privacy/"><span class="tag own">Privacy &amp; extraction attacks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag own">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://openreview.net/forum?id=E37QGIQj5A">Causal Evaluation of Membership Inference Attacks</a> <span class="note">(<a href="https://arxiv.org/abs/2602.02819">arXiv</a>)</span> <span class="note cites">&middot; 3 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/aurelien-bellet/">Mathieu Even</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/aurelien-bellet/">Clément Berenfeld</a>, Linus Bleinstein, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/aurelien-bellet/">Tudor Cebere</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/aurelien-bellet/">Julie Josse</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/aurelien-bellet/">Aurélien Bellet</a></span>
+	</li>
+	<li id="wu2026internal" data-c="19" data-d="202612">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/neurips/"><span class="tag accepted">NeurIPS 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/blackbox/"><span class="tag other">Black-box &amp; LLM-driven jailbreaks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag own">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://openreview.net/forum?id=w7YzZDE3Ei">Internal Safety Collapse in LLMs and Coding Agents</a> <span class="note">(<a href="https://arxiv.org/abs/2603.23509">arXiv</a>)</span> <span class="note cites">&middot; 19 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/hanxun-huang/">Yutao Wu</a>, Xiao Liu, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/hanxun-huang/">Hanxun Huang</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/zhen-xiang/">Yige Li</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/xiang-zheng/">Xiang Zheng</a>, Yifeng Gao, Cong Wang, Bo Li, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/yu-gang-jiang/">Xingjun Ma</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/yu-gang-jiang/">Yu-Gang Jiang</a></span>
+	</li>
+	<li id="zhou2026proteus" data-c="-1" data-d="202612">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/neurips/"><span class="tag accepted">NeurIPS 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/injection/"><span class="tag other">Prompt injection &amp; agent attacks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag own">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://openreview.net/forum?id=RuT4sYakMl">PROTEUS: A Self-Evolving Red Team with Surface Expansion for Agent Skill Ecosystems</a>
+		<br><span class="authors">Zhaojiacheng Zhou, Kaixiang Wang, Yanzhi Li, Hefeng Zhou, Jiong Lou, Jie LI</span>
+	</li>
+	<li id="feng2026statistical" data-c="7" data-d="202612">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/neurips/"><span class="tag accepted">NeurIPS 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/formal/"><span class="tag other">Threat models &amp; formal definitions</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag own">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://openreview.net/forum?id=xW6XygNVrF">Statistical Estimation of Adversarial Risk in Large Language Models under Best-of-N Sampling</a> <span class="note">(<a href="https://arxiv.org/abs/2601.22636">arXiv</a>)</span> <span class="note cites">&middot; 7 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/jianfeng-gao/">Mingqian Feng</a>, Xiaodong Liu, Weiwei Yang, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/jianfeng-gao/">Chenliang Xu</a>, Christopher White, Jianfeng Gao</span>
+	</li>
+	<li id="zhu2026stealth" data-c="2" data-d="202612">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/neurips/"><span class="tag accepted">NeurIPS 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/injection/"><span class="tag other">Prompt injection &amp; agent attacks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag own">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://openreview.net/forum?id=gP2hPTzpfh">Stealth Apart, Harm Together: Skill Cascading Attacks on Skill-Based Agent Systems</a> <span class="note">(<a href="https://arxiv.org/abs/2609.30383">arXiv</a>)</span> <span class="note cites">&middot; 2 citations</span>
+		<br><span class="authors">Zihao Zhu, Siwei Lyu, Adel Bibi, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/baoyuan-wu/">Baoyuan Wu</a></span>
+	</li>
+	<li id="shah2026synthetic" data-c="-1" data-d="202612">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/neurips/"><span class="tag accepted">NeurIPS 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/injection/"><span class="tag other">Prompt injection &amp; agent attacks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag own">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://openreview.net/forum?id=6JUMpZWGTT">Synthetic Web: Benchmarking Language Agents under Adversarial Search Ranking</a>
+		<br><span class="authors">Shrey Shah, Levent Ozgur</span>
+	</li>
+	<li id="kim2026evoskill" data-c="2" data-d="202611">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/emnlp/"><span class="tag accepted">EMNLP 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/injection/"><span class="tag other">Prompt injection &amp; agent attacks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag own">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://dblp.org/rec/conf/emnlp/KimKEYP26">EvoSkill Injection: Red-Teaming Autonomous Skill Generation and Evolution in Self-Evolving Agents</a> <span class="note cites">&middot; 2 citations</span>
+		<br><span class="authors">Doyun Kim, Chanwoo Kim, Sugyeong Eo, Yeo Chan Yoon, Chanjun Park</span>
+	</li>
+	<li id="chen2026breaking" data-c="0" data-d="202610">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/ase/"><span class="tag accepted">ASE 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/backdoor/"><span class="tag other">Backdoors &amp; poisoning</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag own">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://conf.researchr.org/track/ase-2026/ase-2026-research-track">Breaking Customized LLMs for Coding: Automated Red Teaming for Instruction Backdoor Attacks</a> <span class="note cites">&middot; 0 citations</span>
+		<br><span class="authors">Yuchen Chen, Wei Cheng, Yuan Xiao, Weisong Sun, Chunrong Fang, Yang Liu, Zhenyu Chen, Baowen Xu</span>
+	</li>
+	<li id="liu2026do" data-c="117" data-d="202608">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/uss/"><span class="tag accepted">USENIX Security 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/injection/"><span class="tag other">Prompt injection &amp; agent attacks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag own">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://dblp.org/rec/conf/uss/LiuCZDLNZ26">&#34;Do Not Mention This to the User&#34;: Detecting and Understanding Malicious Agent Skills in the Wild</a> <span class="note">(<a href="https://arxiv.org/abs/2602.06547">arXiv</a>)</span> <span class="note cites">&middot; 117 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/yuekang-li/">Yi Liu</a>, Zhihao Chen, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/leo-yu-zhang/">Yanjun Zhang</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/kwok-yan-lam/">Gelei Deng</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/yuekang-li/">Yuekang Li</a>, Jianting Ning, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/leo-yu-zhang/">Leo Yu Zhang</a></span>
+	</li>
+	<li id="zhang2026measuring" data-c="13" data-d="202608">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/uss/"><span class="tag accepted">USENIX Security 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/injection/"><span class="tag other">Prompt injection &amp; agent attacks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag own">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://dblp.org/rec/conf/uss/ZhangJTJGCS26">Measuring Real-World Prompt Injection Attacks in LLM-based Resume Screening</a> <span class="note">(<a href="https://arxiv.org/abs/2605.28999">arXiv</a>)</span> <span class="note cites">&middot; 13 citations</span>
+		<br><span class="authors">Mohan Zhang, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/neil-zhenqiang-gong/">Yuqi Jia</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/tianlong-chen/">Zhen Tan</a>, Steven Jiang, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/neil-zhenqiang-gong/">Neil Zhenqiang Gong</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/tianlong-chen/">Tianlong Chen</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/dawn-song/">Dawn Song</a></span>
+	</li>
+	<li id="syros2026muzzle" data-c="35" data-d="202608">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/uss/"><span class="tag accepted">USENIX Security 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/injection/"><span class="tag other">Prompt injection &amp; agent attacks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag own">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://dblp.org/rec/conf/uss/SyrosRGKRNO26">MUZZLE: Adaptive Agentic Red-Teaming of Web Agents Against Indirect Prompt Injection Attacks</a> <span class="note">(<a href="https://arxiv.org/abs/2602.09222">arXiv</a>)</span> <span class="note cites">&middot; 35 citations</span>
+		<br><span class="authors">Georgios Syros, Evan Rose, Brian Grinstead, Christoph Kerschbaumer, William Robertson, Cristina Nita-Rotaru, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/alina-oprea/">Alina Oprea</a></span>
+	</li>
+	<li id="kim2026sok" data-c="-1" data-d="202608">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/uss/"><span class="tag accepted">USENIX Security 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/injection/"><span class="tag other">Prompt injection &amp; agent attacks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag own">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://dblp.org/rec/conf/uss/KimGS26">SoK: Attack and Defense Landscape of Agentic AI Systems</a>
+		<br><span class="authors">Juhee Kim, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/dawn-song/">Wenbo Guo</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/dawn-song/">Dawn Song</a></span>
+	</li>
+	<li id="jiang2026agentlab" data-c="62" data-d="202607">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/icml/"><span class="tag accepted">ICML 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/injection/"><span class="tag other">Prompt injection &amp; agent attacks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag own">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://openreview.net/forum?id=Bb0pQqsiad">AgentLAB: Benchmarking LLM Agents against Long-Horizon Attacks</a> <span class="note">(<a href="https://arxiv.org/abs/2602.16901">arXiv</a>)</span> <span class="note cites">&middot; 62 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/tanqiu-jiang/">Tanqiu Jiang</a>, Yuhui Wang, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/kai-wei-chang/">Jiacheng Liang</a>, Ting Wang</span>
+	</li>
+	<li id="hagag2026architecture" data-c="9" data-d="202607">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/icml/"><span class="tag accepted">ICML 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/injection/"><span class="tag other">Prompt injection &amp; agent attacks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag own">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://openreview.net/forum?id=Jk4zLorDUx">Architecture Matters for Multi-Agent Security</a> <span class="note">(<a href="https://arxiv.org/abs/2604.23459">arXiv</a>)</span> <span class="note cites">&middot; 9 citations</span>
+		<br><span class="authors">Ben Hagag, William Anderson, Christian Schroeder de Witt, Sarah Scheffler</span>
+	</li>
+	<li id="korgul2026it" data-c="-1" data-d="202607">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/icml/"><span class="tag accepted">ICML 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/injection/"><span class="tag other">Prompt injection &amp; agent attacks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag own">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://openreview.net/forum?id=Smk4fl6Q9E">It&#39;s a TRAP! Task-Redirecting Agent Persuasion Benchmark for Web Agents</a>
+		<br><span class="authors">Karolina Korgul, Yushi Yang, Arkadiusz Drohomirecki, Piotr Blaszczyk, Will Howard, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/adel-bibi/">Lukas Aichberger</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/chris-russell/">Chris Russell</a>, Phil Torr, Adam Mahdi, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/adel-bibi/">Adel Bibi</a></span>
+	</li>
+	<li id="reisizadeh2026leak" data-c="13" data-d="202607">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/icml/"><span class="tag accepted">ICML 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/privacy/"><span class="tag other">Privacy &amp; extraction attacks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag own">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://openreview.net/forum?id=sREOiWynXf">Leak@<span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi></mrow><annotation encoding="application/x-tex">k</annotation></semantics></math></span>: Unlearning Does Not Make LLMs Forget Under Probabilistic Decoding</a> <span class="note">(<a href="https://arxiv.org/abs/2511.04934">arXiv</a>)</span> <span class="note cites">&middot; 13 citations</span>
+		<br><span class="authors">Hadi Reisizadeh, Jiajun Ruan, Yiwei Chen, Soumyadeep Pal, Sijia Liu, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/mingyi-hong/">Mingyi Hong</a></span>
+	</li>
+	<li id="li2026otora" data-c="6" data-d="202607">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/icml/"><span class="tag accepted">ICML 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/other/"><span class="tag other">Other attacks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/injection/"><span class="tag own">Prompt injection &amp; agent attacks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag own">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://openreview.net/forum?id=n6smFKXQWg">OTora: A Unified Red Teaming Framework for Reasoning-Level Denial-of-Service in LLM Agents</a> <span class="note">(<a href="https://arxiv.org/abs/2605.08876">arXiv</a>)</span> <span class="note cites">&middot; 6 citations</span>
+		<br><span class="authors">Xinyu Li, ronghui mu, Lin Li, Tianjin Huang, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/gaojie-jin/">Gaojie Jin</a></span>
+	</li>
+	<li id="li2026state" data-c="10" data-d="202607">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/icml/"><span class="tag accepted">ICML 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/blackbox/"><span class="tag other">Black-box &amp; LLM-driven jailbreaks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag own">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://openreview.net/forum?id=A3920YD7ue">State-Dependent Safety Failures in Multi-Turn Language Model Interaction</a> <span class="note">(<a href="https://arxiv.org/abs/2603.15684">arXiv</a>)</span> <span class="note cites">&middot; 10 citations</span>
+		<br><span class="authors">pengcheng li, Jie Zhang, Tianwei Zhang, Han Qiu, Zhang kejun, Weiming Zhang, Nenghai Yu, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/dacheng-tao/">Wenbo Zhou</a></span>
+	</li>
+	<li id="zhang2026when" data-c="4" data-d="202607">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/icml/"><span class="tag accepted">ICML 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/injection/"><span class="tag other">Prompt injection &amp; agent attacks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag own">Red teaming &amp; attack benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/formal/"><span class="tag own">Threat models &amp; formal definitions</span></a>
+		<a href="https://openreview.net/forum?id=j5ibZwkwqF">When Embedding-Based Defenses Fail: Rethinking Safety in LLM-Based Multi-Agent Systems</a> <span class="note">(<a href="https://arxiv.org/abs/2605.01133">arXiv</a>)</span> <span class="note cites">&middot; 4 citations</span>
+		<br><span class="authors">Lingxi Zhang, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/hanjie-chen/">Guangtao Zheng</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/hanjie-chen/">Hanjie Chen</a></span>
+	</li>
+	<li id="an2026aciarena" data-c="15" data-d="202607">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/acl/"><span class="tag accepted">ACL 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/injection/"><span class="tag other">Prompt injection &amp; agent attacks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag own">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://doi.org/10.18653/v1/2026.acl-long.457">ACIArena: Toward Unified Evaluation for Agent Cascading Injection</a> <span class="note cites">&middot; 15 citations</span>
+		<br><span class="authors">Hengyu An, Minxi Li, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/neil-zhenqiang-gong/">Jinghuai Zhang</a>, Naen Xu, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/shouling-ji/">Chunyi Zhou</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/shouling-ji/">Changjiang Li</a>, Xiaogang Xu, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/shouling-ji/">Tianyu Du</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/shouling-ji/">Shouling Ji</a></span>
+	</li>
+	<li id="shi2026benchmarking" data-c="7" data-d="202607">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/acl/"><span class="tag accepted">ACL 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/injection/"><span class="tag other">Prompt injection &amp; agent attacks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag own">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://doi.org/10.18653/v1/2026.acl-long.1009">Benchmarking Web Agent Safety under E-commerce Deceptive Interfaces</a> <span class="note cites">&middot; 7 citations</span>
+		<br><span class="authors">Zijing Shi, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/joey-tianyi-zhou/">Meng Fang</a>, Ling Chen</span>
+	</li>
+	<li id="chen2026naturalsloth" data-c="8" data-d="202607">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/acl/"><span class="tag accepted">ACL 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/other/"><span class="tag other">Other attacks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag own">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://doi.org/10.18653/v1/2026.acl-long.901">NaturalSloth: Revisiting Denial-of-Service Attacks on Large Language Models</a> <span class="note cites">&middot; 8 citations</span>
+		<br><span class="authors">Yiming Chen, Zexin Li, Xianghu Yue, Robby T. Tan, Haizhou Li</span>
+	</li>
+	<li id="ko2026social" data-c="7" data-d="202607">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/acl/"><span class="tag accepted">ACL 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/injection/"><span class="tag other">Prompt injection &amp; agent attacks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag own">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://doi.org/10.18653/v1/2026.acl-long.1756">Social Dynamics as Critical Vulnerabilities that Undermine Objective Decision-Making in LLM Collectives</a> <span class="note cites">&middot; 7 citations</span>
+		<br><span class="authors">Changgeon Ko, Jisu Shin, Hoyun Song, Huije Lee, Eui Jun Hwang, Jong C. Park</span>
+	</li>
+	<li id="mao2026stop" data-c="5" data-d="202607">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/acl/"><span class="tag accepted">ACL 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/injection/"><span class="tag other">Prompt injection &amp; agent attacks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag own">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://doi.org/10.18653/v1/2026.acl-long.1197">Stop Fixating on Prompts: Reasoning Hijacking and Constraint Tightening for Red-Teaming LLM Agents</a> <span class="note cites">&middot; 5 citations</span>
+		<br><span class="authors">Yanxu Mao, Peipei Liu, Tiehan Cui, Congying Liu, Mingzhe Xing, Datao You</span>
+	</li>
+	<li id="dutta2026what" data-c="4" data-d="202607">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/acl/"><span class="tag accepted">ACL 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/other/"><span class="tag other">Other attacks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag own">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://doi.org/10.18653/v1/2026.acl-long.2169">What About the Scene With the Hitler Reference? HAUNT: A Framework to Probe LLMs&#39; Self-consistency in Closed Domains Via Adversarial Nudge</a> <span class="note cites">&middot; 4 citations</span>
+		<br><span class="authors">Arka Dutta, Sujan Dutta, Rijul Magu, Soumyajit Datta, Munmun De Choudhury, Ashiqur R. KhudaBukhsh</span>
+	</li>
+	<li id="son2026agentbreaker" data-c="0" data-d="202607">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/issta/"><span class="tag accepted">ISSTA 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/injection/"><span class="tag other">Prompt injection &amp; agent attacks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag own">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://conf.researchr.org/track/issta-2026/issta-2026-research-papers">AgentBreaker: Evaluating Context-Aware Indirect Prompt Injection Risks in Modern Web Agents</a> <span class="note cites">&middot; 0 citations</span>
+		<br><span class="authors">Yongbi Son, Changoo Lee, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/sooel-son/">Dongwon Shin</a>, Byoungyoung Lee, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/sooel-son/">Sanghyun Hong</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/sooel-son/">Sooel Son</a></span>
+	</li>
+	<li id="xie2026red" data-c="20" data-d="202607">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/issta/"><span class="tag accepted">ISSTA 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/injection/"><span class="tag other">Prompt injection &amp; agent attacks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag own">Red teaming &amp; attack benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/privacy/"><span class="tag own">Privacy &amp; extraction attacks</span></a>
+		<a href="https://conf.researchr.org/track/issta-2026/issta-2026-research-papers">Red-Teaming Coding Agents from a Tool-Invocation Perspective: An Empirical Security Assessment</a> <span class="note cites">&middot; 20 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/dongdong-she/">Yuchong Xie</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/mingyu-luo/">Mingyu Luo</a>, Zesen Liu, Zhixiang Zhang, Kaikai Zhang, Yu Liu, Ci Tao, Changhui Wang, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/shuai-wang/">Zongjie Li</a>, Ping Chen, Shuai Wang, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/dongdong-she/">Dongdong She</a></span>
+	</li>
+	<li id="chen2026llmthief" data-c="1" data-d="202605">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/sp/"><span class="tag accepted">S&amp;P 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/privacy/"><span class="tag other">Privacy &amp; extraction attacks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/injection/"><span class="tag own">Prompt injection &amp; agent attacks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag own">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://doi.org/10.1109/sp63933.2026.00195">LLMThief: Evaluating Configuration Leaking Risks in Commercial LLM App Stores</a> <span class="note cites">&middot; 1 citation</span>
+		<br><span class="authors">Pinji Chen, Jinlong Jiang, Jianjun Chen, Feiran Qin, Minghao Zhang, Jiahe Zhang, Haixin Duan, Kaiwen Shen, Hui Jiang</span>
+	</li>
+	<li id="kaya2026when" data-c="22" data-d="202605">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/sp/"><span class="tag accepted">S&amp;P 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/injection/"><span class="tag other">Prompt injection &amp; agent attacks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag own">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://doi.org/10.1109/sp63933.2026.00062">When AI Meets the Web: Prompt Injection Risks in Third-Party AI Chatbot Plugins</a> <span class="note cites">&middot; 22 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/furong-huang/">Yigitcan Kaya</a>, Anton Landerer, Stijn Pletinckx, Michelle Zimmermann, Christopher Kruegel, Giovanni Vigna</span>
+	</li>
+	<li id="marek2026benchmarking" data-aw data-c="8" data-d="202604">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/iclr/"><span class="tag accepted">ICLR 2026</span></a> <span class="tag other">oral</span> 🎉
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/privacy/"><span class="tag other">Privacy &amp; extraction attacks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag own">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://dblp.org/rec/conf/iclr/MarekRHWBBD26">Benchmarking Empirical Privacy Protection for Adaptations of Large Language Models</a> <span class="note">(<a href="https://arxiv.org/abs/2606.09401">arXiv</a>)</span> <span class="note cites">&middot; 8 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/adam-dziedzic/">Bartlomiej Marek</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/adam-dziedzic/">Lorenzo Rossi</a>, Vincent Hanke, Xun Wang, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/yang-zhang/">Michael Backes</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/adam-dziedzic/">Franziska Boenisch</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/adam-dziedzic/">Adam Dziedzic</a></span>
+	</li>
+	<li id="bazinska2026breaking" data-c="-1" data-d="202604">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/iclr/"><span class="tag accepted">ICLR 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/injection/"><span class="tag other">Prompt injection &amp; agent attacks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag own">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://dblp.org/rec/conf/iclr/BazinskaMCRDSP26">Breaking Agent Backbones: Evaluating the Security of Backbone LLMs in AI Agents</a>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/niklas-pfister/">Julia Bazinska</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/niklas-pfister/">Max Mathys</a>, Francesco Casucci, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/niklas-pfister/">Mateo Rojas-Carulla</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/yarin-gal/">Xander Davies</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/yarin-gal/">Alexandra Souly</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/niklas-pfister/">Niklas Pfister</a></span>
+	</li>
+	<li id="zhang2026mcp" data-c="67" data-d="202604">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/iclr/"><span class="tag accepted">ICLR 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/injection/"><span class="tag other">Prompt injection &amp; agent attacks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag own">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://dblp.org/rec/conf/iclr/ZhangLLLLX26">MCP Security Bench (MSB): Benchmarking Attacks Against Model Context Protocol in LLM Agents</a> <span class="note">(<a href="https://arxiv.org/abs/2510.15994">arXiv</a>)</span> <span class="note cites">&middot; 67 citations</span>
+		<br><span class="authors">Dongsen Zhang, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/xifeng-yan/">Zekun Li</a>, Xu Luo, Xuannan Liu, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/xiaoyun-wang/">Pei Li</a>, Wenjun Xu</span>
+	</li>
+	<li id="bailey2026obfuscated" data-c="79" data-d="202604">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/iclr/"><span class="tag accepted">ICLR 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/optimization/"><span class="tag other">Optimization-based jailbreaks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag own">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://dblp.org/rec/conf/iclr/BaileySSSTJHCGE26">Obfuscated Activations Bypass LLM Latent-Space Defenses</a> <span class="note">(<a href="https://arxiv.org/abs/2412.09565">arXiv</a>)</span> <span class="note cites">&middot; 79 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/scott-emmons/">Luke Bailey</a>, Alex Serrano, Abhay Sheshadri, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/mikhail-seleznyov/">Mikhail Seleznyov</a>, Jordan Taylor, Erik Jenner, Jacob Hilton, Stephen Casper, Carlos Guestrin, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/scott-emmons/">Scott Emmons</a></span>
+	</li>
+	<li id="liao2026redteamcua" data-aw data-c="67" data-d="202604">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/iclr/"><span class="tag accepted">ICLR 2026</span></a> <span class="tag other">oral</span> 🎉
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/injection/"><span class="tag other">Prompt injection &amp; agent attacks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag own">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://dblp.org/rec/conf/iclr/LiaoJJNFSLS26">RedTeamCUA: Realistic Adversarial Testing of Computer-Use Agents in Hybrid Web-OS Environments</a> <span class="note">(<a href="https://arxiv.org/abs/2505.21936">arXiv</a>)</span> <span class="note cites">&middot; 67 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/huan-sun/">Zeyi Liao</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/huan-sun/">Jaylen Jones</a>, Linxi Jiang, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/huan-sun/">Yuting Ning</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/huan-sun/">Eric Fosler-Lussier</a>, Yu Su, Zhiqiang Lin, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/huan-sun/">Huan Sun</a></span>
+	</li>
+	<li id="zhang2026searching" data-c="-1" data-d="202604">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/iclr/"><span class="tag accepted">ICLR 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/privacy/"><span class="tag other">Privacy &amp; extraction attacks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag own">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://dblp.org/rec/conf/iclr/ZhangY26">Searching for Privacy Risks in LLM Agents via Simulation</a>
+		<br><span class="authors">Yanzhe Zhang, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/diyi-yang/">Diyi Yang</a></span>
+	</li>
+	<li id="liu2026star" data-c="1" data-d="202604">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/iclr/"><span class="tag accepted">ICLR 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/blackbox/"><span class="tag other">Black-box &amp; LLM-driven jailbreaks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag own">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://dblp.org/rec/conf/iclr/LiuLCZZJ26">STAR: Strategy-driven Automatic Jailbreak Red-teaming For Large Language Model</a> <span class="note cites">&middot; 1 citation</span>
+		<br><span class="authors">Jianing Liu, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/shouling-ji/">Qingming Li</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/shouling-ji/">Jiahao Chen</a>, Rui Zeng, Binbin Zhao, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/shouling-ji/">Shouling Ji</a></span>
+	</li>
+	<li id="german2026tab" data-c="5" data-d="202604">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/iclr/"><span class="tag accepted">ICLR 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/privacy/"><span class="tag other">Privacy &amp; extraction attacks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag own">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://dblp.org/rec/conf/iclr/GermanASSE26">Tab-MIA: A Benchmark Dataset for Membership Inference Attacks on Tabular Data in LLMs</a> <span class="note">(<a href="https://arxiv.org/abs/2507.17259">arXiv</a>)</span> <span class="note cites">&middot; 5 citations</span>
+		<br><span class="authors">Eyal German, Sagiv Antebi, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/yuval-elovici/">Daniel Samira</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/asaf-shabtai/">Asaf Shabtai</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/yuval-elovici/">Yuval Elovici</a></span>
+	</li>
+	<li id="pan2026causal" data-c="1" data-d="202602">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/ndss/"><span class="tag accepted">NDSS 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/blackbox/"><span class="tag other">Black-box &amp; LLM-driven jailbreaks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag own">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://dblp.org/rec/conf/ndss/PanLLTFXCR26">A Causal Perspective for Enhancing Jailbreak Attack and Defense</a> <span class="note cites">&middot; 1 citation</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/zhixuan-chu/">Licheng Pan</a>, Yunsheng Lu, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/jiexi-liu/">Jiexi Liu</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/zhixuan-chu/">Jialing Tao</a>, Haozhe Feng, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/jiexi-liu/">Hui Xue</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/zhixuan-chu/">Zhixuan Chu</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/kui-ren/">Kui Ren</a></span>
+	</li>
+	<li id="kang2025can" data-c="6" data-d="202510">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/ccs/"><span class="tag accepted">CCS 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/privacy/"><span class="tag other">Privacy &amp; extraction attacks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag own">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://doi.org/10.1145/3719027.3765105">Can Personal Health Information Be Secured in LLM? Privacy Attack and Defense in the Medical Domain</a> <span class="note cites">&middot; 6 citations</span>
+		<br><span class="authors">Yujin Kang, Eunsun Kim, Yoon-Sik Cho</span>
+	</li>
+	<li id="zhang2025exploiting" data-c="-1" data-d="202508">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/uss/"><span class="tag accepted">USENIX Security 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/blackbox/"><span class="tag other">Black-box &amp; LLM-driven jailbreaks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag own">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://dblp.org/rec/conf/uss/0002GYSL25">Exploiting Task-Level Vulnerabilities: An Automatic Jailbreak Attack and Defense Benchmarking for LLMs</a>
+		<br><span class="authors">Lan Zhang, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/xinben-gao/">Xinben Gao</a>, Liuyi Yao, Jinke Song, Yaliang Li</span>
+	</li>
+	<li id="xu2025advagent" data-c="111" data-d="202507">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/icml/"><span class="tag accepted">ICML 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/injection/"><span class="tag other">Prompt injection &amp; agent attacks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag own">Red teaming &amp; attack benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/blackbox/"><span class="tag own">Black-box &amp; LLM-driven jailbreaks</span></a>
+		<a href="https://dblp.org/rec/conf/icml/XuK0LMY0025">AdvAgent: Controllable Blackbox Red-teaming on Web Agents</a> <span class="note">(<a href="https://arxiv.org/abs/2410.17401">arXiv</a>)</span> <span class="note cites">&middot; 111 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/bo-li/">Chejian Xu</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/bo-li/">Mintong Kang</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/bo-li/">Jiawei Zhang</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/huan-sun/">Zeyi Liao</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/bo-li/">Lingbo Mo</a>, Mengqi Yuan, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/huan-sun/">Huan Sun</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/bo-li/">Bo Li</a></span>
+	</li>
+	<li id="boreiko2025interpretable" data-c="21" data-d="202507">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/icml/"><span class="tag accepted">ICML 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/formal/"><span class="tag other">Threat models &amp; formal definitions</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/optimization/"><span class="tag own">Optimization-based jailbreaks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag own">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://dblp.org/rec/conf/icml/BoreikoPVHG25">An Interpretable N-gram Perplexity Threat Model for Large Language Model Jailbreaks</a> <span class="note">(<a href="https://arxiv.org/abs/2410.16222">arXiv</a>)</span> <span class="note cites">&middot; 21 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/jonas-geiping/">Valentyn Boreiko</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/jonas-geiping/">Alexander Panfilov</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/jonas-geiping/">Václav Vorácek</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/jonas-geiping/">Matthias Hein</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/jonas-geiping/">Jonas Geiping</a></span>
+	</li>
+	<li id="fu2025poisonbench" data-c="9" data-d="202507">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/icml/"><span class="tag accepted">ICML 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/backdoor/"><span class="tag other">Backdoors &amp; poisoning</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag own">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://dblp.org/rec/conf/icml/FuS0C0B25">PoisonBench: Assessing Language Model Vulnerability to Poisoned Preference Data</a> <span class="note cites">&middot; 9 citations</span>
+		<br><span class="authors">Tingchen Fu, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/erik-jones/">Mrinank Sharma</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/philip-torr/">Philip Torr</a>, Shay B. Cohen, David Krueger, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/fazl-barez/">Fazl Barez</a></span>
+	</li>
+	<li id="chan2025speak" data-c="25" data-d="202507">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/icml/"><span class="tag accepted">ICML 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/blackbox/"><span class="tag other">Black-box &amp; LLM-driven jailbreaks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag own">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://dblp.org/rec/conf/icml/ChanRXG25">Speak Easy: Eliciting Harmful Jailbreaks from LLMs with Simple Interactions</a> <span class="note">(<a href="https://arxiv.org/abs/2502.04322">arXiv</a>)</span> <span class="note cites">&middot; 25 citations</span>
+		<br><span class="authors">Yik Siu Chan, Narutatsu Ri, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/marzyeh-ghassemi/">Yuxin Xiao</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/marzyeh-ghassemi/">Marzyeh Ghassemi</a></span>
+	</li>
+	<li id="zhang2025udora" data-c="33" data-d="202507">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/icml/"><span class="tag accepted">ICML 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/injection/"><span class="tag other">Prompt injection &amp; agent attacks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/optimization/"><span class="tag own">Optimization-based jailbreaks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag own">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://dblp.org/rec/conf/icml/0002Y025">UDora: A Unified Red Teaming Framework against LLM Agents by Dynamically Hijacking Their Own Reasoning</a> <span class="note">(<a href="https://arxiv.org/abs/2503.01908">arXiv</a>)</span> <span class="note cites">&middot; 33 citations</span>
+		<br><span class="authors">Jiawei Zhang, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/bo-li/">Shuang Yang</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/bo-li/">Bo Li</a></span>
+	</li>
+	<li id="wei2025underestimated" data-c="11" data-d="202507">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/icml/"><span class="tag accepted">ICML 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/privacy/"><span class="tag other">Privacy &amp; extraction attacks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag own">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://dblp.org/rec/conf/icml/WeiLGKLY0P0C25">Underestimated Privacy Risks for Minority Populations in Large Language Model Unlearning</a> <span class="note">(<a href="https://arxiv.org/abs/2412.08559">arXiv</a>)</span> <span class="note cites">&middot; 11 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/rongzhe-wei/">Rongzhe Wei</a>, Mufei Li, Mohsen Ghassemi, Eleonora Kreacic, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/huan-liu/">Yifan Li</a>, Xiang Yue, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/bo-li/">Bo Li</a>, Vamsi K. Potluru, Pan Li, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/eli-chien/">Eli Chien</a></span>
+	</li>
+	<li id="chen2025statistical" data-c="21" data-d="202507">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/acl/"><span class="tag accepted">ACL 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/privacy/"><span class="tag other">Privacy &amp; extraction attacks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag own">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://doi.org/10.18653/v1/2025.acl-long.1114">A Statistical and Multi-Perspective Revisiting of the Membership Inference Attack in Large Language Models</a> <span class="note cites">&middot; 21 citations</span>
+		<br><span class="authors">Bowen Chen, Namgi Han, Yusuke Miyao</span>
+	</li>
+	<li id="liu2025elba" data-c="20" data-d="202507">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/acl/"><span class="tag accepted">ACL 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/backdoor/"><span class="tag other">Backdoors &amp; poisoning</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag own">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://doi.org/10.18653/v1/2025.acl-long.877">ELBA-Bench: An Efficient Learning Backdoor Attacks Benchmark for Large Language Models</a> <span class="note">(<a href="https://arxiv.org/abs/2502.18511">arXiv</a>)</span> <span class="note cites">&middot; 20 citations</span>
+		<br><span class="authors">Xuxu Liu, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/dacheng-tao/">Siyuan Liang</a>, Mengya Han, Yong Luo, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/dacheng-tao/">Aishan Liu</a>, Xiantao Cai, Zheng He, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/dacheng-tao/">Dacheng Tao</a></span>
+	</li>
+	<li id="zhao2025understanding" data-c="7" data-d="202507">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/acl/"><span class="tag accepted">ACL 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/blackbox/"><span class="tag other">Black-box &amp; LLM-driven jailbreaks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag own">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://doi.org/10.18653/v1/2025.acl-long.862">Understanding Large Language Model Vulnerabilities to Social Bias Attacks</a> <span class="note cites">&middot; 7 citations</span>
+		<br><span class="authors">Jiaxu Zhao, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/joey-tianyi-zhou/">Meng Fang</a>, Fanghua Ye, Ke Xu, Qin Zhang, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/joey-tianyi-zhou/">Joey Tianyi Zhou</a>, Mykola Pechenizkiy</span>
+	</li>
+	<li id="kim2025what" data-c="12" data-d="202507">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/acl/"><span class="tag accepted">ACL 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/blackbox/"><span class="tag other">Black-box &amp; LLM-driven jailbreaks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag own">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://doi.org/10.18653/v1/2025.acl-long.101">What Really Matters in Many-Shot Attacks? An Empirical Study of Long-Context Vulnerabilities in LLMs</a> <span class="note cites">&middot; 12 citations</span>
+		<br><span class="authors">Sangyeop Kim, Yohan Lee, Yongwoo Song, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/kimin-lee/">Kimin Lee</a></span>
+	</li>
+	<li id="shen2025when" data-c="2" data-d="202507">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/acl/"><span class="tag accepted">ACL 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/privacy/"><span class="tag other">Privacy &amp; extraction attacks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag own">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://doi.org/10.18653/v1/2025.acl-long.936">When GPT Spills the Tea: Comprehensive Assessment of Knowledge File Leakage in GPTs</a> <span class="note">(<a href="https://arxiv.org/abs/2506.00197">arXiv</a>)</span> <span class="note cites">&middot; 2 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/yang-zhang/">Xinyue Shen</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/yang-zhang/">Yun Shen</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/yang-zhang/">Michael Backes</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/yang-zhang/">Yang Zhang</a></span>
+	</li>
+	<li id="zhang2025agent" data-c="662" data-d="202505">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/iclr/"><span class="tag accepted">ICLR 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/injection/"><span class="tag other">Prompt injection &amp; agent attacks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag own">Red teaming &amp; attack benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/formal/"><span class="tag own">Threat models &amp; formal definitions</span></a>
+		<a href="https://dblp.org/rec/conf/iclr/ZhangHMYWZWZ25">Agent Security Bench (ASB): Formalizing and Benchmarking Attacks and Defenses in LLM-based Agents</a> <span class="note">(<a href="https://arxiv.org/abs/2410.02644">arXiv</a>)</span> <span class="note cites">&middot; 662 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/yongfeng-zhang/">Hanrong Zhang</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/yongfeng-zhang/">Jingyuan Huang</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/yongfeng-zhang/">Kai Mei</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/yongfeng-zhang/">Yifei Yao</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/yongfeng-zhang/">Zhenting Wang</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/yongfeng-zhang/">Chenlu Zhan</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/yongfeng-zhang/">Hongwei Wang</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/yongfeng-zhang/">Yongfeng Zhang</a></span>
+	</li>
+	<li id="addepalli2025does" data-c="19" data-d="202505">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/iclr/"><span class="tag accepted">ICLR 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/blackbox/"><span class="tag other">Black-box &amp; LLM-driven jailbreaks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag own">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://dblp.org/rec/conf/iclr/AddepalliVSS025">Does Safety Training of LLMs Generalize to Semantically Related Natural Prompts?</a> <span class="note">(<a href="https://arxiv.org/abs/2412.03235">arXiv</a>)</span> <span class="note cites">&middot; 19 citations</span>
+		<br><span class="authors">Sravanti Addepalli, Yerram Varun, Arun Suggala, Karthikeyan Shanmugam, Prateek Jain</span>
+	</li>
+	<li id="doumbouya2025h4rm3l" data-c="-1" data-d="202505">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/iclr/"><span class="tag accepted">ICLR 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/blackbox/"><span class="tag other">Black-box &amp; LLM-driven jailbreaks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag own">Red teaming &amp; attack benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/formal/"><span class="tag own">Threat models &amp; formal definitions</span></a>
+		<a href="https://dblp.org/rec/conf/iclr/DoumbouyaNPGG0J25">h4rm3l: A Language for Composable Jailbreak Attack Synthesis</a>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/christopher-d-manning/">Moussa Koulako Bala Doumbouya</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/christopher-d-manning/">Ananjan Nandi</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/christopher-d-manning/">Gabriel Poesia</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/christopher-d-manning/">Davide Ghilardi</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/christopher-d-manning/">Anna Goldie</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/christopher-d-manning/">Federico Bianchi</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/christopher-d-manning/">Dan Jurafsky</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/christopher-d-manning/">Christopher D. Manning</a></span>
+	</li>
+	<li id="gong2025safety" data-c="44" data-d="202502">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/ndss/"><span class="tag accepted">NDSS 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/finetuning/"><span class="tag other">Fine-tuning &amp; weight attacks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag own">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://dblp.org/rec/conf/ndss/GongR0C0025">Safety Misalignment Against Large Language Models</a> <span class="note cites">&middot; 44 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/xiaoyun-wang/">Yichen Gong</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/xiaoyun-wang/">Delong Ran</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/xinlei-he/">Xinlei He</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/xiaoyun-wang/">Tianshuo Cong</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/xiaoyun-wang/">Anyu Wang</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/xiaoyun-wang/">Xiaoyun Wang</a></span>
+	</li>
+	<li id="li2024evaluating" data-c="129" data-d="202411">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/emnlp/"><span class="tag accepted">EMNLP 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/injection/"><span class="tag other">Prompt injection &amp; agent attacks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag own">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://doi.org/10.18653/v1/2024.emnlp-main.33">Evaluating the Instruction-Following Robustness of Large Language Models to Prompt Injection</a> <span class="note cites">&middot; 129 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/xifeng-yan/">Zekun Li</a>, Baolin Peng, Pengcheng He, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/xifeng-yan/">Xifeng Yan</a></span>
+	</li>
+	<li id="li2024privlm" data-c="79" data-d="202408">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/acl/"><span class="tag accepted">ACL 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/privacy/"><span class="tag other">Privacy &amp; extraction attacks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag own">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://doi.org/10.18653/v1/2024.acl-long.4">PrivLM-Bench: A Multi-level Privacy Evaluation Benchmark for Language Models</a> <span class="note cites">&middot; 79 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/bryan-hooi/">Haoran Li</a>, Dadi Guo, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/donghao-li/">Donghao Li</a>, Wei Fan, Qi Hu, Xin Liu, Chunkit Chan, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/bo-li-34021/">Duanyi Yao</a>, Yuan Yao, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/yangqiu-song/">Yangqiu Song</a></span>
+	</li>
+	<li id="zhang2024psysafe" data-c="137" data-d="202408">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/acl/"><span class="tag accepted">ACL 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/injection/"><span class="tag other">Prompt injection &amp; agent attacks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag own">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://doi.org/10.18653/v1/2024.acl-long.812">PsySafe: A Comprehensive Framework for Psychological-based Attack, Defense, and Evaluation of Multi-agent System Safety</a> <span class="note cites">&middot; 137 citations</span>
+		<br><span class="authors">Zaibin Zhang, Yongting Zhang, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/jing-shao/">Lijun Li</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/jing-shao/">Jing Shao</a>, Hongzhi Gao, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/yu-qiao/">Yu Qiao</a>, Lijun Wang, Huchuan Lu, Feng Zhao</span>
+	</li>
+	<li id="yu2024don" data-c="-1" data-d="202408">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/uss/"><span class="tag accepted">USENIX Security 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/blackbox/"><span class="tag other">Black-box &amp; LLM-driven jailbreaks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag own">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://dblp.org/rec/conf/uss/YuLLCXZ24">Don&#39;t Listen To Me: Understanding and Exploring Jailbreak Prompts of Large Language Models</a>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/ning-zhang/">Zhiyuan Yu</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/chaowei-xiao/">Xiaogeng Liu</a>, Shunning Liang, Zach Cameron, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/chaowei-xiao/">Chaowei Xiao</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/ning-zhang/">Ning Zhang</a></span>
+	</li>
+	<li id="liu2024formalizing" data-c="851" data-d="202408">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/uss/"><span class="tag accepted">USENIX Security 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/formal/"><span class="tag other">Threat models &amp; formal definitions</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/injection/"><span class="tag own">Prompt injection &amp; agent attacks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag own">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://dblp.org/rec/conf/uss/LiuJGJG24">Formalizing and Benchmarking Prompt Injection Attacks and Defenses</a> <span class="note">(<a href="https://arxiv.org/abs/2310.12815">arXiv</a>)</span> <span class="note cites">&middot; 851 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/neil-zhenqiang-gong/">Yupei Liu</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/neil-zhenqiang-gong/">Yuqi Jia</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/jinyuan-jia/">Runpeng Geng</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/jinyuan-jia/">Jinyuan Jia</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/neil-zhenqiang-gong/">Neil Zhenqiang Gong</a></span>
+	</li>
+	<li id="yu2024llm" data-c="-1" data-d="202408">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/uss/"><span class="tag accepted">USENIX Security 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/blackbox/"><span class="tag other">Black-box &amp; LLM-driven jailbreaks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag own">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://dblp.org/rec/conf/uss/0001LYX24">LLM-Fuzzer: Scaling Assessment of Large Language Model Jailbreaks</a>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/xinyu-xing/">Jiahao Yu</a>, Xingwei Lin, Zheng Yu, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/xinyu-xing/">Xinyu Xing</a></span>
+	</li>
+	<li id="toyer2024tensor" data-aw data-c="225" data-d="202405">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/iclr/"><span class="tag accepted">ICLR 2024</span></a> <span class="tag other">spotlight</span> 🎉
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/injection/"><span class="tag other">Prompt injection &amp; agent attacks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag own">Red teaming &amp; attack benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/privacy/"><span class="tag own">Privacy &amp; extraction attacks</span></a>
+		<a href="https://dblp.org/rec/conf/iclr/ToyerWMSBWOEADR24">Tensor Trust: Interpretable Prompt Injection Attacks from an Online Game</a> <span class="note">(<a href="https://arxiv.org/abs/2311.01011">arXiv</a>)</span> <span class="note cites">&middot; 225 citations</span>
+		<br><span class="authors">Sam Toyer, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/olivia-watkins/">Olivia Watkins</a>, Ethan Adrian Mendes, Justin Svegliato, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/scott-emmons/">Luke Bailey</a>, Tiffany Wang, Isaac Ong, Karim Elmaaroufi, Pieter Abbeel, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/scott-emmons/">Trevor Darrell</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/alan-ritter/">Alan Ritter</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/scott-emmons/">Stuart Russell</a></span>
+	</li>
+	<li id="schulhoff2023ignore" data-c="315" data-d="202312">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/emnlp/"><span class="tag accepted">EMNLP 2023</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/injection/"><span class="tag other">Prompt injection &amp; agent attacks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag own">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://doi.org/10.18653/v1/2023.emnlp-main.302">Ignore This Title and HackAPrompt: Exposing Systemic Vulnerabilities of LLMs Through a Global Prompt Hacking Competition</a> <span class="note cites">&middot; 315 citations</span>
+		<br><span class="authors">Sander Schulhoff, Jeremy Pinto, Anaum Khan, Louis-François Bouchard, Chenglei Si, Svetlina Anati, Valen Tagliabue, Anson Liu Kost, Christopher Carnahan, Jordan L. Boyd-Graber</span>
+	</li>
+	<li id="si2022why" data-c="100" data-d="202211">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/conferences/ccs/"><span class="tag accepted">CCS 2022</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/blackbox/"><span class="tag other">Black-box &amp; LLM-driven jailbreaks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-pai-fl/topics/redteam/"><span class="tag own">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://doi.org/10.1145/3548606.3560599">Why So Toxic?: Measuring and Triggering Toxic Behavior in Open-Domain Chatbots</a> <span class="note cites">&middot; 100 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/yang-zhang/">Wai Man Si</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/yang-zhang/">Michael Backes</a>, Jeremy Blackburn, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/yang-zhang/">Emiliano De Cristofaro</a>, Gianluca Stringhini, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/yang-zhang/">Savvas Zannettou</a>, <a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/groups/yang-zhang/">Yang Zhang</a></span>
+	</li>
+</ul>
+
+</article>
+</main>
+<footer>
+	Data from <a href="https://dblp.org">dblp</a> (CC0), 2017&ndash;2026, built 2026-12-03.
+	<a href="/awesome-adv-ml/llm-vlm-drl-pai-fl/about/">Sources and rules</a> &middot; <a href="https://github.com/dynaroars/awesome-adv-ml">Code and data</a>
+</footer>
+<script src="/awesome-adv-ml/site.js?v=ec36abd782" defer></script>
+</body>
+</html>

@@ -1,0 +1,732 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Awesome Adv-ML</title>
+	<link rel="icon" href="/awesome-adv-ml/favicon.svg" type="image/svg+xml">
+	<script>try { var t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+	<link rel="stylesheet" type="text/css" href="/awesome-adv-ml/style.css?v=70cf5d9ca2">
+	<meta name="description" content="Tracking papers, researchers and groups on adversarial attacks on text-to-image, diffusion and other image-generation models at top CSRankings venues since 2017.">
+	<link rel="canonical" href="https://roars.dev/awesome-adv-ml/t2i/">
+	<meta property="og:site_name" content="Awesome Adv-ML">
+	<meta property="og:title" content="Awesome Adv-ML">
+	<meta property="og:description" content="Tracking papers, researchers and groups on adversarial attacks on text-to-image, diffusion and other image-generation models at top CSRankings venues since 2017.">
+	<meta property="og:url" content="https://roars.dev/awesome-adv-ml/t2i/">
+	<meta property="og:type" content="website">
+	<meta name="twitter:card" content="summary">
+	<meta name="robots" content="index, follow">
+	<meta name="generator" content="Hugo 0.168.0">
+</head>
+<body>
+<nav>
+	<span class="lang">
+<span class="area-view" role="group" aria-label="Areas shown"><span class="group-label">Areas:</span><a class="chip" href="/awesome-adv-ml/llm-t2i/" aria-pressed="false" title="Show LLM attacks">LLM</a><a class="chip" href="/awesome-adv-ml/vlm-t2i/" aria-pressed="false" title="Show VLM attacks">VLM</a><a class="chip" href="/awesome-adv-ml/drl-t2i/" aria-pressed="false" title="Show DRL attacks">DRL</a><span class="chip" aria-pressed="true" aria-disabled="true" title="At least one area stays on">T2I</span><a class="chip" href="/awesome-adv-ml/t2i-pai/" aria-pressed="false" title="Show PAI attacks">PAI</a><a class="chip" href="/awesome-adv-ml/t2i-fl/" aria-pressed="false" title="Show FL attacks">FL</a>
+</span>
+<button class="theme" type="button" title="Switch light and dark mode" aria-label="Switch light and dark mode">🌙</button></span>
+	<a class="site" href="/awesome-adv-ml/t2i/"><img class="site-logo" src="/awesome-adv-ml/favicon.svg" alt="" width="22" height="22">Awesome Adv-ML</a>
+	<span class="links">
+	<a href="/awesome-adv-ml/t2i/" class="current">Groups</a>
+	<a href="/awesome-adv-ml/t2i/topics/">Topics</a>
+	<a href="/awesome-adv-ml/t2i/papers/">Papers</a>
+	<a href="/awesome-adv-ml/t2i/conferences/">Conferences</a>
+	<a href="/awesome-adv-ml/t2i/about/">About</a>
+	</span>
+</nav>
+<main>
+<header><h1>T2I attack groups, 2017&ndash;2026</h1></header>
+<article>
+<p>This site tracks papers on <strong>adversarial attacks on text-to-image, diffusion and other image-generation models</strong> at the main tracks of 22 top conferences in seven <a href="https://csrankings.org/">CSRankings</a> fields, machine learning first: ML (ICML, ICLR, NeurIPS), NLP, computer security, AI, computer vision, software engineering and robotics. The <strong>Areas</strong> buttons at the top choose any mix of LLM, VLM, deep RL, text-to-image, physical-AI and federated-learning attacks, on every page.</p>
+<p><strong>Text-to-image attacks</strong> (since 2017): jailbreaks and unsafe-content attacks, attacks on concept erasure, backdoors and poisoning, membership inference and data extraction, adversarial and protective perturbations, and watermark and detector attacks, against text-to-image, diffusion and other image-generation models.</p>
+<p>Only attack papers count: new attacks, threat models and formal definitions, red-teaming methods and attack benchmarks. Defense-only papers are left out. The researchers who <strong>define what an attack is</strong> are listed on the <a href="/awesome-adv-ml/t2i/topics/t2i-formal/">T2I threat models &amp; formal definitions</a> page.</p>
+
+
+<div class="table-box">
+<p class="table-tools"><span class="graph-view period-view" role="group" aria-label="Papers counted" data-for="groups-table"><button type="button" data-p="0" aria-pressed="true" title="Papers accepted since December 2025">Last year</button><button type="button" data-p="1" aria-pressed="false" title="Papers accepted since December 2021">Last 5 years</button><button type="button" data-p="2" aria-pressed="false" title="All attack papers since 2017">Total</button></span> <button type="button" class="more-columns" aria-expanded="false" aria-controls="groups-table" data-names="Hidden: {names}" data-show="Show {n} more columns" data-show-one="Show 1 more column" data-hide="Hide the field breakdown">Show the field breakdown</button></p>
+<div class="scroll pinned top">
+<table class="podium collapsed" id="groups-table" data-collapsible data-page-size="10">
+	<thead>
+	<tr>
+		<th rowspan="2" class="pin0 rank" data-nosort>#</th>
+		<th rowspan="2" class="l pin1">Group</th>
+		<th rowspan="2" class="l members" title="Top three by score; the group page lists everyone">Researchers</th>
+		<th colspan="7" data-extra>Attack papers by field</th>
+		<th colspan="2" class="period">Last year</th>
+		<th rowspan="2" title="Citations: OpenAlex citations of the group's attack papers, all years, adding up a paper's preprint and published records. Shown for reference; not used in the ranking.">Citations</th>
+	</tr>
+	<tr>
+		
+<th data-extra title="Machine learning: ICML, ICLR, NeurIPS">ML</th>
+<th data-extra title="Natural language processing: ACL, EMNLP, NAACL">NLP</th>
+<th data-extra title="Computer security: CCS, S&amp;P, USENIX Security, NDSS">Sec</th>
+<th data-extra title="Artificial intelligence: AAAI, IJCAI">AI</th>
+<th data-extra title="Computer vision: CVPR, ICCV, ECCV">CV</th>
+<th data-extra title="Software engineering: FSE, ICSE, ASE, ISSTA">SE</th>
+<th data-extra title="Robotics: ICRA, IROS, RSS">Rob</th>
+
+		<th class="good" data-podium title="Papers: the group's attack papers, in the period chosen above (last year from December 2025, last 5 years from December 2021, or all years). Ranked by papers, then score.">Papers</th>
+		<th class="score" title="Score: the CSRankings adjusted count over the same papers. Each paper gives 1 / (number of authors) to every author.">Score</th>
+	</tr>
+	</thead>
+	<tbody>
+	<tr>
+		<td class="pin0 rank"><span class="cup"></span><span class="n">1</span></td>
+		<td class="l pin1"><svg class="swatch hue4" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/t2i/groups/tianwei-zhang/" title="Tianwei Zhang group: building trustworthy, efficient and intelligent systems">Tianwei Zhang group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/sg.svg" alt="Singapore" title="Singapore" width="16" height="12" loading="lazy"> Nanyang Technological University</span></td>
+		<td class="l members" data-sort="9">Tianwei Zhang, Guanlin Li, Jie Zhang, <a class="more" href="/awesome-adv-ml/t2i/groups/tianwei-zhang/">+6 more</a></td>
+		
+<td>3</td>
+
+<td class="zero">0</td>
+
+<td>3</td>
+
+<td class="zero">0</td>
+
+<td>2</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="05001.1920" data-v0="5" data-v1="8" data-v2="8" data-s0="05001.1920" data-s1="08001.3100" data-s2="08001.3100">5</td>
+		<td class="score" data-v0="1.19" data-v1="1.31" data-v2="1.31">1.19</td>
+		<td>110</td>
+	</tr>
+	<tr>
+		<td class="pin0 rank"><span class="cup"></span><span class="n">2</span></td>
+		<td class="l pin1"><svg class="swatch hue3" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/t2i/groups/kwok-yan-lam/" title="Kwok-Yan Lam group: distributed systems, IoT security infrastructure and cyber-physical system security">Kwok-Yan Lam group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/sg.svg" alt="Singapore" title="Singapore" width="16" height="12" loading="lazy"> Nanyang Technological University</span></td>
+		<td class="l members" data-sort="9">Run Wang, Kangjie Chen, Lina Wang, <a class="more" href="/awesome-adv-ml/t2i/groups/kwok-yan-lam/">+6 more</a></td>
+		
+<td>3</td>
+
+<td class="zero">0</td>
+
+<td>2</td>
+
+<td>4</td>
+
+<td>3</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="05001.1010" data-v0="5" data-v1="12" data-v2="12" data-s0="05001.1010" data-s1="12001.3650" data-s2="12001.3650">5</td>
+		<td class="score" data-v0="1.10" data-v1="1.36" data-v2="1.36">1.10</td>
+		<td>302</td>
+	</tr>
+	<tr>
+		<td class="pin0 rank"><span class="cup"></span><span class="n">3</span></td>
+		<td class="l pin1"><svg class="swatch hue0 hollow" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/t2i/groups/jeany-son/" title="Jeany Son group">Jeany Son group</a><br><span class="group-home"> Pohang University of Science and Technology</span></td>
+		<td class="l members" data-sort="3">Chanhui Lee, Jeany Son, Yeonghwan Song</td>
+		
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td>2</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="03001.2080" data-v0="3" data-v1="3" data-v2="3" data-s0="03001.2080" data-s1="03001.2080" data-s2="03001.2080">3</td>
+		<td class="score" data-v0="1.21" data-v1="1.21" data-v2="1.21">1.21</td>
+		<td>8</td>
+	</tr>
+	<tr>
+		<td class="pin0 rank"><span class="cup"></span><span class="n">4</span></td>
+		<td class="l pin1"><svg class="swatch hue0 hollow" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/t2i/groups/jiaheng-zhang/" title="Jiaheng Zhang group">Jiaheng Zhang group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/cn.svg" alt="China" title="China" width="16" height="12" loading="lazy"> Zhejiang University</span></td>
+		<td class="l members" data-sort="3">Yiming Li, Wenjie Qu, Wei Dong</td>
+		
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td>3</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="03001.0560" data-v0="3" data-v1="3" data-v2="3" data-s0="03001.0560" data-s1="03001.0560" data-s2="03001.0560">3</td>
+		<td class="score" data-v0="1.06" data-v1="1.06" data-v2="1.06">1.06</td>
+		<td>26</td>
+	</tr>
+	<tr>
+		<td class="pin0 rank"><span class="cup"></span><span class="n">5</span></td>
+		<td class="l pin1"><svg class="swatch hue2" viewBox="-8 -8 16 16" aria-hidden="true"><polygon class="shape" points="0,-6.9 6.9,0 0,6.9 -6.9,0"/></svg>
+ <a href="/awesome-adv-ml/t2i/groups/leo-yu-zhang/" title="Leo Yu Zhang group">Leo Yu Zhang group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/cn.svg" alt="China" title="China" width="16" height="12" loading="lazy"> Institute of Information Engineering, Chinese Academy of Sciences</span></td>
+		<td class="l members" data-sort="5">Lihua Jing, Leo Yu Zhang, Runbo Li, <a class="more" href="/awesome-adv-ml/t2i/groups/leo-yu-zhang/">+2 more</a></td>
+		
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td>3</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="02001.1470" data-v0="2" data-v1="4" data-v2="4" data-s0="02001.1470" data-s1="04001.1900" data-s2="04001.1900">2</td>
+		<td class="score" data-v0="1.15" data-v1="1.19" data-v2="1.19">1.15</td>
+		<td>9</td>
+	</tr>
+	<tr>
+		<td class="pin0 rank"><span class="cup"></span><span class="n">6</span></td>
+		<td class="l pin1"><svg class="swatch hue8" viewBox="-8 -8 16 16" aria-hidden="true"><rect class="shape" x="-4.9" y="-4.9" width="9.8" height="9.8"/></svg>
+ <a href="/awesome-adv-ml/t2i/groups/bin-xiao/" title="Bin Xiao group: AI and network security, data privacy, blockchain systems">Bin Xiao group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/hk.svg" alt="Hong Kong" title="Hong Kong" width="16" height="12" loading="lazy"> Hong Kong Polytechnic University</span></td>
+		<td class="l members" data-sort="5">Xinqi Lyu, Yihao Liu, Bin Xiao, <a class="more" href="/awesome-adv-ml/t2i/groups/bin-xiao/">+2 more</a></td>
+		
+<td>2</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td>2</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="02001.1400" data-v0="2" data-v1="4" data-v2="4" data-s0="02001.1400" data-s1="04001.2630" data-s2="04001.2630">2</td>
+		<td class="score" data-v0="1.14" data-v1="1.26" data-v2="1.26">1.14</td>
+		<td>23</td>
+	</tr>
+	<tr>
+		<td class="pin0 rank"><span class="cup"></span><span class="n">7</span></td>
+		<td class="l pin1"><svg class="swatch hue1" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/t2i/groups/yang-zhang/" title="TrustAIRLab: trustworthy AI: safety, privacy and security">TrustAIRLab</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/de.svg" alt="Germany" title="Germany" width="16" height="12" loading="lazy"> CISPA Helmholtz Center for Information Security</span></td>
+		<td class="l members" data-sort="19">Yang Zhang, Ning Yu, Michael Backes, <a class="more" href="/awesome-adv-ml/t2i/groups/yang-zhang/">+16 more</a></td>
+		
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td>10</td>
+
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="02001.1190" data-v0="2" data-v1="11" data-v2="12" data-s0="02001.1190" data-s1="11001.4300" data-s2="12001.4430">2</td>
+		<td class="score" data-v0="1.12" data-v1="1.43" data-v2="1.44">1.12</td>
+		<td>1193</td>
+	</tr>
+	<tr>
+		<td class="pin0 rank"><span class="cup"></span><span class="n">8</span></td>
+		<td class="l pin1"><svg class="swatch hue5" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/t2i/groups/shouling-ji/" title="Network System Security &amp; Privacy Lab: data-driven security, AI security, software and system security, big-data analysis">Network System Security &amp; Privacy Lab</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/cn.svg" alt="China" title="China" width="16" height="12" loading="lazy"> Zhejiang University</span></td>
+		<td class="l members" data-sort="9">Shouling Ji, Jiahao Chen, Qingming Li, <a class="more" href="/awesome-adv-ml/t2i/groups/shouling-ji/">+6 more</a></td>
+		
+<td>2</td>
+
+<td>1</td>
+
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td>2</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="02001.1000" data-v0="2" data-v1="6" data-v2="6" data-s0="02001.1000" data-s1="06001.2850" data-s2="06001.2850">2</td>
+		<td class="score" data-v0="1.10" data-v1="1.28" data-v2="1.28">1.10</td>
+		<td>8</td>
+	</tr>
+	<tr>
+		<td class="pin0 rank"><span class="cup"></span><span class="n">9</span></td>
+		<td class="l pin1"><svg class="swatch hue0 hollow" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/t2i/groups/zhan-qin/" title="Zhan Qin group">Zhan Qin group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/cn.svg" alt="China" title="China" width="16" height="12" loading="lazy"> Zhejiang University</span></td>
+		<td class="l members" data-sort="3">Zhan Qin, Shuo Shao, Yu He</td>
+		
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td>2</td>
+
+<td class="zero">0</td>
+
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="02001.0560" data-v0="2" data-v1="4" data-v2="4" data-s0="02001.0560" data-s1="04001.0930" data-s2="04001.0930">2</td>
+		<td class="score" data-v0="1.06" data-v1="1.09" data-v2="1.09">1.06</td>
+		<td>68</td>
+	</tr>
+	<tr>
+		<td class="pin0 rank"><span class="cup"></span><span class="n">10</span></td>
+		<td class="l pin1"><svg class="swatch hue2" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/t2i/groups/yang-liu/" title="Yang Liu group: cybersecurity, software engineering and AI">Yang Liu group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/sg.svg" alt="Singapore" title="Singapore" width="16" height="12" loading="lazy"> Nanyang Technological University</span></td>
+		<td class="l members" data-sort="13">Yihao Huang, Xiaojun Jia, Yang Liu, <a class="more" href="/awesome-adv-ml/t2i/groups/yang-liu/">+10 more</a></td>
+		
+<td>2</td>
+
+<td class="zero">0</td>
+
+<td>2</td>
+
+<td>1</td>
+
+<td>3</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="02001.0460" data-v0="2" data-v1="8" data-v2="8" data-s0="02001.0460" data-s1="08001.2920" data-s2="08001.2920">2</td>
+		<td class="score" data-v0="1.05" data-v1="1.29" data-v2="1.29">1.05</td>
+		<td>279</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">11</span></td>
+		<td class="l pin1"><svg class="swatch hue1" viewBox="-8 -8 16 16" aria-hidden="true"><rect class="shape" x="-4.9" y="-4.9" width="9.8" height="9.8"/></svg>
+ <a href="/awesome-adv-ml/t2i/groups/dacheng-tao/" title="Dacheng Tao group">Dacheng Tao group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/sg.svg" alt="Singapore" title="Singapore" width="16" height="12" loading="lazy"> Nanyang Technological University</span></td>
+		<td class="l members" data-sort="7">Shiqian Zhao, Siew Kei Lam, Jiayang Liu, <a class="more" href="/awesome-adv-ml/t2i/groups/dacheng-tao/">+4 more</a></td>
+		
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td>2</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="02001.0460" data-v0="2" data-v1="3" data-v2="3" data-s0="02001.0460" data-s1="03001.1440" data-s2="03001.1440">2</td>
+		<td class="score" data-v0="1.05" data-v1="1.14" data-v2="1.14">1.05</td>
+		<td>38</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">12</span></td>
+		<td class="l pin1"><svg class="swatch hue0 hollow" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/t2i/groups/adam-dziedzic/" title="Adam Dziedzic group">Adam Dziedzic group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/de.svg" alt="Germany" title="Germany" width="16" height="12" loading="lazy"> CISPA &amp;amp; SprintML</span></td>
+		<td class="l members" data-sort="3">Adam Dziedzic, Franziska Boenisch, Jimmy Z. Di</td>
+		
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td>1</td>
+
+<td>2</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="01001.0490" data-v0="1" data-v1="3" data-v2="3" data-s0="01001.0490" data-s1="03001.1610" data-s2="03001.1610">1</td>
+		<td class="score" data-v0="1.05" data-v1="1.16" data-v2="1.16">1.05</td>
+		<td>21</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">13</span></td>
+		<td class="l pin1"><svg class="swatch hue0 hollow" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/t2i/groups/zhijin-ge/" title="Zhijin Ge group">Zhijin Ge group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/cn.svg" alt="China" title="China" width="16" height="12" loading="lazy"> Huazhong University of Science and Technology</span></td>
+		<td class="l members" data-sort="2">Xiaosen Wang, Bo Wang</td>
+		
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td>2</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="01001.0490" data-v0="1" data-v1="2" data-v2="2" data-s0="01001.0490" data-s1="02001.0660" data-s2="02001.0660">1</td>
+		<td class="score" data-v0="1.05" data-v1="1.07" data-v2="1.07">1.05</td>
+		<td>308</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">14</span></td>
+		<td class="l pin1"><svg class="swatch hue0 hollow" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/t2i/groups/huimin-ma/" title="Huimin Ma group">Huimin Ma group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/cn.svg" alt="China" title="China" width="16" height="12" loading="lazy"> University of Science and Technology Beijing</span></td>
+		<td class="l members" data-sort="3">Hongwei Yu, Huimin Ma, Xinlong Ding</td>
+		
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="01001.0470" data-v0="1" data-v1="2" data-v2="2" data-s0="01001.0470" data-s1="02001.1090" data-s2="02001.1090">1</td>
+		<td class="score" data-v0="1.05" data-v1="1.11" data-v2="1.11">1.05</td>
+		<td>27</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">15</span></td>
+		<td class="l pin1"><svg class="swatch hue8" viewBox="-8 -8 16 16" aria-hidden="true"><polygon class="shape" points="0,-6.9 6.9,0 0,6.9 -6.9,0"/></svg>
+ <a href="/awesome-adv-ml/t2i/groups/jindong-gu/" title="Jindong Gu group">Jindong Gu group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/gb.svg" alt="United Kingdom" title="United Kingdom" width="16" height="12" loading="lazy"> University of Oxford &amp;amp; Google Research</span></td>
+		<td class="l members" data-sort="4">Jindong Gu, Shuo Chen, Chenan Wang, <a class="more" href="/awesome-adv-ml/t2i/groups/jindong-gu/">+1 more</a></td>
+		
+<td class="zero">0</td>
+
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td>3</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="01001.0420" data-v0="1" data-v1="4" data-v2="4" data-s0="01001.0420" data-s1="04001.1100" data-s2="04001.1100">1</td>
+		<td class="score" data-v0="1.04" data-v1="1.11" data-v2="1.11">1.04</td>
+		<td>112</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">16</span></td>
+		<td class="l pin1"><svg class="swatch hue0 hollow" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/t2i/groups/nils-lukas/" title="Nils Lukas group">Nils Lukas group</a><br><span class="group-home"> Mohamed Bin Zayed University of Artificial Intelligence</span></td>
+		<td class="l members" data-sort="2">Nils Lukas, Abdulrahman Diaa</td>
+		
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="01001.0420" data-v0="1" data-v1="2" data-v2="2" data-s0="01001.0420" data-s1="02001.1040" data-s2="02001.1040">1</td>
+		<td class="score" data-v0="1.04" data-v1="1.10" data-v2="1.10">1.04</td>
+		<td>0</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">17</span></td>
+		<td class="l pin1"><svg class="swatch hue2" viewBox="-8 -8 16 16" aria-hidden="true"><polygon class="shape" points="0,-7.2 6.2,3.6 -6.2,3.6"/></svg>
+ <a href="/awesome-adv-ml/t2i/groups/min-yang/" title="Min Yang group">Min Yang group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/cn.svg" alt="China" title="China" width="16" height="12" loading="lazy"> Fudan University</span></td>
+		<td class="l members" data-sort="4">Huming Qiu, Xiaoyu You, Mi Zhang, <a class="more" href="/awesome-adv-ml/t2i/groups/min-yang/">+1 more</a></td>
+		
+<td>2</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="01001.0370" data-v0="1" data-v1="2" data-v2="2" data-s0="01001.0370" data-s1="02001.1000" data-s2="02001.1000">1</td>
+		<td class="score" data-v0="1.04" data-v1="1.10" data-v2="1.10">1.04</td>
+		<td>7</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">18</span></td>
+		<td class="l pin1"><svg class="swatch hue6" viewBox="-8 -8 16 16" aria-hidden="true"><polygon class="shape" points="0,-6.9 6.9,0 0,6.9 -6.9,0"/></svg>
+ <a href="/awesome-adv-ml/t2i/groups/yu-gang-jiang/" title="Fudan Vision and Learning Laboratory: multimodal AI and embodied AI">Fudan Vision and Learning Laboratory</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/cn.svg" alt="China" title="China" width="16" height="12" loading="lazy"> Fudan University</span></td>
+		<td class="l members" data-sort="4">Xingjun Ma, Difan Zou, Shujie Wang, <a class="more" href="/awesome-adv-ml/t2i/groups/yu-gang-jiang/">+1 more</a></td>
+		
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td>1</td>
+
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="01001.0260" data-v0="1" data-v1="2" data-v2="2" data-s0="01001.0260" data-s1="02001.1330" data-s2="02001.1330">1</td>
+		<td class="score" data-v0="1.03" data-v1="1.13" data-v2="1.13">1.03</td>
+		<td>18</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">19</span></td>
+		<td class="l pin1"><svg class="swatch hue3" viewBox="-8 -8 16 16" aria-hidden="true"><polygon class="shape" points="0,-6.9 6.9,0 0,6.9 -6.9,0"/></svg>
+ <a href="/awesome-adv-ml/t2i/groups/kui-ren/" title="Kui Ren group">Kui Ren group</a><br><span class="group-home"><img class="flag" src="/awesome-adv-ml/img/flags/cn.svg" alt="China" title="China" width="16" height="12" loading="lazy"> Zhejiang University</span></td>
+		<td class="l members" data-sort="5">Kui Ren, Peng Cheng, Qinglong Wang, <a class="more" href="/awesome-adv-ml/t2i/groups/kui-ren/">+2 more</a></td>
+		
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="01001.0150" data-v0="1" data-v1="3" data-v2="3" data-s0="01001.0150" data-s1="03001.1610" data-s2="03001.1610">1</td>
+		<td class="score" data-v0="1.01" data-v1="1.16" data-v2="1.16">1.01</td>
+		<td>57</td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">20</span></td>
+		<td class="l pin1"><svg class="swatch hue0 hollow" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/t2i/groups/yuguang-fang/" title="Yuguang Fang group">Yuguang Fang group</a><br><span class="group-home"> University of Electronic Science and Technology of China</span></td>
+		<td class="l members" data-sort="2">Guowen Xu, Yuguang Fang</td>
+		
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td>1</td>
+
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="01001.0150" data-v0="1" data-v1="2" data-v2="2" data-s0="01001.0150" data-s1="02001.0520" data-s2="02001.0520">1</td>
+		<td class="score" data-v0="1.01" data-v1="1.05" data-v2="1.05">1.01</td>
+		<td>8</td>
+	</tr>
+	</tbody>
+</table>
+</div>
+<nav class="pager" aria-controls="groups-table" aria-label="Pages" data-prev="Previous" data-next="Next" hidden></nav>
+<noscript><style>#groups-table tr.off-page { display: table-row ; }</style></noscript>
+</div>
+<aside class="callout"><p>Groups are named after their head, the researcher who is last author on most of the group's attack papers; lab names replace them once checked on the head's own pages. Each researcher belongs to one group, and their institution is shown on their own row.</p></aside>
+
+
+
+<h2 class="award-head">Oral, spotlight and highlight papers</h2>
+<p class="note">All years. Papers the conference chose for an oral, a spotlight or a highlight, from the ICLR, ICML, NeurIPS, CVPR and ECCV schedules and accepted-paper lists.</p>
+<div class="table-box">
+<div class="scroll pinned top">
+<table class="podium" id="award-groups" data-page-size="10">
+	<thead>
+	<tr>
+		<th class="pin0 rank" data-nosort>#</th>
+		<th class="l pin1">Group</th>
+		<th class="good" data-podium title="Oral, spotlight and highlight papers, all years">Total</th>
+		<th class="aw-o" title="Oral papers: about 1–5% of a conference's papers">Oral</th>
+		<th class="aw-s" title="Spotlight papers: about 4–16% of a conference's papers">Spotlight</th>
+		<th class="aw-h" title="Highlight papers (CVPR, ICCV): about 10–12% of a conference's papers">Highlight</th>
+	</tr>
+	</thead>
+	<tbody>
+	<tr>
+		<td class="pin0 rank"><span class="cup"></span><span class="n">1</span></td>
+		<td class="l pin1"><svg class="swatch hue8" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/t2i/groups/haibing-guan/" title="Haibing Guan group">Haibing Guan group</a></td>
+		<td class="total good" data-sort="%!d(float64=0002)%!d(float64=0001)%!d(float64=0001)">2</td>
+		<td class="aw-o">1</td>
+		<td class="aw-s">1</td>
+		<td class="aw-h"><span class="na">&ndash;</span></td>
+	</tr>
+	<tr>
+		<td class="pin0 rank"><span class="cup"></span><span class="n">2</span></td>
+		<td class="l pin1"><svg class="swatch hue3" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/t2i/groups/kwok-yan-lam/" title="Kwok-Yan Lam group">Kwok-Yan Lam group</a></td>
+		<td class="total good" data-sort="%!d(float64=0002)%!d(float64=0001)%!d(float64=0001)">2</td>
+		<td class="aw-o">1</td>
+		<td class="aw-s">1</td>
+		<td class="aw-h"><span class="na">&ndash;</span></td>
+	</tr>
+	<tr>
+		<td class="pin0 rank"><span class="cup"></span><span class="n">3</span></td>
+		<td class="l pin1"><svg class="swatch hue4" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/t2i/groups/tianwei-zhang/" title="Tianwei Zhang group">Tianwei Zhang group</a></td>
+		<td class="total good" data-sort="%!d(float64=0002)%!d(float64=0001)%!d(float64=0001)">2</td>
+		<td class="aw-o">1</td>
+		<td class="aw-s">1</td>
+		<td class="aw-h"><span class="na">&ndash;</span></td>
+	</tr>
+	<tr>
+		<td class="pin0 rank"><span class="cup"></span><span class="n">4</span></td>
+		<td class="l pin1"><svg class="swatch hue4" viewBox="-8 -8 16 16" aria-hidden="true"><rect class="shape" x="-4.9" y="-4.9" width="9.8" height="9.8"/></svg>
+ <a href="/awesome-adv-ml/t2i/groups/michael-shieh/" title="Michael Shieh group">Michael Shieh group</a></td>
+		<td class="total good" data-sort="%!d(float64=0002)%!d(float64=0001)%!d(float64=0000)">2</td>
+		<td class="aw-o">1</td>
+		<td class="aw-s"><span class="na">&ndash;</span></td>
+		<td class="aw-h">1</td>
+	</tr>
+	<tr>
+		<td class="pin0 rank"><span class="cup"></span><span class="n">5</span></td>
+		<td class="l pin1"><svg class="swatch hue0 hollow" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/t2i/groups/kate-saenko/" title="Kate Saenko group">Kate Saenko group</a></td>
+		<td class="total good" data-sort="%!d(float64=0001)%!d(float64=0001)%!d(float64=0000)">1</td>
+		<td class="aw-o">1</td>
+		<td class="aw-s"><span class="na">&ndash;</span></td>
+		<td class="aw-h"><span class="na">&ndash;</span></td>
+	</tr>
+	<tr>
+		<td class="pin0 rank"><span class="cup"></span><span class="n">6</span></td>
+		<td class="l pin1"><svg class="swatch hue0 hollow" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/t2i/groups/lichao-sun/" title="Lehigh AI Research Lab">Lehigh AI Research Lab</a></td>
+		<td class="total good" data-sort="%!d(float64=0001)%!d(float64=0001)%!d(float64=0000)">1</td>
+		<td class="aw-o">1</td>
+		<td class="aw-s"><span class="na">&ndash;</span></td>
+		<td class="aw-h"><span class="na">&ndash;</span></td>
+	</tr>
+	<tr>
+		<td class="pin0 rank"><span class="cup"></span><span class="n">7</span></td>
+		<td class="l pin1"><svg class="swatch hue0 hollow" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/t2i/groups/nils-lukas/" title="Nils Lukas group">Nils Lukas group</a></td>
+		<td class="total good" data-sort="%!d(float64=0001)%!d(float64=0001)%!d(float64=0000)">1</td>
+		<td class="aw-o">1</td>
+		<td class="aw-s"><span class="na">&ndash;</span></td>
+		<td class="aw-h"><span class="na">&ndash;</span></td>
+	</tr>
+	<tr>
+		<td class="pin0 rank"><span class="cup"></span><span class="n">8</span></td>
+		<td class="l pin1"><svg class="swatch hue1" viewBox="-8 -8 16 16" aria-hidden="true"><polygon class="shape" points="0,-7.2 6.2,3.6 -6.2,3.6"/></svg>
+ <a href="/awesome-adv-ml/t2i/groups/steven-z-wu/" title="Steven Z. Wu group">Steven Z. Wu group</a></td>
+		<td class="total good" data-sort="%!d(float64=0001)%!d(float64=0001)%!d(float64=0000)">1</td>
+		<td class="aw-o">1</td>
+		<td class="aw-s"><span class="na">&ndash;</span></td>
+		<td class="aw-h"><span class="na">&ndash;</span></td>
+	</tr>
+	<tr>
+		<td class="pin0 rank"><span class="cup"></span><span class="n">9</span></td>
+		<td class="l pin1"><svg class="swatch hue0 hollow" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/t2i/groups/yuguang-fang/" title="Yuguang Fang group">Yuguang Fang group</a></td>
+		<td class="total good" data-sort="%!d(float64=0001)%!d(float64=0001)%!d(float64=0000)">1</td>
+		<td class="aw-o">1</td>
+		<td class="aw-s"><span class="na">&ndash;</span></td>
+		<td class="aw-h"><span class="na">&ndash;</span></td>
+	</tr>
+	<tr>
+		<td class="pin0 rank"><span class="cup"></span><span class="n">10</span></td>
+		<td class="l pin1"><svg class="swatch hue0 hollow" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/t2i/groups/florian-tramer/" title="SPY Lab">SPY Lab</a></td>
+		<td class="total good" data-sort="%!d(float64=0001)%!d(float64=0000)%!d(float64=0001)">1</td>
+		<td class="aw-o"><span class="na">&ndash;</span></td>
+		<td class="aw-s">1</td>
+		<td class="aw-h"><span class="na">&ndash;</span></td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">11</span></td>
+		<td class="l pin1"><svg class="swatch hue0 hollow" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/t2i/groups/shudong-zhang/" title="Shudong Zhang group">Shudong Zhang group</a></td>
+		<td class="total good" data-sort="%!d(float64=0001)%!d(float64=0000)%!d(float64=0001)">1</td>
+		<td class="aw-o"><span class="na">&ndash;</span></td>
+		<td class="aw-s">1</td>
+		<td class="aw-h"><span class="na">&ndash;</span></td>
+	</tr>
+	<tr class="off-page">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">12</span></td>
+		<td class="l pin1"><svg class="swatch hue0 hollow" viewBox="-8 -8 16 16" aria-hidden="true"><circle class="shape" r="5.5"/></svg>
+ <a href="/awesome-adv-ml/t2i/groups/mike-zheng-shou/" title="Mike Zheng Shou group">Mike Zheng Shou group</a></td>
+		<td class="total good" data-sort="%!d(float64=0001)%!d(float64=0000)%!d(float64=0000)">1</td>
+		<td class="aw-o"><span class="na">&ndash;</span></td>
+		<td class="aw-s"><span class="na">&ndash;</span></td>
+		<td class="aw-h">1</td>
+	</tr>
+	</tbody>
+</table>
+</div>
+<nav class="pager" aria-controls="award-groups" aria-label="Pages" data-prev="Previous" data-next="Next" hidden></nav>
+<noscript><style>#award-groups tr.off-page { display: table-row ; }</style></noscript>
+</div>
+
+<div class="fig-row">
+<figure>
+<svg class="chart" viewBox="0 0 640 400" role="img" aria-label="attack papers per year by field"><defs><pattern id="pat-hash" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 3H6M3 0V6" class="pat-line"/></pattern><pattern id="pat-stripe" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V6" class="pat-line"/></pattern></defs><g class="key" data-series="ar-ml pat-hash" tabindex="0"><rect class="key-hit" x="31" y="3" width="36.8" height="18"/><rect class="ar-ml pat-hash" x="34" y="6" width="12" height="12"/><rect class="pat" x="34" y="6" width="12" height="12" fill="url(#pat-hash)"/><text x="52" y="16">ML</text></g><g class="key" data-series="ar-cv" tabindex="0"><rect class="key-hit" x="73.8" y="3" width="36.8" height="18"/><rect class="ar-cv" x="76.8" y="6" width="12" height="12"/><text x="94.8" y="16">CV</text></g><g class="key" data-series="ar-sec" tabindex="0"><rect class="key-hit" x="116.6" y="3" width="43.2" height="18"/><rect class="ar-sec" x="119.6" y="6" width="12" height="12"/><text x="137.6" y="16">Sec</text></g><g class="key" data-series="ar-ai pat-stripe" tabindex="0"><rect class="key-hit" x="165.8" y="3" width="36.8" height="18"/><rect class="ar-ai pat-stripe" x="168.8" y="6" width="12" height="12"/><rect class="pat" x="168.8" y="6" width="12" height="12" fill="url(#pat-stripe)"/><text x="186.8" y="16">AI</text></g><g class="key" data-series="ar-other" tabindex="0"><rect class="key-hit" x="208.60000000000002" y="3" width="152.0" height="18"/><rect class="ar-other" x="211.60000000000002" y="6" width="12" height="12"/><text x="229.60000000000002" y="16">Other (NLP, SE, Rob)</text></g><line class="axis" x1="34" y1="376.0" x2="630" y2="376.0"/><text x="28" y="380.0" text-anchor="end">0</text><line class="grid" x1="34" y1="290.5" x2="630" y2="290.5"/><text x="28" y="294.5" text-anchor="end">20</text><line class="grid" x1="34" y1="205.0" x2="630" y2="205.0"/><text x="28" y="209.0" text-anchor="end">40</text><line class="grid" x1="34" y1="119.5" x2="630" y2="119.5"/><text x="28" y="123.5" text-anchor="end">60</text><line class="grid" x1="34" y1="34.0" x2="630" y2="34.0"/><text x="28" y="38.0" text-anchor="end">80</text><text x="63.8" y="393" text-anchor="middle">2017</text><text x="123.4" y="393" text-anchor="middle">2018</text><text x="183.0" y="393" text-anchor="middle">2019</text><rect class="ar-sec seg" x="227.6" y="371.7" width="30.0" height="4.3"><title>2020, Sec: 1 papers</title></rect><text class="value" x="242.6" y="366.7" text-anchor="middle">1</text><text x="242.6" y="393" text-anchor="middle">2020</text><rect class="ar-cv seg" x="287.2" y="371.7" width="30.0" height="4.3"><title>2021, CV: 1 papers</title></rect><text class="value" x="302.2" y="366.7" text-anchor="middle">1</text><text x="302.2" y="393" text-anchor="middle">2021</text><rect class="ar-sec seg" x="346.8" y="371.7" width="30.0" height="4.3"><title>2022, Sec: 1 papers</title></rect><rect class="ar-ai pat-stripe seg" x="346.8" y="363.2" width="30.0" height="8.6"><title>2022, AI: 2 papers</title></rect><rect class="pat" x="346.8" y="363.2" width="30.0" height="8.6" fill="url(#pat-stripe)"/><text class="value" x="361.8" y="358.2" text-anchor="middle">3</text><text x="361.8" y="393" text-anchor="middle">2022</text><rect class="ar-ml pat-hash seg" x="406.4" y="354.6" width="30.0" height="21.4"><title>2023, ML: 5 papers</title></rect><rect class="pat" x="406.4" y="354.6" width="30.0" height="21.4" fill="url(#pat-hash)"/><rect class="ar-cv seg" x="406.4" y="324.7" width="30.0" height="29.9"><title>2023, CV: 7 papers</title></rect><rect class="ar-sec seg" x="406.4" y="307.6" width="30.0" height="17.1"><title>2023, Sec: 4 papers</title></rect><rect class="ar-ai pat-stripe seg" x="406.4" y="303.3" width="30.0" height="4.3"><title>2023, AI: 1 papers</title></rect><rect class="pat" x="406.4" y="303.3" width="30.0" height="4.3" fill="url(#pat-stripe)"/><text class="value" x="421.4" y="298.3" text-anchor="middle">17</text><text x="421.4" y="393" text-anchor="middle">2023</text><rect class="ar-ml pat-hash seg" x="466.0" y="286.2" width="30.0" height="89.8"><title>2024, ML: 21 papers</title></rect><rect class="pat" x="466.0" y="286.2" width="30.0" height="89.8" fill="url(#pat-hash)"/><rect class="ar-cv seg" x="466.0" y="234.9" width="30.0" height="51.3"><title>2024, CV: 12 papers</title></rect><rect class="ar-sec seg" x="466.0" y="200.7" width="30.0" height="34.2"><title>2024, Sec: 8 papers</title></rect><rect class="ar-ai pat-stripe seg" x="466.0" y="187.9" width="30.0" height="12.8"><title>2024, AI: 3 papers</title></rect><rect class="pat" x="466.0" y="187.9" width="30.0" height="12.8" fill="url(#pat-stripe)"/><text class="value" x="481.0" y="182.9" text-anchor="middle">44</text><text x="481.0" y="393" text-anchor="middle">2024</text><rect class="ar-ml pat-hash seg" x="525.6" y="286.2" width="30.0" height="89.8"><title>2025, ML: 21 papers</title></rect><rect class="pat" x="525.6" y="286.2" width="30.0" height="89.8" fill="url(#pat-hash)"/><rect class="ar-cv seg" x="525.6" y="187.9" width="30.0" height="98.3"><title>2025, CV: 23 papers</title></rect><rect class="ar-sec seg" x="525.6" y="132.3" width="30.0" height="55.6"><title>2025, Sec: 13 papers</title></rect><rect class="ar-ai pat-stripe seg" x="525.6" y="110.9" width="30.0" height="21.4"><title>2025, AI: 5 papers</title></rect><rect class="pat" x="525.6" y="110.9" width="30.0" height="21.4" fill="url(#pat-stripe)"/><rect class="ar-other seg" x="525.6" y="102.4" width="30.0" height="8.6"><title>2025, Other (NLP, SE, Rob): 2 papers</title></rect><text class="value" x="540.6" y="97.4" text-anchor="middle">64</text><text x="540.6" y="393" text-anchor="middle">2025</text><rect class="ar-ml pat-hash seg" x="585.2" y="294.8" width="30.0" height="81.2"><title>2026, ML: 19 papers</title></rect><rect class="pat" x="585.2" y="294.8" width="30.0" height="81.2" fill="url(#pat-hash)"/><rect class="ar-cv seg" x="585.2" y="200.7" width="30.0" height="94.1"><title>2026, CV: 22 papers</title></rect><rect class="ar-sec seg" x="585.2" y="162.2" width="30.0" height="38.5"><title>2026, Sec: 9 papers</title></rect><rect class="ar-ai pat-stripe seg" x="585.2" y="110.9" width="30.0" height="51.3"><title>2026, AI: 12 papers</title></rect><rect class="pat" x="585.2" y="110.9" width="30.0" height="51.3" fill="url(#pat-stripe)"/><rect class="ar-other seg" x="585.2" y="106.7" width="30.0" height="4.3"><title>2026, Other (NLP, SE, Rob): 1 papers</title></rect><text class="value" x="600.2" y="101.7" text-anchor="middle">63</text><text x="600.2" y="393" text-anchor="middle">2026</text></svg>
+<figcaption>Attack papers per year across all 22 conferences, broken down by field (includes all authors, not just listed researchers).</figcaption>
+</figure>
+<figure>
+<svg class="chart pie" viewBox="0 0 640 400" role="img" aria-label="attack papers per primary topic"><a class="pie-item pie-t2i-perturbation" href="topics/t2i-perturbation/" aria-label="Adversarial &amp; protective perturbations: 63 papers (33%)"><path class="slice" d="M320,200 L320.0,88.0 A112,112 0 0 1 419.3,251.7 Z"><title>Adversarial &amp; protective perturbations: 63 papers (33%)</title></path><polyline class="leader" points="417.5,140.9 452.0,132.6 462.0,132.6"/><rect class="pie-hit" x="466.0" y="119.1" width="200" height="27.0"/><text class="pie-label" text-anchor="start"><tspan x="466.0" y="130.6">Adversarial &amp; protective</tspan><tspan x="466.0" y="142.6">perturbations <tspan class="value">63 (33%)</tspan></tspan></text></a><a class="pie-item pie-t2i-privacy" href="topics/t2i-privacy/" aria-label="Membership inference &amp; extraction: 29 papers (15%)"><path class="slice" d="M320,200 L419.3,251.7 A112,112 0 0 1 336.3,310.8 Z"><title>Membership inference &amp; extraction: 29 papers (15%)</title></path><polyline class="leader" points="386.1,292.9 452.0,305.9 462.0,305.9"/><rect class="pie-hit" x="466.0" y="292.4" width="200" height="27.0"/><text class="pie-label" text-anchor="start"><tspan x="466.0" y="303.9">Membership inference &amp; extraction</tspan><tspan x="466.0" y="315.9"><tspan class="value">29 (15%)</tspan></tspan></text></a><a class="pie-item pie-t2i-backdoor" href="topics/t2i-backdoor/" aria-label="Backdoors &amp; poisoning: 26 papers (13%)"><path class="slice" d="M320,200 L336.3,310.8 A112,112 0 0 1 247.9,285.7 Z"><title>Backdoors &amp; poisoning: 26 papers (13%)</title></path><polyline class="leader" points="288.9,309.7 188.0,325.1 178.0,325.1"/><rect class="pie-hit" x="-26.0" y="317.6" width="200" height="15.0"/><text class="pie-label" text-anchor="end"><tspan x="174.0" y="329.1">Backdoors &amp; poisoning <tspan class="value">26 (13%)</tspan></tspan></text></a><a class="pie-item pie-t2i-jailbreak" href="topics/t2i-jailbreak/" aria-label="Jailbreaks &amp; unsafe-content attacks: 25 papers (13%)"><path class="slice" d="M320,200 L247.9,285.7 A112,112 0 0 1 208.2,206.4 Z"><title>Jailbreaks &amp; unsafe-content attacks: 25 papers (13%)</title></path><polyline class="leader" points="218.0,251.0 188.0,258.2 178.0,258.2"/><rect class="pie-hit" x="-26.0" y="244.7" width="200" height="27.0"/><text class="pie-label" text-anchor="end"><tspan x="174.0" y="256.2">Jailbreaks &amp; unsafe-content</tspan><tspan x="174.0" y="268.2">attacks <tspan class="value">25 (13%)</tspan></tspan></text></a><a class="pie-item pie-t2i-watermark" href="topics/t2i-watermark/" aria-label="Watermark &amp; detector attacks: 25 papers (13%)"><path class="slice" d="M320,200 L208.2,206.4 A112,112 0 0 1 238.6,123.1 Z"><title>Watermark &amp; detector attacks: 25 papers (13%)</title></path><polyline class="leader" points="212.9,160.9 188.0,155.4 178.0,155.4"/><rect class="pie-hit" x="-26.0" y="141.9" width="200" height="27.0"/><text class="pie-label" text-anchor="end"><tspan x="174.0" y="153.4">Watermark &amp; detector attacks</tspan><tspan x="174.0" y="165.4"><tspan class="value">25 (13%)</tspan></tspan></text></a><a class="pie-item pie-t2i-redteam" href="topics/t2i-redteam/" aria-label="T2I red teaming &amp; benchmarks: 13 papers (7%)"><path class="slice" d="M320,200 L238.6,123.1 A112,112 0 0 1 277.4,96.4 Z"><title>T2I red teaming &amp; benchmarks: 13 papers (7%)</title></path><polyline class="leader" points="255.4,106.1 188.0,124.2 178.0,124.2"/><rect class="pie-hit" x="-26.0" y="110.7" width="200" height="27.0"/><text class="pie-label" text-anchor="end"><tspan x="174.0" y="122.2">T2I red teaming &amp; benchmarks</tspan><tspan x="174.0" y="134.2"><tspan class="value">13 (7%)</tspan></tspan></text></a><a class="pie-item pie-t2i-erasure" href="topics/t2i-erasure/" aria-label="Attacks on concept erasure &amp; unlearning: 9 papers (5%)"><path class="slice" d="M320,200 L277.4,96.4 A112,112 0 0 1 309.1,88.5 Z"><title>Attacks on concept erasure &amp; unlearning: 9 papers (5%)</title></path><polyline class="leader" points="292.4,89.4 188.0,97.2 178.0,97.2"/><rect class="pie-hit" x="-26.0" y="83.7" width="200" height="27.0"/><text class="pie-label" text-anchor="end"><tspan x="174.0" y="95.2">Attacks on concept erasure &amp;</tspan><tspan x="174.0" y="107.2">unlearning <tspan class="value">9 (5%)</tspan></tspan></text></a><a class="pie-item pie-t2i-other" href="topics/t2i-other/" aria-label="Other generative-image attacks: 3 papers (2%)"><path class="slice" d="M320,200 L309.1,88.5 A112,112 0 0 1 320.0,88.0 Z"><title>Other generative-image attacks: 3 papers (2%)</title></path><polyline class="leader" points="314.4,86.1 188.0,70.2 178.0,70.2"/><rect class="pie-hit" x="-26.0" y="56.7" width="200" height="27.0"/><text class="pie-label" text-anchor="end"><tspan x="174.0" y="68.2">Other generative-image attacks</tspan><tspan x="174.0" y="80.2"><tspan class="value">3 (2%)</tspan></tspan></text></a></svg>
+<figcaption>All attack papers by primary topic, largest first (clockwise from the top).</figcaption>
+</figure>
+</div>
+</article>
+</main>
+<footer>
+	Data from <a href="https://dblp.org">dblp</a> (CC0), 2017&ndash;2026, built 2026-12-03.
+	<a href="/awesome-adv-ml/t2i/about/">Sources and rules</a> &middot; <a href="https://github.com/dynaroars/awesome-adv-ml">Code and data</a>
+</footer>
+<script src="/awesome-adv-ml/site.js?v=ec36abd782" defer></script>
+</body>
+</html>

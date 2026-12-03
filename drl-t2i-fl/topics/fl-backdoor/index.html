@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Backdoors &amp; targeted poisoning | Awesome Adv-ML</title>
+	<link rel="icon" href="/awesome-adv-ml/favicon.svg" type="image/svg+xml">
+	<script>try { var t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+	<link rel="stylesheet" type="text/css" href="/awesome-adv-ml/style.css?v=70cf5d9ca2">
+	<meta name="description" content="Backdoors & targeted poisoning: Backdoors and targeted poisoning planted through client updates in federated, decentralized and multi-party learning. 32 papers at top venues.">
+	<link rel="canonical" href="https://roars.dev/awesome-adv-ml/drl-t2i-fl/topics/fl-backdoor/">
+	<meta property="og:site_name" content="Awesome Adv-ML">
+	<meta property="og:title" content="Backdoors &amp; targeted poisoning">
+	<meta property="og:description" content="Backdoors & targeted poisoning: Backdoors and targeted poisoning planted through client updates in federated, decentralized and multi-party learning. 32 papers at top venues.">
+	<meta property="og:url" content="https://roars.dev/awesome-adv-ml/drl-t2i-fl/topics/fl-backdoor/">
+	<meta property="og:type" content="website">
+	<meta name="twitter:card" content="summary">
+	<meta name="robots" content="index, follow">
+</head>
+<body>
+<nav>
+	<span class="lang">
+<span class="area-view" role="group" aria-label="Areas shown"><span class="group-label">Areas:</span><a class="chip" href="/awesome-adv-ml/llm-drl-t2i-fl/topics/fl-backdoor/" aria-pressed="false" title="Show LLM attacks">LLM</a><a class="chip" href="/awesome-adv-ml/vlm-drl-t2i-fl/topics/fl-backdoor/" aria-pressed="false" title="Show VLM attacks">VLM</a><a class="chip" href="/awesome-adv-ml/t2i-fl/topics/fl-backdoor/" aria-pressed="true" title="Hide DRL attacks">DRL</a><a class="chip" href="/awesome-adv-ml/drl-fl/topics/fl-backdoor/" aria-pressed="true" title="Hide T2I attacks">T2I</a><a class="chip" href="/awesome-adv-ml/drl-t2i-pai-fl/topics/fl-backdoor/" aria-pressed="false" title="Show PAI attacks">PAI</a><a class="chip" href="/awesome-adv-ml/drl-t2i/topics/" aria-pressed="true" title="Hide FL attacks">FL</a>
+</span>
+<button class="theme" type="button" title="Switch light and dark mode" aria-label="Switch light and dark mode">🌙</button></span>
+	<a class="site" href="/awesome-adv-ml/drl-t2i-fl/"><img class="site-logo" src="/awesome-adv-ml/favicon.svg" alt="" width="22" height="22">Awesome Adv-ML</a>
+	<span class="links">
+	<a href="/awesome-adv-ml/drl-t2i-fl/">Groups</a>
+	<a href="/awesome-adv-ml/drl-t2i-fl/topics/" class="current">Topics</a>
+	<a href="/awesome-adv-ml/drl-t2i-fl/papers/">Papers</a>
+	<a href="/awesome-adv-ml/drl-t2i-fl/conferences/">Conferences</a>
+	<a href="/awesome-adv-ml/drl-t2i-fl/about/">About</a>
+	</span>
+</nav>
+<main>
+<header><h1>Backdoors &amp; targeted poisoning</h1></header>
+<article>
+
+<p>Backdoors and targeted poisoning planted through client updates in federated, decentralized and multi-party learning.</p>
+<p>40 attack papers in this topic.</p>
+<div class="fig-row clear">
+<figure>
+<svg class="chart" viewBox="0 0 640 400" role="img" aria-label="Backdoors &amp; targeted poisoning: attack papers per year by field"><defs><pattern id="pat-hash" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 3H6M3 0V6" class="pat-line"/></pattern><pattern id="pat-stripe" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V6" class="pat-line"/></pattern></defs><g class="key" data-series="ar-ml pat-hash" tabindex="0"><rect class="key-hit" x="31" y="3" width="36.8" height="18"/><rect class="ar-ml pat-hash" x="34" y="6" width="12" height="12"/><rect class="pat" x="34" y="6" width="12" height="12" fill="url(#pat-hash)"/><text x="52" y="16">ML</text></g><g class="key" data-series="ar-cv" tabindex="0"><rect class="key-hit" x="73.8" y="3" width="36.8" height="18"/><rect class="ar-cv" x="76.8" y="6" width="12" height="12"/><text x="94.8" y="16">CV</text></g><g class="key" data-series="ar-sec" tabindex="0"><rect class="key-hit" x="116.6" y="3" width="43.2" height="18"/><rect class="ar-sec" x="119.6" y="6" width="12" height="12"/><text x="137.6" y="16">Sec</text></g><g class="key" data-series="ar-ai pat-stripe" tabindex="0"><rect class="key-hit" x="165.8" y="3" width="36.8" height="18"/><rect class="ar-ai pat-stripe" x="168.8" y="6" width="12" height="12"/><rect class="pat" x="168.8" y="6" width="12" height="12" fill="url(#pat-stripe)"/><text x="186.8" y="16">AI</text></g><g class="key" data-series="ar-other" tabindex="0"><rect class="key-hit" x="208.60000000000002" y="3" width="152.0" height="18"/><rect class="ar-other" x="211.60000000000002" y="6" width="12" height="12"/><text x="229.60000000000002" y="16">Other (NLP, Rob, SE)</text></g><line class="axis" x1="34" y1="376.0" x2="630" y2="376.0"/><text x="28" y="380.0" text-anchor="end">0</text><line class="grid" x1="34" y1="290.5" x2="630" y2="290.5"/><text x="28" y="294.5" text-anchor="end">2</text><line class="grid" x1="34" y1="205.0" x2="630" y2="205.0"/><text x="28" y="209.0" text-anchor="end">4</text><line class="grid" x1="34" y1="119.5" x2="630" y2="119.5"/><text x="28" y="123.5" text-anchor="end">6</text><line class="grid" x1="34" y1="34.0" x2="630" y2="34.0"/><text x="28" y="38.0" text-anchor="end">8</text><text x="63.8" y="393" text-anchor="middle">2017</text><rect class="ar-ml pat-hash seg" x="108.4" y="333.2" width="30.0" height="42.8"><title>2018, ML: 1 papers</title></rect><rect class="pat" x="108.4" y="333.2" width="30.0" height="42.8" fill="url(#pat-hash)"/><text class="value" x="123.4" y="328.2" text-anchor="middle">1</text><text x="123.4" y="393" text-anchor="middle">2018</text><rect class="ar-ml pat-hash seg" x="168.0" y="290.5" width="30.0" height="85.5"><title>2019, ML: 2 papers</title></rect><rect class="pat" x="168.0" y="290.5" width="30.0" height="85.5" fill="url(#pat-hash)"/><text class="value" x="183.0" y="285.5" text-anchor="middle">2</text><text x="183.0" y="393" text-anchor="middle">2019</text><rect class="ar-ml pat-hash seg" x="227.6" y="290.5" width="30.0" height="85.5"><title>2020, ML: 2 papers</title></rect><rect class="pat" x="227.6" y="290.5" width="30.0" height="85.5" fill="url(#pat-hash)"/><text class="value" x="242.6" y="285.5" text-anchor="middle">2</text><text x="242.6" y="393" text-anchor="middle">2020</text><rect class="ar-ai pat-stripe seg" x="287.2" y="333.2" width="30.0" height="42.8"><title>2021, AI: 1 papers</title></rect><rect class="pat" x="287.2" y="333.2" width="30.0" height="42.8" fill="url(#pat-stripe)"/><text class="value" x="302.2" y="328.2" text-anchor="middle">1</text><text x="302.2" y="393" text-anchor="middle">2021</text><rect class="ar-ml pat-hash seg" x="346.8" y="333.2" width="30.0" height="42.8"><title>2022, ML: 1 papers</title></rect><rect class="pat" x="346.8" y="333.2" width="30.0" height="42.8" fill="url(#pat-hash)"/><rect class="ar-ai pat-stripe seg" x="346.8" y="290.5" width="30.0" height="42.8"><title>2022, AI: 1 papers</title></rect><rect class="pat" x="346.8" y="290.5" width="30.0" height="42.8" fill="url(#pat-stripe)"/><rect class="ar-other seg" x="346.8" y="247.8" width="30.0" height="42.8"><title>2022, Other (NLP, Rob, SE): 1 papers</title></rect><text class="value" x="361.8" y="242.8" text-anchor="middle">3</text><text x="361.8" y="393" text-anchor="middle">2022</text><rect class="ar-ml pat-hash seg" x="406.4" y="247.8" width="30.0" height="128.2"><title>2023, ML: 3 papers</title></rect><rect class="pat" x="406.4" y="247.8" width="30.0" height="128.2" fill="url(#pat-hash)"/><rect class="ar-sec seg" x="406.4" y="119.5" width="30.0" height="128.2"><title>2023, Sec: 3 papers</title></rect><rect class="ar-ai pat-stripe seg" x="406.4" y="34.0" width="30.0" height="85.5"><title>2023, AI: 2 papers</title></rect><rect class="pat" x="406.4" y="34.0" width="30.0" height="85.5" fill="url(#pat-stripe)"/><text class="value" x="421.4" y="29.0" text-anchor="middle">8</text><text x="421.4" y="393" text-anchor="middle">2023</text><rect class="ar-ml pat-hash seg" x="466.0" y="333.2" width="30.0" height="42.8"><title>2024, ML: 1 papers</title></rect><rect class="pat" x="466.0" y="333.2" width="30.0" height="42.8" fill="url(#pat-hash)"/><rect class="ar-sec seg" x="466.0" y="162.2" width="30.0" height="171.0"><title>2024, Sec: 4 papers</title></rect><rect class="ar-ai pat-stripe seg" x="466.0" y="34.0" width="30.0" height="128.2"><title>2024, AI: 3 papers</title></rect><rect class="pat" x="466.0" y="34.0" width="30.0" height="128.2" fill="url(#pat-stripe)"/><text class="value" x="481.0" y="29.0" text-anchor="middle">8</text><text x="481.0" y="393" text-anchor="middle">2024</text><rect class="ar-ml pat-hash seg" x="525.6" y="333.2" width="30.0" height="42.8"><title>2025, ML: 1 papers</title></rect><rect class="pat" x="525.6" y="333.2" width="30.0" height="42.8" fill="url(#pat-hash)"/><rect class="ar-cv seg" x="525.6" y="205.0" width="30.0" height="128.2"><title>2025, CV: 3 papers</title></rect><rect class="ar-sec seg" x="525.6" y="162.2" width="30.0" height="42.8"><title>2025, Sec: 1 papers</title></rect><rect class="ar-ai pat-stripe seg" x="525.6" y="34.0" width="30.0" height="128.2"><title>2025, AI: 3 papers</title></rect><rect class="pat" x="525.6" y="34.0" width="30.0" height="128.2" fill="url(#pat-stripe)"/><text class="value" x="540.6" y="29.0" text-anchor="middle">8</text><text x="540.6" y="393" text-anchor="middle">2025</text><rect class="ar-ml pat-hash seg" x="585.2" y="162.2" width="30.0" height="213.8"><title>2026, ML: 5 papers</title></rect><rect class="pat" x="585.2" y="162.2" width="30.0" height="213.8" fill="url(#pat-hash)"/><rect class="ar-cv seg" x="585.2" y="119.5" width="30.0" height="42.8"><title>2026, CV: 1 papers</title></rect><rect class="ar-ai pat-stripe seg" x="585.2" y="76.8" width="30.0" height="42.8"><title>2026, AI: 1 papers</title></rect><rect class="pat" x="585.2" y="76.8" width="30.0" height="42.8" fill="url(#pat-stripe)"/><text class="value" x="600.2" y="71.8" text-anchor="middle">7</text><text x="600.2" y="393" text-anchor="middle">2026</text></svg>
+<figcaption>Papers per year, by CSRankings field.</figcaption>
+</figure>
+<figure>
+<svg class="chart pie" viewBox="0 0 640 400" role="img" aria-label="Backdoors &amp; targeted poisoning: attack papers of the leading groups"><a class="pie-item pie-g0" href="../../groups/haibing-guan/" aria-label="Haibing Guan group: 2 papers (6%)"><path class="slice" d="M320,200 L320.0,60.0 A140,140 0 0 1 369.2,68.9 Z"><title>Haibing Guan group: 2 papers (6%)</title></path><polyline class="leader" points="345.4,60.3 480.0,44.5 490.0,44.5"/><rect class="pie-hit" x="494.0" y="37.0" width="200" height="15.0"/><text class="pie-label" text-anchor="start"><tspan x="494.0" y="48.5">Haibing Guan group <tspan class="value">2 (6%)</tspan></tspan></text></a><a class="pie-item pie-g1" href="../../groups/tsung-yi-ho/" aria-label="Tsung-Yi Ho group: 2 papers (6%)"><path class="slice" d="M320,200 L369.2,68.9 A140,140 0 0 1 412.1,94.6 Z"><title>Tsung-Yi Ho group: 2 papers (6%)</title></path><polyline class="leader" points="392.8,78.1 480.0,64.4 490.0,64.4"/><rect class="pie-hit" x="494.0" y="56.9" width="200" height="15.0"/><text class="pie-label" text-anchor="start"><tspan x="494.0" y="68.4">Tsung-Yi Ho group <tspan class="value">2 (6%)</tspan></tspan></text></a><a class="pie-item pie-g2" href="../../groups/shichao-pei/" aria-label="Shichao Pei group: 2 papers (6%)"><path class="slice" d="M320,200 L412.1,94.6 A140,140 0 0 1 443.3,133.7 Z"><title>Shichao Pei group: 2 papers (6%)</title></path><polyline class="leader" points="431.0,111.5 480.0,101.5 490.0,101.5"/><rect class="pie-hit" x="494.0" y="94.0" width="200" height="15.0"/><text class="pie-label" text-anchor="start"><tspan x="494.0" y="105.5">Shichao Pei group <tspan class="value">2 (6%)</tspan></tspan></text></a><a class="pie-item pie-g3" href="../../groups/jinghui-chen/" aria-label="Jinghui Chen group: 2 papers (6%)"><path class="slice" d="M320,200 L443.3,133.7 A140,140 0 0 1 458.7,181.2 Z"><title>Jinghui Chen group: 2 papers (6%)</title></path><polyline class="leader" points="455.1,156.1 480.0,151.2 490.0,151.2"/><rect class="pie-hit" x="494.0" y="143.7" width="200" height="15.0"/><text class="pie-label" text-anchor="start"><tspan x="494.0" y="155.2">Jinghui Chen group <tspan class="value">2 (6%)</tspan></tspan></text></a><a class="pie-item pie-g4" href="../../groups/wei-wang-weiwang12/" aria-label="Wei Wang group: 2 papers (6%)"><path class="slice" d="M320,200 L458.7,181.2 A140,140 0 0 1 456.5,231.2 Z"><title>Wei Wang group: 2 papers (6%)</title></path><polyline class="leader" points="461.9,206.4 480.0,207.1 490.0,207.1"/><rect class="pie-hit" x="494.0" y="199.6" width="200" height="15.0"/><text class="pie-label" text-anchor="start"><tspan x="494.0" y="211.1">Wei Wang group <tspan class="value">2 (6%)</tspan></tspan></text></a><a class="pie-item pie-g5" href="../../groups/jiale-zhang/" aria-label="Jiale Zhang group: 2 papers (6%)"><path class="slice" d="M320,200 L456.5,231.2 A140,140 0 0 1 436.8,277.1 Z"><title>Jiale Zhang group: 2 papers (6%)</title></path><polyline class="leader" points="450.6,255.8 480.0,262.1 490.0,262.1"/><rect class="pie-hit" x="494.0" y="254.6" width="200" height="15.0"/><text class="pie-label" text-anchor="start"><tspan x="494.0" y="266.1">Jiale Zhang group <tspan class="value">2 (6%)</tspan></tspan></text></a><a class="pie-item pie-g6" href="../../groups/jinyuan-jia/" aria-label="Jinyuan Jia group: 2 papers (6%)"><path class="slice" d="M320,200 L436.8,277.1 A140,140 0 0 1 402.3,313.3 Z"><title>Jinyuan Jia group: 2 papers (6%)</title></path><polyline class="leader" points="422.6,298.1 480.0,309.2 490.0,309.2"/><rect class="pie-hit" x="494.0" y="301.7" width="200" height="15.0"/><text class="pie-label" text-anchor="start"><tspan x="494.0" y="313.2">Jinyuan Jia group <tspan class="value">2 (6%)</tspan></tspan></text></a><a class="pie-item pie-g7" href="../../groups/prateek-mittal/" aria-label="Prateek Mittal group: 2 papers (6%)"><path class="slice" d="M320,200 L402.3,313.3 A140,140 0 0 1 357.2,335.0 Z"><title>Prateek Mittal group: 2 papers (6%)</title></path><polyline class="leader" points="381.6,327.9 480.0,342.4 490.0,342.4"/><rect class="pie-hit" x="494.0" y="334.9" width="200" height="15.0"/><text class="pie-label" text-anchor="start"><tspan x="494.0" y="346.4">Prateek Mittal group <tspan class="value">2 (6%)</tspan></tspan></text></a><a class="pie-item pie-rest" href="../" aria-label="Other groups: 19 papers (54%)"><path class="slice" d="M320,200 L357.2,335.0 A140,140 0 1 1 320.0,60.0 Z"><title>Other groups: 19 papers (54%)</title></path><polyline class="leader" points="179.3,219.1 160.0,221.2 150.0,221.2"/><rect class="pie-hit" x="-54.0" y="213.7" width="200" height="15.0"/><text class="pie-label" text-anchor="end"><tspan x="146.0" y="225.2">Other groups <tspan class="value">19 (54%)</tspan></tspan></text></a></svg>
+<figcaption>Papers by leading group, largest first (clockwise from the top).</figcaption>
+</figure>
+</div>
+<div class="fig-row">
+<div>
+<h2>Leading researchers</h2>
+<ol><li><a href="/awesome-adv-ml/drl-t2i-fl/groups/tsung-yi-ho/">Pin-Yu Chen</a> <span class="note">(Tsung-Yi Ho group)</span>: 2</li><li><a href="/awesome-adv-ml/drl-t2i-fl/groups/jinghui-chen/">Jinghui Chen</a> <span class="note">(Jinghui Chen group)</span>: 2</li><li><a href="/awesome-adv-ml/drl-t2i-fl/groups/jinyuan-jia/">Jinyuan Jia</a> <span class="note">(Jinyuan Jia group)</span>: 2</li><li><a href="/awesome-adv-ml/drl-t2i-fl/groups/shichao-pei/">Yufei Han</a> <span class="note">(Shichao Pei group)</span>: 2</li><li><a href="/awesome-adv-ml/drl-t2i-fl/groups/haibing-guan/">Yang Hua</a> <span class="note">(Haibing Guan group)</span>: 2</li><li><a href="/awesome-adv-ml/drl-t2i-fl/groups/haibing-guan/">Hao Wang</a> <span class="note">(Haibing Guan group)</span>: 2</li><li><a href="/awesome-adv-ml/drl-t2i-fl/groups/wei-wang-weiwang12/">Jiqiang Liu</a> <span class="note">(Wei Wang group)</span>: 2</li><li><a href="/awesome-adv-ml/drl-t2i-fl/groups/wei-wang-weiwang12/">Wei Wang</a> <span class="note">(Wei Wang group)</span>: 2</li><li><a href="/awesome-adv-ml/drl-t2i-fl/groups/shichao-pei/">Xiangliang Zhang</a> <span class="note">(Shichao Pei group)</span>: 2</li><li><a href="/awesome-adv-ml/drl-t2i-fl/groups/jiale-zhang/">Chengcheng Zhu</a> <span class="note">(Jiale Zhang group)</span>: 2</li></ol>
+</div>
+<div>
+<h2>Leading groups</h2>
+<ol><li><a href="/awesome-adv-ml/drl-t2i-fl/groups/haibing-guan/">Haibing Guan group</a>: 2</li><li><a href="/awesome-adv-ml/drl-t2i-fl/groups/tsung-yi-ho/">Tsung-Yi Ho group</a>: 2</li><li><a href="/awesome-adv-ml/drl-t2i-fl/groups/shichao-pei/">Shichao Pei group</a>: 2</li><li><a href="/awesome-adv-ml/drl-t2i-fl/groups/jinghui-chen/">Jinghui Chen group</a>: 2</li><li><a href="/awesome-adv-ml/drl-t2i-fl/groups/wei-wang-weiwang12/">Wei Wang group</a>: 2</li><li><a href="/awesome-adv-ml/drl-t2i-fl/groups/jiale-zhang/">Jiale Zhang group</a>: 2</li><li><a href="/awesome-adv-ml/drl-t2i-fl/groups/jinyuan-jia/">Jinyuan Jia group</a>: 2</li><li><a href="/awesome-adv-ml/drl-t2i-fl/groups/prateek-mittal/">Prateek Mittal group</a>: 2</li></ol>
+</div>
+</div>
+<h2>Papers</h2>
+
+<p class="table-tools"><span class="graph-view aw-view" role="group" aria-label="Papers shown" data-for="paper-ul"><button type="button" data-a="0" aria-pressed="true">All papers (40)</button><button type="button" data-a="1" aria-pressed="false" title="Papers the conference chose for an oral, a spotlight or a highlight">Oral, spotlight or highlight 🎉 (1)</button></span><span class="graph-view sort-view" role="group" aria-label="Order" data-for="paper-ul"><button type="button" data-s="d" aria-pressed="true">Newest</button><button type="button" data-s="c" aria-pressed="false">Most cited</button></span></p>
+<ul class="papers" id="paper-ul">
+	<li id="wang2026hpe" data-c="-1" data-d="202612">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/conferences/neurips/"><span class="tag accepted">NeurIPS 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/fl-backdoor/"><span class="tag other">Backdoors &amp; targeted poisoning</span></a>
+		<a href="https://openreview.net/forum?id=Bg2k6Fsw2a">HPE: Hallucinated Positive Entanglement for Backdoor Attacks in Federated Self-Supervised Learning</a>
+		<br><span class="authors">Jiayao Wang, Yang Song, Zhendong Zhao, Jiale Zhang, Xiaoying Lei, Qilin Wu, Wenliang Yuan, Junwu Zhu, Dongfang Zhao</span>
+	</li>
+	<li id="zhai2026shadowfpt" data-c="-1" data-d="202612">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/conferences/neurips/"><span class="tag accepted">NeurIPS 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/fl-backdoor/"><span class="tag other">Backdoors &amp; targeted poisoning</span></a>
+		<a href="https://openreview.net/forum?id=Lshe1pbyOy">ShadowFPT: Backdooring Federated Prompt Tuning via Shadow  Triggers</a>
+		<br><span class="authors">Kun Zhai, Teng Li, Yunhao Feng, <a href="/awesome-adv-ml/drl-t2i-fl/groups/yu-gang-jiang/">Xingjun Ma</a></span>
+	</li>
+	<li id="zhao2026void" data-c="-1" data-d="202612">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/conferences/neurips/"><span class="tag accepted">NeurIPS 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/fl-backdoor/"><span class="tag other">Backdoors &amp; targeted poisoning</span></a><a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/fl-other/"><span class="tag own">Other federated-learning attacks</span></a>
+		<a href="https://openreview.net/forum?id=DIJLpUupvC">VOID: Backdoor Injection through Knowledge Vacuity in Federated Unlearning</a>
+		<br><span class="authors">Wenwei Zhao, Yuxuan Xie, Haiyun Liu, Jie Xu, Zhuo Lu</span>
+	</li>
+	<li id="mathur2026can" data-c="-1" data-d="202608">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/conferences/ijcai/"><span class="tag accepted">IJCAI 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/fl-backdoor/"><span class="tag other">Backdoors &amp; targeted poisoning</span></a><a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/fl-formal/"><span class="tag own">FL threat models &amp; formal definitions</span></a><a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/fl-poisoning/"><span class="tag own">Model poisoning &amp; Byzantine attacks</span></a>
+		<a href="https://doi.org/10.24963/ijcai.2026/518">Can Quantum Federated Learning Withstand Circuit-Level Backdoors?</a>
+		<br><span class="authors"><a href="/awesome-adv-ml/drl-t2i-fl/groups/ashish-gupta/">Aakar Mathur</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/ashish-gupta/">Mohammed Ruknuddin</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/ashish-gupta/">Ashish Gupta</a></span>
+	</li>
+	<li id="ma2026coupled" data-c="-1" data-d="202607">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/conferences/icml/"><span class="tag accepted">ICML 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/fl-backdoor/"><span class="tag other">Backdoors &amp; targeted poisoning</span></a>
+		<a href="https://openreview.net/forum?id=X3wIJK1gmP">Coupled Trigger Optimization and Vulnerable Parameter Alignment for Persistent Backdoor Attacks on Federated Learning</a>
+		<br><span class="authors">zhixuan ma, Haichang Gao, Shangwen Li, Ping Wang, Han Yu</span>
+	</li>
+	<li id="he2026batman" data-aw data-c="-1" data-d="202606">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/conferences/cvpr/"><span class="tag accepted">CVPR 2026</span></a> <span class="tag other">highlight</span> 🎉
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/fl-backdoor/"><span class="tag other">Backdoors &amp; targeted poisoning</span></a>
+		<a href="https://dblp.org/rec/conf/cvpr/HeHFQZY26">Batman: Benign Knowledge Alignment Through Malicious Null Space in Federated Backdoor Attack</a>
+		<br><span class="authors">Wenwen He, <a href="/awesome-adv-ml/drl-t2i-fl/groups/mang-ye/">Wenke Huang</a>, Yiyang Fang, Wenjie Qu, <a href="/awesome-adv-ml/drl-t2i-fl/groups/jiaheng-zhang/">Jiaheng Zhang</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/mang-ye/">Mang Ye</a></span>
+	</li>
+	<li id="khan2026sabre" data-c="-1" data-d="202604">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/conferences/iclr/"><span class="tag accepted">ICLR 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/fl-backdoor/"><span class="tag other">Backdoors &amp; targeted poisoning</span></a>
+		<a href="https://dblp.org/rec/conf/iclr/KhanCA26">SABRE-FL: Selective and Accurate Backdoor Rejection for Federated Prompt Learning</a>
+		<br><span class="authors">Momin Ahmad Khan, Yasra Chandio, Fatima M. Anwar</span>
+	</li>
+	<li id="lachnit2025hyperparameters" data-c="-1" data-d="202510">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/conferences/ccs/"><span class="tag accepted">CCS 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/fl-backdoor/"><span class="tag other">Backdoors &amp; targeted poisoning</span></a>
+		<a href="https://doi.org/10.1145/3719027.3765211">On Hyperparameters and Backdoor-Resistance in Horizontal Federated Learning</a>
+		<br><span class="authors">Simon Lachnit, Ghassan Karame</span>
+	</li>
+	<li id="han2025mind" data-c="-1" data-d="202510">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/conferences/iccv/"><span class="tag accepted">ICCV 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/fl-backdoor/"><span class="tag other">Backdoors &amp; targeted poisoning</span></a>
+		<a href="https://doi.org/10.1109/iccv51701.2025.00155">Mind the Cost of Scaffold! Benign Clients May Even Become Accomplices of Backdoor Attack</a>
+		<br><span class="authors"><a href="/awesome-adv-ml/drl-t2i-fl/groups/kwok-yan-lam/">Xingshuo Han</a>, Xuanye Zhang, Xiang Lan, Haozhao Wang, Shengmin Xu, Shen Ren, Jason Zeng, Ming Wu, Michael Heinrich, <a href="/awesome-adv-ml/drl-t2i-fl/groups/tianwei-zhang/">Tianwei Zhang</a></span>
+	</li>
+	<li id="yang2025stealthy" data-c="-1" data-d="202510">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/conferences/iccv/"><span class="tag accepted">ICCV 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/fl-backdoor/"><span class="tag other">Backdoors &amp; targeted poisoning</span></a>
+		<a href="https://doi.org/10.1109/iccv51701.2025.02708">Stealthy Backdoor Attack in Federated Learning via Adaptive Layer-Wise Gradient Alignment</a>
+		<br><span class="authors">Qingqian Yang, Peishen Yan, <a href="/awesome-adv-ml/drl-t2i-fl/groups/haibing-guan/">Xiaoyu Wu</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/haibing-guan/">Jiaru Zhang</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/haibing-guan/">Tao Song</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/haibing-guan/">Yang Hua</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/haibing-guan/">Hao Wang</a>, Liangliang Wang, <a href="/awesome-adv-ml/drl-t2i-fl/groups/haibing-guan/">Haibing Guan</a></span>
+	</li>
+	<li id="li2025infighting" data-c="-1" data-d="202506">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/conferences/cvpr/"><span class="tag accepted">CVPR 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/fl-backdoor/"><span class="tag other">Backdoors &amp; targeted poisoning</span></a>
+		<a href="https://doi.org/10.1109/cvpr52734.2025.02400">Infighting in the Dark: Multi-Label Backdoor Attack in Federated Learning</a>
+		<br><span class="authors">Ye Li, Yanchao Zhao, <a href="/awesome-adv-ml/drl-t2i-fl/groups/jiale-zhang/">Chengcheng Zhu</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/jiale-zhang/">Jiale Zhang</a></span>
+	</li>
+	<li id="fan2025bad" data-c="-1" data-d="202505">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/conferences/iclr/"><span class="tag accepted">ICLR 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/fl-backdoor/"><span class="tag other">Backdoors &amp; targeted poisoning</span></a>
+		<a href="https://dblp.org/rec/conf/iclr/0003HW025">Bad-PFL: Exploiting Backdoor Attacks against Personalized Federated Learning</a>
+		<br><span class="authors"><a href="/awesome-adv-ml/drl-t2i-fl/groups/cen-chen/">Mingyuan Fan</a>, Zhanyi Hu, <a href="/awesome-adv-ml/drl-t2i-fl/groups/cen-chen/">Fuyi Wang</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/cen-chen/">Cen Chen</a></span>
+	</li>
+	<li id="feng2025sadba" data-c="-1" data-d="202502">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/conferences/aaai/"><span class="tag accepted">AAAI 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/fl-backdoor/"><span class="tag other">Backdoors &amp; targeted poisoning</span></a>
+		<a href="https://doi.org/10.1609/aaai.v39i16.33820">SADBA: Self-Adaptive Distributed Backdoor Attack Against Federated Learning</a>
+		<br><span class="authors">Jun Feng, Yuzhe Lai, Hong Sun, Bocheng Ren</span>
+	</li>
+	<li id="yang2024distributed" data-c="-1" data-d="202410">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/conferences/ccs/"><span class="tag accepted">CCS 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/fl-backdoor/"><span class="tag other">Backdoors &amp; targeted poisoning</span></a>
+		<a href="https://doi.org/10.1145/3658644.3690187">Distributed Backdoor Attacks on Federated Graph Learning and Certified Defenses</a>
+		<br><span class="authors">Yuxin Yang, Qiang Li, <a href="/awesome-adv-ml/drl-t2i-fl/groups/jinyuan-jia/">Jinyuan Jia</a>, Yuan Hong, Binghui Wang</span>
+	</li>
+	<li id="lyu2024lurking" data-c="-1" data-d="202408">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/conferences/uss/"><span class="tag accepted">USENIX Security 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/fl-backdoor/"><span class="tag other">Backdoors &amp; targeted poisoning</span></a>
+		<a href="https://dblp.org/rec/conf/uss/LyuH0LZXL024">Lurking in the shadows: Unveiling Stealthy Backdoor Attacks against Personalized Federated Learning</a>
+		<br><span class="authors"><a href="/awesome-adv-ml/drl-t2i-fl/groups/shichao-pei/">Xiaoting Lyu</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/shichao-pei/">Yufei Han</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/wei-wang-weiwang12/">Wei Wang</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/shichao-pei/">Jingkai Liu</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/wei-wang-weiwang12/">Yongsheng Zhu</a>, Guangquan Xu, <a href="/awesome-adv-ml/drl-t2i-fl/groups/wei-wang-weiwang12/">Jiqiang Liu</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/shichao-pei/">Xiangliang Zhang</a></span>
+	</li>
+	<li id="zhang2024badfss" data-c="-1" data-d="202408">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/conferences/ijcai/"><span class="tag accepted">IJCAI 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/fl-backdoor/"><span class="tag other">Backdoors &amp; targeted poisoning</span></a>
+		<a href="https://dblp.org/rec/conf/ijcai/ZhangZ00YL24">BADFSS: Backdoor Attacks on Federated Self-Supervised Learning</a>
+		<br><span class="authors"><a href="/awesome-adv-ml/drl-t2i-fl/groups/jiale-zhang/">Jiale Zhang</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/jiale-zhang/">Chengcheng Zhu</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/jiale-zhang/">Di Wu</a>, Xiaobing Sun, Jianming Yong, Guodong Long</span>
+	</li>
+	<li id="li2024darkfed" data-c="-1" data-d="202408">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/conferences/ijcai/"><span class="tag accepted">IJCAI 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/fl-backdoor/"><span class="tag other">Backdoors &amp; targeted poisoning</span></a>
+		<a href="https://dblp.org/rec/conf/ijcai/LiWNHXZW24">DarkFed: A Data-Free Backdoor Attack in Federated Learning</a>
+		<br><span class="authors">Minghui Li, Wei Wan, Yuxuan Ning, <a href="/awesome-adv-ml/drl-t2i-fl/groups/shengshan-hu/">Shengshan Hu</a>, Lulu Xue, <a href="/awesome-adv-ml/drl-t2i-fl/groups/leo-yu-zhang/">Leo Yu Zhang</a>, Yichen Wang</span>
+	</li>
+	<li id="zhuang2024backdoor" data-c="-1" data-d="202405">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/conferences/iclr/"><span class="tag accepted">ICLR 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/fl-backdoor/"><span class="tag other">Backdoors &amp; targeted poisoning</span></a>
+		<a href="https://dblp.org/rec/conf/iclr/ZhuangY0H0024">Backdoor Federated Learning by Poisoning Backdoor-Critical Layers</a>
+		<br><span class="authors">Haomin Zhuang, Mingxian Yu, <a href="/awesome-adv-ml/drl-t2i-fl/groups/haibing-guan/">Hao Wang</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/haibing-guan/">Yang Hua</a>, Jian Li, Xu Yuan</span>
+	</li>
+	<li id="zhang2023a3fl" data-c="-1" data-d="202312">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/conferences/neurips/"><span class="tag accepted">NeurIPS 2023</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/fl-backdoor/"><span class="tag other">Backdoors &amp; targeted poisoning</span></a>
+		<a href="https://dblp.org/rec/conf/nips/ZhangJCLW23">A3FL: Adversarially Adaptive Backdoor Attacks to Federated Learning</a>
+		<br><span class="authors">Hangfan Zhang, <a href="/awesome-adv-ml/drl-t2i-fl/groups/jinyuan-jia/">Jinyuan Jia</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/jinghui-chen/">Jinghui Chen</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/jinghui-chen/">Lu Lin</a>, Dinghao Wu</span>
+	</li>
+	<li id="nguyen2023iba" data-c="-1" data-d="202312">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/conferences/neurips/"><span class="tag accepted">NeurIPS 2023</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/fl-backdoor/"><span class="tag other">Backdoors &amp; targeted poisoning</span></a>
+		<a href="https://dblp.org/rec/conf/nips/NguyenNTDW23">IBA: Towards Irreversible Backdoor Attacks in Federated Learning</a>
+		<br><span class="authors">Thuy Dung Nguyen, Tuan Nguyen, <a href="/awesome-adv-ml/drl-t2i-fl/groups/anh-tran/">Anh Tran</a>, Khoa D. Doan, Kok-Seng Wong</span>
+	</li>
+	<li id="dai2023chameleon" data-c="-1" data-d="202307">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/conferences/icml/"><span class="tag accepted">ICML 2023</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/fl-backdoor/"><span class="tag other">Backdoors &amp; targeted poisoning</span></a>
+		<a href="https://dblp.org/rec/conf/icml/DaiL23">Chameleon: Adapting to Peer Images for Planting Durable Backdoors in Federated Learning</a>
+		<br><span class="authors"><a href="/awesome-adv-ml/drl-t2i-fl/groups/songze-li/">Yanbo Dai</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/songze-li/">Songze Li</a></span>
+	</li>
+	<li id="li20233dfed" data-c="-1" data-d="202305">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/conferences/sp/"><span class="tag accepted">S&amp;P 2023</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/fl-backdoor/"><span class="tag other">Backdoors &amp; targeted poisoning</span></a>
+		<a href="https://doi.org/10.1109/sp46215.2023.10179401">3DFed: Adaptive and Extensible Framework for Covert Backdoor Attack in Federated Learning</a>
+		<br><span class="authors">Haoyang Li, <a href="/awesome-adv-ml/drl-t2i-fl/groups/haibo-hu/">Qingqing Ye</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/haibo-hu/">Haibo Hu</a>, Jin Li, Leixia Wang, Chengfang Fang, Jie Shi</span>
+	</li>
+	<li id="fang2023vulnerability" data-c="-1" data-d="202302">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/conferences/aaai/"><span class="tag accepted">AAAI 2023</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/fl-backdoor/"><span class="tag other">Backdoors &amp; targeted poisoning</span></a>
+		<a href="https://doi.org/10.1609/aaai.v37i10.26393">On the Vulnerability of Backdoor Defenses for Federated Learning</a>
+		<br><span class="authors">Pei Fang, <a href="/awesome-adv-ml/drl-t2i-fl/groups/jinghui-chen/">Jinghui Chen</a></span>
+	</li>
+	<li id="lyu2023poisoning" data-c="-1" data-d="202302">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/conferences/aaai/"><span class="tag accepted">AAAI 2023</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/fl-backdoor/"><span class="tag other">Backdoors &amp; targeted poisoning</span></a>
+		<a href="https://doi.org/10.1609/aaai.v37i7.26083">Poisoning with Cerberus: Stealthy and Colluded Backdoor Attack against Federated Learning</a>
+		<br><span class="authors"><a href="/awesome-adv-ml/drl-t2i-fl/groups/shichao-pei/">Xiaoting Lyu</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/shichao-pei/">Yufei Han</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/wei-wang-weiwang12/">Wei Wang</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/shichao-pei/">Jingkai Liu</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/wei-wang-weiwang12/">Bin Wang</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/wei-wang-weiwang12/">Jiqiang Liu</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/shichao-pei/">Xiangliang Zhang</a></span>
+	</li>
+	<li id="yoo2022backdoor" data-c="-1" data-d="202212">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/conferences/emnlp/"><span class="tag accepted">EMNLP 2022</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/fl-backdoor/"><span class="tag other">Backdoors &amp; targeted poisoning</span></a>
+		<a href="https://doi.org/10.18653/v1/2022.emnlp-main.6">Backdoor Attacks in Federated Learning by Rare Embeddings and Gradient Ensembling</a>
+		<br><span class="authors"><a href="/awesome-adv-ml/drl-t2i-fl/groups/nojun-kwak/">KiYoon Yoo</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/nojun-kwak/">Nojun Kwak</a></span>
+	</li>
+	<li id="zhang2022neurotoxin" data-c="-1" data-d="202207">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/conferences/icml/"><span class="tag accepted">ICML 2022</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/fl-backdoor/"><span class="tag other">Backdoors &amp; targeted poisoning</span></a>
+		<a href="https://dblp.org/rec/conf/icml/ZhangPSYMMR022">Neurotoxin: Durable Backdoors in Federated Learning</a>
+		<br><span class="authors"><a href="/awesome-adv-ml/drl-t2i-fl/groups/prateek-mittal/">Zhengming Zhang</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/prateek-mittal/">Ashwinee Panda</a>, Linyue Song, Yaoqing Yang, Michael W. Mahoney, <a href="/awesome-adv-ml/drl-t2i-fl/groups/prateek-mittal/">Prateek Mittal</a>, Kannan Ramchandran, Joseph Gonzalez</span>
+	</li>
+	<li id="rong2022poisoning" data-c="-1" data-d="202207">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/conferences/ijcai/"><span class="tag accepted">IJCAI 2022</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/fl-backdoor/"><span class="tag other">Backdoors &amp; targeted poisoning</span></a>
+		<a href="https://doi.org/10.24963/ijcai.2022/306">Poisoning Deep Learning Based Recommender Model in Federated Learning Scenarios</a>
+		<br><span class="authors">Dazhong Rong, Qinming He, Jianhai Chen</span>
+	</li>
+	<li id="zawad2021curse" data-c="-1" data-d="202102">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/conferences/aaai/"><span class="tag accepted">AAAI 2021</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/fl-backdoor/"><span class="tag other">Backdoors &amp; targeted poisoning</span></a>
+		<a href="https://doi.org/10.1609/aaai.v35i12.17291">Curse or Redemption? How Data Heterogeneity Affects the Robustness of Federated Learning</a>
+		<br><span class="authors">Syed Zawad, Ahsan Ali, <a href="/awesome-adv-ml/drl-t2i-fl/groups/tsung-yi-ho/">Pin-Yu Chen</a>, Ali Anwar, Yi Zhou, Nathalie Baracaldo, Yuan Tian, Feng Yan</span>
+	</li>
+	<li id="wang2020attack" data-c="-1" data-d="202012">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/conferences/neurips/"><span class="tag accepted">NeurIPS 2020</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/fl-backdoor/"><span class="tag other">Backdoors &amp; targeted poisoning</span></a><a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/fl-formal/"><span class="tag own">FL threat models &amp; formal definitions</span></a>
+		<a href="https://dblp.org/rec/conf/nips/WangSRVASLP20">Attack of the Tails: Yes, You Really Can Backdoor Federated Learning</a>
+		<br><span class="authors"><a href="/awesome-adv-ml/drl-t2i-fl/groups/dimitris-s-papailiopoulos/">Hongyi Wang</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/dimitris-s-papailiopoulos/">Kartik Sreenivasan</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/dimitris-s-papailiopoulos/">Shashank Rajput</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/dimitris-s-papailiopoulos/">Harit Vishwakarma</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/dimitris-s-papailiopoulos/">Saurabh Agarwal</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/dimitris-s-papailiopoulos/">Jy-yong Sohn</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/jungseul-ok/">Kangwook Lee</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/dimitris-s-papailiopoulos/">Dimitris S. Papailiopoulos</a></span>
+	</li>
+	<li id="xie2020dba" data-c="-1" data-d="202004">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/conferences/iclr/"><span class="tag accepted">ICLR 2020</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/fl-backdoor/"><span class="tag other">Backdoors &amp; targeted poisoning</span></a>
+		<a href="https://dblp.org/rec/conf/iclr/XieHCL20">DBA: Distributed Backdoor Attacks against Federated Learning</a>
+		<br><span class="authors"><a href="/awesome-adv-ml/drl-t2i-fl/groups/bo-li/">Chulin Xie</a>, Keli Huang, <a href="/awesome-adv-ml/drl-t2i-fl/groups/tsung-yi-ho/">Pin-Yu Chen</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/bo-li/">Bo Li</a></span>
+	</li>
+	<li id="bhagoji2019analyzing" data-c="-1" data-d="201907">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/conferences/icml/"><span class="tag accepted">ICML 2019</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/fl-backdoor/"><span class="tag other">Backdoors &amp; targeted poisoning</span></a><a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/fl-poisoning/"><span class="tag own">Model poisoning &amp; Byzantine attacks</span></a>
+		<a href="https://dblp.org/rec/conf/icml/BhagojiCMC19">Analyzing Federated Learning through an Adversarial Lens</a>
+		<br><span class="authors">Arjun Nitin Bhagoji, Supriyo Chakraborty, <a href="/awesome-adv-ml/drl-t2i-fl/groups/prateek-mittal/">Prateek Mittal</a>, Seraphin B. Calo</span>
+	</li>
+	<li id="hayes2018contamination" data-c="-1" data-d="201812">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/conferences/neurips/"><span class="tag accepted">NeurIPS 2018</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/fl-backdoor/"><span class="tag other">Backdoors &amp; targeted poisoning</span></a><a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/fl-poisoning/"><span class="tag own">Model poisoning &amp; Byzantine attacks</span></a>
+		<a href="https://dblp.org/rec/conf/nips/HayesO18">Contamination Attacks and Mitigation in Multi-Party Machine Learning</a>
+		<br><span class="authors"><a href="/awesome-adv-ml/drl-t2i-fl/groups/jamie-hayes/">Jamie Hayes</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/olga-ohrimenko/">Olga Ohrimenko</a></span>
+	</li>
+	<li id="yang2025backdoor" data-c="-1" data-d="202508">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/conferences/ijcai/"><span class="tag accepted">IJCAI 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/fl-split/"><span class="tag other">Split &amp; vertical FL attacks</span></a><a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/fl-backdoor/"><span class="tag own">Backdoors &amp; targeted poisoning</span></a>
+		<a href="https://doi.org/10.24963/ijcai.2025/877">Backdoor Attack on Vertical Federated Graph Neural Network Learning</a>
+		<br><span class="authors">Jirui Yang, Peng Chen, Zhihui Lu, Jianping Zeng, Qiang Duan, Xin Du, Ruijun Deng</span>
+	</li>
+	<li id="shen2025label" data-c="-1" data-d="202502">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/conferences/aaai/"><span class="tag accepted">AAAI 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/fl-split/"><span class="tag other">Split &amp; vertical FL attacks</span></a><a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/fl-backdoor/"><span class="tag own">Backdoors &amp; targeted poisoning</span></a>
+		<a href="https://doi.org/10.1609/aaai.v39i19.34246">Label-Free Backdoor Attacks in Vertical Federated Learning</a>
+		<br><span class="authors">Wei Shen, <a href="/awesome-adv-ml/drl-t2i-fl/groups/mang-ye/">Wenke Huang</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/mang-ye/">Guancheng Wan</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/mang-ye/">Mang Ye</a></span>
+	</li>
+	<li id="naseri2024badvfl" data-c="-1" data-d="202405">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/conferences/sp/"><span class="tag accepted">S&amp;P 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/fl-split/"><span class="tag other">Split &amp; vertical FL attacks</span></a><a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/fl-backdoor/"><span class="tag own">Backdoors &amp; targeted poisoning</span></a><a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/fl-inference/"><span class="tag own">Membership, property &amp; label inference</span></a>
+		<a href="https://doi.org/10.1109/sp54263.2024.00008">BadVFL: Backdoor Attacks in Vertical Federated Learning</a>
+		<br><span class="authors">Mohammad Naseri, <a href="/awesome-adv-ml/drl-t2i-fl/groups/shichao-pei/">Yufei Han</a>, <a href="/awesome-adv-ml/drl-t2i-fl/groups/yang-zhang/">Emiliano De Cristofaro</a></span>
+	</li>
+	<li id="krau2024automatic" data-c="-1" data-d="202402">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/conferences/ndss/"><span class="tag accepted">NDSS 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/fl-poisoning/"><span class="tag other">Model poisoning &amp; Byzantine attacks</span></a><a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/fl-backdoor/"><span class="tag own">Backdoors &amp; targeted poisoning</span></a>
+		<a href="https://dblp.org/rec/conf/ndss/KraussKDK24">Automatic Adversarial Adaption for Stealthy Poisoning Attacks in Federated Learning</a>
+		<br><span class="authors">Torsten Krauß, Jan König, Alexandra Dmitrienko, Christian Kanzow</span>
+	</li>
+	<li id="yu2024chronic" data-c="-1" data-d="202402">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/conferences/aaai/"><span class="tag accepted">AAAI 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/fl-split/"><span class="tag other">Split &amp; vertical FL attacks</span></a><a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/fl-backdoor/"><span class="tag own">Backdoors &amp; targeted poisoning</span></a>
+		<a href="https://doi.org/10.1609/aaai.v38i15.29591">Chronic Poisoning: Backdoor Attack against Split Learning</a>
+		<br><span class="authors">Fangchao Yu, Bo Zeng, Kai Zhao, Zhi Pang, <a href="/awesome-adv-ml/drl-t2i-fl/groups/kwok-yan-lam/">Lina Wang</a></span>
+	</li>
+	<li id="arazzi2023turning" data-c="-1" data-d="202311">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/conferences/ccs/"><span class="tag accepted">CCS 2023</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/fl-poisoning/"><span class="tag other">Model poisoning &amp; Byzantine attacks</span></a><a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/fl-backdoor/"><span class="tag own">Backdoors &amp; targeted poisoning</span></a>
+		<a href="https://doi.org/10.1145/3576915.3623114">Turning Privacy-preserving Mechanisms against Federated Learning</a>
+		<br><span class="authors">Marco Arazzi, Mauro Conti, Antonino Nocera, Stjepan Picek</span>
+	</li>
+	<li id="bai2023villain" data-c="-1" data-d="202308">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/conferences/uss/"><span class="tag accepted">USENIX Security 2023</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/fl-split/"><span class="tag other">Split &amp; vertical FL attacks</span></a><a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/fl-backdoor/"><span class="tag own">Backdoors &amp; targeted poisoning</span></a>
+		<a href="https://dblp.org/rec/conf/uss/BaiCZ0WG23">VILLAIN: Backdoor Attacks Against Vertical Split Learning</a>
+		<br><span class="authors">Yijie Bai, <a href="/awesome-adv-ml/drl-t2i-fl/groups/kwok-yan-lam/">Yanjiao Chen</a>, Hanlei Zhang, <a href="/awesome-adv-ml/drl-t2i-fl/groups/wenyuan-xu/">Wenyuan Xu</a>, Haiqin Weng, Dou Goodman</span>
+	</li>
+	<li id="baruch2019little" data-c="-1" data-d="201912">
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/conferences/neurips/"><span class="tag accepted">NeurIPS 2019</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/fl-poisoning/"><span class="tag other">Model poisoning &amp; Byzantine attacks</span></a><a class="tag-link" href="/awesome-adv-ml/drl-t2i-fl/topics/fl-backdoor/"><span class="tag own">Backdoors &amp; targeted poisoning</span></a>
+		<a href="https://dblp.org/rec/conf/nips/BaruchBG19">A Little Is Enough: Circumventing Defenses For Distributed Learning</a>
+		<br><span class="authors">Gilad Baruch, Moran Baruch, Yoav Goldberg</span>
+	</li>
+</ul>
+
+</article>
+</main>
+<footer>
+	Data from <a href="https://dblp.org">dblp</a> (CC0), 2017&ndash;2026, built 2026-12-03.
+	<a href="/awesome-adv-ml/drl-t2i-fl/about/">Sources and rules</a> &middot; <a href="https://github.com/dynaroars/awesome-adv-ml">Code and data</a>
+</footer>
+<script src="/awesome-adv-ml/site.js?v=ec36abd782" defer></script>
+</body>
+</html>

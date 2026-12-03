@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Topics | Awesome Adv-ML</title>
+	<link rel="icon" href="/awesome-adv-ml/favicon.svg" type="image/svg+xml">
+	<script>try { var t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+	<link rel="stylesheet" type="text/css" href="/awesome-adv-ml/style.css?v=70cf5d9ca2">
+	<meta name="description" content="Tracking papers, researchers and groups on adversarial attacks on physical-AI models: robot policies, autonomous-vehicle perception and world models at top CSRankings venues since 2017.">
+	<link rel="canonical" href="https://roars.dev/awesome-adv-ml/pai/topics/">
+	<meta property="og:site_name" content="Awesome Adv-ML">
+	<meta property="og:title" content="Topics">
+	<meta property="og:description" content="Tracking papers, researchers and groups on adversarial attacks on physical-AI models: robot policies, autonomous-vehicle perception and world models at top CSRankings venues since 2017.">
+	<meta property="og:url" content="https://roars.dev/awesome-adv-ml/pai/topics/">
+	<meta property="og:type" content="website">
+	<meta name="twitter:card" content="summary">
+	<meta name="robots" content="index, follow">
+</head>
+<body>
+<nav>
+	<span class="lang">
+<span class="area-view" role="group" aria-label="Areas shown"><span class="group-label">Areas:</span><a class="chip" href="/awesome-adv-ml/llm-pai/topics/" aria-pressed="false" title="Show LLM attacks">LLM</a><a class="chip" href="/awesome-adv-ml/vlm-pai/topics/" aria-pressed="false" title="Show VLM attacks">VLM</a><a class="chip" href="/awesome-adv-ml/drl-pai/topics/" aria-pressed="false" title="Show DRL attacks">DRL</a><a class="chip" href="/awesome-adv-ml/t2i-pai/topics/" aria-pressed="false" title="Show T2I attacks">T2I</a><span class="chip" aria-pressed="true" aria-disabled="true" title="At least one area stays on">PAI</span><a class="chip" href="/awesome-adv-ml/pai-fl/topics/" aria-pressed="false" title="Show FL attacks">FL</a>
+</span>
+<button class="theme" type="button" title="Switch light and dark mode" aria-label="Switch light and dark mode">🌙</button></span>
+	<a class="site" href="/awesome-adv-ml/pai/"><img class="site-logo" src="/awesome-adv-ml/favicon.svg" alt="" width="22" height="22">Awesome Adv-ML</a>
+	<span class="links">
+	<a href="/awesome-adv-ml/pai/">Groups</a>
+	<a href="/awesome-adv-ml/pai/topics/" class="current">Topics</a>
+	<a href="/awesome-adv-ml/pai/papers/">Papers</a>
+	<a href="/awesome-adv-ml/pai/conferences/">Conferences</a>
+	<a href="/awesome-adv-ml/pai/about/">About</a>
+	</span>
+</nav>
+<main class="wider">
+<article>
+<div class="areas-row">
+<div class="areas-side">
+<header><h1>Topics</h1></header>
+<p>Papers grouped by the kind of attack, within each area. The first topic of each area, <strong>threat models &amp; formal definitions</strong>, collects the papers that define what an attack is; its leaders count every paper of that area tagged <code>formal</code> as well. Every paper has one area, one primary topic and may also have secondary tags.</p>
+
+<figure>
+<svg class="chart lines" viewBox="0 0 880 480" role="img" aria-label="attack papers per year by topic"><line class="axis" x1="34" y1="454.0" x2="580" y2="454.0"/><text x="28" y="458.0" text-anchor="end">0</text><line class="grid" x1="34" y1="307.3" x2="580" y2="307.3"/><text x="28" y="311.3" text-anchor="end">5</text><line class="grid" x1="34" y1="160.7" x2="580" y2="160.7"/><text x="28" y="164.7" text-anchor="end">10</text><line class="grid" x1="34" y1="14.0" x2="580" y2="14.0"/><text x="28" y="18.0" text-anchor="end">15</text><text x="34.0" y="471" text-anchor="middle">2017</text><text x="94.7" y="471" text-anchor="middle">2018</text><text x="155.3" y="471" text-anchor="middle">2019</text><text x="216.0" y="471" text-anchor="middle">2020</text><text x="276.7" y="471" text-anchor="middle">2021</text><text x="337.3" y="471" text-anchor="middle">2022</text><text x="398.0" y="471" text-anchor="middle">2023</text><text x="458.7" y="471" text-anchor="middle">2024</text><text x="519.3" y="471" text-anchor="middle">2025</text><text x="580.0" y="471" text-anchor="middle">2026</text><g class="series hue2 dashed" data-key="pai-camera" tabindex="0"><polyline class="trend-hit" points="34.0,454.0 94.7,454.0 155.3,395.3 216.0,424.7 276.7,336.7 337.3,336.7 398.0,395.3 458.7,190.0 519.3,336.7 580.0,307.3"/><polyline class="trend" points="34.0,454.0 94.7,454.0 155.3,395.3 216.0,424.7 276.7,336.7 337.3,336.7 398.0,395.3 458.7,190.0 519.3,336.7 580.0,307.3"/><circle class="trend-dot" cx="34.0" cy="454.0" r="4"><title>Camera perception attacks, 2017: 0 papers</title></circle><circle class="trend-dot" cx="94.7" cy="454.0" r="4"><title>Camera perception attacks, 2018: 0 papers</title></circle><circle class="trend-dot" cx="155.3" cy="395.3" r="4"><title>Camera perception attacks, 2019: 2 papers</title></circle><circle class="trend-dot" cx="216.0" cy="424.7" r="4"><title>Camera perception attacks, 2020: 1 papers</title></circle><circle class="trend-dot" cx="276.7" cy="336.7" r="4"><title>Camera perception attacks, 2021: 4 papers</title></circle><circle class="trend-dot" cx="337.3" cy="336.7" r="4"><title>Camera perception attacks, 2022: 4 papers</title></circle><circle class="trend-dot" cx="398.0" cy="395.3" r="4"><title>Camera perception attacks, 2023: 2 papers</title></circle><circle class="trend-dot" cx="458.7" cy="190.0" r="4"><title>Camera perception attacks, 2024: 9 papers</title></circle><circle class="trend-dot" cx="519.3" cy="336.7" r="4"><title>Camera perception attacks, 2025: 4 papers</title></circle><circle class="trend-dot" cx="580.0" cy="307.3" r="4"><title>Camera perception attacks, 2026: 5 papers</title></circle><line class="trend trend-key" x1="592.0" y1="307.3" x2="616.0" y2="307.3"/><text class="trend-label" x="622.0" y="311.3">Camera perception attacks</text><rect class="trend-label-hit" x="588.0" y="299.3" width="284" height="16"/></g><g class="series hue2 solid" data-key="pai-robot" tabindex="0"><polyline class="trend-hit" points="34.0,454.0 94.7,454.0 155.3,454.0 216.0,424.7 276.7,454.0 337.3,454.0 398.0,454.0 458.7,336.7 519.3,278.0 580.0,102.0"/><polyline class="trend" points="34.0,454.0 94.7,454.0 155.3,454.0 216.0,424.7 276.7,454.0 337.3,454.0 398.0,454.0 458.7,336.7 519.3,278.0 580.0,102.0"/><circle class="trend-dot" cx="34.0" cy="454.0" r="4"><title>Attacks on VLA models &amp; robot policies, 2017: 0 papers</title></circle><circle class="trend-dot" cx="94.7" cy="454.0" r="4"><title>Attacks on VLA models &amp; robot policies, 2018: 0 papers</title></circle><circle class="trend-dot" cx="155.3" cy="454.0" r="4"><title>Attacks on VLA models &amp; robot policies, 2019: 0 papers</title></circle><circle class="trend-dot" cx="216.0" cy="424.7" r="4"><title>Attacks on VLA models &amp; robot policies, 2020: 1 papers</title></circle><circle class="trend-dot" cx="276.7" cy="454.0" r="4"><title>Attacks on VLA models &amp; robot policies, 2021: 0 papers</title></circle><circle class="trend-dot" cx="337.3" cy="454.0" r="4"><title>Attacks on VLA models &amp; robot policies, 2022: 0 papers</title></circle><circle class="trend-dot" cx="398.0" cy="454.0" r="4"><title>Attacks on VLA models &amp; robot policies, 2023: 0 papers</title></circle><circle class="trend-dot" cx="458.7" cy="336.7" r="4"><title>Attacks on VLA models &amp; robot policies, 2024: 4 papers</title></circle><circle class="trend-dot" cx="519.3" cy="278.0" r="4"><title>Attacks on VLA models &amp; robot policies, 2025: 6 papers</title></circle><circle class="trend-dot" cx="580.0" cy="102.0" r="4"><title>Attacks on VLA models &amp; robot policies, 2026: 12 papers</title></circle><line class="trend trend-key" x1="592.0" y1="102.0" x2="616.0" y2="102.0"/><text class="trend-label" x="622.0" y="106.0">Attacks on VLA models &amp; robot policies</text><rect class="trend-label-hit" x="588.0" y="94.0" width="284" height="16"/></g><g class="series hue3 dashed" data-key="pai-lidar" tabindex="0"><polyline class="trend-hit" points="34.0,454.0 94.7,454.0 155.3,424.7 216.0,395.3 276.7,336.7 337.3,424.7 398.0,307.3 458.7,366.0 519.3,395.3 580.0,395.3"/><polyline class="trend" points="34.0,454.0 94.7,454.0 155.3,424.7 216.0,395.3 276.7,336.7 337.3,424.7 398.0,307.3 458.7,366.0 519.3,395.3 580.0,395.3"/><circle class="trend-dot" cx="34.0" cy="454.0" r="4"><title>LiDAR, radar &amp; sensor-fusion attacks, 2017: 0 papers</title></circle><circle class="trend-dot" cx="94.7" cy="454.0" r="4"><title>LiDAR, radar &amp; sensor-fusion attacks, 2018: 0 papers</title></circle><circle class="trend-dot" cx="155.3" cy="424.7" r="4"><title>LiDAR, radar &amp; sensor-fusion attacks, 2019: 1 papers</title></circle><circle class="trend-dot" cx="216.0" cy="395.3" r="4"><title>LiDAR, radar &amp; sensor-fusion attacks, 2020: 2 papers</title></circle><circle class="trend-dot" cx="276.7" cy="336.7" r="4"><title>LiDAR, radar &amp; sensor-fusion attacks, 2021: 4 papers</title></circle><circle class="trend-dot" cx="337.3" cy="424.7" r="4"><title>LiDAR, radar &amp; sensor-fusion attacks, 2022: 1 papers</title></circle><circle class="trend-dot" cx="398.0" cy="307.3" r="4"><title>LiDAR, radar &amp; sensor-fusion attacks, 2023: 5 papers</title></circle><circle class="trend-dot" cx="458.7" cy="366.0" r="4"><title>LiDAR, radar &amp; sensor-fusion attacks, 2024: 3 papers</title></circle><circle class="trend-dot" cx="519.3" cy="395.3" r="4"><title>LiDAR, radar &amp; sensor-fusion attacks, 2025: 2 papers</title></circle><circle class="trend-dot" cx="580.0" cy="395.3" r="4"><title>LiDAR, radar &amp; sensor-fusion attacks, 2026: 2 papers</title></circle><line class="trend trend-key" x1="592.0" y1="395.3" x2="616.0" y2="395.3"/><text class="trend-label" x="622.0" y="399.3">LiDAR, radar &amp; sensor-fusion attacks</text><rect class="trend-label-hit" x="588.0" y="387.3" width="284" height="16"/></g><g class="series hue1 dotted" data-key="pai-prediction" tabindex="0"><polyline class="trend-hit" points="34.0,454.0 94.7,454.0 155.3,454.0 216.0,454.0 276.7,454.0 337.3,424.7 398.0,454.0 458.7,336.7 519.3,278.0 580.0,395.3"/><polyline class="trend" points="34.0,454.0 94.7,454.0 155.3,454.0 216.0,454.0 276.7,454.0 337.3,424.7 398.0,454.0 458.7,336.7 519.3,278.0 580.0,395.3"/><circle class="trend-dot" cx="34.0" cy="454.0" r="4"><title>Prediction, planning &amp; localization attacks, 2017: 0 papers</title></circle><circle class="trend-dot" cx="94.7" cy="454.0" r="4"><title>Prediction, planning &amp; localization attacks, 2018: 0 papers</title></circle><circle class="trend-dot" cx="155.3" cy="454.0" r="4"><title>Prediction, planning &amp; localization attacks, 2019: 0 papers</title></circle><circle class="trend-dot" cx="216.0" cy="454.0" r="4"><title>Prediction, planning &amp; localization attacks, 2020: 0 papers</title></circle><circle class="trend-dot" cx="276.7" cy="454.0" r="4"><title>Prediction, planning &amp; localization attacks, 2021: 0 papers</title></circle><circle class="trend-dot" cx="337.3" cy="424.7" r="4"><title>Prediction, planning &amp; localization attacks, 2022: 1 papers</title></circle><circle class="trend-dot" cx="398.0" cy="454.0" r="4"><title>Prediction, planning &amp; localization attacks, 2023: 0 papers</title></circle><circle class="trend-dot" cx="458.7" cy="336.7" r="4"><title>Prediction, planning &amp; localization attacks, 2024: 4 papers</title></circle><circle class="trend-dot" cx="519.3" cy="278.0" r="4"><title>Prediction, planning &amp; localization attacks, 2025: 6 papers</title></circle><circle class="trend-dot" cx="580.0" cy="395.3" r="4"><title>Prediction, planning &amp; localization attacks, 2026: 2 papers</title></circle><line class="trend trend-key" x1="592.0" y1="411.3" x2="616.0" y2="411.3"/><text class="trend-label" x="622.0" y="415.3">Prediction, planning &amp; localization attacks</text><rect class="trend-label-hit" x="588.0" y="403.3" width="284" height="16"/></g><g class="series hue1 dashed" data-key="pai-backdoor" tabindex="0"><polyline class="trend-hit" points="34.0,454.0 94.7,454.0 155.3,454.0 216.0,454.0 276.7,454.0 337.3,454.0 398.0,454.0 458.7,366.0 519.3,395.3 580.0,278.0"/><polyline class="trend" points="34.0,454.0 94.7,454.0 155.3,454.0 216.0,454.0 276.7,454.0 337.3,454.0 398.0,454.0 458.7,366.0 519.3,395.3 580.0,278.0"/><circle class="trend-dot" cx="34.0" cy="454.0" r="4"><title>Backdoors &amp; poisoning, 2017: 0 papers</title></circle><circle class="trend-dot" cx="94.7" cy="454.0" r="4"><title>Backdoors &amp; poisoning, 2018: 0 papers</title></circle><circle class="trend-dot" cx="155.3" cy="454.0" r="4"><title>Backdoors &amp; poisoning, 2019: 0 papers</title></circle><circle class="trend-dot" cx="216.0" cy="454.0" r="4"><title>Backdoors &amp; poisoning, 2020: 0 papers</title></circle><circle class="trend-dot" cx="276.7" cy="454.0" r="4"><title>Backdoors &amp; poisoning, 2021: 0 papers</title></circle><circle class="trend-dot" cx="337.3" cy="454.0" r="4"><title>Backdoors &amp; poisoning, 2022: 0 papers</title></circle><circle class="trend-dot" cx="398.0" cy="454.0" r="4"><title>Backdoors &amp; poisoning, 2023: 0 papers</title></circle><circle class="trend-dot" cx="458.7" cy="366.0" r="4"><title>Backdoors &amp; poisoning, 2024: 3 papers</title></circle><circle class="trend-dot" cx="519.3" cy="395.3" r="4"><title>Backdoors &amp; poisoning, 2025: 2 papers</title></circle><circle class="trend-dot" cx="580.0" cy="278.0" r="4"><title>Backdoors &amp; poisoning, 2026: 6 papers</title></circle><line class="trend trend-key" x1="592.0" y1="278.0" x2="616.0" y2="278.0"/><text class="trend-label" x="622.0" y="282.0">Backdoors &amp; poisoning</text><rect class="trend-label-hit" x="588.0" y="270.0" width="284" height="16"/></g><g class="series hue3 solid" data-key="pai-jailbreak" tabindex="0"><polyline class="trend-hit" points="34.0,454.0 94.7,454.0 155.3,454.0 216.0,454.0 276.7,454.0 337.3,454.0 398.0,454.0 458.7,454.0 519.3,366.0 580.0,307.3"/><polyline class="trend" points="34.0,454.0 94.7,454.0 155.3,454.0 216.0,454.0 276.7,454.0 337.3,454.0 398.0,454.0 458.7,454.0 519.3,366.0 580.0,307.3"/><circle class="trend-dot" cx="34.0" cy="454.0" r="4"><title>Jailbreaks &amp; red teaming of embodied agents, 2017: 0 papers</title></circle><circle class="trend-dot" cx="94.7" cy="454.0" r="4"><title>Jailbreaks &amp; red teaming of embodied agents, 2018: 0 papers</title></circle><circle class="trend-dot" cx="155.3" cy="454.0" r="4"><title>Jailbreaks &amp; red teaming of embodied agents, 2019: 0 papers</title></circle><circle class="trend-dot" cx="216.0" cy="454.0" r="4"><title>Jailbreaks &amp; red teaming of embodied agents, 2020: 0 papers</title></circle><circle class="trend-dot" cx="276.7" cy="454.0" r="4"><title>Jailbreaks &amp; red teaming of embodied agents, 2021: 0 papers</title></circle><circle class="trend-dot" cx="337.3" cy="454.0" r="4"><title>Jailbreaks &amp; red teaming of embodied agents, 2022: 0 papers</title></circle><circle class="trend-dot" cx="398.0" cy="454.0" r="4"><title>Jailbreaks &amp; red teaming of embodied agents, 2023: 0 papers</title></circle><circle class="trend-dot" cx="458.7" cy="454.0" r="4"><title>Jailbreaks &amp; red teaming of embodied agents, 2024: 0 papers</title></circle><circle class="trend-dot" cx="519.3" cy="366.0" r="4"><title>Jailbreaks &amp; red teaming of embodied agents, 2025: 3 papers</title></circle><circle class="trend-dot" cx="580.0" cy="307.3" r="4"><title>Jailbreaks &amp; red teaming of embodied agents, 2026: 5 papers</title></circle><line class="trend trend-key" x1="592.0" y1="323.3" x2="616.0" y2="323.3"/><text class="trend-label" x="622.0" y="327.3">Jailbreaks &amp; red teaming of embodied agents</text><rect class="trend-label-hit" x="588.0" y="315.3" width="284" height="16"/></g><g class="series hue1 solid" data-key="pai-formal" tabindex="0"><polyline class="trend-hit" points="34.0,454.0 94.7,454.0 155.3,454.0 216.0,454.0 276.7,454.0 337.3,454.0 398.0,454.0 458.7,454.0 519.3,424.7 580.0,454.0"/><polyline class="trend" points="34.0,454.0 94.7,454.0 155.3,454.0 216.0,454.0 276.7,454.0 337.3,454.0 398.0,454.0 458.7,454.0 519.3,424.7 580.0,454.0"/><circle class="trend-dot" cx="34.0" cy="454.0" r="4"><title>Physical-AI threat models &amp; formal definitions, 2017: 0 papers</title></circle><circle class="trend-dot" cx="94.7" cy="454.0" r="4"><title>Physical-AI threat models &amp; formal definitions, 2018: 0 papers</title></circle><circle class="trend-dot" cx="155.3" cy="454.0" r="4"><title>Physical-AI threat models &amp; formal definitions, 2019: 0 papers</title></circle><circle class="trend-dot" cx="216.0" cy="454.0" r="4"><title>Physical-AI threat models &amp; formal definitions, 2020: 0 papers</title></circle><circle class="trend-dot" cx="276.7" cy="454.0" r="4"><title>Physical-AI threat models &amp; formal definitions, 2021: 0 papers</title></circle><circle class="trend-dot" cx="337.3" cy="454.0" r="4"><title>Physical-AI threat models &amp; formal definitions, 2022: 0 papers</title></circle><circle class="trend-dot" cx="398.0" cy="454.0" r="4"><title>Physical-AI threat models &amp; formal definitions, 2023: 0 papers</title></circle><circle class="trend-dot" cx="458.7" cy="454.0" r="4"><title>Physical-AI threat models &amp; formal definitions, 2024: 0 papers</title></circle><circle class="trend-dot" cx="519.3" cy="424.7" r="4"><title>Physical-AI threat models &amp; formal definitions, 2025: 1 papers</title></circle><circle class="trend-dot" cx="580.0" cy="454.0" r="4"><title>Physical-AI threat models &amp; formal definitions, 2026: 0 papers</title></circle><line class="trend trend-key" x1="592.0" y1="454.0" x2="616.0" y2="454.0"/><text class="trend-label" x="622.0" y="458.0">Physical-AI threat models &amp; formal definitions</text><rect class="trend-label-hit" x="588.0" y="446.0" width="284" height="16"/></g><g class="series hue2 dotted" data-key="pai-world" tabindex="0"><polyline class="trend-hit" points="34.0,454.0 94.7,454.0 155.3,454.0 216.0,454.0 276.7,454.0 337.3,454.0 398.0,454.0 458.7,454.0 519.3,454.0 580.0,424.7"/><polyline class="trend" points="34.0,454.0 94.7,454.0 155.3,454.0 216.0,454.0 276.7,454.0 337.3,454.0 398.0,454.0 458.7,454.0 519.3,454.0 580.0,424.7"/><circle class="trend-dot" cx="34.0" cy="454.0" r="4"><title>JEPA &amp; world-model attacks, 2017: 0 papers</title></circle><circle class="trend-dot" cx="94.7" cy="454.0" r="4"><title>JEPA &amp; world-model attacks, 2018: 0 papers</title></circle><circle class="trend-dot" cx="155.3" cy="454.0" r="4"><title>JEPA &amp; world-model attacks, 2019: 0 papers</title></circle><circle class="trend-dot" cx="216.0" cy="454.0" r="4"><title>JEPA &amp; world-model attacks, 2020: 0 papers</title></circle><circle class="trend-dot" cx="276.7" cy="454.0" r="4"><title>JEPA &amp; world-model attacks, 2021: 0 papers</title></circle><circle class="trend-dot" cx="337.3" cy="454.0" r="4"><title>JEPA &amp; world-model attacks, 2022: 0 papers</title></circle><circle class="trend-dot" cx="398.0" cy="454.0" r="4"><title>JEPA &amp; world-model attacks, 2023: 0 papers</title></circle><circle class="trend-dot" cx="458.7" cy="454.0" r="4"><title>JEPA &amp; world-model attacks, 2024: 0 papers</title></circle><circle class="trend-dot" cx="519.3" cy="454.0" r="4"><title>JEPA &amp; world-model attacks, 2025: 0 papers</title></circle><circle class="trend-dot" cx="580.0" cy="424.7" r="4"><title>JEPA &amp; world-model attacks, 2026: 1 papers</title></circle><line class="trend trend-key" x1="592.0" y1="427.3" x2="616.0" y2="427.3"/><text class="trend-label" x="622.0" y="431.3">JEPA &amp; world-model attacks</text><rect class="trend-label-hit" x="588.0" y="419.3" width="284" height="16"/></g></svg>
+<figcaption>Attack papers per year in each topic, counting a paper in every topic it belongs to (main topic or tag). Colour and line style together identify a topic; hover a line, its label or a table row to pick it out.</figcaption>
+</figure>
+</div>
+<div class="scroll">
+<table class="areas-table">
+	<thead>
+	<tr>
+		<th class="l">Topic</th>
+		<th class="l" data-nosort>What it covers</th>
+		<th class="l" data-nosort>Leading groups</th>
+		<th class="good" title="attack papers in this topic, as their main topic or as a secondary tag">Papers</th>
+	</tr>
+	</thead>
+	<tbody>
+	<tr data-area="pai-camera">
+		
+		<td class="l"><a href="/awesome-adv-ml/pai/topics/pai-camera/">Camera perception attacks</a></td>
+		<td class="l wrap-cell">Physical and digital adversarial examples against camera-based perception of autonomous vehicles, drones and robots: object, traffic-sign and lane detection, depth and optical-flow estimation, tracking, and latency attacks.</td>
+		<td class="l wrap-cell"><a href="/awesome-adv-ml/pai/groups/qi-alfred-chen/">Qi Alfred Chen group</a> (7), <a href="/awesome-adv-ml/pai/groups/yang-zhang/">TrustAIRLab</a> (3), <a href="/awesome-adv-ml/pai/groups/kaidi-xu/">Kaidi Xu group</a> (3)</td>
+		<td class="total good">31</td>
+	</tr>
+	<tr data-area="pai-robot">
+		
+		<td class="l"><a href="/awesome-adv-ml/pai/topics/pai-robot/">Attacks on VLA models &amp; robot policies</a></td>
+		<td class="l wrap-cell">Adversarial patches, objects, lighting, viewpoints and sensor perturbations against vision-language-action models, embodied and navigation agents, imitation-learned and diffusion robot policies and grasping models.</td>
+		<td class="l wrap-cell"></td>
+		<td class="total good">23</td>
+	</tr>
+	<tr data-area="pai-lidar">
+		
+		<td class="l"><a href="/awesome-adv-ml/pai/topics/pai-lidar/">LiDAR, radar &amp; sensor-fusion attacks</a></td>
+		<td class="l wrap-cell">Spoofing, physical adversarial objects and removal attacks against learned LiDAR, radar and camera-LiDAR fusion perception.</td>
+		<td class="l wrap-cell"><a href="/awesome-adv-ml/pai/groups/qi-alfred-chen/">Qi Alfred Chen group</a> (5), <a href="/awesome-adv-ml/pai/groups/chaowei-xiao/">Safe And secure Foundation mOdel systems Lab</a> (5), <a href="/awesome-adv-ml/pai/groups/kui-ren/">Kui Ren group</a> (2)</td>
+		<td class="total good">20</td>
+	</tr>
+	<tr data-area="pai-prediction">
+		
+		<td class="l"><a href="/awesome-adv-ml/pai/topics/pai-prediction/">Prediction, planning &amp; localization attacks</a></td>
+		<td class="l wrap-cell">Attacks on learned trajectory prediction, planning, map construction, localization, odometry and place recognition, and on cooperative (V2X) perception.</td>
+		<td class="l wrap-cell"><a href="/awesome-adv-ml/pai/groups/ming-li/">Ming Li group</a> (2), <a href="/awesome-adv-ml/pai/groups/kui-ren/">Kui Ren group</a> (2)</td>
+		<td class="total good">13</td>
+	</tr>
+	<tr data-area="pai-backdoor">
+		
+		<td class="l"><a href="/awesome-adv-ml/pai/topics/pai-backdoor/">Backdoors &amp; poisoning</a></td>
+		<td class="l wrap-cell">Backdoors and data poisoning of VLA models, embodied agents, driving perception and prediction models, and world models; the target is kept as a tag.</td>
+		<td class="l wrap-cell"><a href="/awesome-adv-ml/pai/groups/xiaoyong-yuan/">Xiaoyong Yuan group</a> (2), <a href="/awesome-adv-ml/pai/groups/lan-zhang/">Lan Zhang group</a> (2)</td>
+		<td class="total good">11</td>
+	</tr>
+	<tr data-area="pai-jailbreak">
+		
+		<td class="l"><a href="/awesome-adv-ml/pai/topics/pai-jailbreak/">Jailbreaks &amp; red teaming of embodied agents</a></td>
+		<td class="l wrap-cell">Jailbreaks, malicious instructions, red teaming and unsafe-action attacks on LLM- and VLM-controlled robots, VLA models and multi-robot systems.</td>
+		<td class="l wrap-cell"><a href="/awesome-adv-ml/pai/groups/furong-huang/">Furong Huang group</a> (2)</td>
+		<td class="total good">8</td>
+	</tr>
+	<tr data-area="pai-formal">
+		
+		<td class="l"><a href="/awesome-adv-ml/pai/topics/pai-formal/">Physical-AI threat models &amp; formal definitions</a></td>
+		<td class="l wrap-cell">Papers whose main contribution is to define an attack on physical-AI models: formal threat models for robots, autonomous vehicles and world models, theory of why physical attacks succeed, provable limits.</td>
+		<td class="l wrap-cell"><a href="/awesome-adv-ml/pai/groups/furong-huang/">Furong Huang group</a> (1)</td>
+		<td class="total good">1</td>
+	</tr>
+	<tr data-area="pai-world">
+		
+		<td class="l"><a href="/awesome-adv-ml/pai/topics/pai-world/">JEPA &amp; world-model attacks</a></td>
+		<td class="l wrap-cell">Attacks on joint-embedding predictive architectures (I-JEPA, V-JEPA) and other learned world models used for perception and planning.</td>
+		<td class="l wrap-cell"></td>
+		<td class="total good">1</td>
+	</tr>
+	</tbody>
+</table>
+</div>
+</div>
+</article>
+</main>
+<footer>
+	Data from <a href="https://dblp.org">dblp</a> (CC0), 2017&ndash;2026, built 2026-12-03.
+	<a href="/awesome-adv-ml/pai/about/">Sources and rules</a> &middot; <a href="https://github.com/dynaroars/awesome-adv-ml">Code and data</a>
+</footer>
+<script src="/awesome-adv-ml/site.js?v=ec36abd782" defer></script>
+</body>
+</html>

@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Backdoors &amp; trojans | Awesome Adv-ML</title>
+	<link rel="icon" href="/awesome-adv-ml/favicon.svg" type="image/svg+xml">
+	<script>try { var t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+	<link rel="stylesheet" type="text/css" href="/awesome-adv-ml/style.css?v=70cf5d9ca2">
+	<meta name="description" content="Backdoors & trojans: Trigger-activated backdoors and trojans implanted in RL policies, single- and multi-agent. 14 papers at top venues.">
+	<link rel="canonical" href="https://roars.dev/awesome-adv-ml/llm-vlm-drl-t2i/topics/rl-backdoor/">
+	<meta property="og:site_name" content="Awesome Adv-ML">
+	<meta property="og:title" content="Backdoors &amp; trojans">
+	<meta property="og:description" content="Backdoors & trojans: Trigger-activated backdoors and trojans implanted in RL policies, single- and multi-agent. 14 papers at top venues.">
+	<meta property="og:url" content="https://roars.dev/awesome-adv-ml/llm-vlm-drl-t2i/topics/rl-backdoor/">
+	<meta property="og:type" content="website">
+	<meta name="twitter:card" content="summary">
+	<meta name="robots" content="index, follow">
+</head>
+<body>
+<nav>
+	<span class="lang">
+<span class="area-view" role="group" aria-label="Areas shown"><span class="group-label">Areas:</span><a class="chip" href="/awesome-adv-ml/vlm-drl-t2i/topics/rl-backdoor/" aria-pressed="true" title="Hide LLM attacks">LLM</a><a class="chip" href="/awesome-adv-ml/llm-drl-t2i/topics/rl-backdoor/" aria-pressed="true" title="Hide VLM attacks">VLM</a><a class="chip" href="/awesome-adv-ml/llm-vlm-t2i/topics/" aria-pressed="true" title="Hide DRL attacks">DRL</a><a class="chip" href="/awesome-adv-ml/llm-vlm-drl/topics/rl-backdoor/" aria-pressed="true" title="Hide T2I attacks">T2I</a><a class="chip" href="/awesome-adv-ml/llm-vlm-drl-t2i-pai/topics/rl-backdoor/" aria-pressed="false" title="Show PAI attacks">PAI</a><a class="chip" href="/awesome-adv-ml/llm-vlm-drl-t2i-fl/topics/rl-backdoor/" aria-pressed="false" title="Show FL attacks">FL</a>
+</span>
+<button class="theme" type="button" title="Switch light and dark mode" aria-label="Switch light and dark mode">🌙</button></span>
+	<a class="site" href="/awesome-adv-ml/llm-vlm-drl-t2i/"><img class="site-logo" src="/awesome-adv-ml/favicon.svg" alt="" width="22" height="22">Awesome Adv-ML</a>
+	<span class="links">
+	<a href="/awesome-adv-ml/llm-vlm-drl-t2i/">Groups</a>
+	<a href="/awesome-adv-ml/llm-vlm-drl-t2i/topics/" class="current">Topics</a>
+	<a href="/awesome-adv-ml/llm-vlm-drl-t2i/papers/">Papers</a>
+	<a href="/awesome-adv-ml/llm-vlm-drl-t2i/conferences/">Conferences</a>
+	<a href="/awesome-adv-ml/llm-vlm-drl-t2i/about/">About</a>
+	</span>
+</nav>
+<main>
+<header><h1>Backdoors &amp; trojans</h1></header>
+<article>
+
+<p>Trigger-activated backdoors and trojans implanted in RL policies, single- and multi-agent.</p>
+<p>14 attack papers in this topic.</p>
+<div class="fig-row clear">
+<figure>
+<svg class="chart" viewBox="0 0 640 400" role="img" aria-label="Backdoors &amp; trojans: attack papers per year by field"><defs><pattern id="pat-hash" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 3H6M3 0V6" class="pat-line"/></pattern><pattern id="pat-stripe" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V6" class="pat-line"/></pattern></defs><g class="key" data-series="ar-ml pat-hash" tabindex="0"><rect class="key-hit" x="31" y="3" width="36.8" height="18"/><rect class="ar-ml pat-hash" x="34" y="6" width="12" height="12"/><rect class="pat" x="34" y="6" width="12" height="12" fill="url(#pat-hash)"/><text x="52" y="16">ML</text></g><g class="key" data-series="ar-nlp" tabindex="0"><rect class="key-hit" x="73.8" y="3" width="43.2" height="18"/><rect class="ar-nlp" x="76.8" y="6" width="12" height="12"/><text x="94.8" y="16">NLP</text></g><g class="key" data-series="ar-sec" tabindex="0"><rect class="key-hit" x="123.0" y="3" width="43.2" height="18"/><rect class="ar-sec" x="126.0" y="6" width="12" height="12"/><text x="144.0" y="16">Sec</text></g><g class="key" data-series="ar-cv" tabindex="0"><rect class="key-hit" x="172.2" y="3" width="36.8" height="18"/><rect class="ar-cv" x="175.2" y="6" width="12" height="12"/><text x="193.2" y="16">CV</text></g><g class="key" data-series="ar-ai pat-stripe" tabindex="0"><rect class="key-hit" x="215.0" y="3" width="36.8" height="18"/><rect class="ar-ai pat-stripe" x="218.0" y="6" width="12" height="12"/><rect class="pat" x="218.0" y="6" width="12" height="12" fill="url(#pat-stripe)"/><text x="236.0" y="16">AI</text></g><g class="key" data-series="ar-se" tabindex="0"><rect class="key-hit" x="257.8" y="3" width="36.8" height="18"/><rect class="ar-se" x="260.8" y="6" width="12" height="12"/><text x="278.8" y="16">SE</text></g><g class="key" data-series="ar-other" tabindex="0"><rect class="key-hit" x="300.6" y="3" width="94.4" height="18"/><rect class="ar-other" x="303.6" y="6" width="12" height="12"/><text x="321.6" y="16">Other (Rob)</text></g><line class="axis" x1="34" y1="376.0" x2="630" y2="376.0"/><text x="28" y="380.0" text-anchor="end">0</text><line class="grid" x1="34" y1="262.0" x2="630" y2="262.0"/><text x="28" y="266.0" text-anchor="end">2</text><line class="grid" x1="34" y1="148.0" x2="630" y2="148.0"/><text x="28" y="152.0" text-anchor="end">4</text><line class="grid" x1="34" y1="34.0" x2="630" y2="34.0"/><text x="28" y="38.0" text-anchor="end">6</text><text x="63.8" y="393" text-anchor="middle">2017</text><text x="123.4" y="393" text-anchor="middle">2018</text><text x="183.0" y="393" text-anchor="middle">2019</text><text x="242.6" y="393" text-anchor="middle">2020</text><rect class="ar-ai pat-stripe seg" x="287.2" y="319.0" width="30.0" height="57.0"><title>2021, AI: 1 papers</title></rect><rect class="pat" x="287.2" y="319.0" width="30.0" height="57.0" fill="url(#pat-stripe)"/><text class="value" x="302.2" y="314.0" text-anchor="middle">1</text><text x="302.2" y="393" text-anchor="middle">2021</text><text x="361.8" y="393" text-anchor="middle">2022</text><text x="421.4" y="393" text-anchor="middle">2023</text><rect class="ar-ml pat-hash seg" x="466.0" y="319.0" width="30.0" height="57.0"><title>2024, ML: 1 papers</title></rect><rect class="pat" x="466.0" y="319.0" width="30.0" height="57.0" fill="url(#pat-hash)"/><rect class="ar-sec seg" x="466.0" y="262.0" width="30.0" height="57.0"><title>2024, Sec: 1 papers</title></rect><rect class="ar-ai pat-stripe seg" x="466.0" y="148.0" width="30.0" height="114.0"><title>2024, AI: 2 papers</title></rect><rect class="pat" x="466.0" y="148.0" width="30.0" height="114.0" fill="url(#pat-stripe)"/><text class="value" x="481.0" y="143.0" text-anchor="middle">4</text><text x="481.0" y="393" text-anchor="middle">2024</text><rect class="ar-ml pat-hash seg" x="525.6" y="262.0" width="30.0" height="114.0"><title>2025, ML: 2 papers</title></rect><rect class="pat" x="525.6" y="262.0" width="30.0" height="114.0" fill="url(#pat-hash)"/><rect class="ar-ai pat-stripe seg" x="525.6" y="205.0" width="30.0" height="57.0"><title>2025, AI: 1 papers</title></rect><rect class="pat" x="525.6" y="205.0" width="30.0" height="57.0" fill="url(#pat-stripe)"/><text class="value" x="540.6" y="200.0" text-anchor="middle">3</text><text x="540.6" y="393" text-anchor="middle">2025</text><rect class="ar-ml pat-hash seg" x="585.2" y="91.0" width="30.0" height="285.0"><title>2026, ML: 5 papers</title></rect><rect class="pat" x="585.2" y="91.0" width="30.0" height="285.0" fill="url(#pat-hash)"/><rect class="ar-ai pat-stripe seg" x="585.2" y="34.0" width="30.0" height="57.0"><title>2026, AI: 1 papers</title></rect><rect class="pat" x="585.2" y="34.0" width="30.0" height="57.0" fill="url(#pat-stripe)"/><text class="value" x="600.2" y="29.0" text-anchor="middle">6</text><text x="600.2" y="393" text-anchor="middle">2026</text></svg>
+<figcaption>Papers per year, by CSRankings field.</figcaption>
+</figure>
+<figure>
+<svg class="chart pie" viewBox="0 0 640 400" role="img" aria-label="Backdoors &amp; trojans: attack papers of the leading groups"><a class="pie-item pie-g0" href="../../groups/shouling-ji/" aria-label="Network System Security &amp; Privacy Lab: 3 papers (18%)"><path class="slice" d="M320,200 L320.0,60.0 A140,140 0 0 1 445.3,137.6 Z"><title>Network System Security &amp; Privacy Lab: 3 papers (18%)</title></path><polyline class="leader" points="394.8,79.3 480.0,65.7 490.0,65.7"/><rect class="pie-hit" x="494.0" y="52.2" width="200" height="27.0"/><text class="pie-label" text-anchor="start"><tspan x="494.0" y="63.7">Network System Security &amp; Privacy</tspan><tspan x="494.0" y="75.7">Lab <tspan class="value">3 (18%)</tspan></tspan></text></a><a class="pie-item pie-g1" href="../../groups/alina-oprea/" aria-label="Network and Distributed Systems Security (NDS2) Lab: 3 papers (18%)"><path class="slice" d="M320,200 L445.3,137.6 A140,140 0 0 1 431.7,284.4 Z"><title>Network and Distributed Systems Security (NDS2) Lab: 3 papers (18%)</title></path><polyline class="leader" points="461.4,213.1 480.0,214.6 490.0,214.6"/><rect class="pie-hit" x="494.0" y="201.1" width="200" height="27.0"/><text class="pie-label" text-anchor="start"><tspan x="494.0" y="212.6">Network and Distributed Systems</tspan><tspan x="494.0" y="224.6">Security (NDS2) Lab <tspan class="value">3 (18%)</tspan></tspan></text></a><a class="pie-item pie-g2" href="../../groups/christopher-amato/" aria-label="Christopher Amato group: 3 papers (18%)"><path class="slice" d="M320,200 L431.7,284.4 A140,140 0 0 1 294.3,337.6 Z"><title>Christopher Amato group: 3 papers (18%)</title></path><polyline class="leader" points="371.3,332.4 480.0,347.3 490.0,347.3"/><rect class="pie-hit" x="494.0" y="339.8" width="200" height="15.0"/><text class="pie-label" text-anchor="start"><tspan x="494.0" y="351.3">Christopher Amato group <tspan class="value">3 (18%)</tspan></tspan></text></a><a class="pie-item pie-g3" href="../../groups/dawn-song/" aria-label="Dawn Song group: 2 papers (12%)"><path class="slice" d="M320,200 L294.3,337.6 A140,140 0 0 1 208.3,284.4 Z"><title>Dawn Song group: 2 papers (12%)</title></path><polyline class="leader" points="245.2,320.7 160.0,334.3 150.0,334.3"/><rect class="pie-hit" x="-54.0" y="326.8" width="200" height="15.0"/><text class="pie-label" text-anchor="end"><tspan x="146.0" y="338.3">Dawn Song group <tspan class="value">2 (12%)</tspan></tspan></text></a><a class="pie-item pie-rest" href="../" aria-label="Other groups: 6 papers (35%)"><path class="slice" d="M320,200 L208.3,284.4 A140,140 0 0 1 320.0,60.0 Z"><title>Other groups: 6 papers (35%)</title></path><polyline class="leader" points="192.9,136.7 160.0,129.6 150.0,129.6"/><rect class="pie-hit" x="-54.0" y="122.1" width="200" height="15.0"/><text class="pie-label" text-anchor="end"><tspan x="146.0" y="133.6">Other groups <tspan class="value">6 (35%)</tspan></tspan></text></a></svg>
+<figcaption>Papers by leading group, largest first (clockwise from the top).</figcaption>
+</figure>
+</div>
+<div class="fig-row">
+<div>
+<h2>Leading researchers</h2>
+<ol><li><a href="/awesome-adv-ml/llm-vlm-drl-t2i/groups/shouling-ji/">Shouling Ji</a> <span class="note">(Network System Security &amp; Privacy Lab)</span>: 3</li><li><a href="/awesome-adv-ml/llm-vlm-drl-t2i/groups/alina-oprea/">Alina Oprea</a> <span class="note">(Network and Distributed Systems Security (NDS2) Lab)</span>: 3</li><li><a href="/awesome-adv-ml/llm-vlm-drl-t2i/groups/christopher-amato/">Christopher Amato</a> <span class="note">(Christopher Amato group)</span>: 3</li><li><a href="/awesome-adv-ml/llm-vlm-drl-t2i/groups/christopher-amato/">Ethan Rathbun</a> <span class="note">(Christopher Amato group)</span>: 3</li><li><a href="/awesome-adv-ml/llm-vlm-drl-t2i/groups/dawn-song/">Wenbo Guo</a> <span class="note">(Dawn Song group)</span>: 2</li><li><a href="/awesome-adv-ml/llm-vlm-drl-t2i/groups/shouling-ji/">Oubo Ma</a> <span class="note">(Network System Security &amp; Privacy Lab)</span>: 2</li><li><a href="/awesome-adv-ml/llm-vlm-drl-t2i/groups/shouling-ji/">Yang Dai</a> <span class="note">(Network System Security &amp; Privacy Lab)</span>: 2</li></ol>
+</div>
+<div>
+<h2>Leading groups</h2>
+<ol><li><a href="/awesome-adv-ml/llm-vlm-drl-t2i/groups/shouling-ji/">Network System Security &amp; Privacy Lab</a>: 3</li><li><a href="/awesome-adv-ml/llm-vlm-drl-t2i/groups/alina-oprea/">Network and Distributed Systems Security (NDS2) Lab</a>: 3</li><li><a href="/awesome-adv-ml/llm-vlm-drl-t2i/groups/christopher-amato/">Christopher Amato group</a>: 3</li><li><a href="/awesome-adv-ml/llm-vlm-drl-t2i/groups/dawn-song/">Dawn Song group</a>: 2</li></ol>
+</div>
+</div>
+<h2>Papers</h2>
+
+<p class="table-tools"><span class="graph-view aw-view" role="group" aria-label="Papers shown" data-for="paper-ul"><button type="button" data-a="0" aria-pressed="true">All papers (14)</button><button type="button" data-a="1" aria-pressed="false" title="Papers the conference chose for an oral, a spotlight or a highlight">Oral, spotlight or highlight 🎉 (0)</button></span><span class="graph-view sort-view" role="group" aria-label="Order" data-for="paper-ul"><button type="button" data-s="d" aria-pressed="true">Newest</button><button type="button" data-s="c" aria-pressed="false">Most cited</button></span></p>
+<ul class="papers" id="paper-ul">
+	<li id="ma2026angel" data-c="1" data-d="202607">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-t2i/conferences/icml/"><span class="tag accepted">ICML 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-t2i/topics/rl-backdoor/"><span class="tag other">Backdoors &amp; trojans</span></a>
+		<a href="https://openreview.net/forum?id=MtialRxZMH">Angel or Demon: Investigating the Plasticity Interventions&#39; Impact on Backdoor Threats in Deep Reinforcement Learning</a> <span class="note">(<a href="https://arxiv.org/abs/2605.14587">arXiv</a>)</span> <span class="note cites">&middot; 1 citation</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-drl-t2i/groups/shouling-ji/">Oubo Ma</a>, <a href="/awesome-adv-ml/llm-vlm-drl-t2i/groups/shouling-ji/">Ruixiao Lin</a>, <a href="/awesome-adv-ml/llm-vlm-drl-t2i/groups/shouling-ji/">Yang Dai</a>, Jiahao Chen, <a href="/awesome-adv-ml/llm-vlm-drl-t2i/groups/shouling-ji/">Chunyi Zhou</a>, <a href="/awesome-adv-ml/llm-vlm-drl-t2i/groups/shouling-ji/">Linkang Du</a>, <a href="/awesome-adv-ml/llm-vlm-drl-t2i/groups/shouling-ji/">Shouling Ji</a></span>
+	</li>
+	<li id="liu2026fox" data-c="6" data-d="202607">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-t2i/conferences/icml/"><span class="tag accepted">ICML 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-t2i/topics/rl-backdoor/"><span class="tag other">Backdoors &amp; trojans</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-t2i/topics/rl-poisoning/"><span class="tag own">Reward &amp; data poisoning</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-t2i/topics/rl-policy/"><span class="tag own">Adversarial policies &amp; multi-agent attacks</span></a>
+		<a href="https://openreview.net/forum?id=1RvkM0i9SQ">Fox in the Henhouse: Supply-Chain Backdoor Attacks Against Reinforcement Learning</a> <span class="note">(<a href="https://arxiv.org/abs/2505.19532">arXiv</a>)</span> <span class="note cites">&middot; 6 citations</span>
+		<br><span class="authors">Shijie Liu, Andrew C. Cullen, Paul MONTAGUE, Sarah Erfani, Benjamin Rubinstein</span>
+	</li>
+	<li id="qian2026toward" data-c="0" data-d="202607">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-t2i/conferences/icml/"><span class="tag accepted">ICML 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-t2i/topics/rl-backdoor/"><span class="tag other">Backdoors &amp; trojans</span></a>
+		<a href="https://openreview.net/forum?id=xj8fxP9GZ6">Toward Subspace-Perturbed Trajectory-Aware Backdoor Attacks in Deep Reinforcement Learning</a> <span class="note cites">&middot; 0 citations</span>
+		<br><span class="authors">Yaguan Qian, Taining Zhang, Qiqi Bao, Yanru Guo, Lufang Zhang, Zhaoquan Gu, <a href="/awesome-adv-ml/llm-vlm-drl-t2i/groups/shouling-ji/">Shouling Ji</a>, Bin Wang, Zhen Lei</span>
+	</li>
+	<li id="rathbun2026beware" data-c="5" data-d="202604">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-t2i/conferences/iclr/"><span class="tag accepted">ICLR 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-t2i/topics/rl-backdoor/"><span class="tag other">Backdoors &amp; trojans</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-t2i/topics/rl-action/"><span class="tag own">Action, dynamics &amp; environment attacks</span></a>
+		<a href="https://dblp.org/rec/conf/iclr/RathbunLOA26">Beware Untrusted Simulators -- Reward-Free Backdoor Attacks in Reinforcement Learning</a> <span class="note">(<a href="https://arxiv.org/abs/2602.05089">arXiv</a>)</span> <span class="note cites">&middot; 5 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-drl-t2i/groups/christopher-amato/">Ethan Rathbun</a>, Wo Wei Lin, <a href="/awesome-adv-ml/llm-vlm-drl-t2i/groups/alina-oprea/">Alina Oprea</a>, <a href="/awesome-adv-ml/llm-vlm-drl-t2i/groups/christopher-amato/">Christopher Amato</a></span>
+	</li>
+	<li id="dai2026trojanto" data-c="6" data-d="202604">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-t2i/conferences/iclr/"><span class="tag accepted">ICLR 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-t2i/topics/rl-backdoor/"><span class="tag other">Backdoors &amp; trojans</span></a>
+		<a href="https://dblp.org/rec/conf/iclr/DaiMLZCJZHS26">TrojanTO: Action-Level Backdoor Attacks Against Trajectory Optimization Models</a> <span class="note">(<a href="https://arxiv.org/abs/2506.12815">arXiv</a>)</span> <span class="note cites">&middot; 6 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-drl-t2i/groups/shouling-ji/">Yang Dai</a>, <a href="/awesome-adv-ml/llm-vlm-drl-t2i/groups/shouling-ji/">Oubo Ma</a>, Xingxing Liang, Longfei Zhang, <a href="/awesome-adv-ml/llm-vlm-drl-t2i/groups/xiaochun-cao/">Xiaochun Cao</a>, <a href="/awesome-adv-ml/llm-vlm-drl-t2i/groups/shouling-ji/">Shouling Ji</a>, <a href="/awesome-adv-ml/llm-vlm-drl-t2i/groups/jiaheng-zhang/">Jiaheng Zhang</a>, Jincai Huang, Li Shen</span>
+	</li>
+	<li id="vyas2026beyond" data-c="6" data-d="202601">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-t2i/conferences/aaai/"><span class="tag accepted">AAAI 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-t2i/topics/rl-backdoor/"><span class="tag other">Backdoors &amp; trojans</span></a>
+		<a href="https://doi.org/10.1609/aaai.v40i31.39809">Beyond Training-time Poisoning: Component-level and Post-training Backdoors in Deep Reinforcement Learning</a> <span class="note cites">&middot; 6 citations</span>
+		<br><span class="authors">Sanyam Vyas, Alberto Caron, <a href="/awesome-adv-ml/llm-vlm-drl-t2i/groups/vasilios-mavroudis/">Chris Hicks</a>, Pete Burnap, <a href="/awesome-adv-ml/llm-vlm-drl-t2i/groups/vasilios-mavroudis/">Vasilios Mavroudis</a></span>
+	</li>
+	<li id="chen2025temporal" data-c="8" data-d="202512">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-t2i/conferences/neurips/"><span class="tag accepted">NeurIPS 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-t2i/topics/rl-backdoor/"><span class="tag other">Backdoors &amp; trojans</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-t2i/topics/rl-policy/"><span class="tag own">Adversarial policies &amp; multi-agent attacks</span></a>
+		<a href="https://dblp.org/rec/conf/nips/ChenFXAMYTGZ25">Temporal Logic-Based Multi-Vehicle Backdoor Attacks against Offline RL Agents in End-to-end Autonomous Driving</a> <span class="note cites">&middot; 8 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-drl-t2i/groups/xiangyu-zhang/">Xuan Chen</a>, <a href="/awesome-adv-ml/llm-vlm-drl-t2i/groups/xiangyu-zhang/">Shiwei Feng</a>, Zikang Xiong, <a href="/awesome-adv-ml/llm-vlm-drl-t2i/groups/xiangyu-zhang/">Shengwei An</a>, Yunshu Mao, <a href="/awesome-adv-ml/llm-vlm-drl-t2i/groups/ruqi-zhang/">Lu Yan</a>, <a href="/awesome-adv-ml/llm-vlm-drl-t2i/groups/xiangyu-zhang/">Guanhong Tao</a>, <a href="/awesome-adv-ml/llm-vlm-drl-t2i/groups/dawn-song/">Wenbo Guo</a>, <a href="/awesome-adv-ml/llm-vlm-drl-t2i/groups/xiangyu-zhang/">Xiangyu Zhang</a></span>
+	</li>
+	<li id="guo2025pnact" data-c="8" data-d="202508">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-t2i/conferences/ijcai/"><span class="tag accepted">IJCAI 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-t2i/topics/rl-backdoor/"><span class="tag other">Backdoors &amp; trojans</span></a>
+		<a href="https://doi.org/10.24963/ijcai.2025/588">PNAct: Crafting Backdoor Attacks in Safe Reinforcement Learning</a> <span class="note cites">&middot; 8 citations</span>
+		<br><span class="authors">Weiran Guo, Guanjun Liu, Ziyuan Zhou, Ling Wang</span>
+	</li>
+	<li id="rathbun2025adversarial" data-c="13" data-d="202507">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-t2i/conferences/icml/"><span class="tag accepted">ICML 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-t2i/topics/rl-backdoor/"><span class="tag other">Backdoors &amp; trojans</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-t2i/topics/rl-formal/"><span class="tag own">RL threat models &amp; formal definitions</span></a>
+		<a href="https://dblp.org/rec/conf/icml/RathbunOA25">Adversarial Inception Backdoor Attacks against Reinforcement Learning</a> <span class="note">(<a href="https://arxiv.org/abs/2410.13995">arXiv</a>)</span> <span class="note cites">&middot; 13 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-drl-t2i/groups/christopher-amato/">Ethan Rathbun</a>, <a href="/awesome-adv-ml/llm-vlm-drl-t2i/groups/alina-oprea/">Alina Oprea</a>, <a href="/awesome-adv-ml/llm-vlm-drl-t2i/groups/christopher-amato/">Christopher Amato</a></span>
+	</li>
+	<li id="rathbun2024sleepernets" data-c="40" data-d="202412">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-t2i/conferences/neurips/"><span class="tag accepted">NeurIPS 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-t2i/topics/rl-backdoor/"><span class="tag other">Backdoors &amp; trojans</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-t2i/topics/rl-poisoning/"><span class="tag own">Reward &amp; data poisoning</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-t2i/topics/rl-formal/"><span class="tag own">RL threat models &amp; formal definitions</span></a>
+		<a href="https://dblp.org/rec/conf/nips/RathbunAO24">SleeperNets: Universal Backdoor Poisoning Attacks Against Reinforcement Learning Agents</a> <span class="note cites">&middot; 40 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-drl-t2i/groups/christopher-amato/">Ethan Rathbun</a>, <a href="/awesome-adv-ml/llm-vlm-drl-t2i/groups/christopher-amato/">Christopher Amato</a>, <a href="/awesome-adv-ml/llm-vlm-drl-t2i/groups/alina-oprea/">Alina Oprea</a></span>
+	</li>
+	<li id="gong2024baffle" data-c="56" data-d="202405">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-t2i/conferences/sp/"><span class="tag accepted">S&amp;P 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-t2i/topics/rl-backdoor/"><span class="tag other">Backdoors &amp; trojans</span></a>
+		<a href="https://doi.org/10.1109/sp54263.2024.00224">Baffle: Hiding Backdoors in Offline Reinforcement Learning Datasets</a> <span class="note cites">&middot; 56 citations</span>
+		<br><span class="authors">Chen Gong, <a href="/awesome-adv-ml/llm-vlm-drl-t2i/groups/david-lo/">Zhou Yang</a>, Yunpeng Bai, Junda He, <a href="/awesome-adv-ml/llm-vlm-drl-t2i/groups/david-lo/">Jieke Shi</a>, Kecen Li, <a href="/awesome-adv-ml/llm-vlm-drl-t2i/groups/arunesh-sinha/">Arunesh Sinha</a>, Bowen Xu, Xinwen Hou, <a href="/awesome-adv-ml/llm-vlm-drl-t2i/groups/david-lo/">David Lo</a>, <a href="/awesome-adv-ml/llm-vlm-drl-t2i/groups/li-xiong/">Tianhao Wang</a></span>
+	</li>
+	<li id="zhang2024adversarial" data-c="-1" data-d="202402">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-t2i/conferences/aaai/"><span class="tag accepted">AAAI 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-t2i/topics/rl-backdoor/"><span class="tag other">Backdoors &amp; trojans</span></a>
+		<a href="https://doi.org/10.1609/aaai.v38i1.27796">Adversarial Attacks on Federated-Learned Adaptive Bitrate Algorithms</a>
+		<br><span class="authors">Rui-Xiao Zhang, Tianchi Huang</span>
+	</li>
+	<li id="cui2024badrl" data-c="50" data-d="202402">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-t2i/conferences/aaai/"><span class="tag accepted">AAAI 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-t2i/topics/rl-backdoor/"><span class="tag other">Backdoors &amp; trojans</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-t2i/topics/rl-formal/"><span class="tag own">RL threat models &amp; formal definitions</span></a>
+		<a href="https://doi.org/10.1609/aaai.v38i10.29052">BadRL: Sparse Targeted Backdoor Attack against Reinforcement Learning</a> <span class="note cites">&middot; 50 citations</span>
+		<br><span class="authors"><a href="/awesome-adv-ml/llm-vlm-drl-t2i/groups/junge-zhang/">Jing Cui</a>, <a href="/awesome-adv-ml/llm-vlm-drl-t2i/groups/junge-zhang/">Yufei Han</a>, <a href="/awesome-adv-ml/llm-vlm-drl-t2i/groups/qiaomin-xie/">Yuzhe Ma</a>, <a href="/awesome-adv-ml/llm-vlm-drl-t2i/groups/junge-zhang/">Jianbin Jiao</a>, <a href="/awesome-adv-ml/llm-vlm-drl-t2i/groups/junge-zhang/">Junge Zhang</a></span>
+	</li>
+	<li id="wang2021backdoorl" data-c="115" data-d="202108">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-t2i/conferences/ijcai/"><span class="tag accepted">IJCAI 2021</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-t2i/topics/rl-backdoor/"><span class="tag other">Backdoors &amp; trojans</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl-t2i/topics/rl-policy/"><span class="tag own">Adversarial policies &amp; multi-agent attacks</span></a>
+		<a href="https://doi.org/10.24963/ijcai.2021/509">BACKDOORL: Backdoor Attack against Competitive Reinforcement Learning</a> <span class="note cites">&middot; 115 citations</span>
+		<br><span class="authors">Lun Wang, Zaynah Javed, <a href="/awesome-adv-ml/llm-vlm-drl-t2i/groups/xinyu-xing/">Xian Wu</a>, <a href="/awesome-adv-ml/llm-vlm-drl-t2i/groups/dawn-song/">Wenbo Guo</a>, <a href="/awesome-adv-ml/llm-vlm-drl-t2i/groups/xinyu-xing/">Xinyu Xing</a>, <a href="/awesome-adv-ml/llm-vlm-drl-t2i/groups/dawn-song/">Dawn Song</a></span>
+	</li>
+</ul>
+
+</article>
+</main>
+<footer>
+	Data from <a href="https://dblp.org">dblp</a> (CC0), 2017&ndash;2026, built 2026-12-03.
+	<a href="/awesome-adv-ml/llm-vlm-drl-t2i/about/">Sources and rules</a> &middot; <a href="https://github.com/dynaroars/awesome-adv-ml">Code and data</a>
+</footer>
+<script src="/awesome-adv-ml/site.js?v=ec36abd782" defer></script>
+</body>
+</html>

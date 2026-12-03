@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Secure Learning Lab | Awesome Adv-ML</title>
+	<link rel="icon" href="/awesome-adv-ml/favicon.svg" type="image/svg+xml">
+	<script>try { var t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+	<link rel="stylesheet" type="text/css" href="/awesome-adv-ml/style.css?v=70cf5d9ca2">
+	<meta name="description" content="Secure Learning Lab: 13 researchers, 21 attack papers at top venues.">
+	<link rel="canonical" href="https://roars.dev/awesome-adv-ml/llm-vlm-drl/groups/bo-li/">
+	<meta property="og:site_name" content="Awesome Adv-ML">
+	<meta property="og:title" content="Secure Learning Lab">
+	<meta property="og:description" content="Secure Learning Lab: 13 researchers, 21 attack papers at top venues.">
+	<meta property="og:url" content="https://roars.dev/awesome-adv-ml/llm-vlm-drl/groups/bo-li/">
+	<meta property="og:type" content="website">
+	<meta name="twitter:card" content="summary">
+	<meta name="robots" content="index, follow">
+</head>
+<body>
+<nav>
+	<span class="lang">
+<span class="area-view" role="group" aria-label="Areas shown"><span class="group-label">Areas:</span><a class="chip" href="/awesome-adv-ml/vlm-drl/groups/bo-li/" aria-pressed="true" title="Hide LLM attacks">LLM</a><a class="chip" href="/awesome-adv-ml/llm-drl/groups/bo-li/" aria-pressed="true" title="Hide VLM attacks">VLM</a><a class="chip" href="/awesome-adv-ml/llm-vlm/groups/bo-li/" aria-pressed="true" title="Hide DRL attacks">DRL</a><a class="chip" href="/awesome-adv-ml/llm-vlm-drl-t2i/groups/bo-li/" aria-pressed="false" title="Show T2I attacks">T2I</a><a class="chip" href="/awesome-adv-ml/llm-vlm-drl-pai/groups/bo-li/" aria-pressed="false" title="Show PAI attacks">PAI</a><a class="chip" href="/awesome-adv-ml/llm-vlm-drl-fl/groups/bo-li/" aria-pressed="false" title="Show FL attacks">FL</a>
+</span>
+<button class="theme" type="button" title="Switch light and dark mode" aria-label="Switch light and dark mode">🌙</button></span>
+	<a class="site" href="/awesome-adv-ml/llm-vlm-drl/"><img class="site-logo" src="/awesome-adv-ml/favicon.svg" alt="" width="22" height="22">Awesome Adv-ML</a>
+	<span class="links">
+	<a href="/awesome-adv-ml/llm-vlm-drl/" class="current">Groups</a>
+	<a href="/awesome-adv-ml/llm-vlm-drl/topics/">Topics</a>
+	<a href="/awesome-adv-ml/llm-vlm-drl/papers/">Papers</a>
+	<a href="/awesome-adv-ml/llm-vlm-drl/conferences/">Conferences</a>
+	<a href="/awesome-adv-ml/llm-vlm-drl/about/">About</a>
+	</span>
+</nav>
+<main>
+<header><h1>Secure Learning Lab</h1></header>
+<article>
+<p>AI security, trustworthy machine learning and alignment: how robustness, security, privacy and generalization interact <span class="note">(from <a href="https://aisecure.github.io/">its webpage</a>)</span></p>
+<p><a href="https://aisecure.github.io/">Website</a>. Institutions: University of Illinois Urbana-Champaign, University of Chicago, Meta AI, Western Washington University, Northeastern University, Amazon, OpenAI, Google DeepMind.</p>
+<p>13 listed researchers, 21 attack papers (shared papers counted once), 5276 citations, and a score of 1.45.</p>
+<p>1 oral, spotlight or highlight paper 🎉 (1 spotlight): tied #32 of the 67 groups with one, all years (<a href="/awesome-adv-ml/llm-vlm-drl/#award-groups">table</a>).</p>
+
+
+<div class="table-box">
+<p class="table-tools"><span class="graph-view period-view" role="group" aria-label="Papers counted" data-for="members-table"><button type="button" data-p="0" aria-pressed="true" title="Papers accepted since December 2025">Last year</button><button type="button" data-p="1" aria-pressed="false" title="Papers accepted since December 2021">Last 5 years</button><button type="button" data-p="2" aria-pressed="false" title="All attack papers since 2017">Total</button></span></p>
+<div class="scroll pinned top">
+<table class="podium" id="members-table">
+	<thead>
+	<tr>
+		<th rowspan="2" class="pin0 rank" data-nosort>#</th>
+		<th rowspan="2" class="l pin1">Researcher</th>
+		<th rowspan="2" class="l">Institution</th>
+		<th colspan="4" data-extra>Attack papers by field</th>
+		<th colspan="2" class="period">Last year</th>
+		<th rowspan="2" title="Citations: OpenAlex citations of their attack papers, all years, adding up a paper's preprint and published records. Shown for reference; not used in the ranking.">Citations</th>
+	</tr>
+	<tr>
+		
+<th data-extra title="Machine learning: ICML, ICLR, NeurIPS">ML</th>
+<th data-extra title="Natural language processing: ACL, EMNLP, NAACL">NLP</th>
+<th data-extra title="Computer security: CCS, S&amp;P, USENIX Security, NDSS">Sec</th>
+<th data-extra title="Artificial intelligence: AAAI, IJCAI">AI</th>
+
+		<th class="good" data-podium title="Papers: their attack papers, in the period chosen above (last year from December 2025, last 5 years from December 2021, or all years). Ranked by papers, then score.">Papers</th>
+		<th class="score" title="Score: the CSRankings adjusted count over the same papers. Each paper gives 1 / (number of authors) to every author.">Score</th>
+	</tr>
+	</thead>
+	<tbody>
+	<tr>
+		<td class="pin0 rank"><span class="cup"></span><span class="n">1</span></td>
+		<td class="l pin1">Zhaorun Chen</td>
+		<td class="l"><img class="flag" src="/awesome-adv-ml/img/flags/us.svg" alt="United States" title="United States" width="16" height="12" loading="lazy"> University of Chicago</td>
+		
+<td>6</td>
+
+<td class="zero">0</td>
+
+<td>1</td>
+
+<td>1</td>
+
+
+		<td class="total good" data-sort="04000.4410" data-v0="4" data-v1="8" data-v2="8" data-s0="04000.4410" data-s1="08000.8560" data-s2="08000.8560">4</td>
+		<td class="score" data-v0="0.44" data-v1="0.86" data-v2="0.86">0.44</td>
+		<td>996</td>
+	</tr>
+	<tr>
+		<td class="pin0 rank"><span class="cup"></span><span class="n">2</span></td>
+		<td class="l pin1">Bo Li</td>
+		<td class="l"><img class="flag" src="/awesome-adv-ml/img/flags/us.svg" alt="United States" title="United States" width="16" height="12" loading="lazy"> University of Illinois Urbana-Champaign</td>
+		
+<td>15</td>
+
+<td>1</td>
+
+<td>1</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="03000.3790" data-v0="3" data-v1="16" data-v2="17" data-s0="03000.3790" data-s1="16002.4180" data-s2="17002.5600">3</td>
+		<td class="score" data-v0="0.38" data-v1="2.42" data-v2="2.56">0.38</td>
+		<td>5089</td>
+	</tr>
+	<tr>
+		<td class="pin0 rank"><span class="cup"></span><span class="n">3</span></td>
+		<td class="l pin1">Minzhou Pan</td>
+		<td class="l"><img class="flag" src="/awesome-adv-ml/img/flags/us.svg" alt="United States" title="United States" width="16" height="12" loading="lazy"> Northeastern University</td>
+		
+<td>2</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="02000.2680" data-v0="2" data-v1="2" data-v2="2" data-s0="02000.2680" data-s1="02000.2680" data-s2="02000.2680">2</td>
+		<td class="score" data-v0="0.27" data-v1="0.27" data-v2="0.27">0.27</td>
+		<td>47</td>
+	</tr>
+	<tr>
+		<td class="pin0 rank"><span class="cup"></span><span class="n">4</span></td>
+		<td class="l pin1">Mintong Kang</td>
+		<td class="l"><img class="flag" src="/awesome-adv-ml/img/flags/us.svg" alt="United States" title="United States" width="16" height="12" loading="lazy"> University of Illinois Urbana-Champaign</td>
+		
+<td>5</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="01000.1430" data-v0="1" data-v1="5" data-v2="5" data-s0="01000.1430" data-s1="05000.7600" data-s2="05000.7600">1</td>
+		<td class="score" data-v0="0.14" data-v1="0.76" data-v2="0.76">0.14</td>
+		<td>415</td>
+	</tr>
+	<tr>
+		<td class="pin0 rank"><span class="cup"></span><span class="n">5</span></td>
+		<td class="l pin1">Jiawei Zhang</td>
+		<td class="l"><img class="flag" src="/awesome-adv-ml/img/flags/us.svg" alt="United States" title="United States" width="16" height="12" loading="lazy"> University of Chicago</td>
+		
+<td>4</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="01000.1430" data-v0="1" data-v1="4" data-v2="4" data-s0="01000.1430" data-s1="04000.4270" data-s2="04000.4270">1</td>
+		<td class="score" data-v0="0.14" data-v1="0.43" data-v2="0.43">0.14</td>
+		<td>353</td>
+	</tr>
+	<tr>
+		<td class="pin0 rank"><span class="cup"></span><span class="n">6</span></td>
+		<td class="l pin1">Shuang Yang</td>
+		<td class="l"><img class="flag" src="/awesome-adv-ml/img/flags/us.svg" alt="United States" title="United States" width="16" height="12" loading="lazy"> Meta AI</td>
+		
+<td>3</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="01000.1430" data-v0="1" data-v1="3" data-v2="3" data-s0="01000.1430" data-s1="03000.5760" data-s2="03000.5760">1</td>
+		<td class="score" data-v0="0.14" data-v1="0.58" data-v2="0.58">0.14</td>
+		<td>123</td>
+	</tr>
+	<tr>
+		<td class="pin0 rank"><span class="cup"></span><span class="n">7</span></td>
+		<td class="l pin1">Yu Yang</td>
+		<td class="l"><img class="flag" src="/awesome-adv-ml/img/flags/us.svg" alt="United States" title="United States" width="16" height="12" loading="lazy"> OpenAI</td>
+		
+<td>2</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="01000.1110" data-v0="1" data-v1="2" data-v2="2" data-s0="01000.1110" data-s1="02000.2110" data-s2="02000.2110">1</td>
+		<td class="score" data-v0="0.11" data-v1="0.21" data-v2="0.21">0.11</td>
+		<td>105</td>
+	</tr>
+	<tr>
+		<td class="pin0 rank"><span class="cup"></span><span class="n">8</span></td>
+		<td class="l pin1">Chengquan Guo</td>
+		<td class="l"><img class="flag" src="/awesome-adv-ml/img/flags/us.svg" alt="United States" title="United States" width="16" height="12" loading="lazy"> University of Chicago</td>
+		
+<td>2</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="01000.1110" data-v0="1" data-v1="2" data-v2="2" data-s0="01000.1110" data-s1="02000.1590" data-s2="02000.1590">1</td>
+		<td class="score" data-v0="0.11" data-v1="0.16" data-v2="0.16">0.11</td>
+		<td>55</td>
+	</tr>
+	<tr>
+		<td class="pin0 rank"><span class="cup"></span><span class="n">9</span></td>
+		<td class="l pin1">Chulin Xie</td>
+		<td class="l"><img class="flag" src="/awesome-adv-ml/img/flags/gb.svg" alt="United Kingdom" title="United Kingdom" width="16" height="12" loading="lazy"> Google DeepMind</td>
+		
+<td>2</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="01000.1110" data-v0="1" data-v1="2" data-v2="2" data-s0="01000.1110" data-s1="02000.1590" data-s2="02000.1590">1</td>
+		<td class="score" data-v0="0.11" data-v1="0.16" data-v2="0.16">0.11</td>
+		<td>55</td>
+	</tr>
+	<tr>
+		<td class="pin0 rank"><span class="cup"></span><span class="n">10</span></td>
+		<td class="l pin1">Chejian Xu</td>
+		<td class="l"><img class="flag" src="/awesome-adv-ml/img/flags/us.svg" alt="United States" title="United States" width="16" height="12" loading="lazy"> University of Illinois Urbana-Champaign</td>
+		
+<td>4</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="00000.0000" data-v0="0" data-v1="4" data-v2="4" data-s0="00000.0000" data-s1="04000.6170" data-s2="04000.6170">0</td>
+		<td class="score" data-v0="0.00" data-v1="0.62" data-v2="0.62">0.00</td>
+		<td>408</td>
+	</tr>
+	<tr>
+		<td class="pin0 rank"><span class="cup"></span><span class="n">11</span></td>
+		<td class="l pin1">Bhaskar Ramasubramanian</td>
+		<td class="l"><img class="flag" src="/awesome-adv-ml/img/flags/us.svg" alt="United States" title="United States" width="16" height="12" loading="lazy"> Western Washington University</td>
+		
+<td>1</td>
+
+<td>1</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="00000.0000" data-v0="0" data-v1="2" data-v2="2" data-s0="00000.0000" data-s1="02000.3100" data-s2="02000.3100">0</td>
+		<td class="score" data-v0="0.00" data-v1="0.31" data-v2="0.31">0.00</td>
+		<td>645</td>
+	</tr>
+	<tr>
+		<td class="pin0 rank"><span class="cup"></span><span class="n">12</span></td>
+		<td class="l pin1">Lingbo Mo</td>
+		<td class="l"><img class="flag" src="/awesome-adv-ml/img/flags/us.svg" alt="United States" title="United States" width="16" height="12" loading="lazy"> Amazon</td>
+		
+<td>2</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="00000.0000" data-v0="0" data-v1="2" data-v2="2" data-s0="00000.0000" data-s1="02000.2360" data-s2="02000.2360">0</td>
+		<td class="score" data-v0="0.00" data-v1="0.24" data-v2="0.24">0.00</td>
+		<td>313</td>
+	</tr>
+	<tr>
+		<td class="pin0 rank"><span class="cup"></span><span class="n">13</span></td>
+		<td class="l pin1">Zidi Xiong</td>
+		<td class="l"><img class="flag" src="/awesome-adv-ml/img/flags/us.svg" alt="United States" title="United States" width="16" height="12" loading="lazy"> University of Illinois Urbana-Champaign<span class="note" title="Institution of Bo Li, their likely supervisor">*</span></td>
+		
+<td>2</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+<td class="zero">0</td>
+
+
+		<td class="total good" data-sort="00000.0000" data-v0="0" data-v1="2" data-v2="2" data-s0="00000.0000" data-s1="02000.2140" data-s2="02000.2140">0</td>
+		<td class="score" data-v0="0.00" data-v1="0.21" data-v2="0.21">0.00</td>
+		<td>285</td>
+	</tr>
+	</tbody>
+</table>
+</div>
+<p class="note table-note">* No affiliation on record for this researcher: shown with the institution of the co-author they share the most attack papers with, most likely their supervisor.</p>
+</div>
+
+<div class="fig-row clear">
+<figure>
+<svg class="chart" viewBox="0 0 640 400" role="img" aria-label="Secure Learning Lab: attack papers per year by field"><defs><pattern id="pat-hash" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 3H6M3 0V6" class="pat-line"/></pattern><pattern id="pat-stripe" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V6" class="pat-line"/></pattern></defs><g class="key" data-series="ar-ml pat-hash" tabindex="0"><rect class="key-hit" x="31" y="3" width="36.8" height="18"/><rect class="ar-ml pat-hash" x="34" y="6" width="12" height="12"/><rect class="pat" x="34" y="6" width="12" height="12" fill="url(#pat-hash)"/><text x="52" y="16">ML</text></g><g class="key" data-series="ar-nlp" tabindex="0"><rect class="key-hit" x="73.8" y="3" width="43.2" height="18"/><rect class="ar-nlp" x="76.8" y="6" width="12" height="12"/><text x="94.8" y="16">NLP</text></g><g class="key" data-series="ar-sec" tabindex="0"><rect class="key-hit" x="123.0" y="3" width="43.2" height="18"/><rect class="ar-sec" x="126.0" y="6" width="12" height="12"/><text x="144.0" y="16">Sec</text></g><g class="key" data-series="ar-ai pat-stripe" tabindex="0"><rect class="key-hit" x="172.2" y="3" width="36.8" height="18"/><rect class="ar-ai pat-stripe" x="175.2" y="6" width="12" height="12"/><rect class="pat" x="175.2" y="6" width="12" height="12" fill="url(#pat-stripe)"/><text x="193.2" y="16">AI</text></g><g class="key" data-series="ar-cv" tabindex="0"><rect class="key-hit" x="215.0" y="3" width="36.8" height="18"/><rect class="ar-cv" x="218.0" y="6" width="12" height="12"/><text x="236.0" y="16">CV</text></g><g class="key" data-series="ar-se" tabindex="0"><rect class="key-hit" x="257.8" y="3" width="36.8" height="18"/><rect class="ar-se" x="260.8" y="6" width="12" height="12"/><text x="278.8" y="16">SE</text></g><g class="key" data-series="ar-other" tabindex="0"><rect class="key-hit" x="300.6" y="3" width="94.4" height="18"/><rect class="ar-other" x="303.6" y="6" width="12" height="12"/><text x="321.6" y="16">Other (Rob)</text></g><line class="axis" x1="34" y1="376.0" x2="630" y2="376.0"/><text x="28" y="380.0" text-anchor="end">0</text><line class="grid" x1="34" y1="307.6" x2="630" y2="307.6"/><text x="28" y="311.6" text-anchor="end">2</text><line class="grid" x1="34" y1="239.2" x2="630" y2="239.2"/><text x="28" y="243.2" text-anchor="end">4</text><line class="grid" x1="34" y1="170.8" x2="630" y2="170.8"/><text x="28" y="174.8" text-anchor="end">6</text><line class="grid" x1="34" y1="102.4" x2="630" y2="102.4"/><text x="28" y="106.4" text-anchor="end">8</text><line class="grid" x1="34" y1="34.0" x2="630" y2="34.0"/><text x="28" y="38.0" text-anchor="end">10</text><text x="63.8" y="393" text-anchor="middle">2017</text><text x="123.4" y="393" text-anchor="middle">2018</text><text x="183.0" y="393" text-anchor="middle">2019</text><rect class="ar-ml pat-hash seg" x="227.6" y="341.8" width="30.0" height="34.2"><title>2020, ML: 1 papers</title></rect><rect class="pat" x="227.6" y="341.8" width="30.0" height="34.2" fill="url(#pat-hash)"/><text class="value" x="242.6" y="336.8" text-anchor="middle">1</text><text x="242.6" y="393" text-anchor="middle">2020</text><text x="302.2" y="393" text-anchor="middle">2021</text><text x="361.8" y="393" text-anchor="middle">2022</text><rect class="ar-ml pat-hash seg" x="406.4" y="341.8" width="30.0" height="34.2"><title>2023, ML: 1 papers</title></rect><rect class="pat" x="406.4" y="341.8" width="30.0" height="34.2" fill="url(#pat-hash)"/><text class="value" x="421.4" y="336.8" text-anchor="middle">1</text><text x="421.4" y="393" text-anchor="middle">2023</text><rect class="ar-ml pat-hash seg" x="466.0" y="273.4" width="30.0" height="102.6"><title>2024, ML: 3 papers</title></rect><rect class="pat" x="466.0" y="273.4" width="30.0" height="102.6" fill="url(#pat-hash)"/><rect class="ar-nlp seg" x="466.0" y="239.2" width="30.0" height="34.2"><title>2024, NLP: 1 papers</title></rect><text class="value" x="481.0" y="234.2" text-anchor="middle">4</text><text x="481.0" y="393" text-anchor="middle">2024</text><rect class="ar-ml pat-hash seg" x="525.6" y="68.2" width="30.0" height="307.8"><title>2025, ML: 9 papers</title></rect><rect class="pat" x="525.6" y="68.2" width="30.0" height="307.8" fill="url(#pat-hash)"/><text class="value" x="540.6" y="63.2" text-anchor="middle">9</text><text x="540.6" y="393" text-anchor="middle">2025</text><rect class="ar-ml pat-hash seg" x="585.2" y="239.2" width="30.0" height="136.8"><title>2026, ML: 4 papers</title></rect><rect class="pat" x="585.2" y="239.2" width="30.0" height="136.8" fill="url(#pat-hash)"/><rect class="ar-sec seg" x="585.2" y="205.0" width="30.0" height="34.2"><title>2026, Sec: 1 papers</title></rect><rect class="ar-ai pat-stripe seg" x="585.2" y="170.8" width="30.0" height="34.2"><title>2026, AI: 1 papers</title></rect><rect class="pat" x="585.2" y="170.8" width="30.0" height="34.2" fill="url(#pat-stripe)"/><text class="value" x="600.2" y="165.8" text-anchor="middle">6</text><text x="600.2" y="393" text-anchor="middle">2026</text></svg>
+<figcaption>The group's attack papers per year, by CSRankings field (a paper with several members counts once).</figcaption>
+</figure>
+<figure>
+<svg class="chart pie" viewBox="0 0 640 400" role="img" aria-label="Secure Learning Lab: attack papers per area"><a class="pie-item pie-llm" href="../../../llm/" aria-label="LLM: 15 papers (71%)"><path class="slice" d="M320,200 L320.0,88.0 A112,112 0 1 1 210.8,224.9 Z"><title>LLM: 15 papers (71%)</title></path><polyline class="leader" points="409.1,271.1 452.0,281.1 462.0,281.1"/><rect class="pie-hit" x="466.0" y="273.6" width="200" height="15.0"/><text class="pie-label" text-anchor="start"><tspan x="466.0" y="285.1">LLM <tspan class="value">15 (71%)</tspan></tspan></text></a><a class="pie-item pie-vlm" href="../../../vlm/" aria-label="VLM: 4 papers (19%)"><path class="slice" d="M320,200 L210.8,224.9 A112,112 0 0 1 256.9,107.5 Z"><title>VLM: 4 papers (19%)</title></path><polyline class="leader" points="213.9,158.4 188.0,152.5 178.0,152.5"/><rect class="pie-hit" x="-26.0" y="145.0" width="200" height="15.0"/><text class="pie-label" text-anchor="end"><tspan x="174.0" y="156.5">VLM <tspan class="value">4 (19%)</tspan></tspan></text></a><a class="pie-item pie-drl" href="../../../drl/" aria-label="DRL: 2 papers (10%)"><path class="slice" d="M320,200 L256.9,107.5 A112,112 0 0 1 320.0,88.0 Z"><title>DRL: 2 papers (10%)</title></path><polyline class="leader" points="286.4,91.1 188.0,75.8 178.0,75.8"/><rect class="pie-hit" x="-26.0" y="68.3" width="200" height="15.0"/><text class="pie-label" text-anchor="end"><tspan x="174.0" y="79.8">DRL <tspan class="value">2 (10%)</tspan></tspan></text></a></svg>
+<figcaption>The group's attack papers by primary area, largest first (clockwise from the top).</figcaption>
+</figure>
+</div>
+<h2>Topics</h2>
+<ul class="area-counts">
+	<li><a href="/awesome-adv-ml/llm-vlm-drl/topics/blackbox/">LLM: Black-box &amp; LLM-driven jailbreaks</a>: 3</li>
+	<li><a href="/awesome-adv-ml/llm-vlm-drl/topics/finetuning/">LLM: Fine-tuning &amp; weight attacks</a>: 1</li>
+	<li><a href="/awesome-adv-ml/llm-vlm-drl/topics/injection/">LLM: Prompt injection &amp; agent attacks</a>: 4</li>
+	<li><a href="/awesome-adv-ml/llm-vlm-drl/topics/backdoor/">LLM: Backdoors &amp; poisoning</a>: 2</li>
+	<li><a href="/awesome-adv-ml/llm-vlm-drl/topics/privacy/">LLM: Privacy &amp; extraction attacks</a>: 1</li>
+	<li><a href="/awesome-adv-ml/llm-vlm-drl/topics/redteam/">LLM: Red teaming &amp; attack benchmarks</a>: 4</li>
+	<li><a href="/awesome-adv-ml/llm-vlm-drl/topics/vlm-optimization/">VLM: Adversarial-input jailbreaks</a>: 2</li>
+	<li><a href="/awesome-adv-ml/llm-vlm-drl/topics/vlm-redteam/">VLM: Multimodal red teaming &amp; benchmarks</a>: 2</li>
+	<li><a href="/awesome-adv-ml/llm-vlm-drl/topics/rl-formal/">DRL: RL threat models &amp; formal definitions</a>: 1</li>
+	<li><a href="/awesome-adv-ml/llm-vlm-drl/topics/rl-observation/">DRL: Observation &amp; state perturbation</a>: 1</li>
+</ul>
+<h2>Papers</h2>
+
+<p class="table-tools"><span class="graph-view aw-view" role="group" aria-label="Papers shown" data-for="paper-ul"><button type="button" data-a="0" aria-pressed="true">All papers (21)</button><button type="button" data-a="1" aria-pressed="false" title="Papers the conference chose for an oral, a spotlight or a highlight">Oral, spotlight or highlight 🎉 (1)</button></span><span class="graph-view sort-view" role="group" aria-label="Order" data-for="paper-ul"><button type="button" data-s="d" aria-pressed="true">Newest</button><button type="button" data-s="c" aria-pressed="false">Most cited</button></span></p>
+<ul class="papers" id="paper-ul">
+	<li id="rao2026fragfuse" data-c="10" data-d="202608">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl/conferences/uss/"><span class="tag accepted">USENIX Security 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl/topics/injection/"><span class="tag other">Prompt injection &amp; agent attacks</span></a>
+		<a href="https://dblp.org/rec/conf/uss/RaoZLCNGLX26">FragFuse: Bypassing Access Control of Large Language Model Agents via Memory-Based Query Fragmentation and Fusion</a> <span class="note">(<a href="https://arxiv.org/abs/2606.15609">arXiv</a>)</span> <span class="note cites">&middot; 10 citations</span>
+		<br><span class="authors">Zixin Rao, Wentian Zhu, Chan Aristella Lu, Zhaorun Chen, Wei Niu, Le Guan, Bo Li, Zhen Xiang</span>
+	</li>
+	<li id="li2026unsafer" data-c="40" data-d="202607">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl/conferences/icml/"><span class="tag accepted">ICML 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl/topics/injection/"><span class="tag own">Prompt injection &amp; agent attacks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl/topics/blackbox/"><span class="tag own">Black-box &amp; LLM-driven jailbreaks</span></a>
+		<a href="https://openreview.net/forum?id=iSuqYRmG4A">Unsafer in Many Turns: Benchmarking and Defending Multi-Turn Safety Risks in Tool-Using Agents</a> <span class="note">(<a href="https://arxiv.org/abs/2602.13379">arXiv</a>)</span> <span class="note cites">&middot; 40 citations</span>
+		<br><span class="authors">Xu Li, Simon Yu, Minzhou Pan, Yiyou Sun, Bo Li, Dawn Song, Xue Lin, Weiyan Shi</span>
+	</li>
+	<li id="chen2026arms" data-c="7" data-d="202604">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl/conferences/iclr/"><span class="tag accepted">ICLR 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl/topics/vlm-redteam/"><span class="tag other">Multimodal red teaming &amp; benchmarks</span></a>
+		<a href="https://dblp.org/rec/conf/iclr/ChenLKZPYL26">ARMs: Adaptive Red-Teaming Agent against Multimodal Models with Plug-and-Play Attacks</a> <span class="note">(<a href="https://arxiv.org/abs/2510.02677">arXiv</a>)</span> <span class="note cites">&middot; 7 citations</span>
+		<br><span class="authors">Zhaorun Chen, Xun Liu, Mintong Kang, Jiawei Zhang, Minzhou Pan, Shuang Yang, Bo Li</span>
+	</li>
+	<li id="guo2026redcodeagent" data-c="22" data-d="202604">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl/conferences/iclr/"><span class="tag accepted">ICLR 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl/topics/other/"><span class="tag own">Other attacks</span></a>
+		<a href="https://dblp.org/rec/conf/iclr/GuoXYCLDGSL26">RedCodeAgent: Automatic Red-teaming Agent against Diverse Code Agents</a> <span class="note">(<a href="https://arxiv.org/abs/2510.02609">arXiv</a>)</span> <span class="note cites">&middot; 22 citations</span>
+		<br><span class="authors">Chengquan Guo, Chulin Xie, Yu Yang, Zhaorun Chen, Zinan Lin, Xander Davies, Yarin Gal, Dawn Song, Bo Li</span>
+	</li>
+	<li id="wen2026devil" data-c="45" data-d="202604">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl/conferences/iclr/"><span class="tag accepted">ICLR 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl/topics/blackbox/"><span class="tag other">Black-box &amp; LLM-driven jailbreaks</span></a>
+		<a href="https://dblp.org/rec/conf/iclr/WenQCLLLWYJXLLL26">The Devil behind the mask: An emergent safety vulnerability of Diffusion LLMs</a> <span class="note">(<a href="https://arxiv.org/abs/2507.11097">arXiv</a>)</span> <span class="note cites">&middot; 45 citations</span>
+		<br><span class="authors">Zichen Wen, Jiashu Qu, Zhaorun Chen, Xiaoya Lu, Dongrui Liu, Zhiyuan Liu, Ruixi Wu, Yicun Yang, Xiangqi Jin, Haoyun Xu, Xuyang Liu, Weijia Li, Chaochao Lu, Jing Shao, Conghui He, Linfeng Zhang</span>
+	</li>
+	<li id="chen2026can" data-c="69" data-d="202601">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl/conferences/aaai/"><span class="tag accepted">AAAI 2026</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl/topics/finetuning/"><span class="tag other">Fine-tuning &amp; weight attacks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl/topics/other/"><span class="tag own">Other attacks</span></a>
+		<a href="https://doi.org/10.1609/aaai.v40i36.40269">Can Editing LLMs Inject Harm?</a> <span class="note cites">&middot; 69 citations</span>
+		<br><span class="authors">Canyu Chen, Baixiang Huang, Zekun Li, Zhaorun Chen, Shiyang Lai, Xiongxiao Xu, Jia-Chen Gu, Jindong Gu, Huaxiu Yao, Chaowei Xiao, Xifeng Yan, William Yang Wang, Philip Torr, Dawn Song, Kai Shu</span>
+	</li>
+	<li id="jia2025adversarial" data-c="64" data-d="202512">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl/conferences/neurips/"><span class="tag accepted">NeurIPS 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl/topics/vlm-optimization/"><span class="tag other">Adversarial-input jailbreaks</span></a>
+		<a href="https://dblp.org/rec/conf/nips/JiaGQPDHLLLL25">Adversarial Attacks against Closed-Source MLLMs via Feature Optimal Alignment</a> <span class="note cites">&middot; 64 citations</span>
+		<br><span class="authors">Xiaojun Jia, Sensen Gao, Simeng Qin, Tianyu Pang, Chao Du, Yihao Huang, Xinfeng Li, Yiming Li, Bo Li, Yang Liu</span>
+	</li>
+	<li id="zhou2025autoredteamer" data-c="83" data-d="202512">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl/conferences/neurips/"><span class="tag accepted">NeurIPS 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl/topics/blackbox/"><span class="tag own">Black-box &amp; LLM-driven jailbreaks</span></a>
+		<a href="https://dblp.org/rec/conf/nips/ZhouWPCZYYKZL25">AutoRedTeamer: Autonomous Red Teaming with Lifelong Attack Integration</a> <span class="note cites">&middot; 83 citations</span>
+		<br><span class="authors">Andy Zhou, Kevin Wu, Francesco Pinto, Zhaorun Chen, Yi Zeng, Yu Yang, Shuang Yang, Sanmi Koyejo, James Y. Zou, Bo Li</span>
+	</li>
+	<li id="xu2025advagent" data-c="111" data-d="202507">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl/conferences/icml/"><span class="tag accepted">ICML 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl/topics/injection/"><span class="tag other">Prompt injection &amp; agent attacks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl/topics/redteam/"><span class="tag own">Red teaming &amp; attack benchmarks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl/topics/blackbox/"><span class="tag own">Black-box &amp; LLM-driven jailbreaks</span></a>
+		<a href="https://dblp.org/rec/conf/icml/XuK0LMY0025">AdvAgent: Controllable Blackbox Red-teaming on Web Agents</a> <span class="note">(<a href="https://arxiv.org/abs/2410.17401">arXiv</a>)</span> <span class="note cites">&middot; 111 citations</span>
+		<br><span class="authors">Chejian Xu, Mintong Kang, Jiawei Zhang, Zeyi Liao, Lingbo Mo, Mengqi Yuan, Huan Sun, Bo Li</span>
+	</li>
+	<li id="zhang2025udora" data-c="33" data-d="202507">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl/conferences/icml/"><span class="tag accepted">ICML 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl/topics/injection/"><span class="tag other">Prompt injection &amp; agent attacks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl/topics/optimization/"><span class="tag own">Optimization-based jailbreaks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl/topics/redteam/"><span class="tag own">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://dblp.org/rec/conf/icml/0002Y025">UDora: A Unified Red Teaming Framework against LLM Agents by Dynamically Hijacking Their Own Reasoning</a> <span class="note">(<a href="https://arxiv.org/abs/2503.01908">arXiv</a>)</span> <span class="note cites">&middot; 33 citations</span>
+		<br><span class="authors">Jiawei Zhang, Shuang Yang, Bo Li</span>
+	</li>
+	<li id="wei2025underestimated" data-c="11" data-d="202507">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl/conferences/icml/"><span class="tag accepted">ICML 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl/topics/privacy/"><span class="tag other">Privacy &amp; extraction attacks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl/topics/redteam/"><span class="tag own">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://dblp.org/rec/conf/icml/WeiLGKLY0P0C25">Underestimated Privacy Risks for Minority Populations in Large Language Model Unlearning</a> <span class="note">(<a href="https://arxiv.org/abs/2412.08559">arXiv</a>)</span> <span class="note cites">&middot; 11 citations</span>
+		<br><span class="authors">Rongzhe Wei, Mufei Li, Mohsen Ghassemi, Eleonora Kreacic, Yifan Li, Xiang Yue, Bo Li, Vamsi K. Potluru, Pan Li, Eli Chien</span>
+	</li>
+	<li id="kang2025advwave" data-c="62" data-d="202505">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl/conferences/iclr/"><span class="tag accepted">ICLR 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl/topics/vlm-optimization/"><span class="tag other">Adversarial-input jailbreaks</span></a>
+		<a href="https://dblp.org/rec/conf/iclr/KangXL25">AdvWave: Stealthy Adversarial Jailbreak Attack against Large Audio-Language Models</a> <span class="note">(<a href="https://arxiv.org/abs/2412.08608">arXiv</a>)</span> <span class="note cites">&middot; 62 citations</span>
+		<br><span class="authors">Mintong Kang, Chejian Xu, Bo Li</span>
+	</li>
+	<li id="liu2025autodan" data-aw data-c="298" data-d="202505">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl/conferences/iclr/"><span class="tag accepted">ICLR 2025</span></a> <span class="tag other">spotlight</span> 🎉
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl/topics/blackbox/"><span class="tag other">Black-box &amp; LLM-driven jailbreaks</span></a>
+		<a href="https://dblp.org/rec/conf/iclr/LiuLSVMJM00X25">AutoDAN-Turbo: A Lifelong Agent for Strategy Self-Exploration to Jailbreak LLMs</a> <span class="note">(<a href="https://arxiv.org/abs/2410.05295">arXiv</a>)</span> <span class="note cites">&middot; 298 citations</span>
+		<br><span class="authors">Xiaogeng Liu, Peiran Li, G. Edward Suh, Yevgeniy Vorobeychik, Zhuoqing Mao, Somesh Jha, Patrick D. McDaniel, Huan Sun, Bo Li, Chaowei Xiao</span>
+	</li>
+	<li id="liao2025eia" data-c="202" data-d="202505">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl/conferences/iclr/"><span class="tag accepted">ICLR 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl/topics/injection/"><span class="tag other">Prompt injection &amp; agent attacks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl/topics/privacy/"><span class="tag own">Privacy &amp; extraction attacks</span></a>
+		<a href="https://dblp.org/rec/conf/iclr/LiaoMXKZXTL025">Eia: Environmental Injection Attack on Generalist Web Agents for Privacy Leakage</a> <span class="note">(<a href="https://arxiv.org/abs/2409.11295">arXiv</a>)</span> <span class="note cites">&middot; 202 citations</span>
+		<br><span class="authors">Zeyi Liao, Lingbo Mo, Chejian Xu, Mintong Kang, Jiawei Zhang, Chaowei Xiao, Yuan Tian, Bo Li, Huan Sun</span>
+	</li>
+	<li id="xu2025mmdt" data-c="33" data-d="202505">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl/conferences/iclr/"><span class="tag accepted">ICLR 2025</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl/topics/vlm-redteam/"><span class="tag other">Multimodal red teaming &amp; benchmarks</span></a>
+		<a href="https://dblp.org/rec/conf/iclr/XuZCXKPWYXXZY0X25">MMDT: Decoding the Trustworthiness and Safety of Multimodal Foundation Models</a> <span class="note">(<a href="https://arxiv.org/abs/2503.14827">arXiv</a>)</span> <span class="note cites">&middot; 33 citations</span>
+		<br><span class="authors">Chejian Xu, Jiawei Zhang, Zhaorun Chen, Chulin Xie, Mintong Kang, Yujin Potter, Zhun Wang, Zhuowen Yuan, Alexander Xiong, Zidi Xiong, Chenhui Zhang, Lingzhi Yuan, Yi Zeng, Peiyang Xu, Chengquan Guo, Andy Zhou, Jeffrey Ziwei Tan, Xuandong Zhao, Francesco Pinto, Zhen Xiang, et al.</span>
+	</li>
+	<li id="chen2024agentpoison" data-c="727" data-d="202412">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl/conferences/neurips/"><span class="tag accepted">NeurIPS 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl/topics/backdoor/"><span class="tag other">Backdoors &amp; poisoning</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl/topics/injection/"><span class="tag own">Prompt injection &amp; agent attacks</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl/topics/optimization/"><span class="tag own">Optimization-based jailbreaks</span></a>
+		<a href="https://dblp.org/rec/conf/nips/ChenXXSL24">AgentPoison: Red-teaming LLM Agents via Poisoning Memory or Knowledge Bases</a> <span class="note cites">&middot; 727 citations</span>
+		<br><span class="authors">Zhaorun Chen, Zhen Xiang, Chaowei Xiao, Dawn Song, Bo Li</span>
+	</li>
+	<li id="jiang2024artprompt" data-c="393" data-d="202408">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl/conferences/acl/"><span class="tag accepted">ACL 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl/topics/blackbox/"><span class="tag other">Black-box &amp; LLM-driven jailbreaks</span></a>
+		<a href="https://doi.org/10.18653/v1/2024.acl-long.809">ArtPrompt: ASCII Art-based Jailbreak Attacks against Aligned LLMs</a> <span class="note cites">&middot; 393 citations</span>
+		<br><span class="authors">Fengqing Jiang, Zhangchen Xu, Luyao Niu, Zhen Xiang, Bhaskar Ramasubramanian, Bo Li, Radha Poovendran</span>
+	</li>
+	<li id="mazeika2024harmbench" data-c="2257" data-d="202407">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl/conferences/icml/"><span class="tag accepted">ICML 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl/topics/redteam/"><span class="tag other">Red teaming &amp; attack benchmarks</span></a>
+		<a href="https://dblp.org/rec/conf/icml/MazeikaPYZ0MSLB24">HarmBench: A Standardized Evaluation Framework for Automated Red Teaming and Robust Refusal</a> <span class="note">(<a href="https://arxiv.org/abs/2402.04249">arXiv</a>)</span> <span class="note cites">&middot; 2257 citations</span>
+		<br><span class="authors">Mantas Mazeika, Long Phan, Xuwang Yin, Andy Zou, Zifan Wang, Norman Mu, Elham Sakhaee, Nathaniel Li, Steven Basart, Bo Li, David A. Forsyth, Dan Hendrycks</span>
+	</li>
+	<li id="xiang2024badchain" data-c="252" data-d="202405">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl/conferences/iclr/"><span class="tag accepted">ICLR 2024</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl/topics/backdoor/"><span class="tag other">Backdoors &amp; poisoning</span></a>
+		<a href="https://dblp.org/rec/conf/iclr/XiangJXRP024">BadChain: Backdoor Chain-of-Thought Prompting for Large Language Models</a> <span class="note">(<a href="https://arxiv.org/abs/2401.12242">arXiv</a>)</span> <span class="note cites">&middot; 252 citations</span>
+		<br><span class="authors">Zhen Xiang, Fengqing Jiang, Zidi Xiong, Bhaskar Ramasubramanian, Radha Poovendran, Bo Li</span>
+	</li>
+	<li id="liu2023robustness" data-c="61" data-d="202305">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl/conferences/iclr/"><span class="tag accepted">ICLR 2023</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl/topics/rl-observation/"><span class="tag other">Observation &amp; state perturbation</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl/topics/rl-formal/"><span class="tag own">RL threat models &amp; formal definitions</span></a>
+		<a href="https://dblp.org/rec/conf/iclr/LiuGCZT0Z23">On the Robustness of Safe Reinforcement Learning under Observational Perturbations</a> <span class="note">(<a href="https://arxiv.org/abs/2205.14691">arXiv</a>)</span> <span class="note cites">&middot; 61 citations</span>
+		<br><span class="authors">Zuxin Liu, Zijian Guo, Zhepeng Cen, Huan Zhang, Jie Tan, Bo Li, Ding Zhao</span>
+	</li>
+	<li id="zhang2020robust" data-c="496" data-d="202012">
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl/conferences/neurips/"><span class="tag accepted">NeurIPS 2020</span></a>
+		<a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl/topics/rl-formal/"><span class="tag other">RL threat models &amp; formal definitions</span></a><a class="tag-link" href="/awesome-adv-ml/llm-vlm-drl/topics/rl-observation/"><span class="tag own">Observation &amp; state perturbation</span></a>
+		<a href="https://dblp.org/rec/conf/nips/0001CX0LBH20">Robust Deep Reinforcement Learning against Adversarial Perturbations on State Observations</a> <span class="note">(<a href="https://arxiv.org/abs/2003.08938">arXiv</a>)</span> <span class="note cites">&middot; 496 citations</span>
+		<br><span class="authors">Huan Zhang, Hongge Chen, Chaowei Xiao, Bo Li, Mingyan Liu, Duane S. Boning, Cho-Jui Hsieh</span>
+	</li>
+</ul>
+
+</article>
+</main>
+<footer>
+	Data from <a href="https://dblp.org">dblp</a> (CC0), 2017&ndash;2026, built 2026-12-03.
+	<a href="/awesome-adv-ml/llm-vlm-drl/about/">Sources and rules</a> &middot; <a href="https://github.com/dynaroars/awesome-adv-ml">Code and data</a>
+</footer>
+<script src="/awesome-adv-ml/site.js?v=ec36abd782" defer></script>
+</body>
+</html>
