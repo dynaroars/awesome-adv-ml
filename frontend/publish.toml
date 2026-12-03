@@ -1,0 +1,4 @@
+baseURL = 'https://roars.dev/awesome-adv-ml/'
+
+[params]
+  local = false

@@ -1,0 +1,20 @@
+{
+ "neurips": {
+  "2026": {
+   "papers": 7897,
+   "short": 0,
+   "tocs": [
+    "neurips.cc"
+   ]
+  }
+ },
+ "icml": {
+  "2026": {
+   "papers": 6341,
+   "short": 0,
+   "tocs": [
+    "icml.cc"
+   ]
+  }
+ }
+}

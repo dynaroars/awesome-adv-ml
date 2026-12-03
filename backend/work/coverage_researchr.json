@@ -1,0 +1,47 @@
+{
+ "icse": {
+  "2026": {
+   "papers": 321,
+   "short": 0,
+   "tocs": [
+    "conf.researchr.org"
+   ]
+  }
+ },
+ "ase": {
+  "2026": {
+   "papers": 263,
+   "short": 0,
+   "tocs": [
+    "conf.researchr.org"
+   ]
+  }
+ },
+ "issta": {
+  "2026": {
+   "papers": 210,
+   "short": 0,
+   "tocs": [
+    "conf.researchr.org"
+   ]
+  }
+ },
+ "popl": {
+  "2027": {
+   "papers": 108,
+   "short": 0,
+   "tocs": [
+    "conf.researchr.org"
+   ]
+  }
+ },
+ "oopsla": {
+  "2026": {
+   "papers": 170,
+   "short": 0,
+   "tocs": [
+    "conf.researchr.org"
+   ]
+  }
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "rss": {
+  "2025": {
+   "papers": 163,
+   "short": 0,
+   "tocs": [
+    "roboticsproceedings.org"
+   ]
+  },
+  "2026": {
+   "papers": 210,
+   "short": 0,
+   "tocs": [
+    "roboticsproceedings.org"
+   ]
+  }
+ },
+ "iros": {
+  "2023": {
+   "papers": 1195,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2026": {
+   "papers": 1549,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  }
+ }
+}

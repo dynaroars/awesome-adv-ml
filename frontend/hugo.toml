@@ -1,0 +1,1016 @@
+baseURL = '/'
+locale = 'en-us'
+defaultContentLanguage = 'all'
+defaultContentLanguageInSubdir = false
+title = 'Awesome Adv-ML'
+disableKinds = ['taxonomy', 'term', 'rss']
+
+[params]
+  hidden = ['researchers', 'collaboration']
+  local = true
+  repository = 'dynaroars/awesome-adv-ml'
+
+[[cascade]]
+  [cascade.build]
+    list = 'never'
+    render = 'never'
+  [cascade.target]
+    path = '{/researchers,/researchers/**,/collaboration,/collaboration/**}'
+
+[languages.all]
+  weight = 1
+  locale = 'en-us'
+  [languages.all.params]
+    short = 'attack'
+    title = 'LLM, VLM, DRL, T2I, PAI and FL attack'
+    what = 'adversarial attacks on large language models, vision-language and multimodal models, deep reinforcement learning and neural controllers, text-to-image, diffusion and other image-generation models, physical-AI models: robot policies, autonomous-vehicle perception and world models, and federated and collaborative learning'
+    description = 'Tracking papers, researchers and groups on adversarial attacks on large language models, vision-language and multimodal models, deep reinforcement learning and neural controllers, text-to-image, diffusion and other image-generation models, physical-AI models: robot policies, autonomous-vehicle perception and world models, and federated and collaborative learning at top CSRankings venues since 2017.'
+
+[languages.llm-vlm-drl-t2i-pai]
+  weight = 2
+  locale = 'en-us'
+  [languages.llm-vlm-drl-t2i-pai.params]
+    short = 'attack'
+    title = 'LLM, VLM, DRL, T2I and PAI attack'
+    what = 'adversarial attacks on large language models, vision-language and multimodal models, deep reinforcement learning and neural controllers, text-to-image, diffusion and other image-generation models, and physical-AI models: robot policies, autonomous-vehicle perception and world models'
+    description = 'Tracking papers, researchers and groups on adversarial attacks on large language models, vision-language and multimodal models, deep reinforcement learning and neural controllers, text-to-image, diffusion and other image-generation models, and physical-AI models: robot policies, autonomous-vehicle perception and world models at top CSRankings venues since 2017.'
+
+[languages.llm-vlm-drl-t2i-fl]
+  weight = 3
+  locale = 'en-us'
+  [languages.llm-vlm-drl-t2i-fl.params]
+    short = 'attack'
+    title = 'LLM, VLM, DRL, T2I and FL attack'
+    what = 'adversarial attacks on large language models, vision-language and multimodal models, deep reinforcement learning and neural controllers, text-to-image, diffusion and other image-generation models, and federated and collaborative learning'
+    description = 'Tracking papers, researchers and groups on adversarial attacks on large language models, vision-language and multimodal models, deep reinforcement learning and neural controllers, text-to-image, diffusion and other image-generation models, and federated and collaborative learning at top CSRankings venues since 2017.'
+
+[languages.llm-vlm-drl-pai-fl]
+  weight = 4
+  locale = 'en-us'
+  [languages.llm-vlm-drl-pai-fl.params]
+    short = 'attack'
+    title = 'LLM, VLM, DRL, PAI and FL attack'
+    what = 'adversarial attacks on large language models, vision-language and multimodal models, deep reinforcement learning and neural controllers, physical-AI models: robot policies, autonomous-vehicle perception and world models, and federated and collaborative learning'
+    description = 'Tracking papers, researchers and groups on adversarial attacks on large language models, vision-language and multimodal models, deep reinforcement learning and neural controllers, physical-AI models: robot policies, autonomous-vehicle perception and world models, and federated and collaborative learning at top CSRankings venues since 2017.'
+
+[languages.llm-vlm-t2i-pai-fl]
+  weight = 5
+  locale = 'en-us'
+  [languages.llm-vlm-t2i-pai-fl.params]
+    short = 'attack'
+    title = 'LLM, VLM, T2I, PAI and FL attack'
+    what = 'adversarial attacks on large language models, vision-language and multimodal models, text-to-image, diffusion and other image-generation models, physical-AI models: robot policies, autonomous-vehicle perception and world models, and federated and collaborative learning'
+    description = 'Tracking papers, researchers and groups on adversarial attacks on large language models, vision-language and multimodal models, text-to-image, diffusion and other image-generation models, physical-AI models: robot policies, autonomous-vehicle perception and world models, and federated and collaborative learning at top CSRankings venues since 2017.'
+
+[languages.llm-drl-t2i-pai-fl]
+  weight = 6
+  locale = 'en-us'
+  [languages.llm-drl-t2i-pai-fl.params]
+    short = 'attack'
+    title = 'LLM, DRL, T2I, PAI and FL attack'
+    what = 'adversarial attacks on large language models, deep reinforcement learning and neural controllers, text-to-image, diffusion and other image-generation models, physical-AI models: robot policies, autonomous-vehicle perception and world models, and federated and collaborative learning'
+    description = 'Tracking papers, researchers and groups on adversarial attacks on large language models, deep reinforcement learning and neural controllers, text-to-image, diffusion and other image-generation models, physical-AI models: robot policies, autonomous-vehicle perception and world models, and federated and collaborative learning at top CSRankings venues since 2017.'
+
+[languages.vlm-drl-t2i-pai-fl]
+  weight = 7
+  locale = 'en-us'
+  [languages.vlm-drl-t2i-pai-fl.params]
+    short = 'attack'
+    title = 'VLM, DRL, T2I, PAI and FL attack'
+    what = 'adversarial attacks on vision-language and multimodal models, deep reinforcement learning and neural controllers, text-to-image, diffusion and other image-generation models, physical-AI models: robot policies, autonomous-vehicle perception and world models, and federated and collaborative learning'
+    description = 'Tracking papers, researchers and groups on adversarial attacks on vision-language and multimodal models, deep reinforcement learning and neural controllers, text-to-image, diffusion and other image-generation models, physical-AI models: robot policies, autonomous-vehicle perception and world models, and federated and collaborative learning at top CSRankings venues since 2017.'
+
+[languages.llm-vlm-drl-t2i]
+  weight = 8
+  locale = 'en-us'
+  [languages.llm-vlm-drl-t2i.params]
+    short = 'attack'
+    title = 'LLM, VLM, DRL and T2I attack'
+    what = 'adversarial attacks on large language models, vision-language and multimodal models, deep reinforcement learning and neural controllers, and text-to-image, diffusion and other image-generation models'
+    description = 'Tracking papers, researchers and groups on adversarial attacks on large language models, vision-language and multimodal models, deep reinforcement learning and neural controllers, and text-to-image, diffusion and other image-generation models at top CSRankings venues since 2017.'
+
+[languages.llm-vlm-drl-pai]
+  weight = 9
+  locale = 'en-us'
+  [languages.llm-vlm-drl-pai.params]
+    short = 'attack'
+    title = 'LLM, VLM, DRL and PAI attack'
+    what = 'adversarial attacks on large language models, vision-language and multimodal models, deep reinforcement learning and neural controllers, and physical-AI models: robot policies, autonomous-vehicle perception and world models'
+    description = 'Tracking papers, researchers and groups on adversarial attacks on large language models, vision-language and multimodal models, deep reinforcement learning and neural controllers, and physical-AI models: robot policies, autonomous-vehicle perception and world models at top CSRankings venues since 2017.'
+
+[languages.llm-vlm-drl-fl]
+  weight = 10
+  locale = 'en-us'
+  [languages.llm-vlm-drl-fl.params]
+    short = 'attack'
+    title = 'LLM, VLM, DRL and FL attack'
+    what = 'adversarial attacks on large language models, vision-language and multimodal models, deep reinforcement learning and neural controllers, and federated and collaborative learning'
+    description = 'Tracking papers, researchers and groups on adversarial attacks on large language models, vision-language and multimodal models, deep reinforcement learning and neural controllers, and federated and collaborative learning at top CSRankings venues since 2017.'
+
+[languages.llm-vlm-t2i-pai]
+  weight = 11
+  locale = 'en-us'
+  [languages.llm-vlm-t2i-pai.params]
+    short = 'attack'
+    title = 'LLM, VLM, T2I and PAI attack'
+    what = 'adversarial attacks on large language models, vision-language and multimodal models, text-to-image, diffusion and other image-generation models, and physical-AI models: robot policies, autonomous-vehicle perception and world models'
+    description = 'Tracking papers, researchers and groups on adversarial attacks on large language models, vision-language and multimodal models, text-to-image, diffusion and other image-generation models, and physical-AI models: robot policies, autonomous-vehicle perception and world models at top CSRankings venues since 2017.'
+
+[languages.llm-vlm-t2i-fl]
+  weight = 12
+  locale = 'en-us'
+  [languages.llm-vlm-t2i-fl.params]
+    short = 'attack'
+    title = 'LLM, VLM, T2I and FL attack'
+    what = 'adversarial attacks on large language models, vision-language and multimodal models, text-to-image, diffusion and other image-generation models, and federated and collaborative learning'
+    description = 'Tracking papers, researchers and groups on adversarial attacks on large language models, vision-language and multimodal models, text-to-image, diffusion and other image-generation models, and federated and collaborative learning at top CSRankings venues since 2017.'
+
+[languages.llm-vlm-pai-fl]
+  weight = 13
+  locale = 'en-us'
+  [languages.llm-vlm-pai-fl.params]
+    short = 'attack'
+    title = 'LLM, VLM, PAI and FL attack'
+    what = 'adversarial attacks on large language models, vision-language and multimodal models, physical-AI models: robot policies, autonomous-vehicle perception and world models, and federated and collaborative learning'
+    description = 'Tracking papers, researchers and groups on adversarial attacks on large language models, vision-language and multimodal models, physical-AI models: robot policies, autonomous-vehicle perception and world models, and federated and collaborative learning at top CSRankings venues since 2017.'
+
+[languages.llm-drl-t2i-pai]
+  weight = 14
+  locale = 'en-us'
+  [languages.llm-drl-t2i-pai.params]
+    short = 'attack'
+    title = 'LLM, DRL, T2I and PAI attack'
+    what = 'adversarial attacks on large language models, deep reinforcement learning and neural controllers, text-to-image, diffusion and other image-generation models, and physical-AI models: robot policies, autonomous-vehicle perception and world models'
+    description = 'Tracking papers, researchers and groups on adversarial attacks on large language models, deep reinforcement learning and neural controllers, text-to-image, diffusion and other image-generation models, and physical-AI models: robot policies, autonomous-vehicle perception and world models at top CSRankings venues since 2017.'
+
+[languages.llm-drl-t2i-fl]
+  weight = 15
+  locale = 'en-us'
+  [languages.llm-drl-t2i-fl.params]
+    short = 'attack'
+    title = 'LLM, DRL, T2I and FL attack'
+    what = 'adversarial attacks on large language models, deep reinforcement learning and neural controllers, text-to-image, diffusion and other image-generation models, and federated and collaborative learning'
+    description = 'Tracking papers, researchers and groups on adversarial attacks on large language models, deep reinforcement learning and neural controllers, text-to-image, diffusion and other image-generation models, and federated and collaborative learning at top CSRankings venues since 2017.'
+
+[languages.llm-drl-pai-fl]
+  weight = 16
+  locale = 'en-us'
+  [languages.llm-drl-pai-fl.params]
+    short = 'attack'
+    title = 'LLM, DRL, PAI and FL attack'
+    what = 'adversarial attacks on large language models, deep reinforcement learning and neural controllers, physical-AI models: robot policies, autonomous-vehicle perception and world models, and federated and collaborative learning'
+    description = 'Tracking papers, researchers and groups on adversarial attacks on large language models, deep reinforcement learning and neural controllers, physical-AI models: robot policies, autonomous-vehicle perception and world models, and federated and collaborative learning at top CSRankings venues since 2017.'
+
+[languages.llm-t2i-pai-fl]
+  weight = 17
+  locale = 'en-us'
+  [languages.llm-t2i-pai-fl.params]
+    short = 'attack'
+    title = 'LLM, T2I, PAI and FL attack'
+    what = 'adversarial attacks on large language models, text-to-image, diffusion and other image-generation models, physical-AI models: robot policies, autonomous-vehicle perception and world models, and federated and collaborative learning'
+    description = 'Tracking papers, researchers and groups on adversarial attacks on large language models, text-to-image, diffusion and other image-generation models, physical-AI models: robot policies, autonomous-vehicle perception and world models, and federated and collaborative learning at top CSRankings venues since 2017.'
+
+[languages.vlm-drl-t2i-pai]
+  weight = 18
+  locale = 'en-us'
+  [languages.vlm-drl-t2i-pai.params]
+    short = 'attack'
+    title = 'VLM, DRL, T2I and PAI attack'
+    what = 'adversarial attacks on vision-language and multimodal models, deep reinforcement learning and neural controllers, text-to-image, diffusion and other image-generation models, and physical-AI models: robot policies, autonomous-vehicle perception and world models'
+    description = 'Tracking papers, researchers and groups on adversarial attacks on vision-language and multimodal models, deep reinforcement learning and neural controllers, text-to-image, diffusion and other image-generation models, and physical-AI models: robot policies, autonomous-vehicle perception and world models at top CSRankings venues since 2017.'
+
+[languages.vlm-drl-t2i-fl]
+  weight = 19
+  locale = 'en-us'
+  [languages.vlm-drl-t2i-fl.params]
+    short = 'attack'
+    title = 'VLM, DRL, T2I and FL attack'
+    what = 'adversarial attacks on vision-language and multimodal models, deep reinforcement learning and neural controllers, text-to-image, diffusion and other image-generation models, and federated and collaborative learning'
+    description = 'Tracking papers, researchers and groups on adversarial attacks on vision-language and multimodal models, deep reinforcement learning and neural controllers, text-to-image, diffusion and other image-generation models, and federated and collaborative learning at top CSRankings venues since 2017.'
+
+[languages.vlm-drl-pai-fl]
+  weight = 20
+  locale = 'en-us'
+  [languages.vlm-drl-pai-fl.params]
+    short = 'attack'
+    title = 'VLM, DRL, PAI and FL attack'
+    what = 'adversarial attacks on vision-language and multimodal models, deep reinforcement learning and neural controllers, physical-AI models: robot policies, autonomous-vehicle perception and world models, and federated and collaborative learning'
+    description = 'Tracking papers, researchers and groups on adversarial attacks on vision-language and multimodal models, deep reinforcement learning and neural controllers, physical-AI models: robot policies, autonomous-vehicle perception and world models, and federated and collaborative learning at top CSRankings venues since 2017.'
+
+[languages.vlm-t2i-pai-fl]
+  weight = 21
+  locale = 'en-us'
+  [languages.vlm-t2i-pai-fl.params]
+    short = 'attack'
+    title = 'VLM, T2I, PAI and FL attack'
+    what = 'adversarial attacks on vision-language and multimodal models, text-to-image, diffusion and other image-generation models, physical-AI models: robot policies, autonomous-vehicle perception and world models, and federated and collaborative learning'
+    description = 'Tracking papers, researchers and groups on adversarial attacks on vision-language and multimodal models, text-to-image, diffusion and other image-generation models, physical-AI models: robot policies, autonomous-vehicle perception and world models, and federated and collaborative learning at top CSRankings venues since 2017.'
+
+[languages.drl-t2i-pai-fl]
+  weight = 22
+  locale = 'en-us'
+  [languages.drl-t2i-pai-fl.params]
+    short = 'attack'
+    title = 'DRL, T2I, PAI and FL attack'
+    what = 'adversarial attacks on deep reinforcement learning and neural controllers, text-to-image, diffusion and other image-generation models, physical-AI models: robot policies, autonomous-vehicle perception and world models, and federated and collaborative learning'
+    description = 'Tracking papers, researchers and groups on adversarial attacks on deep reinforcement learning and neural controllers, text-to-image, diffusion and other image-generation models, physical-AI models: robot policies, autonomous-vehicle perception and world models, and federated and collaborative learning at top CSRankings venues since 2017.'
+
+[languages.llm-vlm-drl]
+  weight = 23
+  locale = 'en-us'
+  [languages.llm-vlm-drl.params]
+    short = 'attack'
+    title = 'LLM, VLM and DRL attack'
+    what = 'adversarial attacks on large language models, vision-language and multimodal models, and deep reinforcement learning and neural controllers'
+    description = 'Tracking papers, researchers and groups on adversarial attacks on large language models, vision-language and multimodal models, and deep reinforcement learning and neural controllers at top CSRankings venues since 2017.'
+
+[languages.llm-vlm-t2i]
+  weight = 24
+  locale = 'en-us'
+  [languages.llm-vlm-t2i.params]
+    short = 'attack'
+    title = 'LLM, VLM and T2I attack'
+    what = 'adversarial attacks on large language models, vision-language and multimodal models, and text-to-image, diffusion and other image-generation models'
+    description = 'Tracking papers, researchers and groups on adversarial attacks on large language models, vision-language and multimodal models, and text-to-image, diffusion and other image-generation models at top CSRankings venues since 2017.'
+
+[languages.llm-vlm-pai]
+  weight = 25
+  locale = 'en-us'
+  [languages.llm-vlm-pai.params]
+    short = 'attack'
+    title = 'LLM, VLM and PAI attack'
+    what = 'adversarial attacks on large language models, vision-language and multimodal models, and physical-AI models: robot policies, autonomous-vehicle perception and world models'
+    description = 'Tracking papers, researchers and groups on adversarial attacks on large language models, vision-language and multimodal models, and physical-AI models: robot policies, autonomous-vehicle perception and world models at top CSRankings venues since 2017.'
+
+[languages.llm-vlm-fl]
+  weight = 26
+  locale = 'en-us'
+  [languages.llm-vlm-fl.params]
+    short = 'attack'
+    title = 'LLM, VLM and FL attack'
+    what = 'adversarial attacks on large language models, vision-language and multimodal models, and federated and collaborative learning'
+    description = 'Tracking papers, researchers and groups on adversarial attacks on large language models, vision-language and multimodal models, and federated and collaborative learning at top CSRankings venues since 2017.'
+
+[languages.llm-drl-t2i]
+  weight = 27
+  locale = 'en-us'
+  [languages.llm-drl-t2i.params]
+    short = 'attack'
+    title = 'LLM, DRL and T2I attack'
+    what = 'adversarial attacks on large language models, deep reinforcement learning and neural controllers, and text-to-image, diffusion and other image-generation models'
+    description = 'Tracking papers, researchers and groups on adversarial attacks on large language models, deep reinforcement learning and neural controllers, and text-to-image, diffusion and other image-generation models at top CSRankings venues since 2017.'
+
+[languages.llm-drl-pai]
+  weight = 28
+  locale = 'en-us'
+  [languages.llm-drl-pai.params]
+    short = 'attack'
+    title = 'LLM, DRL and PAI attack'
+    what = 'adversarial attacks on large language models, deep reinforcement learning and neural controllers, and physical-AI models: robot policies, autonomous-vehicle perception and world models'
+    description = 'Tracking papers, researchers and groups on adversarial attacks on large language models, deep reinforcement learning and neural controllers, and physical-AI models: robot policies, autonomous-vehicle perception and world models at top CSRankings venues since 2017.'
+
+[languages.llm-drl-fl]
+  weight = 29
+  locale = 'en-us'
+  [languages.llm-drl-fl.params]
+    short = 'attack'
+    title = 'LLM, DRL and FL attack'
+    what = 'adversarial attacks on large language models, deep reinforcement learning and neural controllers, and federated and collaborative learning'
+    description = 'Tracking papers, researchers and groups on adversarial attacks on large language models, deep reinforcement learning and neural controllers, and federated and collaborative learning at top CSRankings venues since 2017.'
+
+[languages.llm-t2i-pai]
+  weight = 30
+  locale = 'en-us'
+  [languages.llm-t2i-pai.params]
+    short = 'attack'
+    title = 'LLM, T2I and PAI attack'
+    what = 'adversarial attacks on large language models, text-to-image, diffusion and other image-generation models, and physical-AI models: robot policies, autonomous-vehicle perception and world models'
+    description = 'Tracking papers, researchers and groups on adversarial attacks on large language models, text-to-image, diffusion and other image-generation models, and physical-AI models: robot policies, autonomous-vehicle perception and world models at top CSRankings venues since 2017.'
+
+[languages.llm-t2i-fl]
+  weight = 31
+  locale = 'en-us'
+  [languages.llm-t2i-fl.params]
+    short = 'attack'
+    title = 'LLM, T2I and FL attack'
+    what = 'adversarial attacks on large language models, text-to-image, diffusion and other image-generation models, and federated and collaborative learning'
+    description = 'Tracking papers, researchers and groups on adversarial attacks on large language models, text-to-image, diffusion and other image-generation models, and federated and collaborative learning at top CSRankings venues since 2017.'
+
+[languages.llm-pai-fl]
+  weight = 32
+  locale = 'en-us'
+  [languages.llm-pai-fl.params]
+    short = 'attack'
+    title = 'LLM, PAI and FL attack'
+    what = 'adversarial attacks on large language models, physical-AI models: robot policies, autonomous-vehicle perception and world models, and federated and collaborative learning'
+    description = 'Tracking papers, researchers and groups on adversarial attacks on large language models, physical-AI models: robot policies, autonomous-vehicle perception and world models, and federated and collaborative learning at top CSRankings venues since 2017.'
+
+[languages.vlm-drl-t2i]
+  weight = 33
+  locale = 'en-us'
+  [languages.vlm-drl-t2i.params]
+    short = 'attack'
+    title = 'VLM, DRL and T2I attack'
+    what = 'adversarial attacks on vision-language and multimodal models, deep reinforcement learning and neural controllers, and text-to-image, diffusion and other image-generation models'
+    description = 'Tracking papers, researchers and groups on adversarial attacks on vision-language and multimodal models, deep reinforcement learning and neural controllers, and text-to-image, diffusion and other image-generation models at top CSRankings venues since 2017.'
+
+[languages.vlm-drl-pai]
+  weight = 34
+  locale = 'en-us'
+  [languages.vlm-drl-pai.params]
+    short = 'attack'
+    title = 'VLM, DRL and PAI attack'
+    what = 'adversarial attacks on vision-language and multimodal models, deep reinforcement learning and neural controllers, and physical-AI models: robot policies, autonomous-vehicle perception and world models'
+    description = 'Tracking papers, researchers and groups on adversarial attacks on vision-language and multimodal models, deep reinforcement learning and neural controllers, and physical-AI models: robot policies, autonomous-vehicle perception and world models at top CSRankings venues since 2017.'
+
+[languages.vlm-drl-fl]
+  weight = 35
+  locale = 'en-us'
+  [languages.vlm-drl-fl.params]
+    short = 'attack'
+    title = 'VLM, DRL and FL attack'
+    what = 'adversarial attacks on vision-language and multimodal models, deep reinforcement learning and neural controllers, and federated and collaborative learning'
+    description = 'Tracking papers, researchers and groups on adversarial attacks on vision-language and multimodal models, deep reinforcement learning and neural controllers, and federated and collaborative learning at top CSRankings venues since 2017.'
+
+[languages.vlm-t2i-pai]
+  weight = 36
+  locale = 'en-us'
+  [languages.vlm-t2i-pai.params]
+    short = 'attack'
+    title = 'VLM, T2I and PAI attack'
+    what = 'adversarial attacks on vision-language and multimodal models, text-to-image, diffusion and other image-generation models, and physical-AI models: robot policies, autonomous-vehicle perception and world models'
+    description = 'Tracking papers, researchers and groups on adversarial attacks on vision-language and multimodal models, text-to-image, diffusion and other image-generation models, and physical-AI models: robot policies, autonomous-vehicle perception and world models at top CSRankings venues since 2017.'
+
+[languages.vlm-t2i-fl]
+  weight = 37
+  locale = 'en-us'
+  [languages.vlm-t2i-fl.params]
+    short = 'attack'
+    title = 'VLM, T2I and FL attack'
+    what = 'adversarial attacks on vision-language and multimodal models, text-to-image, diffusion and other image-generation models, and federated and collaborative learning'
+    description = 'Tracking papers, researchers and groups on adversarial attacks on vision-language and multimodal models, text-to-image, diffusion and other image-generation models, and federated and collaborative learning at top CSRankings venues since 2017.'
+
+[languages.vlm-pai-fl]
+  weight = 38
+  locale = 'en-us'
+  [languages.vlm-pai-fl.params]
+    short = 'attack'
+    title = 'VLM, PAI and FL attack'
+    what = 'adversarial attacks on vision-language and multimodal models, physical-AI models: robot policies, autonomous-vehicle perception and world models, and federated and collaborative learning'
+    description = 'Tracking papers, researchers and groups on adversarial attacks on vision-language and multimodal models, physical-AI models: robot policies, autonomous-vehicle perception and world models, and federated and collaborative learning at top CSRankings venues since 2017.'
+
+[languages.drl-t2i-pai]
+  weight = 39
+  locale = 'en-us'
+  [languages.drl-t2i-pai.params]
+    short = 'attack'
+    title = 'DRL, T2I and PAI attack'
+    what = 'adversarial attacks on deep reinforcement learning and neural controllers, text-to-image, diffusion and other image-generation models, and physical-AI models: robot policies, autonomous-vehicle perception and world models'
+    description = 'Tracking papers, researchers and groups on adversarial attacks on deep reinforcement learning and neural controllers, text-to-image, diffusion and other image-generation models, and physical-AI models: robot policies, autonomous-vehicle perception and world models at top CSRankings venues since 2017.'
+
+[languages.drl-t2i-fl]
+  weight = 40
+  locale = 'en-us'
+  [languages.drl-t2i-fl.params]
+    short = 'attack'
+    title = 'DRL, T2I and FL attack'
+    what = 'adversarial attacks on deep reinforcement learning and neural controllers, text-to-image, diffusion and other image-generation models, and federated and collaborative learning'
+    description = 'Tracking papers, researchers and groups on adversarial attacks on deep reinforcement learning and neural controllers, text-to-image, diffusion and other image-generation models, and federated and collaborative learning at top CSRankings venues since 2017.'
+
+[languages.drl-pai-fl]
+  weight = 41
+  locale = 'en-us'
+  [languages.drl-pai-fl.params]
+    short = 'attack'
+    title = 'DRL, PAI and FL attack'
+    what = 'adversarial attacks on deep reinforcement learning and neural controllers, physical-AI models: robot policies, autonomous-vehicle perception and world models, and federated and collaborative learning'
+    description = 'Tracking papers, researchers and groups on adversarial attacks on deep reinforcement learning and neural controllers, physical-AI models: robot policies, autonomous-vehicle perception and world models, and federated and collaborative learning at top CSRankings venues since 2017.'
+
+[languages.t2i-pai-fl]
+  weight = 42
+  locale = 'en-us'
+  [languages.t2i-pai-fl.params]
+    short = 'attack'
+    title = 'T2I, PAI and FL attack'
+    what = 'adversarial attacks on text-to-image, diffusion and other image-generation models, physical-AI models: robot policies, autonomous-vehicle perception and world models, and federated and collaborative learning'
+    description = 'Tracking papers, researchers and groups on adversarial attacks on text-to-image, diffusion and other image-generation models, physical-AI models: robot policies, autonomous-vehicle perception and world models, and federated and collaborative learning at top CSRankings venues since 2017.'
+
+[languages.llm-vlm]
+  weight = 43
+  locale = 'en-us'
+  [languages.llm-vlm.params]
+    short = 'attack'
+    title = 'LLM and VLM attack'
+    what = 'adversarial attacks on large language models, and vision-language and multimodal models'
+    description = 'Tracking papers, researchers and groups on adversarial attacks on large language models, and vision-language and multimodal models at top CSRankings venues since 2018.'
+
+[languages.llm-drl]
+  weight = 44
+  locale = 'en-us'
+  [languages.llm-drl.params]
+    short = 'attack'
+    title = 'LLM and DRL attack'
+    what = 'adversarial attacks on large language models, and deep reinforcement learning and neural controllers'
+    description = 'Tracking papers, researchers and groups on adversarial attacks on large language models, and deep reinforcement learning and neural controllers at top CSRankings venues since 2017.'
+
+[languages.llm-t2i]
+  weight = 45
+  locale = 'en-us'
+  [languages.llm-t2i.params]
+    short = 'attack'
+    title = 'LLM and T2I attack'
+    what = 'adversarial attacks on large language models, and text-to-image, diffusion and other image-generation models'
+    description = 'Tracking papers, researchers and groups on adversarial attacks on large language models, and text-to-image, diffusion and other image-generation models at top CSRankings venues since 2017.'
+
+[languages.llm-pai]
+  weight = 46
+  locale = 'en-us'
+  [languages.llm-pai.params]
+    short = 'attack'
+    title = 'LLM and PAI attack'
+    what = 'adversarial attacks on large language models, and physical-AI models: robot policies, autonomous-vehicle perception and world models'
+    description = 'Tracking papers, researchers and groups on adversarial attacks on large language models, and physical-AI models: robot policies, autonomous-vehicle perception and world models at top CSRankings venues since 2017.'
+
+[languages.llm-fl]
+  weight = 47
+  locale = 'en-us'
+  [languages.llm-fl.params]
+    short = 'attack'
+    title = 'LLM and FL attack'
+    what = 'adversarial attacks on large language models, and federated and collaborative learning'
+    description = 'Tracking papers, researchers and groups on adversarial attacks on large language models, and federated and collaborative learning at top CSRankings venues since 2017.'
+
+[languages.vlm-drl]
+  weight = 48
+  locale = 'en-us'
+  [languages.vlm-drl.params]
+    short = 'attack'
+    title = 'VLM and DRL attack'
+    what = 'adversarial attacks on vision-language and multimodal models, and deep reinforcement learning and neural controllers'
+    description = 'Tracking papers, researchers and groups on adversarial attacks on vision-language and multimodal models, and deep reinforcement learning and neural controllers at top CSRankings venues since 2017.'
+
+[languages.vlm-t2i]
+  weight = 49
+  locale = 'en-us'
+  [languages.vlm-t2i.params]
+    short = 'attack'
+    title = 'VLM and T2I attack'
+    what = 'adversarial attacks on vision-language and multimodal models, and text-to-image, diffusion and other image-generation models'
+    description = 'Tracking papers, researchers and groups on adversarial attacks on vision-language and multimodal models, and text-to-image, diffusion and other image-generation models at top CSRankings venues since 2017.'
+
+[languages.vlm-pai]
+  weight = 50
+  locale = 'en-us'
+  [languages.vlm-pai.params]
+    short = 'attack'
+    title = 'VLM and PAI attack'
+    what = 'adversarial attacks on vision-language and multimodal models, and physical-AI models: robot policies, autonomous-vehicle perception and world models'
+    description = 'Tracking papers, researchers and groups on adversarial attacks on vision-language and multimodal models, and physical-AI models: robot policies, autonomous-vehicle perception and world models at top CSRankings venues since 2017.'
+
+[languages.vlm-fl]
+  weight = 51
+  locale = 'en-us'
+  [languages.vlm-fl.params]
+    short = 'attack'
+    title = 'VLM and FL attack'
+    what = 'adversarial attacks on vision-language and multimodal models, and federated and collaborative learning'
+    description = 'Tracking papers, researchers and groups on adversarial attacks on vision-language and multimodal models, and federated and collaborative learning at top CSRankings venues since 2017.'
+
+[languages.drl-t2i]
+  weight = 52
+  locale = 'en-us'
+  [languages.drl-t2i.params]
+    short = 'attack'
+    title = 'DRL and T2I attack'
+    what = 'adversarial attacks on deep reinforcement learning and neural controllers, and text-to-image, diffusion and other image-generation models'
+    description = 'Tracking papers, researchers and groups on adversarial attacks on deep reinforcement learning and neural controllers, and text-to-image, diffusion and other image-generation models at top CSRankings venues since 2017.'
+
+[languages.drl-pai]
+  weight = 53
+  locale = 'en-us'
+  [languages.drl-pai.params]
+    short = 'attack'
+    title = 'DRL and PAI attack'
+    what = 'adversarial attacks on deep reinforcement learning and neural controllers, and physical-AI models: robot policies, autonomous-vehicle perception and world models'
+    description = 'Tracking papers, researchers and groups on adversarial attacks on deep reinforcement learning and neural controllers, and physical-AI models: robot policies, autonomous-vehicle perception and world models at top CSRankings venues since 2017.'
+
+[languages.drl-fl]
+  weight = 54
+  locale = 'en-us'
+  [languages.drl-fl.params]
+    short = 'attack'
+    title = 'DRL and FL attack'
+    what = 'adversarial attacks on deep reinforcement learning and neural controllers, and federated and collaborative learning'
+    description = 'Tracking papers, researchers and groups on adversarial attacks on deep reinforcement learning and neural controllers, and federated and collaborative learning at top CSRankings venues since 2017.'
+
+[languages.t2i-pai]
+  weight = 55
+  locale = 'en-us'
+  [languages.t2i-pai.params]
+    short = 'attack'
+    title = 'T2I and PAI attack'
+    what = 'adversarial attacks on text-to-image, diffusion and other image-generation models, and physical-AI models: robot policies, autonomous-vehicle perception and world models'
+    description = 'Tracking papers, researchers and groups on adversarial attacks on text-to-image, diffusion and other image-generation models, and physical-AI models: robot policies, autonomous-vehicle perception and world models at top CSRankings venues since 2017.'
+
+[languages.t2i-fl]
+  weight = 56
+  locale = 'en-us'
+  [languages.t2i-fl.params]
+    short = 'attack'
+    title = 'T2I and FL attack'
+    what = 'adversarial attacks on text-to-image, diffusion and other image-generation models, and federated and collaborative learning'
+    description = 'Tracking papers, researchers and groups on adversarial attacks on text-to-image, diffusion and other image-generation models, and federated and collaborative learning at top CSRankings venues since 2017.'
+
+[languages.pai-fl]
+  weight = 57
+  locale = 'en-us'
+  [languages.pai-fl.params]
+    short = 'attack'
+    title = 'PAI and FL attack'
+    what = 'adversarial attacks on physical-AI models: robot policies, autonomous-vehicle perception and world models, and federated and collaborative learning'
+    description = 'Tracking papers, researchers and groups on adversarial attacks on physical-AI models: robot policies, autonomous-vehicle perception and world models, and federated and collaborative learning at top CSRankings venues since 2017.'
+
+[languages.llm]
+  weight = 58
+  locale = 'en-us'
+  [languages.llm.params]
+    short = 'LLM-attack'
+    title = 'LLM attack'
+    what = 'adversarial attacks on large language models'
+    description = 'Tracking papers, researchers and groups on adversarial attacks on large language models at top CSRankings venues since 2019.'
+
+[languages.vlm]
+  weight = 59
+  locale = 'en-us'
+  [languages.vlm.params]
+    short = 'VLM-attack'
+    title = 'VLM attack'
+    what = 'adversarial attacks on vision-language and multimodal models'
+    description = 'Tracking papers, researchers and groups on adversarial attacks on vision-language and multimodal models at top CSRankings venues since 2018.'
+
+[languages.drl]
+  weight = 60
+  locale = 'en-us'
+  [languages.drl.params]
+    short = 'DRL-attack'
+    title = 'DRL attack'
+    what = 'adversarial attacks on deep reinforcement learning and neural controllers'
+    description = 'Tracking papers, researchers and groups on adversarial attacks on deep reinforcement learning and neural controllers at top CSRankings venues since 2017.'
+
+[languages.t2i]
+  weight = 61
+  locale = 'en-us'
+  [languages.t2i.params]
+    short = 'T2I-attack'
+    title = 'T2I attack'
+    what = 'adversarial attacks on text-to-image, diffusion and other image-generation models'
+    description = 'Tracking papers, researchers and groups on adversarial attacks on text-to-image, diffusion and other image-generation models at top CSRankings venues since 2017.'
+
+[languages.pai]
+  weight = 62
+  locale = 'en-us'
+  [languages.pai.params]
+    short = 'PAI-attack'
+    title = 'PAI attack'
+    what = 'adversarial attacks on physical-AI models: robot policies, autonomous-vehicle perception and world models'
+    description = 'Tracking papers, researchers and groups on adversarial attacks on physical-AI models: robot policies, autonomous-vehicle perception and world models at top CSRankings venues since 2017.'
+
+[languages.fl]
+  weight = 63
+  locale = 'en-us'
+  [languages.fl.params]
+    short = 'FL-attack'
+    title = 'FL attack'
+    what = 'adversarial attacks on federated and collaborative learning'
+    description = 'Tracking papers, researchers and groups on adversarial attacks on federated and collaborative learning at top CSRankings venues since 2017.'
+
+[[module.mounts]]
+  source = 'content'
+  target = 'content'
+  [module.mounts.sites.matrix]
+    languages = ['**']
+[[module.mounts]]
+  source = 'generated/all'
+  target = 'content'
+  [module.mounts.sites.matrix]
+    languages = ['all']
+
+[[module.mounts]]
+  source = 'generated/llm-vlm-drl-t2i-pai'
+  target = 'content'
+  [module.mounts.sites.matrix]
+    languages = ['llm-vlm-drl-t2i-pai']
+
+[[module.mounts]]
+  source = 'generated/llm-vlm-drl-t2i-fl'
+  target = 'content'
+  [module.mounts.sites.matrix]
+    languages = ['llm-vlm-drl-t2i-fl']
+
+[[module.mounts]]
+  source = 'generated/llm-vlm-drl-pai-fl'
+  target = 'content'
+  [module.mounts.sites.matrix]
+    languages = ['llm-vlm-drl-pai-fl']
+
+[[module.mounts]]
+  source = 'generated/llm-vlm-t2i-pai-fl'
+  target = 'content'
+  [module.mounts.sites.matrix]
+    languages = ['llm-vlm-t2i-pai-fl']
+
+[[module.mounts]]
+  source = 'generated/llm-drl-t2i-pai-fl'
+  target = 'content'
+  [module.mounts.sites.matrix]
+    languages = ['llm-drl-t2i-pai-fl']
+
+[[module.mounts]]
+  source = 'generated/vlm-drl-t2i-pai-fl'
+  target = 'content'
+  [module.mounts.sites.matrix]
+    languages = ['vlm-drl-t2i-pai-fl']
+
+[[module.mounts]]
+  source = 'generated/llm-vlm-drl-t2i'
+  target = 'content'
+  [module.mounts.sites.matrix]
+    languages = ['llm-vlm-drl-t2i']
+
+[[module.mounts]]
+  source = 'generated/llm-vlm-drl-pai'
+  target = 'content'
+  [module.mounts.sites.matrix]
+    languages = ['llm-vlm-drl-pai']
+
+[[module.mounts]]
+  source = 'generated/llm-vlm-drl-fl'
+  target = 'content'
+  [module.mounts.sites.matrix]
+    languages = ['llm-vlm-drl-fl']
+
+[[module.mounts]]
+  source = 'generated/llm-vlm-t2i-pai'
+  target = 'content'
+  [module.mounts.sites.matrix]
+    languages = ['llm-vlm-t2i-pai']
+
+[[module.mounts]]
+  source = 'generated/llm-vlm-t2i-fl'
+  target = 'content'
+  [module.mounts.sites.matrix]
+    languages = ['llm-vlm-t2i-fl']
+
+[[module.mounts]]
+  source = 'generated/llm-vlm-pai-fl'
+  target = 'content'
+  [module.mounts.sites.matrix]
+    languages = ['llm-vlm-pai-fl']
+
+[[module.mounts]]
+  source = 'generated/llm-drl-t2i-pai'
+  target = 'content'
+  [module.mounts.sites.matrix]
+    languages = ['llm-drl-t2i-pai']
+
+[[module.mounts]]
+  source = 'generated/llm-drl-t2i-fl'
+  target = 'content'
+  [module.mounts.sites.matrix]
+    languages = ['llm-drl-t2i-fl']
+
+[[module.mounts]]
+  source = 'generated/llm-drl-pai-fl'
+  target = 'content'
+  [module.mounts.sites.matrix]
+    languages = ['llm-drl-pai-fl']
+
+[[module.mounts]]
+  source = 'generated/llm-t2i-pai-fl'
+  target = 'content'
+  [module.mounts.sites.matrix]
+    languages = ['llm-t2i-pai-fl']
+
+[[module.mounts]]
+  source = 'generated/vlm-drl-t2i-pai'
+  target = 'content'
+  [module.mounts.sites.matrix]
+    languages = ['vlm-drl-t2i-pai']
+
+[[module.mounts]]
+  source = 'generated/vlm-drl-t2i-fl'
+  target = 'content'
+  [module.mounts.sites.matrix]
+    languages = ['vlm-drl-t2i-fl']
+
+[[module.mounts]]
+  source = 'generated/vlm-drl-pai-fl'
+  target = 'content'
+  [module.mounts.sites.matrix]
+    languages = ['vlm-drl-pai-fl']
+
+[[module.mounts]]
+  source = 'generated/vlm-t2i-pai-fl'
+  target = 'content'
+  [module.mounts.sites.matrix]
+    languages = ['vlm-t2i-pai-fl']
+
+[[module.mounts]]
+  source = 'generated/drl-t2i-pai-fl'
+  target = 'content'
+  [module.mounts.sites.matrix]
+    languages = ['drl-t2i-pai-fl']
+
+[[module.mounts]]
+  source = 'generated/llm-vlm-drl'
+  target = 'content'
+  [module.mounts.sites.matrix]
+    languages = ['llm-vlm-drl']
+
+[[module.mounts]]
+  source = 'generated/llm-vlm-t2i'
+  target = 'content'
+  [module.mounts.sites.matrix]
+    languages = ['llm-vlm-t2i']
+
+[[module.mounts]]
+  source = 'generated/llm-vlm-pai'
+  target = 'content'
+  [module.mounts.sites.matrix]
+    languages = ['llm-vlm-pai']
+
+[[module.mounts]]
+  source = 'generated/llm-vlm-fl'
+  target = 'content'
+  [module.mounts.sites.matrix]
+    languages = ['llm-vlm-fl']
+
+[[module.mounts]]
+  source = 'generated/llm-drl-t2i'
+  target = 'content'
+  [module.mounts.sites.matrix]
+    languages = ['llm-drl-t2i']
+
+[[module.mounts]]
+  source = 'generated/llm-drl-pai'
+  target = 'content'
+  [module.mounts.sites.matrix]
+    languages = ['llm-drl-pai']
+
+[[module.mounts]]
+  source = 'generated/llm-drl-fl'
+  target = 'content'
+  [module.mounts.sites.matrix]
+    languages = ['llm-drl-fl']
+
+[[module.mounts]]
+  source = 'generated/llm-t2i-pai'
+  target = 'content'
+  [module.mounts.sites.matrix]
+    languages = ['llm-t2i-pai']
+
+[[module.mounts]]
+  source = 'generated/llm-t2i-fl'
+  target = 'content'
+  [module.mounts.sites.matrix]
+    languages = ['llm-t2i-fl']
+
+[[module.mounts]]
+  source = 'generated/llm-pai-fl'
+  target = 'content'
+  [module.mounts.sites.matrix]
+    languages = ['llm-pai-fl']
+
+[[module.mounts]]
+  source = 'generated/vlm-drl-t2i'
+  target = 'content'
+  [module.mounts.sites.matrix]
+    languages = ['vlm-drl-t2i']
+
+[[module.mounts]]
+  source = 'generated/vlm-drl-pai'
+  target = 'content'
+  [module.mounts.sites.matrix]
+    languages = ['vlm-drl-pai']
+
+[[module.mounts]]
+  source = 'generated/vlm-drl-fl'
+  target = 'content'
+  [module.mounts.sites.matrix]
+    languages = ['vlm-drl-fl']
+
+[[module.mounts]]
+  source = 'generated/vlm-t2i-pai'
+  target = 'content'
+  [module.mounts.sites.matrix]
+    languages = ['vlm-t2i-pai']
+
+[[module.mounts]]
+  source = 'generated/vlm-t2i-fl'
+  target = 'content'
+  [module.mounts.sites.matrix]
+    languages = ['vlm-t2i-fl']
+
+[[module.mounts]]
+  source = 'generated/vlm-pai-fl'
+  target = 'content'
+  [module.mounts.sites.matrix]
+    languages = ['vlm-pai-fl']
+
+[[module.mounts]]
+  source = 'generated/drl-t2i-pai'
+  target = 'content'
+  [module.mounts.sites.matrix]
+    languages = ['drl-t2i-pai']
+
+[[module.mounts]]
+  source = 'generated/drl-t2i-fl'
+  target = 'content'
+  [module.mounts.sites.matrix]
+    languages = ['drl-t2i-fl']
+
+[[module.mounts]]
+  source = 'generated/drl-pai-fl'
+  target = 'content'
+  [module.mounts.sites.matrix]
+    languages = ['drl-pai-fl']
+
+[[module.mounts]]
+  source = 'generated/t2i-pai-fl'
+  target = 'content'
+  [module.mounts.sites.matrix]
+    languages = ['t2i-pai-fl']
+
+[[module.mounts]]
+  source = 'generated/llm-vlm'
+  target = 'content'
+  [module.mounts.sites.matrix]
+    languages = ['llm-vlm']
+
+[[module.mounts]]
+  source = 'generated/llm-drl'
+  target = 'content'
+  [module.mounts.sites.matrix]
+    languages = ['llm-drl']
+
+[[module.mounts]]
+  source = 'generated/llm-t2i'
+  target = 'content'
+  [module.mounts.sites.matrix]
+    languages = ['llm-t2i']
+
+[[module.mounts]]
+  source = 'generated/llm-pai'
+  target = 'content'
+  [module.mounts.sites.matrix]
+    languages = ['llm-pai']
+
+[[module.mounts]]
+  source = 'generated/llm-fl'
+  target = 'content'
+  [module.mounts.sites.matrix]
+    languages = ['llm-fl']
+
+[[module.mounts]]
+  source = 'generated/vlm-drl'
+  target = 'content'
+  [module.mounts.sites.matrix]
+    languages = ['vlm-drl']
+
+[[module.mounts]]
+  source = 'generated/vlm-t2i'
+  target = 'content'
+  [module.mounts.sites.matrix]
+    languages = ['vlm-t2i']
+
+[[module.mounts]]
+  source = 'generated/vlm-pai'
+  target = 'content'
+  [module.mounts.sites.matrix]
+    languages = ['vlm-pai']
+
+[[module.mounts]]
+  source = 'generated/vlm-fl'
+  target = 'content'
+  [module.mounts.sites.matrix]
+    languages = ['vlm-fl']
+
+[[module.mounts]]
+  source = 'generated/drl-t2i'
+  target = 'content'
+  [module.mounts.sites.matrix]
+    languages = ['drl-t2i']
+
+[[module.mounts]]
+  source = 'generated/drl-pai'
+  target = 'content'
+  [module.mounts.sites.matrix]
+    languages = ['drl-pai']
+
+[[module.mounts]]
+  source = 'generated/drl-fl'
+  target = 'content'
+  [module.mounts.sites.matrix]
+    languages = ['drl-fl']
+
+[[module.mounts]]
+  source = 'generated/t2i-pai'
+  target = 'content'
+  [module.mounts.sites.matrix]
+    languages = ['t2i-pai']
+
+[[module.mounts]]
+  source = 'generated/t2i-fl'
+  target = 'content'
+  [module.mounts.sites.matrix]
+    languages = ['t2i-fl']
+
+[[module.mounts]]
+  source = 'generated/pai-fl'
+  target = 'content'
+  [module.mounts.sites.matrix]
+    languages = ['pai-fl']
+
+[[module.mounts]]
+  source = 'generated/llm'
+  target = 'content'
+  [module.mounts.sites.matrix]
+    languages = ['llm']
+
+[[module.mounts]]
+  source = 'generated/vlm'
+  target = 'content'
+  [module.mounts.sites.matrix]
+    languages = ['vlm']
+
+[[module.mounts]]
+  source = 'generated/drl'
+  target = 'content'
+  [module.mounts.sites.matrix]
+    languages = ['drl']
+
+[[module.mounts]]
+  source = 'generated/t2i'
+  target = 'content'
+  [module.mounts.sites.matrix]
+    languages = ['t2i']
+
+[[module.mounts]]
+  source = 'generated/pai'
+  target = 'content'
+  [module.mounts.sites.matrix]
+    languages = ['pai']
+
+[[module.mounts]]
+  source = 'generated/fl'
+  target = 'content'
+  [module.mounts.sites.matrix]
+    languages = ['fl']
+[[module.mounts]]
+  source = 'layouts'
+  target = 'layouts'
+[[module.mounts]]
+  source = 'static'
+  target = 'static'
+[[module.mounts]]
+  source = 'data'
+  target = 'data'
+[[module.mounts]]
+  source = 'assets'
+  target = 'assets'
+
+[[menus.main]]
+  name = 'Groups'
+  identifier = 'groups'
+  pageRef = '/'
+  weight = 1
+[[menus.main]]
+  name = 'Researchers'
+  identifier = 'researchers'
+  pageRef = '/researchers'
+  weight = 2
+[[menus.main]]
+  name = 'Collaboration'
+  identifier = 'collaboration'
+  pageRef = '/collaboration'
+  weight = 3
+[[menus.main]]
+  name = 'Topics'
+  identifier = 'topics'
+  pageRef = '/topics'
+  weight = 4
+[[menus.main]]
+  name = 'Papers'
+  identifier = 'papers'
+  pageRef = '/papers'
+  weight = 5
+[[menus.main]]
+  name = 'Conferences'
+  identifier = 'conferences'
+  pageRef = '/conferences'
+  weight = 6
+[[menus.main]]
+  name = 'About'
+  identifier = 'about'
+  pageRef = '/about'
+  weight = 7
