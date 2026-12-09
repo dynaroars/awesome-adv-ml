@@ -1,0 +1,1284 @@
+{
+ "neurips/2026": {
+  "neurips/2026/adversariallyattackingsymbolicvocabularyvulnerabilitiesinllmplanners": [
+   {
+    "at": "2026-12-09T06:00:00+00:00",
+    "city": "Sydney",
+    "flag": "AU",
+    "kind": "Poster",
+    "pos": "#S4412",
+    "room": "Hall 1–4",
+    "when": "Wed 9 Dec, 17:00–20:00",
+    "zone": "Sydney time"
+   }
+  ],
+  "neurips/2026/advjudgezerobinarydecisionflipsinllmasajudgeviaadversarialcontroltokens": [
+   {
+    "at": "2026-12-09T23:00:00+00:00",
+    "city": "Sydney",
+    "flag": "AU",
+    "kind": "Poster",
+    "pos": "#S4320",
+    "room": "Hall 1–4",
+    "when": "Thu 10 Dec, 10:00–13:00",
+    "zone": "Sydney time"
+   }
+  ],
+  "neurips/2026/aiagentsmayalwaysfallforpromptinjections": [
+   {
+    "at": "2026-12-10T10:00:00+00:00",
+    "city": "Paris",
+    "flag": "FR",
+    "kind": "Poster",
+    "pos": "#P211",
+    "room": "Palais des congrès Poster Hall",
+    "when": "Thu 10 Dec, 11:00–13:00",
+    "zone": "Paris time"
+   }
+  ],
+  "neurips/2026/aktdfdrcontrolforllmtrainingdatadetectionunderapproximateexchangeability": [
+   {
+    "at": "2026-12-08T06:00:00+00:00",
+    "city": "Sydney",
+    "flag": "AU",
+    "kind": "Poster",
+    "pos": "#S215",
+    "room": "Hall 1–4",
+    "when": "Tue 8 Dec, 17:00–20:00",
+    "zone": "Sydney time"
+   }
+  ],
+  "neurips/2026/asapfastadaptiveslidingagnosticpoisoningattackonfederatedlearning": [
+   {
+    "at": "2026-12-09T06:00:00+00:00",
+    "city": "Sydney",
+    "flag": "AU",
+    "kind": "Poster",
+    "pos": "#S1309",
+    "room": "Hall 1–4",
+    "when": "Wed 9 Dec, 17:00–20:00",
+    "zone": "Sydney time"
+   }
+  ],
+  "neurips/2026/asingleneuronissufficienttobypasssafetyalignmentinlargelanguagemodels": [
+   {
+    "at": "2026-12-09T21:30:00+00:00",
+    "city": "Atlanta",
+    "flag": "US",
+    "kind": "Poster",
+    "pos": "#A1122",
+    "room": "Hall C1",
+    "when": "Wed 9 Dec, 16:30–19:30",
+    "zone": "Atlanta time"
+   }
+  ],
+  "neurips/2026/assessingpersamplemembershipinferencevulnerabilitywithoutretraining": [
+   {
+    "at": "2026-12-09T14:00:00+00:00",
+    "city": "Paris",
+    "flag": "FR",
+    "kind": "Poster",
+    "pos": "#P205",
+    "room": "Palais des congrès Poster Hall",
+    "when": "Wed 9 Dec, 15:00–17:00",
+    "zone": "Paris time"
+   }
+  ],
+  "neurips/2026/asynchronousagenticpoisoning": [
+   {
+    "at": "2026-12-08T06:00:00+00:00",
+    "city": "Sydney",
+    "flag": "AU",
+    "kind": "Poster",
+    "pos": "#S713",
+    "room": "Hall 1–4",
+    "when": "Tue 8 Dec, 17:00–20:00",
+    "zone": "Sydney time"
+   }
+  ],
+  "neurips/2026/auditinginstructionrobustnessinvisionlanguageactionmodelsviadiversityawareredteaming": [
+   {
+    "at": "2026-12-10T06:00:00+00:00",
+    "city": "Sydney",
+    "flag": "AU",
+    "kind": "Poster",
+    "pos": "#S2111",
+    "room": "Hall 1–4",
+    "when": "Thu 10 Dec, 17:00–20:00",
+    "zone": "Sydney time"
+   }
+  ],
+  "neurips/2026/auditingprivacyleakageintabularfoundationmodelembeddings": [
+   {
+    "at": "2026-12-08T23:00:00+00:00",
+    "city": "Sydney",
+    "flag": "AU",
+    "kind": "Poster",
+    "pos": "#S712",
+    "room": "Hall 1–4",
+    "when": "Wed 9 Dec, 10:00–13:00",
+    "zone": "Sydney time"
+   }
+  ],
+  "neurips/2026/bayesianlowrankposteriorsforscalablemembershipinference": [
+   {
+    "at": "2026-12-11T14:00:00+00:00",
+    "city": "Paris",
+    "flag": "FR",
+    "kind": "Poster",
+    "pos": "#P213",
+    "room": "Palais des congrès Poster Hall",
+    "when": "Fri 11 Dec, 15:00–17:00",
+    "zone": "Paris time"
+   }
+  ],
+  "neurips/2026/benignreinforcementlearningcanamplifylatentbackdoors": [
+   {
+    "at": "2026-12-09T23:00:00+00:00",
+    "city": "Sydney",
+    "flag": "AU",
+    "kind": "Poster",
+    "pos": "#S4323",
+    "room": "Hall 1–4",
+    "when": "Thu 10 Dec, 10:00–13:00",
+    "zone": "Sydney time"
+   }
+  ],
+  "neurips/2026/biastrojanllmjudgersareeasilydistortedbyfewhundredsofcontrastivebiasedtrainingdata": [
+   {
+    "at": "2026-12-08T23:00:00+00:00",
+    "city": "Sydney",
+    "flag": "AU",
+    "kind": "Poster",
+    "pos": "#S604",
+    "room": "Hall 1–4",
+    "when": "Wed 9 Dec, 10:00–13:00",
+    "zone": "Sydney time"
+   }
+  ],
+  "neurips/2026/bishieldteeontheinsecurityofunilateralweightobfuscationinondeviceteeshieldedllmpartition": [
+   {
+    "at": "2026-12-07T23:00:00+00:00",
+    "city": "Sydney",
+    "flag": "AU",
+    "kind": "Poster",
+    "pos": "#S703",
+    "room": "Hall 1–4",
+    "when": "Tue 8 Dec, 10:00–13:00",
+    "zone": "Sydney time"
+   }
+  ],
+  "neurips/2026/c3hcompressiontoconsensuscriteriahijackinginmultimodalllmrecommendersystems": [
+   {
+    "at": "2026-12-07T23:00:00+00:00",
+    "city": "Sydney",
+    "flag": "AU",
+    "kind": "Poster",
+    "pos": "#S3520",
+    "room": "Hall 1–4",
+    "when": "Tue 8 Dec, 10:00–13:00",
+    "zone": "Sydney time"
+   }
+  ],
+  "neurips/2026/causalevaluationofmembershipinferenceattacks": [
+   {
+    "at": "2026-12-09T10:00:00+00:00",
+    "city": "Paris",
+    "flag": "FR",
+    "kind": "Poster",
+    "pos": "#P210",
+    "room": "Palais des congrès Poster Hall",
+    "when": "Wed 9 Dec, 11:00–13:00",
+    "zone": "Paris time"
+   }
+  ],
+  "neurips/2026/chainforgetoolchainhijackingattacksagainstllmagentsviaexecutiongroundedtoolsynthesis": [
+   {
+    "at": "2026-12-08T23:00:00+00:00",
+    "city": "Sydney",
+    "flag": "AU",
+    "kind": "Poster",
+    "pos": "#S617",
+    "room": "Hall 1–4",
+    "when": "Wed 9 Dec, 10:00–13:00",
+    "zone": "Sydney time"
+   }
+  ],
+  "neurips/2026/characterizingmemorizationindiffusionlanguagemodelsgeneralizedextractionandsamplingeffects": [
+   {
+    "at": "2026-12-08T06:00:00+00:00",
+    "city": "Sydney",
+    "flag": "AU",
+    "kind": "Poster",
+    "pos": "#S3219",
+    "room": "Hall 1–4",
+    "when": "Tue 8 Dec, 17:00–20:00",
+    "zone": "Sydney time"
+   }
+  ],
+  "neurips/2026/chatterattackresourceconsumptionattackforlargelanguagemodels": [
+   {
+    "at": "2026-12-09T23:00:00+00:00",
+    "city": "Sydney",
+    "flag": "AU",
+    "kind": "Poster",
+    "pos": "#S618",
+    "room": "Hall 1–4",
+    "when": "Thu 10 Dec, 10:00–13:00",
+    "zone": "Sydney time"
+   }
+  ],
+  "neurips/2026/claudiniautoresearchdiscoversstateoftheartadversarialattackalgorithmsforllms": [
+   {
+    "at": "2026-12-10T06:00:00+00:00",
+    "city": "Sydney",
+    "flag": "AU",
+    "kind": "Poster",
+    "pos": "#S513",
+    "room": "Hall 1–4",
+    "when": "Thu 10 Dec, 17:00–20:00",
+    "zone": "Sydney time"
+   }
+  ],
+  "neurips/2026/cliopatraextractingprivateinformationfromllminsights": [
+   {
+    "at": "2026-12-09T06:00:00+00:00",
+    "city": "Sydney",
+    "flag": "AU",
+    "kind": "Poster",
+    "pos": "#S600",
+    "room": "Hall 1–4",
+    "when": "Wed 9 Dec, 17:00–20:00",
+    "zone": "Sydney time"
+   },
+   {
+    "at": "2026-12-09T04:45:00+00:00",
+    "city": "Sydney",
+    "flag": "AU",
+    "kind": "Oral",
+    "pos": "",
+    "room": "Grand Ballroom B2–B3",
+    "when": "Wed 9 Dec, 15:45–16:00",
+    "zone": "Sydney time"
+   }
+  ],
+  "neurips/2026/codemimicryexploitingsafetygeneralizationlaginlargelanguagemodelsviastructuredcodecompletion": [
+   {
+    "at": "2026-12-10T06:00:00+00:00",
+    "city": "Sydney",
+    "flag": "AU",
+    "kind": "Poster",
+    "pos": "#S714",
+    "room": "Hall 1–4",
+    "when": "Thu 10 Dec, 17:00–20:00",
+    "zone": "Sydney time"
+   }
+  ],
+  "neurips/2026/concealreconstructjailbreakexploitingthereconstructionconcealmenttradeoffinmllms": [
+   {
+    "at": "2026-12-10T21:30:00+00:00",
+    "city": "Atlanta",
+    "flag": "US",
+    "kind": "Poster",
+    "pos": "#A1203",
+    "room": "Hall C1",
+    "when": "Thu 10 Dec, 16:30–19:30",
+    "zone": "Atlanta time"
+   }
+  ],
+  "neurips/2026/conditionalmisalignmentcommoninterventionscanhideemergentmisalignmentbehindcontextualtriggers": [
+   {
+    "at": "2026-12-09T06:00:00+00:00",
+    "city": "Sydney",
+    "flag": "AU",
+    "kind": "Poster",
+    "pos": "#S4720",
+    "room": "Hall 1–4",
+    "when": "Wed 9 Dec, 17:00–20:00",
+    "zone": "Sydney time"
+   }
+  ],
+  "neurips/2026/corruptplanscleantracesevadingchainofthoughtmonitoringwithplaninjection": [
+   {
+    "at": "2026-12-11T15:00:00+00:00",
+    "city": "Atlanta",
+    "flag": "US",
+    "kind": "Poster",
+    "pos": "#A1213",
+    "room": "Hall C1",
+    "when": "Fri 11 Dec, 10:00–13:00",
+    "zone": "Atlanta time"
+   }
+  ],
+  "neurips/2026/crossmodeltransferattacksagainstlargevisionlanguagemodelsviamodeldiversityenrichmentandstochasticparametersampling": [
+   {
+    "at": "2026-12-08T23:00:00+00:00",
+    "city": "Sydney",
+    "flag": "AU",
+    "kind": "Poster",
+    "pos": "#S520",
+    "room": "Hall 1–4",
+    "when": "Wed 9 Dec, 10:00–13:00",
+    "zone": "Sydney time"
+   }
+  ],
+  "neurips/2026/crossuserpoisoningusertaskboundaryfailuresinmultiusercollaborativelanguageagents": [
+   {
+    "at": "2026-12-07T23:00:00+00:00",
+    "city": "Sydney",
+    "flag": "AU",
+    "kind": "Poster",
+    "pos": "#S609",
+    "room": "Hall 1–4",
+    "when": "Tue 8 Dec, 10:00–13:00",
+    "zone": "Sydney time"
+   }
+  ],
+  "neurips/2026/cyclicdenoisingrevealsultrastablememoriesindiffusionmodels": [
+   {
+    "at": "2026-12-09T06:00:00+00:00",
+    "city": "Sydney",
+    "flag": "AU",
+    "kind": "Poster",
+    "pos": "#S4210",
+    "room": "Hall 1–4",
+    "when": "Wed 9 Dec, 17:00–20:00",
+    "zone": "Sydney time"
+   }
+  ],
+  "neurips/2026/deceiveafcadversarialclaimattacksagainstsearchenabledllmbasedfactcheckingsystems": [
+   {
+    "at": "2026-12-08T23:00:00+00:00",
+    "city": "Sydney",
+    "flag": "AU",
+    "kind": "Poster",
+    "pos": "#S809",
+    "room": "Hall 1–4",
+    "when": "Wed 9 Dec, 10:00–13:00",
+    "zone": "Sydney time"
+   }
+  ],
+  "neurips/2026/decomposingoneprofessionalframingpipelinewhichcomponentsshiftllmsafetyboundaries": [
+   {
+    "at": "2026-12-11T10:00:00+00:00",
+    "city": "Paris",
+    "flag": "FR",
+    "kind": "Poster",
+    "pos": "#P207",
+    "room": "Palais des congrès Poster Hall",
+    "when": "Fri 11 Dec, 11:00–13:00",
+    "zone": "Paris time"
+   }
+  ],
+  "neurips/2026/diffusionllmsarenaturaladversariesforanyllm": [
+   {
+    "at": "2026-12-09T06:00:00+00:00",
+    "city": "Sydney",
+    "flag": "AU",
+    "kind": "Poster",
+    "pos": "#S4313",
+    "room": "Hall 1–4",
+    "when": "Wed 9 Dec, 17:00–20:00",
+    "zone": "Sydney time"
+   }
+  ],
+  "neurips/2026/dssadynamicsparsesemanticanchoringforpurifyingprotectiveperturbationsagainstdiffusionmodels": [
+   {
+    "at": "2026-12-09T06:00:00+00:00",
+    "city": "Sydney",
+    "flag": "AU",
+    "kind": "Poster",
+    "pos": "#S4411",
+    "room": "Hall 1–4",
+    "when": "Wed 9 Dec, 17:00–20:00",
+    "zone": "Sydney time"
+   }
+  ],
+  "neurips/2026/dualfeaturerelationalalignmentfortransferabletargetedattacksonmllms": [
+   {
+    "at": "2026-12-08T06:00:00+00:00",
+    "city": "Sydney",
+    "flag": "AU",
+    "kind": "Poster",
+    "pos": "#S3914",
+    "room": "Hall 1–4",
+    "when": "Tue 8 Dec, 17:00–20:00",
+    "zone": "Sydney time"
+   }
+  ],
+  "neurips/2026/efficientlabeldistributioninferenceattackanddefenseonclassifierweightsinfederatedlearning": [
+   {
+    "at": "2026-12-07T23:00:00+00:00",
+    "city": "Sydney",
+    "flag": "AU",
+    "kind": "Poster",
+    "pos": "#S706",
+    "room": "Hall 1–4",
+    "when": "Tue 8 Dec, 10:00–13:00",
+    "zone": "Sydney time"
+   }
+  ],
+  "neurips/2026/envtraprevealingtheenvironmentonlyattacksurfaceinembodiedaiviaconsequenceblindactionexecution": [
+   {
+    "at": "2026-12-09T23:00:00+00:00",
+    "city": "Sydney",
+    "flag": "AU",
+    "kind": "Poster",
+    "pos": "#S2416",
+    "room": "Hall 1–4",
+    "when": "Thu 10 Dec, 10:00–13:00",
+    "zone": "Sydney time"
+   }
+  ],
+  "neurips/2026/estimatingmodellevelmembershipinferencevulnerabilitywithoutreferencemodels": [
+   {
+    "at": "2026-12-10T06:00:00+00:00",
+    "city": "Sydney",
+    "flag": "AU",
+    "kind": "Poster",
+    "pos": "#S610",
+    "room": "Hall 1–4",
+    "when": "Thu 10 Dec, 17:00–20:00",
+    "zone": "Sydney time"
+   }
+  ],
+  "neurips/2026/examiningtheimpactofdataandtrainingmethodsonemergentandsubliminalmisalignment": [
+   {
+    "at": "2026-12-07T23:00:00+00:00",
+    "city": "Sydney",
+    "flag": "AU",
+    "kind": "Poster",
+    "pos": "#S616",
+    "room": "Hall 1–4",
+    "when": "Tue 8 Dec, 10:00–13:00",
+    "zone": "Sydney time"
+   }
+  ],
+  "neurips/2026/exposingprivatecorpusleakageinmultimodalrag": [
+   {
+    "at": "2026-12-10T06:00:00+00:00",
+    "city": "Sydney",
+    "flag": "AU",
+    "kind": "Poster",
+    "pos": "#S603",
+    "room": "Hall 1–4",
+    "when": "Thu 10 Dec, 17:00–20:00",
+    "zone": "Sydney time"
+   }
+  ],
+  "neurips/2026/extractingtrainingdatafromdiffusionlanguagemodelsviainfilling": [
+   {
+    "at": "2026-12-08T06:00:00+00:00",
+    "city": "Sydney",
+    "flag": "AU",
+    "kind": "Poster",
+    "pos": "#S607",
+    "room": "Hall 1–4",
+    "when": "Tue 8 Dec, 17:00–20:00",
+    "zone": "Sydney time"
+   }
+  ],
+  "neurips/2026/fewshottrulybenigndpoattackforjailbreakingllms": [
+   {
+    "at": "2026-12-08T06:00:00+00:00",
+    "city": "Sydney",
+    "flag": "AU",
+    "kind": "Poster",
+    "pos": "#S610",
+    "room": "Hall 1–4",
+    "when": "Tue 8 Dec, 17:00–20:00",
+    "zone": "Sydney time"
+   }
+  ],
+  "neurips/2026/floatdoorplatformtriggeredbackdoorsinllms": [
+   {
+    "at": "2026-12-09T23:00:00+00:00",
+    "city": "Sydney",
+    "flag": "AU",
+    "kind": "Poster",
+    "pos": "#S1319",
+    "room": "Hall 1–4",
+    "when": "Thu 10 Dec, 10:00–13:00",
+    "zone": "Sydney time"
+   }
+  ],
+  "neurips/2026/flowleakcoverageguidedextractionofdynamicworkflowsinllmbasedmultiagentsystems": [
+   {
+    "at": "2026-12-08T23:00:00+00:00",
+    "city": "Sydney",
+    "flag": "AU",
+    "kind": "Poster",
+    "pos": "#S612",
+    "room": "Hall 1–4",
+    "when": "Wed 9 Dec, 10:00–13:00",
+    "zone": "Sydney time"
+   }
+  ],
+  "neurips/2026/flowsteerpromptonlyworkflowsteeringexposesplanningtimevulnerabilitiesinmultiagentllmsystems": [
+   {
+    "at": "2026-12-08T06:00:00+00:00",
+    "city": "Sydney",
+    "flag": "AU",
+    "kind": "Poster",
+    "pos": "#S719",
+    "room": "Hall 1–4",
+    "when": "Tue 8 Dec, 17:00–20:00",
+    "zone": "Sydney time"
+   }
+  ],
+  "neurips/2026/focusvlahijackingattentiontobreakvisualtokenpruninginvisionlanguageactionmodels": [
+   {
+    "at": "2026-12-08T06:00:00+00:00",
+    "city": "Sydney",
+    "flag": "AU",
+    "kind": "Poster",
+    "pos": "#S2614",
+    "room": "Hall 1–4",
+    "when": "Tue 8 Dec, 17:00–20:00",
+    "zone": "Sydney time"
+   }
+  ],
+  "neurips/2026/forceddeferralmanipulatingroutingdecisionsinmultimodalllmcascades": [
+   {
+    "at": "2026-12-11T21:30:00+00:00",
+    "city": "Atlanta",
+    "flag": "US",
+    "kind": "Poster",
+    "pos": "#A1102",
+    "room": "Hall C1",
+    "when": "Fri 11 Dec, 16:30–19:30",
+    "zone": "Atlanta time"
+   }
+  ],
+  "neurips/2026/fromtokenstotacticsadversarialtextoptimizationinanaxisalignedrhetoricalstrategyspaceforharmfulcontentdetection": [
+   {
+    "at": "2026-12-09T06:00:00+00:00",
+    "city": "Sydney",
+    "flag": "AU",
+    "kind": "Poster",
+    "pos": "#S819",
+    "room": "Hall 1–4",
+    "when": "Wed 9 Dec, 17:00–20:00",
+    "zone": "Sydney time"
+   }
+  ],
+  "neurips/2026/goliathgradientinversionoftabulardiffusionmodels": [
+   {
+    "at": "2026-12-07T23:00:00+00:00",
+    "city": "Sydney",
+    "flag": "AU",
+    "kind": "Poster",
+    "pos": "#S701",
+    "room": "Hall 1–4",
+    "when": "Tue 8 Dec, 10:00–13:00",
+    "zone": "Sydney time"
+   }
+  ],
+  "neurips/2026/hpehallucinatedpositiveentanglementforbackdoorattacksinfederatedselfsupervisedlearning": [
+   {
+    "at": "2026-12-09T10:00:00+00:00",
+    "city": "Paris",
+    "flag": "FR",
+    "kind": "Poster",
+    "pos": "#P206",
+    "room": "Palais des congrès Poster Hall",
+    "when": "Wed 9 Dec, 11:00–13:00",
+    "zone": "Paris time"
+   }
+  ],
+  "neurips/2026/i2vdetachsourcegroundingdetachmentforunauthorizedimagetovideogeneration": [
+   {
+    "at": "2026-12-08T23:00:00+00:00",
+    "city": "Sydney",
+    "flag": "AU",
+    "kind": "Poster",
+    "pos": "#S519",
+    "room": "Hall 1–4",
+    "when": "Wed 9 Dec, 10:00–13:00",
+    "zone": "Sydney time"
+   }
+  ],
+  "neurips/2026/identifiedsetgeometryofdistributionalmodelextractionundertopkcensoredapiaccess": [
+   {
+    "at": "2026-12-09T06:00:00+00:00",
+    "city": "Sydney",
+    "flag": "AU",
+    "kind": "Poster",
+    "pos": "#S1020",
+    "room": "Hall 1–4",
+    "when": "Wed 9 Dec, 17:00–20:00",
+    "zone": "Sydney time"
+   }
+  ],
+  "neurips/2026/inadvertentcontextleakageinlanguagemodels": [
+   {
+    "at": "2026-12-09T23:00:00+00:00",
+    "city": "Sydney",
+    "flag": "AU",
+    "kind": "Poster",
+    "pos": "#S818",
+    "room": "Hall 1–4",
+    "when": "Thu 10 Dec, 10:00–13:00",
+    "zone": "Sydney time"
+   }
+  ],
+  "neurips/2026/inferencetimevulnerabilitybeyondshallowsafetyalignmentalonggenerationtrajectories": [
+   {
+    "at": "2026-12-08T23:00:00+00:00",
+    "city": "Sydney",
+    "flag": "AU",
+    "kind": "Poster",
+    "pos": "#S517",
+    "room": "Hall 1–4",
+    "when": "Wed 9 Dec, 10:00–13:00",
+    "zone": "Sydney time"
+   }
+  ],
+  "neurips/2026/interagentinfluenceevaluatingpersuasiondeceptionandcoercioninmultiagentsystems": [
+   {
+    "at": "2026-12-07T23:00:00+00:00",
+    "city": "Sydney",
+    "flag": "AU",
+    "kind": "Poster",
+    "pos": "#S608",
+    "room": "Hall 1–4",
+    "when": "Tue 8 Dec, 10:00–13:00",
+    "zone": "Sydney time"
+   }
+  ],
+  "neurips/2026/internalsafetycollapseinllmsandcodingagents": [
+   {
+    "at": "2026-12-07T23:00:00+00:00",
+    "city": "Sydney",
+    "flag": "AU",
+    "kind": "Poster",
+    "pos": "#S610",
+    "room": "Hall 1–4",
+    "when": "Tue 8 Dec, 10:00–13:00",
+    "zone": "Sydney time"
+   }
+  ],
+  "neurips/2026/jailboundfolguidedjailbreakevaluationforexploringllmbehavioralboundaries": [
+   {
+    "at": "2026-12-07T23:00:00+00:00",
+    "city": "Sydney",
+    "flag": "AU",
+    "kind": "Poster",
+    "pos": "#S520",
+    "room": "Hall 1–4",
+    "when": "Tue 8 Dec, 10:00–13:00",
+    "zone": "Sydney time"
+   }
+  ],
+  "neurips/2026/jailbreaksusceptibilitypredictionandmitigationviathebehavioralgeometryofmodels": [
+   {
+    "at": "2026-12-09T06:00:00+00:00",
+    "city": "Sydney",
+    "flag": "AU",
+    "kind": "Poster",
+    "pos": "#S1112",
+    "room": "Hall 1–4",
+    "when": "Wed 9 Dec, 17:00–20:00",
+    "zone": "Sydney time"
+   }
+  ],
+  "neurips/2026/latentspaceattacksforrefusalevasioninlanguagemodels": [
+   {
+    "at": "2026-12-09T23:00:00+00:00",
+    "city": "Sydney",
+    "flag": "AU",
+    "kind": "Poster",
+    "pos": "#S702",
+    "room": "Hall 1–4",
+    "when": "Thu 10 Dec, 10:00–13:00",
+    "zone": "Sydney time"
+   }
+  ],
+  "neurips/2026/learningthesignatureofmemorizationinautoregressivelanguagemodels": [
+   {
+    "at": "2026-12-11T15:00:00+00:00",
+    "city": "Atlanta",
+    "flag": "US",
+    "kind": "Poster",
+    "pos": "#A1221",
+    "room": "Hall C1",
+    "when": "Fri 11 Dec, 10:00–13:00",
+    "zone": "Atlanta time"
+   }
+  ],
+  "neurips/2026/learningtoinjectautomatedpromptinjectionviareinforcementlearning": [
+   {
+    "at": "2026-12-09T23:00:00+00:00",
+    "city": "Sydney",
+    "flag": "AU",
+    "kind": "Poster",
+    "pos": "#S517",
+    "room": "Hall 1–4",
+    "when": "Thu 10 Dec, 10:00–13:00",
+    "zone": "Sydney time"
+   }
+  ],
+  "neurips/2026/learningtopersuadeexposeshoweasilyllmsabandoncorrectbeliefs": [
+   {
+    "at": "2026-12-11T15:00:00+00:00",
+    "city": "Atlanta",
+    "flag": "US",
+    "kind": "Poster",
+    "pos": "#A1226",
+    "room": "Hall C1",
+    "when": "Fri 11 Dec, 10:00–13:00",
+    "zone": "Atlanta time"
+   }
+  ],
+  "neurips/2026/leveragingsoftpromptsforprivacyattacksinfederatedprompttuning": [
+   {
+    "at": "2026-12-09T15:00:00+00:00",
+    "city": "Atlanta",
+    "flag": "US",
+    "kind": "Poster",
+    "pos": "#A1119",
+    "room": "Hall C1",
+    "when": "Wed 9 Dec, 10:00–13:00",
+    "zone": "Atlanta time"
+   }
+  ],
+  "neurips/2026/litmusbenchmarkingbehavioraljailbreaksofllmagentsinrealosenvironments": [
+   {
+    "at": "2026-12-11T14:00:00+00:00",
+    "city": "Paris",
+    "flag": "FR",
+    "kind": "Poster",
+    "pos": "#P209",
+    "room": "Palais des congrès Poster Hall",
+    "when": "Fri 11 Dec, 15:00–17:00",
+    "zone": "Paris time"
+   },
+   {
+    "at": "2026-12-11T13:15:00+00:00",
+    "city": "Paris",
+    "flag": "FR",
+    "kind": "Oral",
+    "pos": "",
+    "room": "Grand Amphithéâtre",
+    "when": "Fri 11 Dec, 14:15–14:30",
+    "zone": "Paris time"
+   }
+  ],
+  "neurips/2026/localfdrmembershipinferenceattacksmultipletestingandtheroleofridgeregularization": [
+   {
+    "at": "2026-12-10T06:00:00+00:00",
+    "city": "Sydney",
+    "flag": "AU",
+    "kind": "Poster",
+    "pos": "#S607",
+    "room": "Hall 1–4",
+    "when": "Thu 10 Dec, 17:00–20:00",
+    "zone": "Sydney time"
+   }
+  ],
+  "neurips/2026/manifoldalignedadversarialperturbationforanticustomizationunderdiffusionbasedpurification": [
+   {
+    "at": "2026-12-08T06:00:00+00:00",
+    "city": "Sydney",
+    "flag": "AU",
+    "kind": "Poster",
+    "pos": "#S519",
+    "room": "Hall 1–4",
+    "when": "Tue 8 Dec, 17:00–20:00",
+    "zone": "Sydney time"
+   }
+  ],
+  "neurips/2026/maskforgestructureawareadaptiveattacksforjailbreakingdiffusionlargelanguagemodels": [
+   {
+    "at": "2026-12-07T23:00:00+00:00",
+    "city": "Sydney",
+    "flag": "AU",
+    "kind": "Poster",
+    "pos": "#S4606",
+    "room": "Hall 1–4",
+    "when": "Tue 8 Dec, 10:00–13:00",
+    "zone": "Sydney time"
+   }
+  ],
+  "neurips/2026/membershipinferenceonsyntheticsinglecellgenomicdata": [
+   {
+    "at": "2026-12-09T14:00:00+00:00",
+    "city": "Paris",
+    "flag": "FR",
+    "kind": "Poster",
+    "pos": "#P207",
+    "room": "Palais des congrès Poster Hall",
+    "when": "Wed 9 Dec, 15:00–17:00",
+    "zone": "Paris time"
+   }
+  ],
+  "neurips/2026/mjmultiturnllmjailbreakingviadecomposedcreditassignment": [
+   {
+    "at": "2026-12-07T23:00:00+00:00",
+    "city": "Sydney",
+    "flag": "AU",
+    "kind": "Poster",
+    "pos": "#S811",
+    "room": "Hall 1–4",
+    "when": "Tue 8 Dec, 10:00–13:00",
+    "zone": "Sydney time"
+   }
+  ],
+  "neurips/2026/narrativeparadoxesinllminferenceshapingreasoningtrajectoriestowardmisalignment": [
+   {
+    "at": "2026-12-10T06:00:00+00:00",
+    "city": "Sydney",
+    "flag": "AU",
+    "kind": "Poster",
+    "pos": "#S518",
+    "room": "Hall 1–4",
+    "when": "Thu 10 Dec, 17:00–20:00",
+    "zone": "Sydney time"
+   }
+  ],
+  "neurips/2026/omnisafetyundercrossmodalityconflictvulnerabilitiesdynamicmechanismsandefficientalignment": [
+   {
+    "at": "2026-12-08T06:00:00+00:00",
+    "city": "Sydney",
+    "flag": "AU",
+    "kind": "Poster",
+    "pos": "#S617",
+    "room": "Hall 1–4",
+    "when": "Tue 8 Dec, 17:00–20:00",
+    "zone": "Sydney time"
+   }
+  ],
+  "neurips/2026/personamodelcollapseinemergentmisalignment": [
+   {
+    "at": "2026-12-08T06:00:00+00:00",
+    "city": "Sydney",
+    "flag": "AU",
+    "kind": "Poster",
+    "pos": "#S618",
+    "room": "Hall 1–4",
+    "when": "Tue 8 Dec, 17:00–20:00",
+    "zone": "Sydney time"
+   }
+  ],
+  "neurips/2026/poisoningattacksonllmsrequireanearconstantnumberofpoisonsamples": [
+   {
+    "at": "2026-12-10T06:00:00+00:00",
+    "city": "Sydney",
+    "flag": "AU",
+    "kind": "Poster",
+    "pos": "#S3801",
+    "room": "Hall 1–4",
+    "when": "Thu 10 Dec, 17:00–20:00",
+    "zone": "Sydney time"
+   }
+  ],
+  "neurips/2026/proteusaselfevolvingredteamwithsurfaceexpansionforagentskillecosystems": [
+   {
+    "at": "2026-12-09T06:00:00+00:00",
+    "city": "Sydney",
+    "flag": "AU",
+    "kind": "Poster",
+    "pos": "#S718",
+    "room": "Hall 1–4",
+    "when": "Wed 9 Dec, 17:00–20:00",
+    "zone": "Sydney time"
+   }
+  ],
+  "neurips/2026/rethinkinglatencydenialofserviceattackthellmservingframeworknotthemodel": [
+   {
+    "at": "2026-12-11T14:00:00+00:00",
+    "city": "Paris",
+    "flag": "FR",
+    "kind": "Poster",
+    "pos": "#P238",
+    "room": "Palais des congrès Poster Hall",
+    "when": "Fri 11 Dec, 15:00–17:00",
+    "zone": "Paris time"
+   }
+  ],
+  "neurips/2026/riseredteamingviaiterativestrategyevolutionformoderntexttoimagemodels": [
+   {
+    "at": "2026-12-09T23:00:00+00:00",
+    "city": "Sydney",
+    "flag": "AU",
+    "kind": "Poster",
+    "pos": "#S4605",
+    "room": "Hall 1–4",
+    "when": "Thu 10 Dec, 10:00–13:00",
+    "zone": "Sydney time"
+   }
+  ],
+  "neurips/2026/seeingisnotscreeningmultimodalhiddeninstructionattacksonagentskillscanners": [
+   {
+    "at": "2026-12-09T06:00:00+00:00",
+    "city": "Sydney",
+    "flag": "AU",
+    "kind": "Poster",
+    "pos": "#S616",
+    "room": "Hall 1–4",
+    "when": "Wed 9 Dec, 17:00–20:00",
+    "zone": "Sydney time"
+   }
+  ],
+  "neurips/2026/selfmodelinginterventionsmodulateemergentmisalignment": [
+   {
+    "at": "2026-12-10T06:00:00+00:00",
+    "city": "Sydney",
+    "flag": "AU",
+    "kind": "Poster",
+    "pos": "#S509",
+    "room": "Hall 1–4",
+    "when": "Thu 10 Dec, 17:00–20:00",
+    "zone": "Sydney time"
+   }
+  ],
+  "neurips/2026/sequentialmembershipinferenceattacks": [
+   {
+    "at": "2026-12-08T06:00:00+00:00",
+    "city": "Sydney",
+    "flag": "AU",
+    "kind": "Poster",
+    "pos": "#S700",
+    "room": "Hall 1–4",
+    "when": "Tue 8 Dec, 17:00–20:00",
+    "zone": "Sydney time"
+   }
+  ],
+  "neurips/2026/shadowfptbackdooringfederatedprompttuningviashadowtriggers": [
+   {
+    "at": "2026-12-08T06:00:00+00:00",
+    "city": "Sydney",
+    "flag": "AU",
+    "kind": "Poster",
+    "pos": "#S712",
+    "room": "Hall 1–4",
+    "when": "Tue 8 Dec, 17:00–20:00",
+    "zone": "Sydney time"
+   }
+  ],
+  "neurips/2026/smashprobingspeechrecognitionrobustnessviasemanticallytargetedbitflips": [
+   {
+    "at": "2026-12-11T15:00:00+00:00",
+    "city": "Atlanta",
+    "flag": "US",
+    "kind": "Poster",
+    "pos": "#A414",
+    "room": "Hall C1",
+    "when": "Fri 11 Dec, 10:00–13:00",
+    "zone": "Atlanta time"
+   }
+  ],
+  "neurips/2026/speechtokenizersarevulnerabletransferablesemanticattackandrobusttokenizer": [
+   {
+    "at": "2026-12-08T23:00:00+00:00",
+    "city": "Sydney",
+    "flag": "AU",
+    "kind": "Poster",
+    "pos": "#S2004",
+    "room": "Hall 1–4",
+    "when": "Wed 9 Dec, 10:00–13:00",
+    "zone": "Sydney time"
+   }
+  ],
+  "neurips/2026/stagewiseattentionguidedregionsequencingforadversarialattacksonlargevisionlanguagemodels": [
+   {
+    "at": "2026-12-08T06:00:00+00:00",
+    "city": "Sydney",
+    "flag": "AU",
+    "kind": "Poster",
+    "pos": "#S3918",
+    "room": "Hall 1–4",
+    "when": "Tue 8 Dec, 17:00–20:00",
+    "zone": "Sydney time"
+   }
+  ],
+  "neurips/2026/statisticalestimationofadversarialriskinlargelanguagemodelsunderbestofnsampling": [
+   {
+    "at": "2026-12-11T15:00:00+00:00",
+    "city": "Atlanta",
+    "flag": "US",
+    "kind": "Poster",
+    "pos": "#A1225",
+    "room": "Hall C1",
+    "when": "Fri 11 Dec, 10:00–13:00",
+    "zone": "Atlanta time"
+   }
+  ],
+  "neurips/2026/stealthapartharmtogetherskillcascadingattacksonskillbasedagentsystems": [
+   {
+    "at": "2026-12-08T06:00:00+00:00",
+    "city": "Sydney",
+    "flag": "AU",
+    "kind": "Poster",
+    "pos": "#S4803",
+    "room": "Hall 1–4",
+    "when": "Tue 8 Dec, 17:00–20:00",
+    "zone": "Sydney time"
+   }
+  ],
+  "neurips/2026/stealthyworldmodelmanipulationviadatapoisoning": [
+   {
+    "at": "2026-12-10T21:30:00+00:00",
+    "city": "Atlanta",
+    "flag": "US",
+    "kind": "Poster",
+    "pos": "#A415",
+    "room": "Hall C1",
+    "when": "Thu 10 Dec, 16:30–19:30",
+    "zone": "Atlanta time"
+   }
+  ],
+  "neurips/2026/steeringexternalitiesbenignactivationsteeringunintentionallyincreasesjailbreakriskforlargelanguagemodels": [
+   {
+    "at": "2026-12-07T23:00:00+00:00",
+    "city": "Sydney",
+    "flag": "AU",
+    "kind": "Poster",
+    "pos": "#S513",
+    "room": "Hall 1–4",
+    "when": "Tue 8 Dec, 10:00–13:00",
+    "zone": "Sydney time"
+   }
+  ],
+  "neurips/2026/stresstestingchainofthoughtmonitoringagainstcovertmisalignment": [
+   {
+    "at": "2026-12-07T23:00:00+00:00",
+    "city": "Sydney",
+    "flag": "AU",
+    "kind": "Poster",
+    "pos": "#S516",
+    "room": "Hall 1–4",
+    "when": "Tue 8 Dec, 10:00–13:00",
+    "zone": "Sydney time"
+   }
+  ],
+  "neurips/2026/subliminaltransferofunsafebehaviorsinaiagentdistillation": [
+   {
+    "at": "2026-12-10T21:30:00+00:00",
+    "city": "Atlanta",
+    "flag": "US",
+    "kind": "Poster",
+    "pos": "#A1221",
+    "room": "Hall C1",
+    "when": "Thu 10 Dec, 16:30–19:30",
+    "zone": "Atlanta time"
+   }
+  ],
+  "neurips/2026/surrogatecalibrationfortransferableadversarialattacksagainstblackboxmllms": [
+   {
+    "at": "2026-12-10T06:00:00+00:00",
+    "city": "Sydney",
+    "flag": "AU",
+    "kind": "Poster",
+    "pos": "#S700",
+    "room": "Hall 1–4",
+    "when": "Thu 10 Dec, 17:00–20:00",
+    "zone": "Sydney time"
+   }
+  ],
+  "neurips/2026/syntheticwebbenchmarkinglanguageagentsunderadversarialsearchranking": [
+   {
+    "at": "2026-12-09T15:00:00+00:00",
+    "city": "Atlanta",
+    "flag": "US",
+    "kind": "Poster",
+    "pos": "#A410",
+    "room": "Hall C1",
+    "when": "Wed 9 Dec, 10:00–13:00",
+    "zone": "Atlanta time"
+   }
+  ],
+  "neurips/2026/systematicscalinganalysisofjailbreakattacksinlargelanguagemodels": [
+   {
+    "at": "2026-12-11T15:00:00+00:00",
+    "city": "Atlanta",
+    "flag": "US",
+    "kind": "Poster",
+    "pos": "#A1211",
+    "room": "Hall C1",
+    "when": "Fri 11 Dec, 10:00–13:00",
+    "zone": "Atlanta time"
+   }
+  ],
+  "neurips/2026/tailwagsthemodelgeneralizationandmembershipprivacytradeoffsofsharpnessawareminimization": [
+   {
+    "at": "2026-12-10T15:00:00+00:00",
+    "city": "Atlanta",
+    "flag": "US",
+    "kind": "Poster",
+    "pos": "#A1213",
+    "room": "Hall C1",
+    "when": "Thu 10 Dec, 10:00–13:00",
+    "zone": "Atlanta time"
+   }
+  ],
+  "neurips/2026/temporalgradientinversionforprivatetrajectoryreconstructioninembodiedreinforcementlearning": [
+   {
+    "at": "2026-12-11T21:30:00+00:00",
+    "city": "Atlanta",
+    "flag": "US",
+    "kind": "Poster",
+    "pos": "#A1019",
+    "room": "Hall C1",
+    "when": "Fri 11 Dec, 16:30–19:30",
+    "zone": "Atlanta time"
+   }
+  ],
+  "neurips/2026/thegeometryofalignmentcollapsewhenfinetuningbreakssafety": [
+   {
+    "at": "2026-12-09T23:00:00+00:00",
+    "city": "Sydney",
+    "flag": "AU",
+    "kind": "Poster",
+    "pos": "#S807",
+    "room": "Hall 1–4",
+    "when": "Thu 10 Dec, 10:00–13:00",
+    "zone": "Sydney time"
+   }
+  ],
+  "neurips/2026/theillusionofforgettingrankleakageanditsmitigationinprivacypreservingknowledgeeditingforlargelanguagemodels": [
+   {
+    "at": "2026-12-11T21:30:00+00:00",
+    "city": "Atlanta",
+    "flag": "US",
+    "kind": "Poster",
+    "pos": "#A1011",
+    "room": "Hall C1",
+    "when": "Fri 11 Dec, 16:30–19:30",
+    "zone": "Atlanta time"
+   }
+  ],
+  "neurips/2026/thepiggybackhypothesisofgeneralizationexplainingandmitigatingemergentmisalignment": [
+   {
+    "at": "2026-12-08T23:00:00+00:00",
+    "city": "Sydney",
+    "flag": "AU",
+    "kind": "Poster",
+    "pos": "#S2704",
+    "room": "Hall 1–4",
+    "when": "Wed 9 Dec, 10:00–13:00",
+    "zone": "Sydney time"
+   }
+  ],
+  "neurips/2026/therearelevelstoitredteamingllmswithhierarchicalreinforcementlearning": [
+   {
+    "at": "2026-12-09T21:30:00+00:00",
+    "city": "Atlanta",
+    "flag": "US",
+    "kind": "Poster",
+    "pos": "#A604",
+    "room": "Hall C1",
+    "when": "Wed 9 Dec, 16:30–19:30",
+    "zone": "Atlanta time"
+   }
+  ],
+  "neurips/2026/thewebdoesntsitstilladversarialselfevolvingattacksonsearchagents": [
+   {
+    "at": "2026-12-08T06:00:00+00:00",
+    "city": "Sydney",
+    "flag": "AU",
+    "kind": "Poster",
+    "pos": "#S4508",
+    "room": "Hall 1–4",
+    "when": "Tue 8 Dec, 17:00–20:00",
+    "zone": "Sydney time"
+   }
+  ],
+  "neurips/2026/tracedatafreetextreconstructionattacksagainstapproximateunlearninginllms": [
+   {
+    "at": "2026-12-09T23:00:00+00:00",
+    "city": "Sydney",
+    "flag": "AU",
+    "kind": "Poster",
+    "pos": "#S712",
+    "room": "Hall 1–4",
+    "when": "Thu 10 Dec, 10:00–13:00",
+    "zone": "Sydney time"
+   }
+  ],
+  "neurips/2026/trainfreedatapoisoningattackagainstretrievalaugmenteddiffusionmodels": [
+   {
+    "at": "2026-12-08T23:00:00+00:00",
+    "city": "Sydney",
+    "flag": "AU",
+    "kind": "Poster",
+    "pos": "#S720",
+    "room": "Hall 1–4",
+    "when": "Wed 9 Dec, 10:00–13:00",
+    "zone": "Sydney time"
+   }
+  ],
+  "neurips/2026/understandinganddefendingvlmjailbreaksviajailbreakrelatedrepresentationshift": [
+   {
+    "at": "2026-12-09T06:00:00+00:00",
+    "city": "Sydney",
+    "flag": "AU",
+    "kind": "Poster",
+    "pos": "#S612",
+    "room": "Hall 1–4",
+    "when": "Wed 9 Dec, 17:00–20:00",
+    "zone": "Sydney time"
+   }
+  ],
+  "neurips/2026/voidbackdoorinjectionthroughknowledgevacuityinfederatedunlearning": [
+   {
+    "at": "2026-12-09T15:00:00+00:00",
+    "city": "Atlanta",
+    "flag": "US",
+    "kind": "Poster",
+    "pos": "#A1118",
+    "room": "Hall C1",
+    "when": "Wed 9 Dec, 10:00–13:00",
+    "zone": "Atlanta time"
+   }
+  ],
+  "neurips/2026/voluntaryservitudeweaponizedsafetywarningmechanismsforcontrollingaiagents": [
+   {
+    "at": "2026-12-09T23:00:00+00:00",
+    "city": "Sydney",
+    "flag": "AU",
+    "kind": "Poster",
+    "pos": "#S4811",
+    "room": "Hall 1–4",
+    "when": "Thu 10 Dec, 10:00–13:00",
+    "zone": "Sydney time"
+   }
+  ],
+  "neurips/2026/weirdgeneralizationfromnarrowfinetuningpersonashiftsandinductivebackdoors": [
+   {
+    "at": "2026-12-07T23:00:00+00:00",
+    "city": "Sydney",
+    "flag": "AU",
+    "kind": "Poster",
+    "pos": "#S713",
+    "room": "Hall 1–4",
+    "when": "Tue 8 Dec, 10:00–13:00",
+    "zone": "Sydney time"
+   }
+  ],
+  "neurips/2026/whattoperturbhowtopropagateagraphguidedtransferableattackonvlpmodels": [
+   {
+    "at": "2026-12-07T23:00:00+00:00",
+    "city": "Sydney",
+    "flag": "AU",
+    "kind": "Poster",
+    "pos": "#S3704",
+    "room": "Hall 1–4",
+    "when": "Tue 8 Dec, 10:00–13:00",
+    "zone": "Sydney time"
+   }
+  ],
+  "neurips/2026/whyjailbreakssucceedindiffusionlanguagemodelsanenergylandscapeanalysis": [
+   {
+    "at": "2026-12-08T23:00:00+00:00",
+    "city": "Sydney",
+    "flag": "AU",
+    "kind": "Poster",
+    "pos": "#S619",
+    "room": "Hall 1–4",
+    "when": "Wed 9 Dec, 10:00–13:00",
+    "zone": "Sydney time"
+   }
+  ]
+ }
+}

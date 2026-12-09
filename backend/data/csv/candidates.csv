@@ -1,78 +1,102 @@
 status,pid,name,group,attack_papers,last_author,first_author,first_year,last_year,venues,affiliation,homepage,titles
 "on the roster, below 2 papers",08/1446,Aleksandra Korolova,aleksandra-korolova,1,1,0,2026,2026,NeurIPS 1,,,The Geometry of Alignment Collapse: When Fine-Tuning Breaks Safety
+"on the roster, below 2 papers",95/3707,Alexandre Graell i Amat,alexandre-graell-i-amat,1,1,0,2025,2025,NeurIPS 1,,,Practical Bayes-Optimal Membership Inference Attacks
 "on the roster, below 2 papers",47/1492,Amnon Shashua,amnon-shashua,1,1,0,2024,2024,ICML 1,"Hebrew University of Jerusalem, Israel",http://www.cs.huji.ac.il/~shashua/,Fundamental Limitations of Alignment in Large Language Models
 "on the roster, below 2 papers",147/6281,Amrita Roy Chowdhury,amrita-roy-chowdhury,1,1,0,2025,2025,NeurIPS 1,"University of Michigan, Ann Arbor, MI, USA",https://sites.google.com/wisc.edu/amrita-roy-chowdhury/,What Really is a Member? Discrediting Membership Inference via Poisoning
-"on the roster, below 2 papers",27/4744-12,Ashish Gupta,ashish-gupta,1,1,0,2026,2026,IJCAI 1,,,Can Quantum Federated Learning Withstand Circuit-Level Backdoors?
+"on the roster, below 2 papers",27/4744-12,Ashish Gupta,ashish-gupta,1,1,0,2026,2026,IJCAI 1,"Jaypee University of Engineering and Technology, Guna, India",,Can Quantum Federated Learning Withstand Circuit-Level Backdoors?
 "on the roster, below 2 papers",00/6381-2,Bin Hu,bin-hu,1,1,0,2024,2024,ICML 1,"University of Illinois at Urbana-Champaign, Department of Electrical and Computer Engineering, Coordinated Science Laboratory, Champaign, IL, USA",https://binhu7.github.io/,COLD-Attack: Jailbreaking LLMs with Stealthiness and Controllability
 "on the roster, below 2 papers",b/BBarak,Boaz Barak,boaz-barak,1,1,0,2024,2024,ICML 1,"Harvard University, John A. Paulson School of Engineering and Applied Sciences",http://www.boazbarak.org/,Watermarks in the Sand: Impossibility of Strong Watermarking for Language Models
 "on the roster, below 2 papers",m/ChristopherDManning,Christopher D. Manning,christopher-d-manning,1,1,0,2025,2025,ICLR 1,"Stanford University, Department of Computer Science, USA",http://nlp.stanford.edu/~manning/,h4rm3l: A Language for Composable Jailbreak Attack Synthesis
 "on the roster, below 2 papers",18/2771,Cong Wang,cong-wang,1,1,0,2026,2026,S&P 1,,,ARES: Scalable and Practical Gradient Inversion Attack in Federated Learning Through Activation Recovery
+"on the roster, below 2 papers",r/DanielaRus,Daniela Rus,daniela-rus,1,1,0,2024,2024,ICLR 1,,,Understanding Reconstruction Attacks with the Neural Tangent Kernel and Dataset Distillation
 "on the roster, below 2 papers",85/3079,Debdeep Mukhopadhyay,debdeep-mukhopadhyay,1,1,0,2026,2026,ICML 1,,http://cse.iitkgp.ac.in/~debdeep/,Catch-22: On the Fundamental Tradeoff Between Detectability and Robustness in LLM Watermarking
 "on the roster, below 2 papers",h/DilekZHakkaniTur,Dilek Hakkani-Tur,dilek-hakkani-tur,1,1,0,2026,2026,NeurIPS 1,"University of Illinois Urbana-Champaign, Department of Computer Science, Urbana, IL, USA",https://siebelschool.illinois.edu/about/people/faculty/dilek,Learning to Persuade Exposes How Easily LLMs Abandon Correct Beliefs
-"on the roster, below 2 papers",77/344,Dimitris S. Papailiopoulos,dimitris-s-papailiopoulos,1,1,0,2020,2020,NeurIPS 1,,,"Attack of the Tails: Yes, You Really Can Backdoor Federated Learning"
-"on the roster, below 2 papers",95/7132-1,Ding Li,ding-li,1,1,0,2026,2026,USENIX Security 1,"Peking University, Beijing, China",https://marapapman.github.io/,Connect the Dots: Knowledge Graph-Guided Crawler Attack on Retrieval-Augmented Generation Systems
+"on the roster, below 2 papers",77/344,Dimitris S. Papailiopoulos,dimitris-s-papailiopoulos,1,1,0,2020,2020,NeurIPS 1,University of Wisconsin-Madison,http://papail.io/,"Attack of the Tails: Yes, You Really Can Backdoor Federated Learning"
 "on the roster, below 2 papers",135/7202,Ding Zhao,ding-zhao,1,1,0,2023,2023,ICLR 1,,,On the Robustness of Safe Reinforcement Learning under Observational Perturbations
 "on the roster, below 2 papers",54/8401,Emanuele Rodolà,emanuele-rodola,1,1,0,2026,2026,ICLR 1,,https://openreview.net/profile?id=~Emanuele_Rodol%C3%A01,Language Models are Injective and Hence Invertible
 "on the roster, below 2 papers",17/4005,Fuji Ren,fuji-ren,1,1,0,2026,2026,ACL 1,,,Beyond Explicit Refusals: Soft-Failure Attacks on Retrieval-Augmented Generation
+"on the roster, below 2 papers",69/3216,Gjergji Kasneci,gjergji-kasneci,1,1,0,2023,2023,NeurIPS 1,,,Gaussian Membership Inference Privacy
 "on the roster, below 2 papers",233/7234,Guolong Zheng,guolong-zheng,1,1,0,2026,2026,AAAI 1,,,Enhanced Privacy Leakage from Noise-Perturbed Gradients via Gradient-Guided Conditional Diffusion Models
 "on the roster, below 2 papers",00/6232,Guy N. Rothblum,guy-n-rothblum,1,1,0,2026,2026,ICLR 1,,https://guyrothblum.wordpress.com/,On the Impossibility of Separating Intelligence from Judgment: The Computational Intractability of Filtering for AI Alignment
-"on the roster, below 2 papers",90/3951,Haixu Tang,haixu-tang,1,1,0,2024,2024,CCS 1,,,The Janus Interface: How Fine-Tuning in Large Language Models Amplifies the Privacy Risks
 "on the roster, below 2 papers",194/1601,Hanjie Chen,hanjie-chen,1,1,0,2026,2026,ICML 1,,,When Embedding-Based Defenses Fail: Rethinking Safety in LLM-Based Multi-Agent Systems
+"on the roster, below 2 papers",19/2115,Hervé Jégou,herve-jegou,1,1,0,2019,2019,ICML 1,,,White-box vs Black-box: Bayes Optimal Strategies for Membership Inference
+"on the roster, below 2 papers",172/0921,Itay Safran,itay-safran,1,1,0,2026,2026,ICLR 1,,,"No Prior, No Leakage: Revisiting Reconstruction Attacks in Trained Neural Networks"
 "on the roster, below 2 papers",87/1262,Ivan Tyukin,ivan-tyukin,1,1,0,2024,2024,NeurIPS 1,,,Stealth edits to large language models
 "on the roster, below 2 papers",01/2537,Jin Liu,jin-liu,1,1,0,2024,2024,ICLR 1,,,Constructing Adversarial Examples for Vertical Federated Learning: Optimal Client Corruption through Multi-Armed Bandit
 "on the roster, below 2 papers",155/8025,Karen Ullrich,karen-ullrich,1,1,0,2024,2024,NeurIPS 1,"Meta, Menlo Park, USA",,Mission Impossible: A Statistical Perspective on Jailbreaking LLMs
+"on the roster, below 2 papers",29/11439,Kok-Seng Wong,kok-seng-wong,1,1,0,2023,2023,NeurIPS 1,,,IBA: Towards Irreversible Backdoor Attacks in Federated Learning
 "on the roster, below 2 papers",10/1993,Kwok-Yan Lam,kwok-yan-lam,1,1,0,2025,2025,USENIX Security 1,Nanyang Technological University,https://personal.ntu.edu.sg/kwokyan.lam,PAPILLON: Efficient and Stealthy Fuzz Testing-Powered Jailbreaks for LLMs
 "on the roster, below 2 papers",03/5597,Lap-Pui Chau,lap-pui-chau,1,1,0,2025,2025,NeurIPS 1,"Hong Kong Polytechnic University, Hong Kong SAR, China",https://www.eie.polyu.edu.hk/~lpchau/,Semantic Representation Attack against Aligned Large Language Models
+"on the roster, below 2 papers",13/3957-1,Lin Tan,lin-tan,1,1,0,2023,2023,AAAI 1,,,DisGUIDE: Disagreement-Guided Data-Free Model Extraction
+"on the roster, below 2 papers",203/7256,Luc Rocher,luc-rocher,1,1,0,2024,2024,USENIX Security 1,,,A Linear Reconstruction Approach for Attribute Inference Attacks against Synthetic Data
 "on the roster, below 2 papers",29/10735,Manohar Kaul,manohar-kaul,1,1,0,2025,2025,ICLR 1,"IIT Hyderabad, India",http://www.iith.ac.in/~mkaul/,Efficient Jailbreak Attack sequences on Large Language Models via Multi-Armed Bandit-based Context switching
 "on the roster, below 2 papers",f/MassimoFranceschetti,Massimo Franceschetti,massimo-franceschetti,1,1,0,2022,2022,IJCAI 1,"University of California, San Diego, USA",http://circuit.ucsd.edu/~massimo/,Understanding the Limits of Poisoning Attacks in Episodic Reinforcement Learning
-"on the roster, below 2 papers",08/5840-1,Michael Moeller,michael-moeller,1,1,0,2020,2020,NeurIPS 1,,,Inverting Gradients - How easy is it to break privacy in federated learning?
+"on the roster, below 2 papers",21/8577,Maziar Sanjabi,maziar-sanjabi,1,1,0,2023,2023,ICML 1,,,Analyzing Privacy Leakage in Machine Learning via Multiple Hypothesis Testing: A Lesson From Fano
+"on the roster, below 2 papers",06/1661,Melissa Chase,melissa-chase,1,1,0,2022,2022,S&P 1,,,Property Inference from Poisoning
+"on the roster, below 2 papers",08/5840-1,Michael Moeller,michael-moeller,1,1,0,2020,2020,NeurIPS 1,"University of Siegen, Germany",https://sites.google.com/site/michaelmoellermath/,Inverting Gradients - How easy is it to break privacy in federated learning?
 "on the roster, below 2 papers",216/6341-1,Mingyuan Wang,mingyuan-wang,1,1,0,2026,2026,USENIX Security 1,"University of California Berkeley, CA, USA",https://sites.google.com/view/mingyuan-wang,Bypassing Prompt Guards in Production with Controlled-Release Prompting
 "on the roster, below 2 papers",32/5243,Mohit Bansal,mohit-bansal,1,1,0,2024,2024,ICLR 1,,,Can Sensitive Information Be Deleted From LLMs? Objectives for Defending Against Extraction Attacks
+"on the roster, below 2 papers",t/MosheTennenholtz,Moshe Tennenholtz,moshe-tennenholtz,1,1,0,2022,2022,EC 1,"Technion - Israel Institute of Technology, Haifa, Israel",http://iew3.technion.ac.il/Home/Users/Moshet.phtml,Long-term Data Sharing under Exclusivity Attacks
 "on the roster, below 2 papers",63/4711,My T. Thai,my-t-thai,1,1,0,2025,2025,ICML 1,"University of Florida, Gainesville, Florida, USA",,Theoretically Unmasking Inference Attacks Against LDP-Protected Clients in Federated Vision Models
+"on the roster, below 2 papers",99/1572,Olivier Cappé,olivier-cappe,1,1,0,2026,2026,NeurIPS 1,,,Assessing Per-Sample Membership Inference Vulnerability without Retraining
 "on the roster, below 2 papers",314/5758,Oscar Villemaud,oscar-villemaud,1,1,0,2022,2022,ICML 1,,,An Equivalence Between Data Poisoning and Byzantine Gradient Attacks
 "on the roster, below 2 papers",46/11107,Philip S. Thomas,philip-s-thomas,1,1,0,2020,2020,NeurIPS 1,"University of Massachusetts Amherst, Department of Computer Science",http://psthomas.com/,Security Analysis of Safe and Seldonian Reinforcement Learning Algorithms
+"on the roster, below 2 papers",32/2804,Richard G. Baraniuk,richard-g-baraniuk,1,1,0,2022,2022,NeurIPS 1,,,Parameters or Privacy: A Provable Tradeoff Between Overparameterization and Membership Inference
 "on the roster, below 2 papers",63/2499,Sen Su,sen-su,1,1,0,2024,2024,AAAI 1,,,Quantifying and Analyzing Entity-Level Memorization in Large Language Models
 "on the roster, below 2 papers",158/4797,Shiyu Liang,shiyu-liang,1,1,0,2026,2026,ICML 1,,,RLCracker: Evaluating the Worst-Case Vulnerability of LLM Watermarks with Adaptive RL Attacks
+"on the roster, below 2 papers",146/8180,Songbai Yan,songbai-yan,1,1,0,2020,2020,USENIX Security 1,,,Exploring Connections Between Active Learning and Model Extraction
+"on the roster, below 2 papers",40/11481,Thibaut Vidal,thibaut-vidal,1,1,0,2025,2025,NeurIPS 1,,,From Counterfactuals to Trees: Competitive Analysis of Model Extraction Attacks
 "on the roster, below 2 papers",55/2269,Truyen Tran,truyen-tran,1,1,0,2026,2026,NeurIPS 1,"Deakin University, Center for Pattern Recognition and Data Analyticss (PRaDA), Geelong, Australia",http://www.deakin.edu.au/about-deakin/people/truyen-tran,Why Jailbreaks Succeed in Diffusion Language Models: An Energy Landscape Analysis
-"on the roster, below 2 papers",179/2245,Varun Chandrasekaran,varun-chandrasekaran,1,1,0,2024,2024,ACL 1,,,Bypassing LLM Watermarks with Color-Aware Substitutions
+"on the roster, below 2 papers",57/5595,Wanchun Dou,wanchun-dou,1,1,0,2026,2026,AAAI 1,,,Reference Recommendation Based Membership Inference Attack Against Hybrid-Based Recommender Systems
 "on the roster, below 2 papers",94/4314,Wenting Zheng,wenting-zheng,1,1,0,2023,2023,S&P 1,,,ADI: Adversarial Dominating Inputs in Vertical Federated Learning Systems
+"on the roster, below 2 papers",93/310,Xiaodan Zhu,xiaodan-zhu,1,1,0,2025,2025,NeurIPS 1,"Queen's University, Kingston, Canada",https://openreview.net/profile?id=~Xiaodan_Zhu1,On the Robustness of Verbal Confidence of LLMs in Adversarial Attacks
 "on the roster, below 2 papers",37/1971-1,Xu Sun,xu-sun,1,1,0,2024,2024,NeurIPS 1,"Peking University, School of EECS, MOE Key Lab of Computational Linguistics, China",https://xusun26.github.io/,Watch Out for Your Agents! Investigating Backdoor Threats to LLM-Based Agents
 "on the roster, below 2 papers",51/8761,Xueru Zhang,xueru-zhang,1,1,0,2025,2025,ICML 1,,,Self-Consuming Generative Models with Adversarially Curated Data
 "on the roster, below 2 papers",232/1765,Yossi Gandelsman,yossi-gandelsman,1,1,0,2026,2026,ACL 1,,,In-Context Representation Hijacking
 "on the roster, below 2 papers",m/YMatsuo,Yutaka Matsuo,yutaka-matsuo,1,1,0,2026,2026,ACL 1,,http://ymatsuo.com/top_eng.htm,Understanding Emergent Misalignment via Feature Superposition Geometry
 "on the roster, below 2 papers",55/11040,Zhemin Yang,zhemin-yang,1,1,0,2022,2022,USENIX Security 1,,,Exploring the Security Boundary of Data Reconstruction via Neuron Exclusivity Analysis
-"on the roster, below 2 papers",s/ZhendongSu,Zhendong Su,zhendong-su,1,1,0,2025,2025,CCS 1,"ETH Zurich, Switzerland",https://people.inf.ethz.ch/suz/,Differentiation-Based Extraction of Proprietary Data from Fine-Tuned LLMs
 "on the roster, below 2 papers",83/2535-2,Zheng Xu,zheng-xu,1,1,0,2024,2024,EMNLP 1,Google Research,https://research.google/people/106689/,User Inference Attacks on Large Language Models
+"on the roster, below 2 papers",z/ZhiHuaZhou,Zhi-Hua Zhou,zhi-hua-zhou,1,1,0,2026,2026,ICML 1,,,A Statistical Framework for Analyzing Specification Resistance to Learnware-Inversion Risks
+"on the roster, below 2 papers",306/7950,Aadyaa Maddi,reza-shokri,1,0,0,2022,2022,CCS 1,,,Enhanced Membership Inference Attacks against Machine Learning Models
 "on the roster, below 2 papers",397/0145,Aakar Mathur,ashish-gupta,1,0,1,2026,2026,IJCAI 1,,,Can Quantum Federated Learning Withstand Circuit-Level Backdoors?
-"on the roster, below 2 papers",04/5072,Adam D. Smith,jamie-hayes,1,0,0,2026,2026,ICLR 1,,,Black-Box Privacy Attacks on Shared Representations in Multitask Learning
+"on the roster, below 2 papers",04/5072,Adam D. Smith,jamie-hayes,1,0,0,2026,2026,ICLR 1,"Boston University, Department of Computer Science, Boston, MA, USA",https://cs-people.bu.edu/ads22/,Black-Box Privacy Attacks on Shared Representations in Multitask Learning
 "on the roster, below 2 papers",58/10355,Aditya Ramesh,manohar-kaul,1,0,1,2025,2025,ICLR 1,,,Efficient Jailbreak Attack sequences on Large Language Models via Multi-Armed Bandit-based Context switching
 "on the roster, below 2 papers",372/4816,Aditya Saibewar,manohar-kaul,1,0,0,2025,2025,ICLR 1,,,Efficient Jailbreak Attack sequences on Large Language Models via Multi-Armed Bandit-based Context switching
 "on the roster, below 2 papers",319/4775,Adrià Romero-López,adria-romero-lopez,1,0,0,2025,2025,ICML 1,,,Gandalf the Red: Adaptive Security for LLMs
 "on the roster, below 2 papers",158/4873,Alan Y. Commike,alan-y-commike,1,0,0,2025,2025,ICML 1,,,Gandalf the Red: Adaptive Security for LLMs
+"on the roster, below 2 papers",140/7404,Alexander Amini,daniela-rus,1,0,0,2024,2024,ICLR 1,,,Understanding Reconstruction Attacks with the Neural Tangent Kernel and Dataset Distillation
 "on the roster, below 2 papers",154/6767,Alexander Bastounis,ivan-tyukin,1,0,0,2024,2024,NeurIPS 1,,,Stealth edits to large language models
 "on the roster, below 2 papers",45/3050,Alexander N. Gorban,ivan-tyukin,1,0,0,2024,2024,NeurIPS 1,"University of Leicester, Department of Mathematics, UK",http://www.math.le.ac.uk/people/ag153/homepage/,Stealth edits to large language models
 "on the roster, below 2 papers",210/2360,Alistair Letcher,jakob-nicolaus-foerster,1,0,0,2023,2023,ICML 1,,,Adversarial Cheap Talk
 "on the roster, below 2 papers",269/9425,Alkis Kalavasis,manolis-zampetakis,1,0,1,2024,2024,NeurIPS 1,,,Injecting Undetectable Backdoors in Obfuscated Neural Networks and Language Models
 "on the roster, below 2 papers",261/9027,Amin Rakhsha,adish-singla,1,0,1,2020,2020,ICML 1,,,Policy Teaching via Environment Poisoning: Training-time Adversarial Attacks against Reinforcement Learning
+"on the roster, below 2 papers",409/8330,Amir Dizche,yang-zhang,1,0,0,2026,2026,ICLR 1,,,SMOTE and Mirrors: Exposing Privacy Leakage from Synthetic Minority Oversampling
 "on the roster, below 2 papers",351/5308,Ananjan Nandi,christopher-d-manning,1,0,0,2025,2025,ICLR 1,,,h4rm3l: A Language for Composable Jailbreak Attack Synthesis
+"on the roster, below 2 papers",249/4580,Andrea Agiollo,rajiv-khanna,1,0,0,2026,2026,ICLR 1,,,Membership Privacy Risks of Sharpness Aware Minimization
+"on the roster, below 2 papers",218/6805,Andrea Gadotti,luc-rocher,1,0,0,2024,2024,USENIX Security 1,,,A Linear Reconstruction Approach for Attribute Inference Attacks against Synthetic Data
 "on the roster, below 2 papers",179/7048,Andrea Santilli,emanuele-rodola,1,0,0,2026,2026,ICLR 1,,,Language Models are Injective and Hence Invertible
 "on the roster, below 2 papers",397/5868,Andreas Signer,andreas-signer,1,0,0,2025,2025,ICML 1,,,Gandalf the Red: Adaptive Security for LLMs
 "on the roster, below 2 papers",329/6763,Andy Arditi,owain-evans,1,0,1,2024,2024,NeurIPS 1,,,Refusal in Language Models Is Mediated by a Single Direction
 "on the roster, below 2 papers",143/9193,Anna Goldie,christopher-d-manning,1,0,0,2025,2025,ICLR 1,,,h4rm3l: A Language for Composable Jailbreak Attack Synthesis
 "on the roster, below 2 papers",223/0184,Anshuka Rangi,massimo-franceschetti,1,0,1,2022,2022,IJCAI 1,,,Understanding the Limits of Poisoning Attacks in Episodic Reinforcement Learning
+"on the roster, below 2 papers",158/7501-2,Aobo Chen,kui-ren,1,0,0,2025,2025,ICCV 1,,,Membership Inference Attacks With False Discovery Rate Control
 "on the roster, below 2 papers",191/8334,Aounon Kumar,soheil-feizi,1,0,0,2024,2024,ICLR 1,,,Robustness of AI-Image Detectors: Fundamental Limits and Practical Attacks
 "on the roster, below 2 papers",254/2082,Argyris Oikonomou,manolis-zampetakis,1,0,0,2024,2024,NeurIPS 1,,,Injecting Undetectable Backdoors in Obfuscated Neural Networks and Language Models
 "on the roster, below 2 papers",249/9334,Avi Schwarzschild,j-zico-kolter,1,0,1,2024,2024,NeurIPS 1,,https://openreview.net/profile?id=~Avi_Schwarzschild1,Rethinking LLM Memorization through the Lens of Adversarial Compression
+"on the roster, below 2 papers",399/9206,Awa Khouna,thibaut-vidal,1,0,1,2025,2025,NeurIPS 1,,,From Counterfactuals to Trees: Competitive Analysis of Model Extraction Attacks
 "on the roster, below 2 papers",192/1863,Benjamin Eysenbach,stephen-marcus-mcaleer,1,0,0,2024,2024,ICLR 1,,,Game-Theoretic Robust Reinforcement Learning Handles Temporally-Coupled Perturbations
 "on the roster, below 2 papers",241/9410,Benjamin L. Edelman,boaz-barak,1,0,0,2024,2024,ICML 1,"Harvard University, Cambridge, MA, USA",https://openreview.net/profile?id=~Benjamin_L._Edelman1,Watermarks in the Sand: Impossibility of Strong Watermarking for Language Models
+"on the roster, below 2 papers",184/0279,Blake Mason,richard-g-baraniuk,1,0,0,2022,2022,NeurIPS 1,,,Parameters or Privacy: A Provable Tradeoff Between Overparameterization and Membership Inference
 "on the roster, below 2 papers",m/BradleyMalin,Bradley A. Malin,amrita-roy-chowdhury,1,0,0,2025,2025,NeurIPS 1,"Vanderbilt University, School of Medicine, Nashville, TN, USA",http://hiplab.mc.vanderbilt.edu/people/malin/,What Really is a Member? Discrediting Membership Inference via Poisoning
 "on the roster, below 2 papers",26/3347,Brian M. Sadler,furong-huang,1,0,0,2025,2025,IROS 1,,,On the Vulnerability of LLM/VLM-Controlled Robotics
 "on the roster, below 2 papers",361/1937,Cathy Yuanchen Li,ben-y-zhao,1,0,0,2024,2024,CCS 1,,,Understanding Implosion in Text-to-Image Generative Models
 "on the roster, below 2 papers",355/5385,Chaomeng Chen,sen-su,1,0,0,2024,2024,AAAI 1,,,Quantifying and Analyzing Entity-Level Memorization in Large Language Models
 "on the roster, below 2 papers",65/11007,Chen Hou,guolong-zheng,1,0,0,2026,2026,AAAI 1,,,Enhanced Privacy Leakage from Noise-Perturbed Gradients via Gradient-Guided Conditional Diffusion Models
 "on the roster, below 2 papers",336/6695,Chenlu Zhan,yongfeng-zhang,1,0,0,2025,2025,ICLR 1,,,Agent Security Bench (ASB): Formalizing and Benchmarking Attacks and Defenses in LLM-based Agents
+"on the roster, below 2 papers",07/5723-3,Chenxu Zhao,kui-ren,1,0,1,2025,2025,ICCV 1,,,Membership Inference Attacks With False Discovery Rate Control
 "on the roster, below 2 papers",77/9579,Chris Lu,jakob-nicolaus-foerster,1,0,1,2023,2023,ICML 1,"University of Oxford, UK",https://chrislu.page,Adversarial Cheap Talk
 "on the roster, below 2 papers",256/9913,Clément Berenfeld,aurelien-bellet,1,0,0,2026,2026,NeurIPS 1,,,Causal Evaluation of Membership Inference Attacks
+"on the roster, below 2 papers",s/CordeliaSchmid,Cordelia Schmid,herve-jegou,1,0,0,2019,2019,ICML 1,,,White-box vs Black-box: Bayes Optimal Strategies for Membership Inference
 "on the roster, below 2 papers",397/4871,Damián Pascual-Ortiz,damian-pascual-ortiz,1,0,0,2025,2025,ICML 1,,,Gandalf the Red: Adaptive Security for LLMs
 "on the roster, below 2 papers",31/985,Dan Jurafsky,christopher-d-manning,1,0,0,2025,2025,ICLR 1,"Stanford University, USA",http://www.stanford.edu/~jurafsky/,h4rm3l: A Language for Composable Jailbreak Attack Synthesis
 "on the roster, below 2 papers",397/5428,Daniel Timbrell,daniel-timbrell,1,0,0,2025,2025,ICML 1,,,Gandalf the Red: Adaptive Security for LLMs
@@ -84,40 +108,51 @@ status,pid,name,group,attack_papers,last_author,first_author,first_year,last_yea
 "on the roster, below 2 papers",248/8198,Dingfan Chen,mario-fritz,1,0,1,2020,2020,CCS 1,,,GAN-Leaks: A Taxonomy of Membership Inference Attacks against Generative Models
 "on the roster, below 2 papers",322/1085,Donato Crisostomi,emanuele-rodola,1,0,0,2026,2026,ICLR 1,,,Language Models are Injective and Hence Invertible
 "on the roster, below 2 papers",344/3929,Duygu Nur Yaldiz,peter-kairouz,1,0,0,2026,2026,ICML 1,,,Hair-Trigger Alignment:  Black-Box Evaluation Cannot Guarantee Post-Update Alignment
+"on the roster, below 2 papers",359/5798,Dzung Pham,amir-houmansadr,1,0,1,2025,2025,NDSS 1,"University of Massachusetts Amherst, MA, USA",https://dzungvpham.github.io/,RAIFLE: Reconstruction Attacks on Interaction-based Federated Learning with Adversarial Data Manipulation
 "on the roster, below 2 papers",183/8430,Eleni Triantafillou,peter-kairouz,1,0,0,2026,2026,ICML 1,,,Hair-Trigger Alignment:  Black-Box Evaluation Cannot Guarantee Post-Update Alignment
 "on the roster, below 2 papers",332/1546,Emre Can Acikgoz,dilek-hakkani-tur,1,0,0,2026,2026,NeurIPS 1,,,Learning to Persuade Exposes How Easily LLMs Abandon Correct Beliefs
 "on the roster, below 2 papers",241/4354,Eric Winsor,yarin-gal,1,0,0,2025,2025,NeurIPS 1,,,Fundamental Limitations in Pointwise Defences of LLM Finetuning APIs
+"on the roster, below 2 papers",48/9365,Esha Ghosh,melissa-chase,1,0,0,2022,2022,S&P 1,,,Property Inference from Poisoning
+"on the roster, below 2 papers",367/0931,Euodia Dodd,yves-alexandre-de-montjoye,1,0,1,2026,2026,NeurIPS 1,,,Estimating Model-Level Membership Inference Vulnerability Without Reference Models
 "on the roster, below 2 papers",299/2017,Fangxu Yu,bin-hu,1,0,0,2024,2024,ICML 1,,,COLD-Attack: Jailbreaking LLMs with Stealthiness and Controllability
 "on the roster, below 2 papers",122/8815-1,Federico Bianchi,christopher-d-manning,1,0,0,2025,2025,ICLR 1,"Stanford University, Stanford, CA, USA",https://federicobianchi.io/,h4rm3l: A Language for Composable Jailbreak Attack Synthesis
 "on the roster, below 2 papers",240/9345,Frauke Kreuter,guy-n-rothblum,1,0,0,2026,2026,ICLR 1,"University of Maryland, VA, USA",,On the Impossibility of Separating Intelligence from Judgment: The Computational Intractability of Filtering for AI Alignment
 "on the roster, below 2 papers",276/0603,Fuxiao Liu,furong-huang,1,0,0,2025,2025,IROS 1,,,On the Vulnerability of LLM/VLM-Controlled Robotics
 "on the roster, below 2 papers",150/2695,Gabriel Poesia,christopher-d-manning,1,0,0,2025,2025,ICLR 1,,,h4rm3l: A Language for Composable Jailbreak Attack Synthesis
 "on the roster, below 2 papers",420/0196,Giorgos Nikolaou,emanuele-rodola,1,0,1,2026,2026,ICLR 1,,,Language Models are Injective and Hence Invertible
+"on the roster, below 2 papers",160/9382,Giovanni Cherubin,jamie-hayes,1,0,0,2022,2022,S&P 1,,,Reconstructing Training Data with Informed Adversaries
 "on the roster, below 2 papers",24/4469,Gokhan Tur,dilek-hakkani-tur,1,0,0,2026,2026,NeurIPS 1,"University of Illinois Urbana-Champaign, School of Computing and Data Science, Urbana, IL, USA",https://siebelschool.illinois.edu/about/people/faculty/gokhan,Learning to Persuade Exposes How Easily LLMs Abandon Correct Beliefs
 "on the roster, below 2 papers",133/1771,Goran Radanovic,adish-singla,1,0,0,2020,2020,ICML 1,"Max Planck Institute for Software Systems, Saarbrücken, Germany",https://openreview.net/profile?id=~Goran_Radanovic1,Policy Teaching via Environment Poisoning: Training-time Adversarial Attacks against Reinforcement Learning
 "on the roster, below 2 papers",359/6674,Gouki Minegishi,yutaka-matsuo,1,0,1,2026,2026,ACL 1,,,Understanding Emergent Misalignment via Feature Superposition Geometry
 "on the roster, below 2 papers",198/1199,Greg Gluch,guy-n-rothblum,1,0,0,2026,2026,ICLR 1,,,On the Impossibility of Separating Intelligence from Judgment: The Computational Intractability of Filtering for AI Alignment
 "on the roster, below 2 papers",254/1885,Grigoris Velegkas,manolis-zampetakis,1,0,0,2024,2024,NeurIPS 1,,,Injecting Undetectable Backdoors in Obfuscated Neural Networks and Language Models
 "on the roster, below 2 papers",178/7288,Guangtao Zheng,hanjie-chen,1,0,0,2026,2026,ICML 1,,,When Embedding-Based Defenses Fail: Rethinking Safety in LLM-Based Multi-Agent Systems
+"on the roster, below 2 papers",274/1306,Guanhua Fang,zhan-qin,1,0,0,2024,2024,NeurIPS 1,,,On provable privacy vulnerabilities of graph representations
+"on the roster, below 2 papers",390/0445,Guy Smorodinsky,itay-safran,1,0,0,2026,2026,ICLR 1,,,"No Prior, No Leakage: Revisiting Reconstruction Attacks in Trained Neural Networks"
 "on the roster, below 2 papers",04/1895,Haifeng Xu,massimo-franceschetti,1,0,0,2022,2022,IJCAI 1,,,Understanding the Limits of Poisoning Attacks in Episodic Reinforcement Learning
+"on the roster, below 2 papers",200/8450,Hamid Javadi,richard-g-baraniuk,1,0,0,2022,2022,NeurIPS 1,,,Parameters or Privacy: A Provable Tradeoff Between Overparameterization and Membership Inference
 "on the roster, below 2 papers",390/5194,Hanbo Huang,shiyu-liang,1,0,1,2026,2026,ICML 1,,,RLCracker: Evaluating the Worst-Case Vulnerability of LLM Watermarks with Adaptive RL Attacks
 "on the roster, below 2 papers",262/0583,Hannah Dröge,michael-moeller,1,0,0,2020,2020,NeurIPS 1,,,Inverting Gradients - How easy is it to break privacy in federated learning?
 "on the roster, below 2 papers",285/4608,Hanrong Zhang,yongfeng-zhang,1,0,1,2025,2025,ICLR 1,,,Agent Security Bench (ASB): Formalizing and Benchmarking Attacks and Defenses in LLM-based Agents
+"on the roster, below 2 papers",396/6267,Hao-Yi Lei,zhi-hua-zhou,1,0,1,2026,2026,ICML 1,,,A Statistical Framework for Analyzing Specification Resistance to Learnware-Inversion Risks
 "on the roster, below 2 papers",82/5517,Haonan Wang,michael-shieh,1,0,1,2024,2024,ICML 1,,,"The Stronger the Diffusion Model, the Easier the Backdoor: Data Poisoning to Induce Copyright BreachesWithout Adjusting Finetuning Pipeline"
 "on the roster, below 2 papers",402/2501,Haoyang Hong,huazheng-wang,1,0,0,2026,2026,ICML 1,,,When Can You Poison Rewards? A Tight Characterization of Reward Poisoning in Linear MDPs
 "on the roster, below 2 papers",156/0909,Haoyu Zhao,huazheng-wang,1,0,0,2026,2026,ICML 1,,,When Can You Poison Rewards? A Tight Characterization of Reward Poisoning in Linear MDPs
 "on the roster, below 2 papers",207/7622,Harit Vishwakarma,dimitris-s-papailiopoulos,1,0,0,2020,2020,NeurIPS 1,,,"Attack of the Tails: Yes, You Really Can Backdoor Federated Learning"
 "on the roster, below 2 papers",262/0430,Hartmut Bauermeister,michael-moeller,1,0,0,2020,2020,NeurIPS 1,,,Inverting Gradients - How easy is it to break privacy in federated learning?
 "on the roster, below 2 papers",241/9384,Henger Li,zizhan-zheng,1,0,1,2022,2022,NeurIPS 1,,,Learning to Attack Federated Learning: A Model-based Reinforcement Learning Attack Framework
+"on the roster, below 2 papers",243/7002,Hengzhi Pei,dawn-song,1,0,0,2020,2020,CVPR 1,,,The Secret Revealer: Generative Model-Inversion Attacks Against Deep Neural Networks
+"on the roster, below 2 papers",343/5504,Hibiki Ito,antti-honkela,1,0,0,2025,2025,NeurIPS 1,,,Impact of Dataset Properties on Membership Inference Vulnerability of Deep Transfer Learning
 "on the roster, below 2 papers",267/2065,Hiroki Furuta,yutaka-matsuo,1,0,0,2026,2026,ACL 1,,,Understanding Emergent Misalignment via Feature Superposition Geometry
-"on the roster, below 2 papers",52/4150-1,Hong Chen,guolong-zheng,1,0,0,2026,2026,AAAI 1,,,Enhanced Privacy Leakage from Noise-Perturbed Gradients via Gradient-Guided Conditional Diffusion Models
 "on the roster, below 2 papers",13/5641-1,Hongwei Wang,yongfeng-zhang,1,0,0,2025,2025,ICLR 1,"Zhejiang University, ZJU-UIUC Institute, Hangzhou, China",https://person.zju.edu.cn/en/hwang,Agent Security Bench (ASB): Formalizing and Benchmarking Attacks and Defenses in LLM-based Agents
-"on the roster, below 2 papers",15/832-1,Hongyi Wang,dimitris-s-papailiopoulos,1,0,1,2020,2020,NeurIPS 1,,,"Attack of the Tails: Yes, You Really Can Backdoor Federated Learning"
-"on the roster, below 2 papers",23/1797,Huan Zhang,bin-hu,1,0,0,2024,2024,ICML 1,,,COLD-Attack: Jailbreaking LLMs with Stealthiness and Controllability
+"on the roster, below 2 papers",15/832-1,Hongyi Wang,dimitris-s-papailiopoulos,1,0,1,2020,2020,NeurIPS 1,"Carnegie Mellon University, Machine Learning Department, Pittsburgh, PA, USA",https://hwang595.github.io/,"Attack of the Tails: Yes, You Really Can Backdoor Federated Learning"
+"on the roster, below 2 papers",163/1941,Hung Viet Pham,lin-tan,1,0,0,2023,2023,AAAI 1,,,DisGUIDE: Disagreement-Guided Data-Free Model Extraction
 "on the roster, below 2 papers",180/7263,Ilya Grishchenko,lei-li,1,0,0,2024,2024,NeurIPS 1,"CISPA Helmholtz Center for Information Security, Saarbrücken, Germany",https://cispa.de/en/people/grishchenko,Invisible Image Watermarks Are Provably Removable Using Generative AI
+"on the roster, below 2 papers",136/5992,Irene Giacomelli,songbai-yan,1,0,0,2020,2020,USENIX Security 1,,,Exploring Connections Between Active Learning and Model Extraction
 "on the roster, below 2 papers",362/2231,Jakub Podolak,jakub-podolak,1,0,0,2025,2025,ICML 1,,,Gandalf the Red: Adaptive Security for LLMs
-"on the roster, below 2 papers",267/5486,Jan Dubiński,owain-evans,1,0,1,2025,2025,CVPR 1,,,CDI: Copyrighted Data Identification in Diffusion Models
+"on the roster, below 2 papers",98/6766,Jamal Atif,olivier-cappe,1,0,0,2026,2026,NeurIPS 1,,,Assessing Per-Sample Membership Inference Vulnerability without Retraining
 "on the roster, below 2 papers",397/5666,Janet Darling,janet-darling,1,0,0,2025,2025,ICML 1,,,Gandalf the Red: Adaptive Security for LLMs
+"on the roster, below 2 papers",147/7733-1,Jasper Tan,richard-g-baraniuk,1,0,1,2022,2022,NeurIPS 1,,,Parameters or Privacy: A Provable Tradeoff Between Overparameterization and Membership Inference
 "on the roster, below 2 papers",253/4040-2,Jiahui Gao,lingpeng-kong,1,0,0,2025,2025,ICLR 1,"University of Hong Kong, Hong Kong",,Jailbreaking as a Reward Misspecification Problem
 "on the roster, below 2 papers",179/0957,Jiaming Zhu,zhemin-yang,1,0,0,2022,2022,USENIX Security 1,,,Exploring the Security Boundary of Data Reconstruction via Neuron Exclusivity Analysis
 "on the roster, below 2 papers",216/8487,Jianhong Pan,lap-pui-chau,1,0,0,2025,2025,NeurIPS 1,,,Semantic Representation Attack against Aligned Large Language Models
@@ -125,6 +160,8 @@ status,pid,name,group,attack_papers,last_author,first_author,first_year,last_yea
 "on the roster, below 2 papers",332/0873,Jiawei Lian,lap-pui-chau,1,0,1,2025,2025,NeurIPS 1,,,Semantic Representation Attack against Aligned Large Language Models
 "on the roster, below 2 papers",207/4184-6,Jiawen Deng,fuji-ren,1,0,0,2026,2026,ACL 1,"University of Electronic Science and Technology of China, Chengdu, Sichuan, China",,Beyond Explicit Refusals: Soft-Failure Attacks on Retrieval-Augmented Generation
 "on the roster, below 2 papers",193/9909,Jiayang Meng,guolong-zheng,1,0,1,2026,2026,AAAI 1,,,Enhanced Privacy Leakage from Noise-Perturbed Gradients via Gradient-Guided Conditional Diffusion Models
+"on the roster, below 2 papers",122/1112-1,Jiayuan Ye,reza-shokri,1,0,1,2022,2022,CCS 1,,,Enhanced Membership Inference Attacks against Machine Learning Models
+"on the roster, below 2 papers",16/7565-3,Jie Fu,yuan-hong,1,0,0,2025,2025,USENIX Security 1,,,Rectifying Privacy and Efficacy Measurements in Machine Unlearning: A New Inference Attack Perspective
 "on the roster, below 2 papers",03/2134-47,Jie Liu,yu-qiao,1,0,0,2024,2024,ACL 1,"Chinese University of Hong Kong, CUHK, MMLab, Hong Kong",,Emulated Disalignment: Safety Alignment for Large Language Models May Backfire!
 "on the roster, below 2 papers",81/7419-1,Jie Tan,ding-zhao,1,0,0,2023,2023,ICLR 1,"Google DeepMind, Mountain View, CA, USA",http://www.jie-tan.net/,On the Robustness of Safe Reinforcement Learning under Observational Perturbations
 "on the roster, below 2 papers",00/5012-16,Jie Zhou,xu-sun,1,0,0,2024,2024,NeurIPS 1,"Tencent Inc., WeChat AI, Pattern Recognition Center, Beijing, China",https://openreview.net/profile?id=~Jie_Zhou8,Watch Out for Your Agents! Investigating Backdoor Threats to LLM-Based Agents
@@ -135,11 +172,15 @@ status,pid,name,group,attack_papers,last_author,first_author,first_year,last_yea
 "on the roster, below 2 papers",52/2876-1,Jinwei Hu,xiaowei-huang,1,0,1,2026,2026,ACL 1,"University of Liverpool, Department of Computer Science, Liverpool, UK",,Lying with Truths: Open-Channel Multi-Agent Collusion for Belief Manipulation via Generative Montage
 "on the roster, below 2 papers",355/6026,Jiuyang Xiang,sen-su,1,0,0,2024,2024,AAAI 1,,,Quantifying and Analyzing Entity-Level Memorization in Large Language Models
 "on the roster, below 2 papers",123/5110,Joey Tianyi Zhou,joey-tianyi-zhou,1,0,0,2025,2025,ACL 1,"A*STAR, Institute of High Performance Computing (IHPC), Singapore",https://joeyzhouty.github.io/,Understanding Large Language Model Vulnerabilities to Social Bias Attacks
+"on the roster, below 2 papers",119/7992,Johan Östman,alexandre-graell-i-amat,1,0,0,2025,2025,NeurIPS 1,,,Practical Bayes-Optimal Membership Inference Attacks
+"on the roster, below 2 papers",45/2058,Johannes O. Royset,rajiv-khanna,1,0,0,2026,2026,ICLR 1,,,Membership Privacy Risks of Sharpness Aware Minimization
 "on the roster, below 2 papers",327/6539,John Abascal,jamie-hayes,1,0,1,2026,2026,ICLR 1,,,Black-Box Privacy Attacks on Shared Representations in Multitask Learning
-"on the roster, below 2 papers",168/8778,Jonathan Ullman,jamie-hayes,1,0,0,2026,2026,ICLR 1,,,Black-Box Privacy Attacks on Shared Representations in Multitask Learning
+"on the roster, below 2 papers",95/657,Jorge Silva,yang-zhang,1,0,0,2026,2026,ICLR 1,,,SMOTE and Mirrors: Exposing Privacy Leakage from Synthetic Minority Oversampling
 "on the roster, below 2 papers",31/8617,João F. Henriques,yarin-gal,1,0,0,2024,2024,ICLR 1,,,Illusory Attacks: Information-theoretic detectability matters in adversarial attacks
 "on the roster, below 2 papers",k/JuliaKempe,Julia Kempe,karen-ullrich,1,0,0,2024,2024,NeurIPS 1,"Tel Aviv University, Israel",https://cims.nyu.edu/~kempe/,Mission Impossible: A Statistical Perspective on Jailbreaking LLMs
 "on the roster, below 2 papers",22/6376,Julie Josse,aurelien-bellet,1,0,0,2026,2026,NeurIPS 1,,,Causal Evaluation of Membership Inference Attacks
+"on the roster, below 2 papers",248/8140,Julien Ferry,thibaut-vidal,1,0,0,2025,2025,NeurIPS 1,,,From Counterfactuals to Trees: Competitive Analysis of Model Extraction Attacks
+"on the roster, below 2 papers",00/1992,Junjie Xu,suhang-wang,1,0,0,2025,2025,KDD 1,,,Stealing Training Graphs from Graph Neural Networks
 "on the roster, below 2 papers",188/6303,Jy-yong Sohn,dimitris-s-papailiopoulos,1,0,0,2020,2020,NeurIPS 1,,,"Attack of the Tails: Yes, You Really Can Backdoor Federated Learning"
 "on the roster, below 2 papers",224/4831,Kai Mei,yongfeng-zhang,1,0,0,2025,2025,ICLR 1,,,Agent Security Bench (ASB): Formalizing and Benchmarking Attacks and Defenses in LLM-based Agents
 "on the roster, below 2 papers",177/2408,Kartik Sreenivasan,dimitris-s-papailiopoulos,1,0,0,2020,2020,NeurIPS 1,,,"Attack of the Tails: Yes, You Really Can Backdoor Federated Learning"
@@ -147,29 +188,39 @@ status,pid,name,group,attack_papers,last_author,first_author,first_year,last_yea
 "on the roster, below 2 papers",208/8581,Keewoo Lee,mingyuan-wang,1,0,0,2026,2026,USENIX Security 1,,,Bypassing Prompt Guards in Production with Controlled-Release Prompting
 "on the roster, below 2 papers",339/7254,Keivan Rezaei,soheil-feizi,1,0,0,2024,2024,ICLR 1,,,Robustness of AI-Image Detectors: Fundamental Limits and Practical Attacks
 "on the roster, below 2 papers",295/8815,Kexun Zhang,lei-li,1,0,0,2024,2024,NeurIPS 1,,,Invisible Image Watermarks Are Provably Removable Using Generative AI
+"on the roster, below 2 papers",191/6864,Khac-Hoang Ngo,alexandre-graell-i-amat,1,0,0,2025,2025,NeurIPS 1,,,Practical Bayes-Optimal Membership Inference Attacks
+"on the roster, below 2 papers",238/4276,Khoa D. Doan,kok-seng-wong,1,0,0,2023,2023,NeurIPS 1,,,IBA: Towards Irreversible Backdoor Attacks in Federated Learning
 "on the roster, below 2 papers",259/3099,Krishna Pillutla,zheng-xu,1,0,0,2024,2024,EMNLP 1,,,User Inference Attacks on Large Language Models
 "on the roster, below 2 papers",259/9138,Kuheli Pratihar,debdeep-mukhopadhyay,1,0,1,2026,2026,ICML 1,,,Catch-22: On the Fundamental Tradeoff Between Detectability and Robustness in LLM Watermarking
 "on the roster, below 2 papers",180/1436,Kyriacos Shiarlis,kyriacos-shiarlis,1,0,0,2025,2025,ICML 1,,,Gandalf the Red: Adaptive Security for LLMs
 "on the roster, below 2 papers",199/6044,Lefan Wang,lap-pui-chau,1,0,0,2025,2025,NeurIPS 1,,,Semantic Representation Attack against Aligned Large Language Models
 "on the roster, below 2 papers",59/3349,Lei Jin,lei-jin,1,0,0,2024,2024,CCS 1,,,The Janus Interface: How Fine-Tuning in Large Language Models Amplifies the Privacy Risks
 "on the roster, below 2 papers",184/3753,Lianhui Qin,bin-hu,1,0,0,2024,2024,ICML 1,,,COLD-Attack: Jailbreaking LLMs with Stealthiness and Controllability
+"on the roster, below 2 papers",359/0591,Liuji Chen,liang-wang,1,0,1,2026,2026,KDD 1,,,Uncovering Competing Poisoning Attacks in Retrieval-Augmented Generation
 "on the roster, below 2 papers",214/2382,Liya Su,liya-su,1,0,0,2024,2024,CCS 1,,,The Janus Interface: How Fine-Tuning in Large Language Models Amplifies the Privacy Risks
+"on the roster, below 2 papers",136/4068,Lluís Gómez,lluis-gomez,1,0,1,2026,2026,AAAI 1,,,Rethinking Membership Inference Attacks for CLIP
 "on the roster, below 2 papers",46/8333,Long Tran-Thanh,massimo-franceschetti,1,0,0,2022,2022,IJCAI 1,,,Understanding the Limits of Poisoning Attacks in Episodic Reinforcement Learning
-"on the roster, below 2 papers",183/8751,Lê Nguyên Hoang,oscar-villemaud,1,0,0,2022,2022,ICML 1,,,An Equivalence Between Data Poisoning and Byzantine Gradient Attacks
+"on the roster, below 2 papers",183/8751,Lê Nguyên Hoang,oscar-villemaud,1,0,0,2022,2022,ICML 1,"EPFL, IC School, Lausanne, Switzerland",http://www.science4all.org/about/,An Equivalence Between Data Poisoning and Byzantine Gradient Attacks
 "on the roster, below 2 papers",368/7139,M. H. I. Abdalla,stephan-gunnemann,1,0,0,2025,2025,ICML 1,,,"REINFORCE Adversarial Attacks on Large Language Models: An Adaptive, Distributional, and Semantic Objective"
 "on the roster, below 2 papers",397/5993,Manuel Knott,manuel-knott,1,0,0,2025,2025,ICML 1,Lakera,,Gandalf the Red: Adaptive Security for LLMs
 "on the roster, below 2 papers",123/3304,Marco Lancini,marco-lancini,1,0,0,2025,2025,ICML 1,,,Gandalf the Red: Adaptive Security for LLMs
+"on the roster, below 2 papers",409/0920,Marcus Lassila,alexandre-graell-i-amat,1,0,1,2025,2025,NeurIPS 1,,,Practical Bayes-Optimal Membership Inference Attacks
 "on the roster, below 2 papers",237/9667,Marika Swanberg,a-feder-cooper,1,0,0,2025,2025,NAACL 1,,,Measuring memorization in language models via probabilistic extraction
+"on the roster, below 2 papers",330/3364,Marlon Tobaben,antti-honkela,1,0,1,2025,2025,NeurIPS 1,,,Impact of Dataset Properties on Membership Inference Vulnerability of Deep Transfer Learning
+"on the roster, below 2 papers",209/9862,Mathias Lechner,daniela-rus,1,0,0,2024,2024,ICLR 1,,,Understanding Reconstruction Attacks with the Neural Tangent Kernel and Dataset Distillation
 "on the roster, below 2 papers",277/9882,Mathieu Even,aurelien-bellet,1,0,1,2026,2026,NeurIPS 1,,,Causal Evaluation of Membership Inference Attacks
 "on the roster, below 2 papers",318/8478,Mathurin Videau,el-mahdi-el-mhamdi,1,0,0,2026,2026,ICLR 1,,,Winter Soldier: Backdooring Language Models at Pre-Training with Indirect Data Poisoning
 "on the roster, below 2 papers",397/5253,Matthew Fiedler,matthew-fiedler,1,0,0,2025,2025,ICML 1,,,Gandalf the Red: Adaptive Security for LLMs
 "on the roster, below 2 papers",97/1213-1,Matthias Hein,jonas-geiping,1,0,0,2025,2025,ICML 1,"Max Planck Institute for Intelligent Systems, Tübingen, Germany",http://www.ml.uni-saarland.de/people/hein/Hein.shtml,An Interpretable N-gram Perplexity Threat Model for Large Language Model Jailbreaks
 "on the roster, below 2 papers",209/8719,Matthias Kraft,matthias-kraft,1,0,0,2025,2025,ICML 1,,,Gandalf the Red: Adaptive Security for LLMs
+"on the roster, below 2 papers",64/5801,Matthijs Douze,herve-jegou,1,0,0,2019,2019,ICML 1,,,White-box vs Black-box: Bayes Optimal Strategies for Membership Inference
 "on the roster, below 2 papers",227/3373,Maura Pintor,battista-biggio,1,0,0,2026,2026,NeurIPS 1,"University of Cagliari, Department of Electrical and Electronic Engineering, Italy",https://maurapintor.github.io/,Latent-space Attacks for Refusal Evasion in Language Models
 "on the roster, below 2 papers",289/1707,Mehrdad Saberi,soheil-feizi,1,0,1,2024,2024,ICLR 1,,https://mehrdadsaberi.github.io/,Robustness of AI-Image Detectors: Fundamental Limits and Practical Attacks
 "on the roster, below 2 papers",393/4601,Mengyu Yao,ding-li,1,0,1,2026,2026,USENIX Security 1,,,Connect the Dots: Knowledge Graph-Guided Crawler Attack on Retrieval-Augmented Generation Systems
 "on the roster, below 2 papers",22/9541,Mingfei Zhang,fuji-ren,1,0,0,2026,2026,ACL 1,,,Beyond Explicit Refusals: Soft-Failure Attacks on Retrieval-Augmented Generation
+"on the roster, below 2 papers",76/4874-4,Mingyang Zhang,zhan-qin,1,0,0,2024,2024,NeurIPS 1,,,On provable privacy vulnerabilities of graph representations
 "on the roster, below 2 papers",234/1850,Minh N. Vu,my-t-thai,1,0,0,2025,2025,ICML 1,,,Theoretically Unmasking Inference Attacks Against LDP-Protected Clients in Federated Vision Models
+"on the roster, below 2 papers",205/2434,MohammadReza Nazari,yang-zhang,1,0,0,2026,2026,ICLR 1,,,SMOTE and Mirrors: Exposing Privacy Leakage from Synthetic Minority Oversampling
 "on the roster, below 2 papers",438/2699,Mohammed Ruknuddin,ashish-gupta,1,0,0,2026,2026,IJCAI 1,,,Can Quantum Federated Learning Withstand Circuit-Level Backdoors?
 "on the roster, below 2 papers",291/2461,Moussa Koulako Bala Doumbouya,christopher-d-manning,1,0,1,2025,2025,ICLR 1,,,h4rm3l: A Language for Composable Jailbreak Attack Synthesis
 "on the roster, below 2 papers",372/5807,Moyang Guo,neil-zhenqiang-gong,1,0,0,2025,2025,ICLR 1,,,A Transfer Attack to Image Watermarks
@@ -177,25 +228,31 @@ status,pid,name,group,attack_papers,last_author,first_author,first_year,last_yea
 "on the roster, below 2 papers",136/9284,Narine Kokhlikyan,saeed-mahloujifar,1,0,0,2026,2026,ICML 1,,,How much can language models memorize?
 "on the roster, below 2 papers",79/3983,Nicolas Usunier,el-mahdi-el-mhamdi,1,0,0,2026,2026,ICLR 1,,https://openreview.net/profile?id=~Nicolas_Usunier1,Winter Soldier: Backdooring Language Models at Pre-Training with Indirect Data Poisoning
 "on the roster, below 2 papers",410/4387,Nicolás Berrios,jamie-hayes,1,0,0,2026,2026,ICLR 1,,,Black-Box Privacy Attacks on Shared Representations in Multitask Learning
+"on the roster, below 2 papers",410/3041,Nima Naderloui,yuan-hong,1,0,1,2025,2025,USENIX Security 1,,,Rectifying Privacy and Efficacy Measurements in Machine Unlearning: A New Inference Attack Perspective
 "on the roster, below 2 papers",351/3238,Nimet Beyza Bozdag,dilek-hakkani-tur,1,0,1,2026,2026,NeurIPS 1,,,Learning to Persuade Exposes How Easily LLMs Abandon Correct Beliefs
 "on the roster, below 2 papers",26/848,Ning Luo,ding-li,1,0,0,2026,2026,USENIX Security 1,,,Connect the Dots: Knowledge Graph-Guided Crawler Attack on Retrieval-Augmented Generation Systems
 "on the roster, below 2 papers",236/6106,Noam Wies,amnon-shashua,1,0,0,2024,2024,ICML 1,,,Fundamental Limitations of Alignment in Large Language Models
+"on the roster, below 2 papers",279/6288,Noel Loo,daniela-rus,1,0,1,2024,2024,ICLR 1,,,Understanding Reconstruction Attacks with the Neural Tangent Kernel and Dataset Distillation
+"on the roster, below 2 papers",142/4140,Ofir Lindenbaum,itay-safran,1,0,0,2026,2026,ICLR 1,,,"No Prior, No Leakage: Revisiting Reconstruction Attacks in Trained Neural Networks"
 "on the roster, below 2 papers",203/4297,Oliver J. Sutton,ivan-tyukin,1,0,1,2024,2024,NeurIPS 1,,,Stealth edits to large language models
 "on the roster, below 2 papers",r/OmerReingold,Omer Reingold,guy-n-rothblum,1,0,0,2026,2026,ICLR 1,"Stanford University, CA, USA",http://www.wisdom.weizmann.ac.il/~reingold/,On the Impossibility of Separating Intelligence from Judgment: The Computational Intractability of Filtering for AI Alignment
 "on the roster, below 2 papers",384/4148,Oshri Avnery,amnon-shashua,1,0,0,2024,2024,ICML 1,,,Fundamental Limitations of Alignment in Large Language Models
 "on the roster, below 2 papers",397/5123,Peter Dienes,peter-dienes,1,0,0,2025,2025,ICML 1,,,Gandalf the Red: Adaptive Security for LLMs
 "on the roster, below 2 papers",51/5153,Peter Hase,mohit-bansal,1,0,0,2024,2024,ICLR 1,,,Can Sensitive Information Be Deleted From LLMs? Objectives for Defending Against Extraction Attacks
 "on the roster, below 2 papers",209/0614,Pinar Ozisik,philip-s-thomas,1,0,1,2020,2020,NeurIPS 1,,,Security Analysis of Safe and Seldonian Reinforcement Learning Algorithms
-"on the roster, below 2 papers",248/8071,Pratyush Maini,j-zico-kolter,1,0,0,2024,2024,NeurIPS 1,,,Rethinking LLM Memorization through the Lens of Adversarial Compression
+"on the roster, below 2 papers",358/5125,Pratiksha Agrawal,rajiv-khanna,1,0,0,2026,2026,ICLR 1,,,Membership Privacy Risks of Sharpness Aware Minimization
+"on the roster, below 2 papers",123/5171,Pratiksha Thaker,virginia-smith,1,0,1,2026,2026,ICML 1,,,Membership Inference Attacks for Unseen Classes
 "on the roster, below 2 papers",44/8421,Qi Pang,wenting-zheng,1,0,1,2023,2023,S&P 1,,,ADI: Adversarial Dominating Inputs in Vertical Federated Learning Systems
 "on the roster, below 2 papers",233/1786-2,Qilong Wu,varun-chandrasekaran,1,0,1,2024,2024,ACL 1,"University of Illinois Urbana-Champaign, IL, USA",,Bypassing LLM Watermarks with Color-Aware Substitutions
 "on the roster, below 2 papers",43/6017,Qinghua Zhou,ivan-tyukin,1,0,0,2024,2024,NeurIPS 1,,,Stealth edits to large language models
+"on the roster, below 2 papers",321/3811,Qiying Pan,zhan-qin,1,0,0,2024,2024,NeurIPS 1,,,On provable privacy vulnerabilities of graph representations
 "on the roster, below 2 papers",420/0142,Quan Minh Nguyen,my-t-thai,1,0,1,2025,2025,ICML 1,,,Theoretically Unmasking Inference Attacks Against LDP-Protected Clients in Federated Vision Models
+"on the roster, below 2 papers",10/9931,Ralph Abbey,yang-zhang,1,0,0,2026,2026,ICLR 1,,,SMOTE and Mirrors: Exposing Privacy Leakage from Synthetic Minority Oversampling
+"on the roster, below 2 papers",190/3168,Ramin M. Hasani,daniela-rus,1,0,0,2024,2024,ICLR 1,,,Understanding Reconstruction Attacks with the Neural Tangent Kernel and Dataset Distillation
 "on the roster, below 2 papers",234/8779,Rati Devidze,adish-singla,1,0,0,2020,2020,ICML 1,,,Policy Teaching via Environment Poisoning: Training-time Adversarial Attacks against Reinforcement Learning
-"on the roster, below 2 papers",47/1233,Robert Sim,santiago-zanella-beguelin,1,0,0,2023,2023,S&P 1,,,Analyzing Leakage of Personally Identifiable Information in Language Models
+"on the roster, below 2 papers",350/4342,Rees Davison,yang-zhang,1,0,0,2026,2026,ICLR 1,,,SMOTE and Mirrors: Exposing Privacy Leakage from Synthetic Minority Oversampling
 "on the roster, below 2 papers",37/548-2,Ronghua Li,haibo-hu,1,0,0,2025,2025,ACL 1,"Hong Kong Polytechnic University, Department of Electrical and Electronic Engineering, Hong Kong",,"""Yes, My LoRD."" Guiding Language Model Extraction with Locality Reinforced Distillation"
 "on the roster, below 2 papers",01/5518-1,Ruhui Ma,steven-z-wu,1,0,0,2023,2023,ICML 1,"Shanghai Jiao Tong University, Shanghai, China",,Adversarial Example Does Good: Preventing Painting Imitation from Diffusion Models via Adversarial Examples
-"on the roster, below 2 papers",72/1974-44,Rui Zhu,rui-zhu,1,0,0,2024,2024,CCS 1,"Yale University, New Haven, Connecticut, USA",,The Janus Interface: How Fine-Tuning in Large Language Models Amplifies the Privacy Risks
 "on the roster, below 2 papers",341/5956,Ruiqi Xian,furong-huang,1,0,0,2025,2025,IROS 1,,,On the Vulnerability of LLM/VLM-Controlled Robotics
 "on the roster, below 2 papers",276/8762,Saastha Vasan,lei-li,1,0,0,2024,2024,NeurIPS 1,,,Invisible Image Watermarks Are Provably Removable Using Generative AI
 "on the roster, below 2 papers",281/6141,Sadegh Farhadkhani,oscar-villemaud,1,0,1,2022,2022,ICML 1,,,An Equivalence Between Data Poisoning and Byzantine Gradient Attacks
@@ -203,6 +260,7 @@ status,pid,name,group,attack_papers,last_author,first_author,first_year,last_yea
 "on the roster, below 2 papers",397/6032,Samuel Watts,samuel-watts,1,0,0,2025,2025,ICML 1,,,Gandalf the Red: Adaptive Security for LLMs
 "on the roster, below 2 papers",397/6181,Santiago Arias,santiago-arias,1,0,0,2025,2025,ICML 1,,,Gandalf the Red: Adaptive Security for LLMs
 "on the roster, below 2 papers",148/3820-1,Sarah Ball,guy-n-rothblum,1,0,1,2026,2026,ICLR 1,"Ludwig-Maximilians University (LMU), Munich, Germany",https://sarahball.de/,On the Impossibility of Separating Intelligence from Judgment: The Computational Intractability of Filtering for AI Alignment
+"on the roster, below 2 papers",241/9846,Sasi Kumar Murakonda,reza-shokri,1,0,0,2022,2022,CCS 1,,,Enhanced Membership Inference Attacks against Machine Learning Models
 "on the roster, below 2 papers",37/2620,Saurabh Agarwal,dimitris-s-papailiopoulos,1,0,0,2020,2020,NeurIPS 1,,,"Attack of the Tails: Yes, You Really Can Backdoor Federated Learning"
 "on the roster, below 2 papers",57/6221-2,Sen Zhang,haibo-hu,1,0,0,2025,2025,ACL 1,"Southeast University, Key Laboratory of Computer Network and Information Integration, Nanjing, China",,"""Yes, My LoRD."" Guiding Language Model Extraction with Locality Reinforced Distillation"
 "on the roster, below 2 papers",g/ShafiGoldwasser,Shafi Goldwasser,guy-n-rothblum,1,0,0,2026,2026,ICLR 1,"UC Berkeley, Simons Institute for the Theory of Computing, CA, USA",http://theory.lcs.mit.edu/~shafi/,On the Impossibility of Separating Intelligence from Judgment: The Computational Intractability of Filtering for AI Alignment
@@ -213,54 +271,63 @@ status,pid,name,group,attack_papers,last_author,first_author,first_year,last_yea
 "on the roster, below 2 papers",71/10892,Shijun Yan,shijun-yan,1,0,0,2024,2024,CCS 1,,,The Janus Interface: How Fine-Tuning in Large Language Models Amplifies the Privacy Risks
 "on the roster, below 2 papers",06/9766,Shivam Bhardwaj,manohar-kaul,1,0,0,2025,2025,ICLR 1,,,Efficient Jailbreak Attack sequences on Large Language Models via Multi-Armed Bandit-based Context switching
 "on the roster, below 2 papers",81/9794,Shujie Wang,yu-gang-jiang,1,0,0,2026,2026,AAAI 1,,,SIDE: Surrogate Conditional Data Extraction from Diffusion Models
-"on the roster, below 2 papers",360/6399,Shuofeng Liu,minhui-xue,1,0,1,2025,2025,S&P 1,,,Modifier Unlocked: Jailbreaking Text-to-Image Models Through Prompts
 "on the roster, below 2 papers",279/6225,Sishuo Chen,xu-sun,1,0,0,2024,2024,NeurIPS 1,,,Watch Out for Your Agents! Investigating Backdoor Threats to LLM-Based Agents
 "on the roster, below 2 papers",44/10369,Siyuan Tang,siyuan-tang,1,0,0,2024,2024,CCS 1,,,The Janus Interface: How Fine-Tuning in Large Language Models Amplifies the Privacy Risks
 "on the roster, below 2 papers",372/0393,Stav Cohen,avi-mendelson,1,0,1,2025,2025,CCS 1,,,Here Comes the AI Worm: Preventing the Propagation of Adversarial Self-Replicating Prompts Within GenAI Ecosystems
 "on the roster, below 2 papers",41/1448,Takeshi Kojima,yutaka-matsuo,1,0,0,2026,2026,ACL 1,,,Understanding Emergent Misalignment via Feature Superposition Geometry
 "on the roster, below 2 papers",34/808,Tao Huang,guolong-zheng,1,0,0,2026,2026,AAAI 1,,,Enhanced Privacy Leakage from Noise-Perturbed Gradients via Gradient-Guided Conditional Diffusion Models
+"on the roster, below 2 papers",64/8133-7,Tengfei Liu,zhan-qin,1,0,0,2024,2024,NeurIPS 1,,,On provable privacy vulnerabilities of graph representations
 "on the roster, below 2 papers",318/9182,Thong Bach,truyen-tran,1,0,1,2026,2026,NeurIPS 1,,,Why Jailbreaks Succeed in Diffusion Language Models: An Energy Landscape Analysis
+"on the roster, below 2 papers",36/6174,Thuy Dung Nguyen,kok-seng-wong,1,0,1,2023,2023,NeurIPS 1,,,IBA: Towards Irreversible Backdoor Attacks in Federated Learning
 "on the roster, below 2 papers",255/5204,Tianrui Guan,furong-huang,1,0,0,2025,2025,IROS 1,,,On the Vulnerability of LLM/VLM-Controlled Robotics
 "on the roster, below 2 papers",298/1117,Tim Franzmeyer,yarin-gal,1,0,1,2024,2024,ICLR 1,,,Illusory Attacks: Information-theoretic detectability matters in adversarial attacks
 "on the roster, below 2 papers",243/3437,Timon Willi,jakob-nicolaus-foerster,1,0,0,2023,2023,ICML 1,,,Adversarial Cheap Talk
+"on the roster, below 2 papers",303/4480,Tobias Leemann,gjergji-kasneci,1,0,1,2023,2023,NeurIPS 1,,,Gaussian Membership Inference Privacy
 "on the roster, below 2 papers",348/9369,Tommaso Mencattini,emanuele-rodola,1,0,0,2026,2026,ICLR 1,,,Language Models are Injective and Hence Invertible
 "on the roster, below 2 papers",02/9600,Truc Nguyen,my-t-thai,1,0,0,2025,2025,ICML 1,,,Theoretically Unmasking Inference Attacks Against LDP-Protected Clients in Federated Vision Models
-"on the roster, below 2 papers",289/5702,Tudor Cebere,aurelien-bellet,1,0,0,2026,2026,NeurIPS 1,,,Causal Evaluation of Membership Inference Attacks
+"on the roster, below 2 papers",27/6562,Tuan Nguyen,kok-seng-wong,1,0,0,2023,2023,NeurIPS 1,,,IBA: Towards Irreversible Backdoor Attacks in Federated Learning
 "on the roster, below 2 papers",s/TuomasSandholm,Tuomas Sandholm,stephen-marcus-mcaleer,1,0,0,2024,2024,ICLR 1,"Carnegie Mellon University, Pittsburgh, USA",http://www.cs.cmu.edu/~sandholm/,Game-Theoretic Robust Reinforcement Learning Handles Temporally-Coupled Perturbations
 "on the roster, below 2 papers",294/5205,Vaidehi Patil,mohit-bansal,1,0,1,2024,2024,ICLR 1,,,Can Sensitive Information Be Deleted From LLMs? Objectives for Defending Against Extraction Attacks
 "on the roster, below 2 papers",320/7840,Valentyn Boreiko,jonas-geiping,1,0,1,2025,2025,ICML 1,,,An Interpretable N-gram Perplexity Threat Model for Large Language Model Jailbreaks
+"on the roster, below 2 papers",117/2526,Vincent Bindschaedler,reza-shokri,1,0,0,2022,2022,CCS 1,,,Enhanced Membership Inference Attacks against Machine Learning Models
 "on the roster, below 2 papers",222/3091,Vitali Petsiuk,kate-saenko,1,0,1,2024,2024,ECCV 1,,,Concept Arithmetics for Circumventing Concept Inhibition in Diffusion Models
 "on the roster, below 2 papers",287/7605,Václav Volhejn,vaclav-volhejn,1,0,0,2025,2025,ICML 1,,,Gandalf the Red: Adaptive Security for LLMs
 "on the roster, below 2 papers",292/8831,Václav Vorácek,jonas-geiping,1,0,0,2025,2025,ICML 1,,,An Interpretable N-gram Perplexity Threat Model for Large Language Model Jailbreaks
 "on the roster, below 2 papers",17/7992,Wanli Ouyang,yu-qiao,1,0,0,2024,2024,ACL 1,"Chinese University of Hong Kong, Electronic Engineering, Hong Kong",,Emulated Disalignment: Safety Alignment for Large Language Models May Backfire!
 "on the roster, below 2 papers",66/591,Wassim Bouaziz,el-mahdi-el-mhamdi,1,0,1,2026,2026,ICLR 1,,,Winter Soldier: Backdooring Language Models at Pre-Training with Indirect Data Poisoning
+"on the roster, below 2 papers",05/6291,Wei Qian,kui-ren,1,0,0,2025,2025,ICCV 1,,,Membership Inference Attacks With False Discovery Rate Control
 "on the roster, below 2 papers",35/7092-357,Wei Wang,ivan-tyukin,1,0,0,2024,2024,NeurIPS 1,"University of Leicester, School of Computing and Mathematical Sciences, Leicester, UK",,Stealth edits to large language models
+"on the roster, below 2 papers",71/10355,Weiran Liu,yuan-hong,1,0,0,2025,2025,USENIX Security 1,,,Rectifying Privacy and Efficacy Measurements in Machine Unlearning: A New Inference Attack Perspective
 "on the roster, below 2 papers",171/0466,Weitong Ruan,haohan-wang,1,0,0,2026,2026,ICML 1,,,Security–Fidelity Tradeoffs: No Universal Defense Against Prompt Injection
 "on the roster, below 2 papers",69/1010-2,Wen Sun,qiaomin-xie,1,0,0,2019,2019,NeurIPS 1,"Cornell University, Ithaca, NY, USA",https://wensun.github.io/,Policy Poisoning in Batch Reinforcement Learning and Control
 "on the roster, below 2 papers",250/3934,Wenkai Yang,xu-sun,1,0,1,2024,2024,NeurIPS 1,,,Watch Out for Your Agents! Investigating Backdoor Threats to LLM-Based Agents
 "on the roster, below 2 papers",41/3249-11,Wentao Zhang,fuji-ren,1,0,1,2026,2026,ACL 1,"University of Electronic Science and Technology of China (UESTC), Chengdu, China",,Beyond Explicit Refusals: Soft-Failure Attacks on Retrieval-Augmented Generation
-"on the roster, below 2 papers",243/5853-2,Wenxiao Wang,soheil-feizi,1,0,0,2024,2024,ICLR 1,"University of Maryland, Department of Computer Science, College Park, MD, USA",https://openreview.net/profile?id=~Wenxiao_Wang1,Robustness of AI-Image Detectors: Fundamental Limits and Practical Attacks
 "on the roster, below 2 papers",40/1491-118,Xiang Li,michael-shieh,1,0,1,2024,2024,CVPR 1,"National University of Singapore, Singapore",https://south7x.github.io/,VA3: Virtually Assured Amplification Attack on Probabilistic Copyright Protection for Text-to-Image Generative Models
 "on the roster, below 2 papers",276/5844,Xiangming Gu,jamie-hayes,1,0,1,2024,2024,ICML 1,,,Agent Smith: A Single Image Can Jailbreak One Million Multimodal LLM Agents Exponentially Fast
 "on the roster, below 2 papers",49/628,Xiangqun Chen,ding-li,1,0,0,2026,2026,USENIX Security 1,,,Connect the Dots: Knowledge Graph-Guided Crawler Attack on Retrieval-Augmented Generation Systems
-"on the roster, below 2 papers",313/5210-1,Xiangrui Xu,wei-wang-weiwang12,1,0,1,2025,2025,USENIX Security 1,,,From Risk to Resilience: Towards Assessing and Mitigating the Risk of Data Reconstruction Attacks in Federated Learning
+"on the roster, below 2 papers",313/5210-1,Xiangrui Xu,wei-wang-weiwang12,1,0,1,2025,2025,USENIX Security 1,"Beijing Jiaotong University, Beijing, China",,From Risk to Resilience: Towards Assessing and Mitigating the Risk of Data Reconstruction Attacks in Federated Learning
+"on the roster, below 2 papers",136/8662,Xiaofang Yang,liang-wang,1,0,0,2026,2026,KDD 1,,,Uncovering Competing Poisoning Attacks in Retrieval-Augmented Generation
 "on the roster, below 2 papers",226/1256,Xiaohan Bi,xu-sun,1,0,0,2024,2024,NeurIPS 1,"Peking University, Beijing, China",,Watch Out for Your Agents! Investigating Backdoor Threats to LLM-Based Agents
 "on the roster, below 2 papers",55/2712,Xiaoyi Chen,xiaoyi-chen,1,0,1,2024,2024,CCS 1,,,The Janus Interface: How Fine-Tuning in Large Language Models Amplifies the Privacy Risks
+"on the roster, below 2 papers",20/3535,Xin Sun,liang-wang,1,0,0,2026,2026,KDD 1,,,Uncovering Competing Poisoning Attacks in Retrieval-Augmented Generation
 "on the roster, below 2 papers",89/5643,Xingang Guo,bin-hu,1,0,1,2024,2024,ICML 1,,,COLD-Attack: Jailbreaking LLMs with Stealthiness and Controllability
 "on the roster, below 2 papers",419/8844,Xinmiao Huang,xiaowei-huang,1,0,0,2026,2026,ACL 1,,,Lying with Truths: Open-Channel Multi-Agent Collusion for Belief Manipulation via Generative Montage
+"on the roster, below 2 papers",20/7061,Xinmin Wu,yang-zhang,1,0,0,2026,2026,ICLR 1,,,SMOTE and Mirrors: Exposing Privacy Leakage from Synthetic Minority Oversampling
+"on the roster, below 2 papers",55/9870-2,Xinwei Zhang,jie-shi,1,0,1,2025,2025,WWW 1,,,MER-Inspector: Assessing Model Extraction Risks from An Attack-Agnostic Perspective
 "on the roster, below 2 papers",49/7142,Xiukun Wei,xueru-zhang,1,0,1,2025,2025,ICML 1,,http://desreg.jku.at/newpage/staff/former-staff/detail/staff/8/wei-xiukun/,Self-Consuming Generative Models with Adversarially Curated Data
 "on the roster, below 2 papers",56/2757,Xuan Gong,shiyu-liang,1,0,0,2026,2026,ICML 1,,,RLCracker: Evaluating the Worst-Case Vulnerability of LLM Watermarks with Adaptive RL Attacks
 "on the roster, below 2 papers",02/5194-2,Yan Zhuang,fuji-ren,1,0,0,2026,2026,ACL 1,"University of Electronic Science and Technology of China: Chengdu, Sichuan, China",,Beyond Explicit Refusals: Soft-Failure Attacks on Retrieval-Augmented Generation
 "on the roster, below 2 papers",06/6785,Yang Zhang,michael-shieh,1,0,0,2024,2024,ICML 1,,,"The Stronger the Diffusion Model, the Easier the Backdoor: Data Poisoning to Induce Copyright BreachesWithout Adjusting Finetuning Pipeline"
 "on the roster, below 2 papers",24/6547,Yanjun Zhang,cong-wang,1,0,0,2026,2026,S&P 1,,,ARES: Scalable and Practical Gradient Inversion Attack in Federated Learning Through Activation Recovery
 "on the roster, below 2 papers",161/0001-1,Yankai Lin,xu-sun,1,0,0,2024,2024,NeurIPS 1,"Renmin University of China, Gaoling School of Artificial Intelligence, Beijing, China",https://linyankai.github.io/,Watch Out for Your Agents! Investigating Backdoor Threats to LLM-Based Agents
+"on the roster, below 2 papers",63/343,Yann Ollivier,herve-jegou,1,0,0,2019,2019,ICML 1,,,White-box vs Black-box: Bayes Optimal Strategies for Membership Inference
 "on the roster, below 2 papers",99/8307,Yannis Panagakis,emanuele-rodola,1,0,0,2026,2026,ICLR 1,"National and Kapodistrian University of Athens, Greece",https://www.doc.ic.ac.uk/~ipanagak/,Language Models are Injective and Hence Invertible
 "on the roster, below 2 papers",07/6300-1,Yao Guo,ding-li,1,0,0,2026,2026,USENIX Security 1,"Peking University, School of EECS, Key Laboratory of High-Confidence Software Technologies (MOE), Beijing, China",,Connect the Dots: Knowledge Graph-Guided Crawler Attack on Retrieval-Augmented Generation Systems
 "on the roster, below 2 papers",191/5726,Yao Tong,michael-shieh,1,0,0,2024,2024,ICML 1,,,"The Stronger the Diffusion Model, the Easier the Backdoor: Data Poisoning to Induce Copyright BreachesWithout Adjusting Finetuning Pipeline"
 "on the roster, below 2 papers",345/2151,Yavuz Faruk Bakman,peter-kairouz,1,0,1,2026,2026,ICML 1,,,Hair-Trigger Alignment:  Black-Box Evaluation Cannot Guarantee Post-Update Alignment
-"on the roster, below 2 papers",346/0886,Yaxin Xiao,haibo-hu,1,0,0,2025,2025,ACL 1,,,"""Yes, My LoRD."" Guiding Language Model Extraction with Locality Reinforced Distillation"
 "on the roster, below 2 papers",44/6292-7,Ye Wang,min-lin,1,0,0,2024,2024,ICML 1,"National University of Singapore, School of Computing, Singapore",https://www.comp.nus.edu.sg/cs/bio/wangye/,Agent Smith: A Single Image Can Jailbreak One Million Multimodal LLM Agents Exponentially Fast
 "on the roster, below 2 papers",17/5691,Ye Xue,jin-liu,1,0,0,2024,2024,ICLR 1,,,Constructing Adversarial Examples for Vertical Federated Learning: Optimal Client Corruption through Multi-Armed Bandit
+"on the roster, below 2 papers",316/2755,Yehonathan Refael,itay-safran,1,0,1,2026,2026,ICLR 1,,,"No Prior, No Leakage: Revisiting Reconstruction Attacks in Trained Neural Networks"
 "on the roster, below 2 papers",07/2924-2,Yi Dong,xiaowei-huang,1,0,0,2026,2026,ACL 1,"University of Liverpool, UK",https://sites.google.com/view/yidong,Lying with Truths: Open-Channel Multi-Agent Collusion for Belief Manipulation via Generative Montage
 "on the roster, below 2 papers",17/221-68,Yi Wang,lap-pui-chau,1,0,0,2025,2025,NeurIPS 1,"Hong Kong Polytechnic University, Hong Kong, SAR, China",,Semantic Representation Attack against Aligned Large Language Models
 "on the roster, below 2 papers",209/7183,Yifan Yan,zhemin-yang,1,0,0,2022,2022,USENIX Security 1,,,Exploring the Security Boundary of Data Reconstruction via Neuron Exclusivity Analysis
@@ -268,11 +335,13 @@ status,pid,name,group,attack_papers,last_author,first_author,first_year,last_yea
 "on the roster, below 2 papers",42/5857,Yihan Li,shiyu-liang,1,0,0,2026,2026,ICML 1,,,RLCracker: Evaluating the Worst-Case Vulnerability of LLM Watermarks with Adaptive RL Attacks
 "on the roster, below 2 papers",25/8728,Yitong Zhang,yitong-zhang,1,0,0,2026,2026,NeurIPS 1,,,"Omni-Safety under Cross-Modality Conflict: Vulnerabilities, Dynamic Mechanisms and Efficient Alignment"
 "on the roster, below 2 papers",176/8274,Yiwei Fu,virginia-smith,1,0,0,2025,2025,ICLR 1,,,Unlearning or Obfuscating? Jogging the Memory of Unlearned LLMs via Benign Relearning
-"on the roster, below 2 papers",71/1-2,Yiyi Chen,johannes-bjerva,1,0,0,2026,2026,ACL 1,"Computer Science Department, Aalborg University, Copenhagen, Denmark",https://siebeniris.github.io/,Do LLMs Really Memorize Personally Identifiable Information? Revisiting PII Leakage with a Cue-Controlled Memorization Framework
 "on the roster, below 2 papers",199/1895,Yoav Levine,amnon-shashua,1,0,0,2024,2024,ICML 1,,,Fundamental Limitations of Alignment in Large Language Models
+"on the roster, below 2 papers",254/1495,Yotam Gafni,moshe-tennenholtz,1,0,1,2022,2022,EC 1,,,Long-term Data Sharing under Exclusivity Attacks
 "on the roster, below 2 papers",345/8107,Yotam Wolf,amnon-shashua,1,0,1,2024,2024,ICML 1,,,Fundamental Limitations of Alignment in Large Language Models
 "on the roster, below 2 papers",126/5212,Youcheng Sun,xiaowei-huang,1,0,0,2026,2026,ACL 1,,,Lying with Truths: Open-Channel Multi-Agent Collusion for Belief Manipulation via Generative Montage
-"on the roster, below 2 papers",295/5277-1,Yuanyuan Yuan,wenting-zheng,1,0,0,2023,2023,S&P 1,,,ADI: Adversarial Dominating Inputs in Vertical Federated Learning Systems
+"on the roster, below 2 papers",11/1735,Yuan He,antti-honkela,1,0,0,2025,2025,NeurIPS 1,,,Impact of Dataset Properties on Membership Inference Vulnerability of Deep Transfer Learning
+"on the roster, below 2 papers",408/1838,Yuanzhuo Lu,liang-wang,1,0,0,2026,2026,KDD 1,,,Uncovering Competing Poisoning Attacks in Retrieval-Augmented Generation
+"on the roster, below 2 papers",70/6340,Yuheng Zhang,dawn-song,1,0,1,2020,2020,CVPR 1,,,The Secret Revealer: Generative Model-Inversion Attacks Against Deep Neural Networks
 "on the roster, below 2 papers",397/6341,Yun-Han Wu,yun-han-wu,1,0,0,2025,2025,ICML 1,,,Gandalf the Red: Adaptive Security for LLMs
 "on the roster, below 2 papers",117/7377,Yusuke Iwasawa,yutaka-matsuo,1,0,0,2026,2026,ACL 1,,,Understanding Emergent Misalignment via Feature Superposition Geometry
 "on the roster, below 2 papers",307/1940,Yuyang Luo,shudong-zhang,1,0,0,2025,2025,NeurIPS 1,,,Attention! Your Vision Language Model Could Be Maliciously Manipulated
@@ -281,18 +350,16 @@ status,pid,name,group,attack_papers,last_author,first_author,first_year,last_yea
 "on the roster, below 2 papers",96/7972,Zhen Liang,zhen-liang,1,0,1,2026,2026,AAAI 1,,,EquaCode: A Multi-Strategy Jailbreak Approach for Large Language Models via Equation Solving and Code Completion
 "on the roster, below 2 papers",81/8134,Zhengui Xue,steven-z-wu,1,0,0,2023,2023,ICML 1,,,Adversarial Example Does Good: Preventing Painting Imitation from Diffusion Models via Adversarial Examples
 "on the roster, below 2 papers",23/6479,Zhenguo Li,lingpeng-kong,1,0,0,2025,2025,ICLR 1,,,Jailbreaking as a Reward Misspecification Problem
-"on the roster, below 2 papers",246/5379,Zhenlong Liu,hongxin-wei,1,0,1,2026,2026,ICML 1,,,Provable Training Data Identification for Large Language Models
 "on the roster, below 2 papers",263/4521,Zhenting Wang,yongfeng-zhang,1,0,0,2025,2025,ICLR 1,,,Agent Security Bench (ASB): Formalizing and Benchmarking Attacks and Defenses in LLM-based Agents
 "on the roster, below 2 papers",254/6182,Zhepeng Cen,ding-zhao,1,0,0,2023,2023,ICLR 1,,,On the Robustness of Safe Reinforcement Learning under Observational Perturbations
+"on the roster, below 2 papers",245/3420,Zhi-Hao Tan,zhi-hua-zhou,1,0,0,2026,2026,ICML 1,,,A Statistical Framework for Analyzing Specification Resistance to Learnware-Inversion Risks
 "on the roster, below 2 papers",368/8608,Zhichen Dong,yu-qiao,1,0,0,2024,2024,ACL 1,,,Emulated Disalignment: Safety Alignment for Large Language Models May Backfire!
+"on the roster, below 2 papers",251/8150,Zhihuang Liu,zhiping-cai,1,0,0,2026,2026,IJCAI 1,,,Propagating Unsafe Actions in LLM Controlled Multi-Robot Collaboration via Single Robot Compromise
 "on the roster, below 2 papers",31/3570-2,Zhihui Xie,lingpeng-kong,1,0,1,2025,2025,ICLR 1,"University of Hong Kong, Hong Kong",https://zhxie.site/,Jailbreaking as a Reward Misspecification Problem
-"on the roster, below 2 papers",90/545-1,Zhikun Zhang,zhikun-zhang,1,0,0,2024,2024,CCS 1,"Stanford University, Palo Alto, CA, USA",http://zhangzhk.com/,The Janus Interface: How Fine-Tuning in Large Language Models Amplifies the Privacy Risks
 "on the roster, below 2 papers",189/7590,Zhili Feng,j-zico-kolter,1,0,0,2024,2024,NeurIPS 1,,,Rethinking LLM Memorization through the Lens of Adversarial Compression
-"on the roster, below 2 papers",178/3238-1,Zhize Li,wei-wang-weiwang12,1,0,0,2025,2025,USENIX Security 1,,,From Risk to Resilience: Towards Assessing and Mitigating the Risk of Data Reconstruction Attacks in Federated Learning
+"on the roster, below 2 papers",178/3238-1,Zhize Li,wei-wang-weiwang12,1,0,0,2025,2025,USENIX Security 1,"Singapore Management University, School of Computing and Information Systems, Singapore",https://zhizeli.github.io/,From Risk to Resilience: Towards Assessing and Mitigating the Risk of Data Reconstruction Attacks in Federated Learning
 "on the roster, below 2 papers",435/8754,ZhuHang Zheng,fuji-ren,1,0,0,2026,2026,ACL 1,,,Beyond Explicit Refusals: Soft-Failure Attacks on Retrieval-Augmented Generation
 "on the roster, below 2 papers",239/3429,Zihao Su,lei-li,1,0,0,2024,2024,NeurIPS 1,,,Invisible Image Watermarks Are Provably Removable Using Generative AI
-"on the roster, below 2 papers",148/9655,Zihao Wang,zihao-wang,1,0,0,2024,2024,CCS 1,,,The Janus Interface: How Fine-Tuning in Large Language Models Amplifies the Privacy Risks
 "on the roster, below 2 papers",11/4679-2,Zijian Guo,ding-zhao,1,0,0,2023,2023,ICLR 1,"Boston University, Department of Electrical and Computer Engineering, MA, USA",https://ja4822.github.io/zijianguo.github.io/,On the Robustness of Safe Reinforcement Learning under Observational Perturbations
-"on the roster, below 2 papers",334/0570,Zirui Gong,cong-wang,1,0,1,2026,2026,S&P 1,,,ARES: Scalable and Practical Gradient Inversion Attack in Federated Learning Through Activation Recovery
 "on the roster, below 2 papers",397/5907,Zsolt Terek,zsolt-terek,1,0,0,2025,2025,ICML 1,,,Gandalf the Red: Adaptive Security for LLMs
 "on the roster, below 2 papers",227/3137,Zuxin Liu,ding-zhao,1,0,1,2023,2023,ICLR 1,,,On the Robustness of Safe Reinforcement Learning under Observational Perturbations

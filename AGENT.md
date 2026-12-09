@@ -25,9 +25,10 @@ This file is the only instruction file: keep it up to date when the code or the 
 - **Targets**: generative LLMs (code LLMs and reasoning models included) and LLM-based systems (agents, RAG
   pipelines, LLM-integrated applications). BERT-era classifier attacks are out. Multimodal LLMs moved to the `vlm`
   area and image generators to `t2i` (2026-12-02).
-- **Venues**: CSRankings venues of seven fields, ML first: ML (ICML, ICLR, NeurIPS), NLP (ACL, EMNLP, NAACL), Sec (CCS,
+- **Venues**: CSRankings venues of twelve fields, ML first: ML (ICML, ICLR, NeurIPS, KDD), NLP (ACL, EMNLP, NAACL), Sec (CCS,
   S&P, USENIX Security, NDSS), AI (AAAI, IJCAI), CV (CVPR, ICCV, ECCV), SE (FSE, ICSE, ASE, ISSTA), Rob (ICRA, IROS,
-  RSS; added 2026-12-02 for physical-AI attacks). dblp lacks IROS 2023/2026 and RSS 2025/2026: `fetch_robotics.py`
+  RSS; added 2026-12-02 for physical-AI attacks), and since 2026-12-03 Web+IR (WWW, SIGIR), DB (SIGMOD, VLDB,
+  ICDE), Mobile (SenSys), DA (DAC) and Econ (EC): see "New venues" under the FL area. dblp lacks IROS 2023/2026 and RSS 2025/2026: `fetch_robotics.py`
   (ported from awesome-nnv) reads them from OpenAlex and `roboticsproceedings.org` into `work/robotics.jsonl.gz`. Main track only,
   long papers only, as in awesome-nnv (no Findings, workshops, Datasets & Benchmarks, position papers; AAAI special
   tracks such as Safe, Robust and Responsible AI and AI Alignment are left out by the main-track rule).
@@ -36,18 +37,12 @@ This file is the only instruction file: keep it up to date when the code or the 
 - **Formalization**: its own primary topic in each area (`formal`, `rl-formal`) and a tag `formal` on any paper that gives a formal definition,
   threat model or theoretical result for an attack, whatever its primary topic. The leaders of an area's formal topic count
   primary and tagged papers of that area together.
-- **Pages**: core pages only for now (front page, Groups, Topics, Papers, Conferences, About). No monthly digest,
-  challenges, photos or automatic update.
-- **Hidden views** (the maintainer's request, 2026-12-03, to keep the published site small): `HIDDEN` in `common.py`
-  (now `researchers`, `collaboration`). `site_languages.py` writes it to `params.hidden` and a `[[cascade]]` that stops
-  Hugo rendering those sections; the nav skips them; every person link goes through `partials/person.html`, which links
-  to the researcher page when shown, else to the person's group page (plain text without a group). `build_site_data.py`
-  writes no researcher stubs and an empty `graph.json` when they are hidden, but still writes `researchers.json` (group
-  member tables and topic leaders use it). Emptying `HIDDEN` and rerunning `site_languages.py` and `make data` brings
-  both views back. The co-authorship data stays in git as `backend/data/json/coauthors.json` (written by
-  `graph.coauthors` from the `all` view): connected components largest first with their members and paper keys, each person's dblp pids, group and paper
-  keys, and every co-author edge with the keys of the shared papers, for finding related papers in the largest
-  connected group (1,121 people and 871 papers on 2026-12-03).
+- **Pages**: Groups, Researchers, Collaboration (group-to-group, largest connected component only), Topics, Papers, Conferences, Monthly digest (December 2026 on NeurIPS 2026, grouped by host city and ordered by poster session, styled like `awesome-nnv`), About. No challenges, photos or automatic update.
+- **Tracked people** (`backend/data/csv/tracked.csv`, the maintainer's request, 2026-12-03): roster slugs that are
+  listed with a single attack paper, below `TRACK_MIN`; their group then counts as tracked, so its one-paper members
+  are listed too. Now the Vietnamese authors of FL papers (found by name, so check before relying on it). Add a
+  person to `roster.csv` first (group by last author), then the slug here.
+- **Hidden views**: `HIDDEN` in `common.py` (currently `[]`, all views shown). `site_languages.py` writes it to `params.hidden` and a `[[cascade]]` when non-empty. `graph.layout` builds the **group-to-group** collaboration graph keeping only the **largest connected component** for `recent`, `five`, and `all` periods (`graph.json`), and `site.js` recomputes the group LCC dynamically when area chips are toggled. The researcher co-authorship data stays in git as `backend/data/json/coauthors.json` (written by `graph.coauthors`).
 - **Serving**: `make run` serves the site at http://localhost:1515 (bound to 127.0.0.1). The maintainer starts it
   by hand: never run `make run` or another server yourself (the maintainer's rule, 2026-12-02).
 - **Theme**: dark by default (`data-theme="dark"` on `<html>`; a reader's toggle choice is kept in localStorage;
@@ -66,35 +61,13 @@ This file is the only instruction file: keep it up to date when the code or the 
   start with `rl-`). A `topics.csv` row has one `area` and one primary `topic` of that area; `tags` hold other topics
   of the same area (and `formal`, which resolves to the paper's own area's formal topic). Columns `screen` and
   `checked` list the areas whose prefilter hit the row and whose labellers decided it.
-- **Variants**: the site is built once per non-empty selection of areas (`common.VARIANTS`, 2^N-1 = 7), as Hugo
-  languages: `all` (every area, at the root) and `/<keys joined by "-">/` for the others (`/llm-vlm/`, `/vlm/`, ...). `build_site_data.py` runs one process per variant (`--variant`) and writes
-  `frontend/data/<variant>/` and the page stubs `frontend/generated/<variant>/`; every count, score, group,
-  leaderboard, chart and graph is computed from the selected areas' papers only, so a researcher with no DRL paper
-  has no page under `/drl/`. Hand-written pages in `frontend/content/` are mounted into every variant; the shortcodes
-  `{{< v "what" >}}` (variant phrase from `hugo.toml`) and `{{% only "llm drl" ["multi"|"single"] %}}` adapt their
-  text. Templates read `(index hugo.Data site.Language.Lang)` and link pages with `relLangURL` (assets with `relURL`).
-- **Header chips** (`partials/area-chips.html`, styled like jp-comsoc-ranking's checkbox chips): one chip per area,
-  checked when the area is shown. A chip links to the same page in the variant whose area set is the current one with
-  that area toggled (looked up from each variant's `meta.areas`), else to that
-  variant's section list, else its front page; the last checked chip cannot be unchecked.
-- Multi-area variants draw the front-page pie and the topic trends by area; single-area variants by topic. An area
-  keeps its colour in every variant (hue = its position in `AREAS`); area-pie slices link to that area's own variant
-  (root-relative, `ROOT` in `build_site_data.py`).
-- Front-page and About text: `{{% only "vlm" %}}` blocks and `{{< formal-links >}}` (links to the shown areas'
-  formal topics, joined with commas and "and").
-- **What is in git** (2026-12-03): code, `backend/data/csv`, `backend/data/json` (including `presentations.json`, the
-  oral/spotlight/highlight types read from `raw/`, kept so a clone builds the same pages), and the small compiled
-  paper lists `backend/work/{virtual,researchr,robotics}.jsonl.gz` + `coverage_*.json` (conference sites change and
-  OpenAlex is paid). Not in git: `backend/work/papers.jsonl.gz` (28 MB, rebuilt by `fetch_dblp.py`), `abstracts.json`
-  (labelling only), `backend/data/raw/` (download cache), `frontend/data/` and `frontend/generated/` (rebuilt by
-  `make data`). `site_affiliations.py` keeps the entries of a conference list it cannot read, so a clone without
-  `raw/` does not lose institutions. Check after changing this: copy only `git ls-files` plus `papers.jsonl.gz` and `coverage.json` (both from `fetch_dblp.py`) to a
-  scratch folder, run `make data` there with the network off (`unshare -rn`), and diff `frontend/data` with the tree.
-- Adding an area: an entry at the END of `AREAS` (so existing colours and variant URLs stay), its topics in
-  `TOPIC_LIST`, a prefilter in `scan_topics.HITS`, then `python3 site_languages.py` (rewrites the language and
-  `generated/<variant>` mount blocks of `hugo.toml` from `VARIANTS`), pie colours in `style.css` (area and every topic, in all three theme blocks). Six areas give 63 variants:
-  with the researcher and collaboration views hidden they publish at about 425 MB (apparent size), under GitHub Pages'
-  1 GB. Measure a publish build (`hugo --config hugo.toml,publish.toml -d <scratch>`) before adding a seventh area.
+- **Single site + client-side area filtering** (2026-12-04, replacing the 127-language static explosion): Hugo builds one single site (all areas statically pre-rendered at `/`). `build_site_data.py` runs in one pass using a streaming/cached loader (`common.load_attack_data` -> `backend/work/attack_cache.json`) and writes compact minified JSON to `frontend/data/`, stubs to `frontend/generated/` (union of top `GROUP_PAGES`/`RESEARCHER_PAGES` across `all` and each single area), and one compact `frontend/static/data.json` (~780 KB, ~220 KB gzipped). When the default all-areas view is open, no extra JSON is fetched. Clicking an **Areas** chip (or visiting `?areas=llm-vlm`) loads `data.json` once and recomputes tables, scores, awards, and SVG charts in-place in milliseconds, propagating `?areas=...` across links. `404.html` redirects legacy `/<variant>/...` URLs to `/...?areas=<variant>`.
+- **Header chips** (`partials/area-chips.html`): one `<button class="chip">` per area, checked when shown; the last checked chip stays disabled (`aria-disabled="true"`).
+- Multi-area views draw the front-page pie and topic trends by area; single-area views by topic. An area keeps its colour in every view (hue = its position in `AREAS`).
+- Front-page and About text: `{{% only "vlm" %}}`, `{{< v "what" >}}` and `{{< formal-links >}}` wrap content in `data-only` / `data-v` / `data-formal-links` elements updated by `site.js`.
+- **Validated entries and pruning** (`make prune` / `backend/code/prune.py`, 2026-12-04): once an entry is validated (`decision` is `yes` or `no`), do not keep raw abstracts, download caches, or multi-sentence notes. `prune.py` removes `backend/data/raw/` and scratch dirs, keeps only undecided entries in `backend/work/abstracts.json`, marks validated `topics.csv` rows `note=ok` (clearing `title` on DBLP-keyed `no` rows), and compacts validated `roster.csv` / `groups.csv` notes to `ok` (preserving `"not a group head"` and `"merged into ..."`). `fetch_abstracts.py` only fetches and keeps undecided rows; `site_affiliations.py` reads cached `raw/virtual` when present without hitting the network unless `--fetch` is passed.
+- **What is in git**: code, `backend/data/csv`, `backend/data/json` (`presentations.json`, `sessions.json`, `site_affiliations.json`, `citations.json`, `people.json`, `coauthors.json`), and `backend/work/{virtual,researchr,robotics}.jsonl.gz` + `coverage_*.json`. Not in git: `backend/work/papers.jsonl.gz`, `attack_cache.json`, `abstracts.json`, `backend/data/raw/`, `frontend/data/`, `frontend/generated/`, `frontend/static/data.json`.
+- Adding an area: add an entry at the END of `AREAS`, its topics in `TOPIC_LIST`, a prefilter in `scan_topics.HITS`, pie colours in `style.css`, then run `python3 site_languages.py`, `make data`, `make build`.
 
 ## FL area (the maintainer's request, 2026-12-03: federated learning as its own area)
 
@@ -119,6 +92,71 @@ This file is the only instruction file: keep it up to date when the code or the 
   and a note "(fl pass)". AISTATS, UAI and EuroS&P classics (FedAvg attacks, iDLG follow-ups) are not tracked venues.
 - **People**: `find_candidates.py --promote` and `--regroup` added 144 people and 40 groups; every existing person kept
   their group. Slugs are lowercase (Hugo lowercases URLs).
+
+## New venues (the maintainer's request, 2026-12-03: "expand the search for FL paper in other conferences in CSRankings")
+
+- **Search**: dblp titles since 2017 at every CSRankings conference not tracked (53, from `csrankings.py`'s
+  `areadict`), filtered by `hit_fl`, plus an OpenAlex recall: every work citing one of 17 FL attack seeds, matched by
+  title to those venues (FedAvg left out as a seed). 398 candidates, 349 main track with 6+ pages, labelled from
+  abstracts (`backend/work/fl2/`, git-ignored): 38 yes. PoPETs (8 yes) is not a CSRankings venue and stays out.
+- **Added for all six areas** (the maintainer chose all four groups offered): KDD (to ML, as in CSRankings), Web+IR
+  (WWW, SIGIR), DB (SIGMOD, VLDB, ICDE), Mobile (SenSys), DA (DAC), Econ (EC). Mobile, DA and Econ hold only the
+  venue where FL attacks were found, and DB leaves out PODS (said on the About page). SIGMOD 2023+ comes from PACMMOD
+  and VLDB from PVLDB issues, years as CSRankings assigns them (`years` in the venue entry); companion, workshop,
+  adjunct and `ari` volumes are left out by the TOC patterns.
+- **Labelling at the new venues**: the prefilter of every area (author rule included, since it built the LLM area; it
+  was NOT rerun at the old venues, where today's larger roster would add about 3,800 rows) gave 700 rows, plus 52
+  FL recall rows. 608 were labelled by agents from abstracts (brief `work/fl2/brief_all.md`) with 75 hidden
+  calibration rows from the old venues: 74 of 75 decisions and 39 of 40 areas agreed. Notes say "(new venues)" or
+  "(fl survey of new venues)". Result after review of the hard calls: 82 attack papers
+  (LLM 37, FL 28, PAI 8, T2I 4, DRL 3, VLM 2).
+- **Out at these venues**: non-federated recommender, search and knowledge-graph attacks; GNN attacks without an LLM;
+  LLMs as a tool (text-to-SQL, tuning, chip design); DAC hardware attacks whose target is not an area model; web-service flaws of LLM deployments; LDP
+  data-collection poisoning; collaborative (split) inference without collaborative training.
+- **Check after such a change**: every view's papers at the old venues equal the baseline; area totals equal the
+  baseline plus the new yes rows; no existing person changes group. Group scores all shift, since the geometric mean
+  now runs over twelve fields.
+
+## Scope change (the maintainer's requests, 2026-12-03)
+
+"CLIP should be include in VLM topic", "add Attacks on code model but add to LLM topic", hardware attacks "as it's own
+area", and "privacy attack on ordinary models add to FL (merged with FL as FL also for data privacy)".
+- **CLIP -> `vlm`**: attacks on CLIP and other vision-language encoders (VLP, image-text retrieval, multimodal
+  contrastive learning), by kind into the VLM topics. Image-only self-supervised encoders are not CLIP.
+- **Code models -> `llm`**: attacks on any neural model of code (code2vec, CodeBERT, code search and completion,
+  neural vulnerability detectors, binary-code similarity), by kind into the LLM topics (adversarial examples `other`).
+  The LLM area already has nine topics, the most a chart line style gives, so there is no separate code topic.
+  Malware detectors and netlist GNNs are not code models.
+- **Privacy -> `fl`** (area now "Federated learning & data privacy"; key, chip and URLs unchanged): privacy attacks
+  on models of no other area, topics `priv-inference` (membership, attribute, property and dataset inference, model
+  and embedding inversion, reconstruction, extraction, link stealing, unlearning leakage, DP auditing that mounts an
+  attack, collaborative inference) and `priv-stealing` (model extraction). Formal ones go to `fl-formal`. Integrity
+  attacks on privacy protocols (LDP poisoning, faking membership against audits) and owner-side membership audits
+  are out.
+- **Hardware -> new area `hw`** (topics `hw-formal`, `hw-bitflip`, `hw-sidechannel`, `hw-trojan`, `hw-tee`,
+  `hw-other`): attacks through hardware, the physical layer or the microarchitecture on models of no other area.
+  Side channels on cryptography, ML as the attacker's tool, reliability studies and physical adversarial examples
+  are out.
+- **Precedence**: the target model's area first (a bit flip in an LLM is `llm` `finetuning`, side-channel leakage of
+  LLM tokens `llm` `privacy`, membership inference on CLIP `vlm-privacy`); only for ordinary models does a hardware
+  mechanism give `hw`, else a privacy attack gives `fl`; a side-channel model theft is `hw-sidechannel`.
+- **Pass**: prefilters (`scan_topics.SCOPE`, with `hw` checked against the abstract for a learned model) over all 31
+  venues since 2017 gave 1,381 candidates: 1,044 new rows and 337 reopened `no` rows; rows already `yes` were not
+  touched. Labelled by eight agents from abstracts (`backend/work/scope/brief.md`) with 80 hidden calibration rows:
+  80 of 80 decisions and 40 of 40 areas agreed. Notes say "(scope change: CLIP, code models, privacy, hardware)".
+  Result: 295 attack papers (FL privacy 194, HW 39, LLM 32, VLM 23, T2I 7).
+- **Size**: seven areas give 127 views (`VARIANTS`); minifying saves only 5%.
+
+## Where and when (the maintainer's request, 2026-12-04: "similar to awesome nnv ... find their location and time")
+
+Papers of a conference that is not over yet (its last scheduled session ends after the build) show one line per
+session under their authors: flag, city, Poster or Oral, poster number, room and the time in the city's local time
+(`dates.sites`, ported from awesome-nnv's `digest.sites`; `dates.CITY` and `dates.HOST` name the cities; multi-site
+years such as NeurIPS 2026 in Sydney, Atlanta and Paris take the city from the session name). The schedules are the
+cached `raw/virtual/<venue>-<year>.json.gz`; refresh them with `fetch_virtual.py --refresh` (sessions move: 85
+NeurIPS 2026 entries changed between 2026-12-02 and 12-04). `dates.sessions` keeps what it finds for every attack
+paper in `topics.csv` in `data/json/sessions.json`, the same file from every variant process, so a clone without
+`raw/` builds the same pages; a venue-year drops out once its sessions are over.
 
 ## PAI area (the maintainer's request, 2026-12-03: physical AI "yes" as its own area)
 
@@ -363,7 +401,7 @@ Edge cases (decided 2026-12-02):
 - Analyses showing that defenses fail under attack count (`redteam`); evaluations of unlearning or alignment methods
   with no attack component do not. Insecure code suggestions with no adversary do not count.
 
-`note`: how the row was decided and when, e.g. `title, Claude 2026-12-02` or `abstract, Claude 2026-12-02`.
+`note`: `ok` once validated (`make prune` compacts validated rows and clears redundant `title` on DBLP-keyed `no` rows).
 
 ## Layout and the usual cycle
 
@@ -380,7 +418,7 @@ kept from awesome-nnv: `fetch_dblp.py`, `fetch_virtual.py`, `fetch_researchr.py`
 - `common.all_papers()` drops venues not in `VENUES` (the cached work files of awesome-nnv hold 32 venues).
 
 Cycle: `make fetch`, `make topics`, label the new rows (rules above; read the abstract), `make candidates`, then
-`python3 find_candidates.py --promote` and `--regroup`, `make people`, `make data`, `make build`, `make test`.
+`python3 find_candidates.py --promote` and `--regroup`, `make people`, `make data`, `make prune`, `make build`, `make test`.
 
 ## Labelling workflow used on 2026-12-02
 

@@ -156,46 +156,6 @@ def pie(label, rows, unit="papers", cx=320, cy=200, r=112, link="areas/{key}/"):
     return "".join(out)
 
 
-def tidy_top(peak):
-    return next(s for s in (4, 5, 8, 10, 15, 20, 25, 30, 40, 50, 60, 80, 100, 150, 200) if peak <= s)
-
-
-def venue_panel(name, field, years, counts, totals, missing, not_held, top):
-    width, left, right, top_pad, plot_h, bottom = 240, 22, 6, 8, 70, 18
-    plot_w, base = width - left - right, top_pad + plot_h
-    band = plot_w / len(years)
-    bar = band * 0.62
-    out = [f'<svg class="chart mini" viewBox="0 0 {width} {base + bottom}" role="img" '
-           f'aria-label="{_esc(name)}: attack papers per year">',
-           f'<line class="grid" x1="{left}" y1="{top_pad}" x2="{width - right}" y2="{top_pad}"/>',
-           f'<text x="{left - 4}" y="{top_pad + 4}" text-anchor="end">{top}</text>',
-           f'<line class="axis" x1="{left}" y1="{base}" x2="{width - right}" y2="{base}"/>',
-           f'<text x="{left - 4}" y="{base + 4}" text-anchor="end">0</text>']
-    for k, y in enumerate(years):
-        x = left + band * k
-        cx = x + band / 2
-        n, total = counts.get(str(y), 0), totals.get(str(y), 0)
-        if y in not_held:
-            tip = f"{name} {y}: not held"
-        elif y in missing:
-            out.append(f'<circle class="pending" cx="{cx:.1f}" cy="{base}" r="2.6"/>')
-            tip = f"{name} {y}: not yet in dblp"
-        else:
-            if n:
-                h = max(n / top * plot_h, 1.5)
-                r = min(2.5, h, bar / 2)
-                bx, by = cx - bar / 2, base - h
-                out.append(f'<path class="ar-{field}" d="M{bx:.1f},{base} V{by + r:.1f} Q{bx:.1f},{by:.1f} {bx + r:.1f},{by:.1f} '
-                           f'H{bx + bar - r:.1f} Q{bx + bar:.1f},{by:.1f} {bx + bar:.1f},{by + r:.1f} V{base} Z"/>')
-            share = f" ({100 * n / total:.1f}%)" if total else ""
-            tip = f"{name} {y}: {n} of {total:,} papers{share}"
-        out.append(f'<rect class="hit" x="{x:.1f}" y="{top_pad}" width="{band:.1f}" height="{plot_h}"><title>{_esc(tip)}</title></rect>')
-    out.append(f'<text x="{left + band / 2:.1f}" y="{base + 14}" text-anchor="middle">{years[0]}</text>')
-    out.append(f'<text x="{left + band * (len(years) - 0.5):.1f}" y="{base + 14}" text-anchor="middle">{years[-1]}</text>')
-    out.append("</svg>")
-    return "".join(out)
-
-
 def multi_lines(label, years, series):
     width, left, right, top, plot_h, bottom = 880, 34, 300, 14, 440, 26
     plot_w, base = width - left - right, top + plot_h

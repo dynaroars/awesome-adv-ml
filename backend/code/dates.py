@@ -4,10 +4,12 @@ import gzip
 import html
 import json
 import re
+import zoneinfo
 
-from common import CSV_DIR, JSON_DIR, RAW, norm_title, read_csv, read_json, write_json
+from common import CSV_DIR, JSON_DIR, RAW, norm_title, read_csv, read_json, virtual_track, write_json
 
 PRESENTATIONS = JSON_DIR / "presentations.json"
+SESSIONS = JSON_DIR / "sessions.json"
 
 ACCEPTANCE = CSV_DIR / "acceptance.csv"
 ACCEPTED = CSV_DIR / "accepted.csv"
@@ -126,3 +128,76 @@ def cvpr_pres(y):
         for m in re.finditer(rf'href="/virtual/{y}/(?:poster|oral)/\d+">([^<]+)<', rd(k)):
             out[ident("cvpr", y, t(m.group(1)))] = x
     return out
+
+
+# Where and when (the maintainer's request of 2026-12-04, as in awesome-nnv's digest): city, room, poster number and
+# session time in the city's local time, for the papers of conferences not over yet. The feeds write times at US
+# Pacific; multi-site years name the city at the start of the session name.
+CITY = {"Sydney": ("AU", "Australia/Sydney"), "Atlanta": ("US", "America/New_York"), "Paris": ("FR", "Europe/Paris"),
+        "San Diego": ("US", "America/Los_Angeles"), "Mexico City": ("MX", "America/Mexico_City"), "Kigali": ("RW", "Africa/Kigali"),
+        "Vienna": ("AT", "Europe/Vienna"), "Singapore": ("SG", "Asia/Singapore"), "Rio de Janeiro": ("BR", "America/Sao_Paulo"),
+        "Baltimore": ("US", "America/New_York"), "Honolulu": ("US", "Pacific/Honolulu"), "Vancouver": ("CA", "America/Vancouver"),
+        "Seoul": ("KR", "Asia/Seoul"), "New Orleans": ("US", "America/Chicago"), "Seattle": ("US", "America/Los_Angeles"),
+        "Nashville": ("US", "America/Chicago"), "Denver": ("US", "America/Denver"), "Milan": ("IT", "Europe/Rome"),
+        "Malmö": ("SE", "Europe/Stockholm"), "Virtual": ("", "UTC")}
+HOST = {("iclr", 2023): "Kigali", ("iclr", 2024): "Vienna", ("iclr", 2025): "Singapore", ("iclr", 2026): "Rio de Janeiro",
+        ("icml", 2022): "Baltimore", ("icml", 2023): "Honolulu", ("icml", 2024): "Vienna", ("icml", 2025): "Vancouver",
+        ("icml", 2026): "Seoul", ("neurips", 2022): "New Orleans", ("neurips", 2023): "New Orleans",
+        ("neurips", 2024): "Vancouver", ("neurips", 2025): "San Diego", ("cvpr", 2023): "Vancouver", ("cvpr", 2024): "Seattle",
+        ("cvpr", 2025): "Nashville", ("cvpr", 2026): "Denver", ("iccv", 2023): "Paris", ("iccv", 2025): "Honolulu",
+        ("eccv", 2024): "Milan", ("eccv", 2026): "Malmö"}
+EV = {"Poster": "Poster", "Oral": "Oral", "Spotlight": "Spotlight talk"}
+
+
+def sites(venue, year, now):
+    """ident -> sessions of a venue-year, or None when it has no schedule or is over (its last session ended before now)."""
+    al = sched(venue, year)
+    hs = sum(1 for r in al if r.get("sourceurl")) > len(al) / 2
+    rs = [r for r in al if r.get("eventtype") in EV and r.get("starttime") and r.get("name")
+          and virtual_track(r["name"], r.get("sourceurl"), r.get("event_type"), hs) == "main"]
+    if not rs or max(datetime.datetime.fromisoformat(r.get("endtime") or r["starttime"]) for r in rs) < now:
+        return None
+    dc = HOST.get((venue, year), "Virtual")
+    cy = lambda r: next((c for c in CITY if (r.get("session") or "").startswith(c + " ")), "")  # noqa: E731
+    room = {r["room_name"]: cy(r) for r in rs if cy(r) and r.get("room_name")}
+    by = {}
+    for r in rs:
+        by.setdefault(ident(venue, year, r["name"]), {})[r["id"]] = r
+    out = {}
+    for k, v in by.items():
+        home = next((cy(r) for r in v.values() if cy(r)), "") or dc
+        w = []
+        for r in sorted(v.values(), key=lambda r: (r["eventtype"] != "Poster", r["starttime"])):
+            c = cy(r) or room.get(r.get("room_name")) or home
+            z = zoneinfo.ZoneInfo(CITY[c][1])
+            a = datetime.datetime.fromisoformat(r["starttime"]).astimezone(z)
+            b = datetime.datetime.fromisoformat(r["endtime"]).astimezone(z) if r.get("endtime") else None
+            w.append({"at": a.astimezone(datetime.timezone.utc).isoformat(), "city": c, "flag": CITY[c][0], "kind": EV[r["eventtype"]],
+                      "pos": re.sub(r"#\s+", "#", re.sub(r"^Poster\s*", "", r.get("poster_position") or "")),
+                      "room": re.sub(r"\s+-\s+", "–", re.sub(r"\s+", " ", r.get("room_name") or "")).strip(),
+                      "when": a.strftime("%a %-d %b, %H:%M") + (b.strftime("–%H:%M") if b else ""),
+                      "zone": f"{c} time" if CITY[c][0] else "UTC"})
+        out[k] = w
+    return out
+
+
+def sessions(papers, now=None):
+    """ident -> where and when, for papers of conferences not over yet. What the schedules in raw/ give for every attack
+    paper in topics.csv is kept in data/json/sessions.json (per venue-year), so every variant writes the same file and a
+    clone without raw/ builds the same pages."""
+    from common import TOPICS
+    now = now or datetime.datetime.now(datetime.timezone.utc)
+    attack = {ident(r["venue"], int(r["year"]), r["title"]) for r in read_csv(TOPICS) if r["decision"] == "yes"}
+    kept, found = read_json(SESSIONS, {}), {}
+    for v, y in sorted({(p["venue"], p["year"]) for p in papers}):
+        vy = f"{v}/{y}"
+        s = sites(v, y, now)
+        if s is None and vy in kept and not sched(v, y):
+            s = kept[vy] if max(e["at"] for w in kept[vy].values() for e in w) >= now.isoformat()[:10] else None
+        if s:
+            found[vy] = {k: w for k, w in sorted(s.items()) if k in attack}
+    if found != kept:
+        tmp = SESSIONS.with_suffix(f".{os.getpid()}.tmp")
+        write_json(tmp, found)
+        os.replace(tmp, SESSIONS)
+    return {k: w for s in found.values() for k, w in s.items()}

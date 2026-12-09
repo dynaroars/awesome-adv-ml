@@ -15,3 +15,4 @@ frontend/.hugo_build.lock
 backend/data/pdf/
 frontend/data/
 frontend/generated/
+frontend/static/data.json

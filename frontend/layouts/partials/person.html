@@ -1,3 +1,5 @@
-{{- if not (in (site.Params.hidden | default slice) "researchers") }}<a href="{{ printf "researchers/%s/" .slug | relLangURL }}"{{ with .title }} title="{{ . }}"{{ end }}>{{ .name }}</a>
-{{- else if .group }}<a href="{{ printf "groups/%s/" .group | relLangURL }}"{{ with .title }} title="{{ . }}"{{ end }}>{{ .name }}</a>
+{{- $m := hugo.Data.meta }}
+{{- $g := .group | default (index $m.rgroup .slug) }}
+{{- if and (not (in (site.Params.hidden | default slice) "researchers")) (index $m.rpage .slug) }}<a href="{{ printf "researchers/%s/" .slug | relURL }}"{{ with .title }} title="{{ . }}"{{ end }}>{{ .name }}</a>
+{{- else if and $g (index $m.gpage $g) }}<a href="{{ printf "groups/%s/" $g | relURL }}"{{ with .title }} title="{{ . }}"{{ end }}>{{ .name }}</a>
 {{- else }}{{ .name }}{{ end -}}

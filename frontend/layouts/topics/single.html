@@ -1,5 +1,6 @@
 {{ define "main" -}}
-{{- $a := index (where (index hugo.Data site.Language.Lang).topics "key" .Params.key) 0 }}
+{{- $m := hugo.Data.meta }}{{ $a := index hugo.Data.topic_pages .Params.key }}
+<div data-topic-area="{{ $a.area }}">
 <p>{{ $a.description }}</p>
 {{- $total := add $a.papers $a.tagged }}
 <p>{{ $total }} attack paper{{ if ne (int $total) 1 }}s{{ end }} in this topic.</p>
@@ -20,9 +21,10 @@
 </div>
 <div>
 <h2>Leading groups</h2>
-{{ with $a.groups }}<ol>{{ range . }}<li><a href="{{ printf "groups/%s/" .slug | relLangURL }}">{{ .name }}</a>: {{ .papers }}</li>{{ end }}</ol>{{ else }}<p class="note">No group has two or more papers in this topic yet.</p>{{ end }}
+{{ with $a.groups }}<ol>{{ range . }}<li><a{{ if index $m.gpage .slug }} href="{{ printf "groups/%s/" .slug | relURL }}"{{ end }}>{{ .name }}</a>: {{ .papers }}</li>{{ end }}</ol>{{ else }}<p class="note">No group has two or more papers in this topic yet.</p>{{ end }}
 </div>
 </div>
 <h2>Papers</h2>
-{{ partial "paper-list.html" (dict "papers" $a.paper_list "tools" true) }}
+{{ partial "paper-list.html" (dict "idx" $a.paper_idx "tools" true) }}
+</div>
 {{- end }}

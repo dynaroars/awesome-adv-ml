@@ -15,6 +15,7 @@ FRONTEND = BACKEND.parent / "frontend"
 RAW = BACKEND / "data" / "raw"
 WORK = BACKEND / "work"
 PAPERS = WORK / "papers.jsonl.gz"
+CACHE = WORK / "attack_cache.json"
 VIRTUAL = WORK / "virtual.jsonl.gz"
 VIRTUAL_COVERAGE = WORK / "coverage_virtual.json"
 VIRTUAL_SITES = {"neurips": "https://neurips.cc", "icml": "https://icml.cc", "iclr": "https://iclr.cc"}
@@ -30,6 +31,7 @@ RESEARCHR_TRACKS = {"icse": ("icse-{y}/icse-{y}-research-track", "Research Track
 ROSTER = CSV_DIR / "roster.csv"
 TOPICS = CSV_DIR / "topics.csv"
 GROUPS_CSV = CSV_DIR / "groups.csv"
+TRACKED_CSV = CSV_DIR / "tracked.csv"
 CANDIDATES = CSV_DIR / "candidates.csv"
 ACCEPTED = CSV_DIR / "accepted.csv"
 PEOPLE_JSON = JSON_DIR / "people.json"
@@ -89,6 +91,28 @@ VENUES = [
      "stream": "iros", "tocs": [r"conf/iros/iros(\d{4})"]},
     {"key": "rss", "name": "RSS", "full_name": "Robotics: Science and Systems",
      "stream": "rss", "tocs": [r"conf/rss/rss(\d{4})"]},
+    {"key": "kdd", "name": "KDD", "full_name": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining",
+     "stream": "kdd", "tocs": [r"conf/kdd/kdd(\d{4})(?:-[12])?"]},
+    {"key": "www", "name": "WWW", "full_name": "The Web Conference (WWW)",
+     "stream": "www", "tocs": [r"conf/www/www(\d{4})"]},
+    {"key": "sigir", "name": "SIGIR", "full_name": "International ACM SIGIR Conference on Research and Development in Information Retrieval",
+     "stream": "sigir", "tocs": [r"conf/sigir/sigir(\d{4})"]},
+    # SIGMOD moved to PACMMOD in 2023: like CSRankings, issues 1-2 of 2023 are SIGMOD 2023, issues 3-4 of 2023 are
+    # SIGMOD 2024, and from 2024 issue 2 is PODS (filed under the PODS stream, so not selected here).
+    {"key": "sigmod", "name": "SIGMOD", "full_name": "ACM SIGMOD International Conference on Management of Data",
+     "stream": "sigmod", "tocs": [r"conf/sigmod/sigmod(\d{4})", r"journals/pacmmod/pacmmod1#[12]",
+                                  r"journals/pacmmod/pacmmod1#[34]", r"journals/pacmmod/pacmmod(?:[2-9]|\d\d)#(?:1|[3-9])"],
+     "years": {"journals/pacmmod/pacmmod1#3": 2024, "journals/pacmmod/pacmmod1#4": 2024}},
+    {"key": "vldb", "name": "VLDB", "full_name": "International Conference on Very Large Data Bases (PVLDB)",
+     "stream": "vldb", "tocs": [r"journals/pvldb/pvldb\d+#\d+"]},
+    {"key": "icde", "name": "ICDE", "full_name": "IEEE International Conference on Data Engineering",
+     "stream": "icde", "tocs": [r"conf/icde/icde(\d{4})"]},
+    {"key": "sensys", "name": "SenSys", "full_name": "ACM Conference on Embedded Networked Sensor Systems",
+     "stream": "sensys", "tocs": [r"conf/sensys/sensys(\d{4})"]},
+    {"key": "dac", "name": "DAC", "full_name": "ACM/IEEE Design Automation Conference",
+     "stream": "dac", "tocs": [r"conf/dac/dac(\d{4})"]},
+    {"key": "ec", "name": "EC", "full_name": "ACM Conference on Economics and Computation",
+     "stream": "sigecom", "tocs": [r"conf/sigecom/sigecom(\d{4})"]},
 ]
 VENUE_KEYS = [v["key"] for v in VENUES]
 
@@ -96,7 +120,8 @@ VENUE_KEYS = [v["key"] for v in VENUES]
 VENUE_MONTH = {"icml": 7, "iclr": 5, "neurips": 12, "cvpr": 6, "iccv": 10, "eccv": 10, "pldi": 6, "popl": 1,
                "icfp": 9, "oopsla": 10, "fse": 11, "icse": 5, "ase": 10, "issta": 7, "cav": 7, "lics": 7,
                "aaai": 2, "ijcai": 8, "ccs": 11, "sp": 5, "uss": 8, "ndss": 2, "icra": 5, "iros": 10, "rss": 7,
-               "acl": 7, "emnlp": 11, "naacl": 6, "dac": 7, "iccad": 11, "kdd": 8, "emsoft": 10}
+               "acl": 7, "emnlp": 11, "naacl": 6, "dac": 7, "iccad": 11, "kdd": 8, "emsoft": 10,
+               "www": 4, "sigir": 7, "sigmod": 6, "vldb": 8, "icde": 4, "sensys": 11, "ec": 7}
 MONTH_EXCEPTIONS = {("iclr", 2020): 4, ("iclr", 2021): 5, ("iclr", 2022): 4, ("iclr", 2026): 4, ("eccv", 2020): 8,
                     ("eccv", 2018): 9, ("eccv", 2024): 9, ("fse", 2024): 7, ("fse", 2025): 6, ("fse", 2026): 7,
                     ("fse", 2017): 9, ("fse", 2018): 11, ("fse", 2019): 8, ("ase", 2018): 9, ("ase", 2019): 11,
@@ -110,7 +135,10 @@ MONTH_EXCEPTIONS = {("iclr", 2020): 4, ("iclr", 2021): 5, ("iclr", 2022): 4, ("i
                     ("rss", 2022): 6, ("rss", 2025): 6,
                     ("acl", 2021): 8, ("acl", 2022): 5, ("acl", 2024): 8, ("emnlp", 2017): 9, ("emnlp", 2022): 12,
                     ("emnlp", 2023): 12, ("naacl", 2022): 7, ("naacl", 2025): 4, ("dac", 2021): 12, ("dac", 2017): 6,
-                    ("dac", 2018): 6, ("dac", 2019): 6, ("dac", 2024): 6, ("dac", 2025): 6}
+                    ("dac", 2018): 6, ("dac", 2019): 6, ("dac", 2024): 6, ("dac", 2025): 6,
+                    ("www", 2019): 5, ("www", 2024): 5, ("sigir", 2017): 8, ("sigmod", 2017): 5, ("vldb", 2022): 9,
+                    ("vldb", 2025): 9, ("icde", 2022): 5, ("icde", 2024): 5, ("icde", 2025): 5, ("sensys", 2025): 5,
+                    ("sensys", 2026): 5, ("ec", 2017): 6, ("ec", 2018): 6, ("ec", 2019): 6}
 
 
 def conference_month(venue, year):
@@ -122,13 +150,18 @@ def held(venue, year):
 VENUE_NAME = {v["key"]: v["name"] for v in VENUES}
 
 FIELDS = [
-    {"key": "ml", "name": "ML", "full_name": "Machine learning", "venues": ["icml", "iclr", "neurips"]},
+    {"key": "ml", "name": "ML", "full_name": "Machine learning", "venues": ["icml", "iclr", "neurips", "kdd"]},
     {"key": "nlp", "name": "NLP", "full_name": "Natural language processing", "venues": ["acl", "emnlp", "naacl"]},
     {"key": "sec", "name": "Sec", "full_name": "Computer security", "venues": ["ccs", "sp", "uss", "ndss"]},
     {"key": "ai", "name": "AI", "full_name": "Artificial intelligence", "venues": ["aaai", "ijcai"]},
     {"key": "cv", "name": "CV", "full_name": "Computer vision", "venues": ["cvpr", "iccv", "eccv"]},
     {"key": "se", "name": "SE", "full_name": "Software engineering", "venues": ["fse", "icse", "ase", "issta"]},
     {"key": "ro", "name": "Rob", "full_name": "Robotics", "venues": ["icra", "iros", "rss"]},
+    {"key": "ir", "name": "Web+IR", "full_name": "Web and information retrieval", "venues": ["www", "sigir"]},
+    {"key": "db", "name": "DB", "full_name": "Databases", "venues": ["sigmod", "vldb", "icde"]},
+    {"key": "mob", "name": "Mobile", "full_name": "Mobile computing", "venues": ["sensys"]},
+    {"key": "da", "name": "DA", "full_name": "Design automation", "venues": ["dac"]},
+    {"key": "ec", "name": "Econ", "full_name": "Economics and computation", "venues": ["ec"]},
 ]
 for _f in FIELDS:
     _f["names"] = [VENUE_NAME[k] for k in _f["venues"]]
@@ -153,7 +186,7 @@ TOPIC_LIST = [
     {"key": "redteam", "area": "llm", "line": (2, "dotted"), "name": "Red teaming & attack benchmarks",
      "description": "Automated red teaming, attack benchmarks and evaluation frameworks (HarmBench, JailbreakBench and the like), and large-scale studies of attacks in the wild."},
     {"key": "other", "area": "llm", "line": (3, "dotted"), "name": "Other attacks",
-     "description": "Other adversarial attacks on LLMs: hallucination and misinformation induction, denial of service and resource exhaustion, watermark removal, attacks on LLM-generated-text detectors and on code LLMs."},
+     "description": "Other adversarial attacks on LLMs: hallucination and misinformation induction, denial of service and resource exhaustion, watermark removal, attacks on LLM-generated-text detectors, and adversarial examples against code LLMs and pre-LLM code models (code2vec, CodeBERT, neural vulnerability detectors)."},
     {"key": "vlm-formal", "area": "vlm", "line": (1, "solid"), "name": "VLM threat models & formal definitions",
      "description": "Papers whose main contribution is to define an attack on vision-language or other multimodal models: formal threat models, theory of why cross-modal attacks succeed, provable limits."},
     {"key": "vlm-optimization", "area": "vlm", "line": (2, "solid"), "name": "Adversarial-input jailbreaks",
@@ -186,8 +219,8 @@ TOPIC_LIST = [
      "description": "Attacks on learned trajectory prediction, planning, map construction, localization, odometry and place recognition, and on cooperative (V2X) perception."},
     {"key": "pai-world", "area": "pai", "line": (2, "dotted"), "name": "JEPA & world-model attacks",
      "description": "Attacks on joint-embedding predictive architectures (I-JEPA, V-JEPA) and other learned world models used for perception and planning."},
-    {"key": "fl-formal", "area": "fl", "line": (1, "solid"), "name": "FL threat models & formal definitions",
-     "description": "Papers whose main contribution is to define an attack on federated or collaborative learning: formal threat models, provable poisoning and leakage results, impossibility of robust aggregation, Bayes-optimal adversaries."},
+    {"key": "fl-formal", "area": "fl", "line": (1, "solid"), "name": "FL & privacy threat models & formal definitions",
+     "description": "Papers whose main contribution is to define an attack on federated or collaborative learning or a privacy attack on a model: formal threat models, provable poisoning and leakage results, impossibility of robust aggregation, Bayes-optimal adversaries."},
     {"key": "fl-poisoning", "area": "fl", "line": (2, "solid"), "name": "Model poisoning & Byzantine attacks",
      "description": "Untargeted data and model poisoning by malicious clients, Byzantine attacks on aggregation and attacks that get around Byzantine-robust aggregators."},
     {"key": "fl-backdoor", "area": "fl", "line": (3, "solid"), "name": "Backdoors & targeted poisoning",
@@ -200,6 +233,10 @@ TOPIC_LIST = [
      "description": "Any attack on split learning or vertical federated learning: label leakage, feature and data reconstruction, model hijacking, backdoors; the attack kind is kept as a tag."},
     {"key": "fl-other", "area": "fl", "line": (1, "dotted"), "name": "Other federated-learning attacks",
      "description": "Other attacks on collaborative learning: free-riding, contribution and incentive manipulation, fairness attacks, attacks on federated unlearning and competitive-advantage attacks."},
+    {"key": "priv-inference", "area": "fl", "line": (2, "dotted"), "name": "Membership inference & model inversion",
+     "description": "Privacy attacks on models outside the other areas (classifiers, graph models, recommenders, text and image encoders, embedding models, ML APIs): membership, attribute, property and dataset inference, model and embedding inversion, training-data reconstruction and extraction, link stealing, leakage from machine unlearning and attacks on private training or inference."},
+    {"key": "priv-stealing", "area": "fl", "line": (3, "dotted"), "name": "Model stealing & extraction",
+     "description": "Stealing models outside the other areas through their outputs: model extraction and functionality stealing of classifiers, encoders, graph models and ML APIs, and architecture and hyperparameter stealing."},
     {"key": "rl-formal", "area": "drl", "line": (1, "solid"), "name": "RL threat models & formal definitions",
      "description": "Papers whose main contribution is to define an attack on reinforcement learning: formal threat models (such as the state-adversarial MDP), optimal-attack characterizations, provable attack costs and impossibility results."},
     {"key": "rl-observation", "area": "drl", "line": (2, "solid"), "name": "Observation & state perturbation",
@@ -236,16 +273,28 @@ TOPIC_LIST = [
      "description": "Red teaming, attack benchmarks and large-scale evaluations of the safety and security of text-to-image and text-to-video models."},
     {"key": "t2i-other", "area": "t2i", "line": (3, "dotted"), "name": "Other generative-image attacks",
      "description": "Other adversarial attacks on image and video generators: denial of service and slow-down attacks, bias and fairness attacks, and attacks on generative-model supply chains."},
+    {"key": "hw-formal", "area": "hw", "line": (1, "solid"), "name": "Hardware threat models & formal definitions",
+     "description": "Papers whose main contribution is to define a hardware attack on machine-learning models: formal threat models, theory of why fault and side-channel attacks succeed, provable limits."},
+    {"key": "hw-bitflip", "area": "hw", "line": (2, "solid"), "name": "Bit-flip & fault-injection attacks",
+     "description": "Rowhammer and other DRAM faults, laser, voltage and clock glitches, DVFS and power-management faults, and weight bit-flip attacks found by search, bit-flip backdoors included."},
+    {"key": "hw-sidechannel", "area": "hw", "line": (3, "solid"), "name": "Side-channel attacks",
+     "description": "Power, electromagnetic, timing, cache, thermal, current-sensor, GPU and memory-bus side channels that recover a model's architecture, weights or inputs."},
+    {"key": "hw-trojan", "area": "hw", "line": (1, "dashed"), "name": "Hardware trojans & accelerator attacks",
+     "description": "Trojans and backdoors in neural-network accelerators, FPGA and ASIC supply-chain and malicious-IP attacks, and attacks on accelerator memory and dataflow."},
+    {"key": "hw-tee", "area": "hw", "line": (2, "dashed"), "name": "TEE & secure-hardware attacks",
+     "description": "Attacks on models shielded in trusted execution environments and enclaves, on GPU and NPU isolation, and on hardware-assisted secure inference."},
+    {"key": "hw-other", "area": "hw", "line": (3, "dashed"), "name": "Other hardware attacks",
+     "description": "Other hardware attacks on machine-learning models: approximate-computing, compute-in-memory, analog and neuromorphic hardware, and physical attacks on on-device models."},
 ]
 
 
 AREAS = [
     {"key": "llm", "name": "LLM", "full_name": "Large language models", "first_year": 2019, "formal": "formal",
-     "what": "adversarial attacks on large language models",
-     "description": "Adversarial attacks on text large language models and LLM agents."},
+     "what": "adversarial attacks on large language models and code models",
+     "description": "Adversarial attacks on text large language models and LLM agents, and on neural models of code."},
     {"key": "vlm", "name": "VLM", "full_name": "Vision-language & multimodal models", "first_year": 2018, "formal": "vlm-formal",
      "what": "adversarial attacks on vision-language and multimodal models",
-     "description": "Adversarial attacks on vision-language and other multimodal models, audio language models included, and on multimodal agents."},
+     "description": "Adversarial attacks on vision-language and other multimodal models, audio language models included, on CLIP and other vision-language encoders, and on multimodal agents."},
     {"key": "drl", "name": "DRL", "full_name": "Deep reinforcement learning & neural control", "first_year": 2017, "formal": "rl-formal",
      "what": "adversarial attacks on deep reinforcement learning and neural controllers",
      "description": "Adversarial attacks on deep reinforcement learning agents, single- and multi-agent, and on neural-network controllers."},
@@ -255,11 +304,18 @@ AREAS = [
     {"key": "pai", "name": "PAI", "full_name": "Physical AI: robots, autonomous vehicles & world models", "first_year": 2017, "formal": "pai-formal",
      "what": "adversarial attacks on physical-AI models: robot policies, autonomous-vehicle perception and world models",
      "description": "Adversarial attacks on vision-language-action models, embodied agents and robot policies, the learned perception and prediction of autonomous vehicles, drones and robots, and JEPA and other world models."},
-    {"key": "fl", "name": "FL", "full_name": "Federated & collaborative learning", "first_year": 2017, "formal": "fl-formal",
-     "what": "adversarial attacks on federated and collaborative learning",
-     "description": "Adversarial attacks on federated, split, vertical, decentralized and other collaborative learning by malicious clients, servers or peers: poisoning, backdoors, gradient inversion and inference attacks."},
+    {"key": "fl", "name": "FL", "full_name": "Federated learning & data privacy", "first_year": 2017, "formal": "fl-formal",
+     "what": "adversarial attacks on federated and collaborative learning, and privacy attacks on machine-learning models",
+     "description": "Adversarial attacks on federated, split, vertical, decentralized and other collaborative learning by malicious clients, servers or peers: poisoning, backdoors, gradient inversion and inference attacks; and privacy attacks on models of no other area: membership inference, model inversion and model stealing."},
+    {"key": "hw", "name": "HW", "full_name": "Hardware attacks on machine-learning models", "first_year": 2017, "formal": "hw-formal",
+     "what": "hardware attacks on machine-learning models",
+     "description": "Hardware and physical-layer attacks on machine-learning models whose target is in no other area: bit flips and fault injection, side channels, hardware trojans and attacks on trusted execution environments."},
 ]
-HIDDEN = ["researchers", "collaboration"]
+HIDDEN = []
+# Pages per view (the maintainer's request of 2026-12-04, to keep the 127 views small): only the top GROUP_PAGES groups
+# and top RESEARCHER_PAGES researchers by the Last 5 years score get a page, plus whoever is on the first page
+# (PAGE_FIRST rows) of the Last year leaderboard and the people of tracked.csv; other names are plain text.
+GROUP_PAGES, RESEARCHER_PAGES, PAGE_FIRST = 100, 200, 20
 AREA_KEYS = [a["key"] for a in AREAS]
 AREA_NAME = {a["key"]: a["name"] for a in AREAS}
 FIRST_YEAR_OF = {a["key"]: a["first_year"] for a in AREAS}
@@ -410,23 +466,110 @@ def accepted_rows():
     return out
 
 
-def all_papers():
-    papers = [p for p in read_jsonl_gz(PAPERS) if p["venue"] in VENUE_NAME]
-    listed = {(p["venue"], p["year"]) for p in papers}
+def iter_papers():
+    listed = set()
+    later = []
+    for f in (RESEARCHR, ROBOTICS):
+        if Path(f).exists():
+            later.extend(p for p in read_jsonl_gz(f) if p["venue"] in VENUE_NAME)
+    later.extend(accepted_rows())
+    l_venues = {p["venue"] for p in later}
+    seen = set()
+    if Path(PAPERS).exists():
+        for p in read_jsonl_gz(PAPERS):
+            v = p["venue"]
+            if v in VENUE_NAME:
+                listed.add((v, p["year"]))
+                if v in l_venues:
+                    seen.add((v, norm_title(p["title"])))
+                yield p
     if Path(VIRTUAL).exists():
-        papers.extend(p for p in read_jsonl_gz(VIRTUAL) if (p["venue"], p["year"]) not in listed and p["venue"] in VENUE_NAME)
-    seen = {(p["venue"], norm_title(p["title"])) for p in papers}
-    later = [p for f in (RESEARCHR, ROBOTICS) if Path(f).exists() for p in read_jsonl_gz(f) if p["venue"] in VENUE_NAME]
-    for p in later + accepted_rows():
-        if (p["venue"], norm_title(p["title"])) not in seen:
-            seen.add((p["venue"], norm_title(p["title"])))
-            papers.append(p)
-    return papers
+        for p in read_jsonl_gz(VIRTUAL):
+            v = p["venue"]
+            if v in VENUE_NAME and (v, p["year"]) not in listed:
+                if v in l_venues:
+                    seen.add((v, norm_title(p["title"])))
+                yield p
+    for p in later:
+        k = (p["venue"], norm_title(p["title"]))
+        if k not in seen:
+            seen.add(k)
+            yield p
+
+
+def all_papers():
+    return list(iter_papers())
+
+
+def _cache_sig():
+    fs = [PAPERS, VIRTUAL, RESEARCHR, ROBOTICS, ACCEPTED, TOPICS, ROSTER]
+    return [[str(f), f.stat().st_mtime_ns, f.stat().st_size] for f in fs if Path(f).exists()]
+
+
+def load_attack_data(keys):
+    sig = _cache_sig()
+    if CACHE.exists():
+        c = read_json(CACHE)
+        if c and (c.get("sig") == sig or not Path(PAPERS).exists()):
+            return (c["papers"], {k: set(v) for k, v in c["shared"].items()},
+                    {k: set(v) for k, v in c["co"].items()})
+    want_n, want_p = set(), set()
+    dblp = read_json(PEOPLE_JSON, {})
+    for r in read_csv(ROSTER):
+        if r["approved"] != "yes":
+            continue
+        ps0 = split_list(r["dblp_pids"])
+        want_p.update(ps0)
+        for nm in [r["name"], *split_list(r["aliases"]), *(dblp_name(dblp.get(x, {}).get("name", "")) for x in ps0)]:
+            n = norm_name(nm)
+            if n:
+                want_n.add(n)
+    for f in (VIRTUAL, RESEARCHR, ROBOTICS):
+        if Path(f).exists():
+            for p in read_jsonl_gz(f):
+                if p["key"] in keys:
+                    for a in p["authors"]:
+                        if not a.get("pid"):
+                            want_n.add(norm_name(dblp_name(a["name"])))
+    for p in accepted_rows():
+        if p["key"] in keys:
+            for a in p["authors"]:
+                if not a.get("pid"):
+                    want_n.add(norm_name(dblp_name(a["name"])))
+    ps, sh, co = [], {}, {}
+    for p in iter_papers():
+        if p["key"] in keys:
+            ps.append(p)
+        aus = p["authors"]
+        ns = None
+        for a in aus:
+            pid = a.get("pid")
+            if not pid:
+                continue
+            nm = norm_name(dblp_name(a["name"]))
+            if nm in want_n:
+                sh.setdefault(nm, set()).add(pid)
+            if pid in want_p:
+                if ns is None:
+                    ns = [norm_name(dblp_name(b["name"])) for b in aus]
+                co.setdefault(pid, set()).update(m for m in ns if m != nm)
+    extra_p = {pid for v in sh.values() for pid in v} - want_p
+    if extra_p:
+        for p in iter_papers():
+            aus = p["authors"]
+            if any(a.get("pid") in extra_p for a in aus):
+                ns = [norm_name(dblp_name(b["name"])) for b in aus]
+                for a, nm in zip(aus, ns):
+                    if a.get("pid") in extra_p:
+                        co.setdefault(a["pid"], set()).update(m for m in ns if m != nm)
+    write_json(CACHE, {"sig": sig, "papers": ps, "shared": {k: sorted(v) for k, v in sh.items()},
+                       "co": {k: sorted(v) for k, v in co.items()}}, compact=True)
+    return ps, sh, co
 
 
 def name_pids(papers=None):
     ix = {}
-    for p in papers if papers is not None else all_papers():
+    for p in papers if papers is not None else iter_papers():
         for a in p["authors"]:
             if a.get("pid"):
                 ix.setdefault(norm_name(dblp_name(a["name"])), set()).add(a["pid"])
@@ -435,7 +578,7 @@ def name_pids(papers=None):
 
 def coauthor_names(papers=None):
     co = {}
-    for p in papers if papers is not None else all_papers():
+    for p in papers if papers is not None else iter_papers():
         ns = [norm_name(dblp_name(a["name"])) for a in p["authors"]]
         for a, n in zip(p["authors"], ns):
             if a.get("pid"):
@@ -456,11 +599,14 @@ def write_jsonl_gz(path, rows):
             f.write(json.dumps(r, ensure_ascii=False) + "\n")
 
 
-def write_json(path, obj):
+def write_json(path, obj, compact=False):
     Path(path).parent.mkdir(parents=True, exist_ok=True)
     with open(path, "w", encoding="utf-8") as f:
-        json.dump(obj, f, ensure_ascii=False, indent=1)
-        f.write("\n")
+        if compact:
+            json.dump(obj, f, ensure_ascii=False, separators=(",", ":"))
+        else:
+            json.dump(obj, f, ensure_ascii=False, indent=1)
+            f.write("\n")
 
 
 def read_json(path, default=None):

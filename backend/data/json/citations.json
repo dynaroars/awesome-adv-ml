@@ -1,4 +1,13 @@
 {
+ "conf/aaai/00010WYYZ23": {
+  "citations": 102,
+  "arxiv": "",
+  "openalex": [
+   "W4382239710"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
  "conf/aaai/0001LLJWMPL25": {
   "citations": 74,
   "arxiv": "",
@@ -8,6 +17,44 @@
   "matched": "doi+title",
   "fetched": "2026-12-02"
  },
+ "conf/aaai/0002BLB25": {
+  "citations": 11,
+  "arxiv": "",
+  "openalex": [
+   "W4409362850"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/aaai/0006HWY25": {
+  "citations": 35,
+  "arxiv": "",
+  "openalex": [
+   "W4409347672"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/aaai/0007LSR25": {
+  "citations": 26,
+  "arxiv": "",
+  "openalex": [
+   "W4409364398"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/aaai/AnHCFXRF26": {
+  "citations": 4,
+  "arxiv": "2507.18034",
+  "openalex": [
+   "W4415232565",
+   "W7128681098",
+   "W7138310528"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
  "conf/aaai/Bai000025": {
   "citations": 32,
   "arxiv": "",
@@ -16,6 +63,16 @@
   ],
   "matched": "doi+title",
   "fetched": "2026-12-02"
+ },
+ "conf/aaai/BianZYLP26": {
+  "citations": 2,
+  "arxiv": "",
+  "openalex": [
+   "W7128678531",
+   "W7139015799"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
  },
  "conf/aaai/CaoSWXD26": {
   "citations": 12,
@@ -27,6 +84,16 @@
   ],
   "matched": "doi+title",
   "fetched": "2026-12-02"
+ },
+ "conf/aaai/ChangHZHXZ26": {
+  "citations": 1,
+  "arxiv": "",
+  "openalex": [
+   "W7128732528",
+   "W7138085218"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
  },
  "conf/aaai/ChaturvediBZHY26": {
   "citations": 3,
@@ -75,6 +142,17 @@
   "matched": "doi+title",
   "fetched": "2026-12-02"
  },
+ "conf/aaai/ChiZWHD26": {
+  "citations": 1,
+  "arxiv": "2512.09442",
+  "openalex": [
+   "W4417291081",
+   "W7128680574",
+   "W7138180900"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
  "conf/aaai/CuiFWYZSWQH26": {
   "citations": 5,
   "arxiv": "2509.11141",
@@ -103,6 +181,35 @@
   ],
   "matched": "doi+title",
   "fetched": "2026-12-02"
+ },
+ "conf/aaai/DaiSZYX26": {
+  "citations": 6,
+  "arxiv": "",
+  "openalex": [
+   "W7138028557"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/aaai/DiLYKDB26": {
+  "citations": 5,
+  "arxiv": "",
+  "openalex": [
+   "W7138672451",
+   "W7166143570",
+   "W7235817110"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/aaai/DianaM0NGT25": {
+  "citations": 7,
+  "arxiv": "",
+  "openalex": [
+   "W4404529992"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
  },
  "conf/aaai/DiaoLLLWCX25": {
   "citations": 21,
@@ -140,6 +247,15 @@
   "matched": "doi+title",
   "fetched": "2026-12-02"
  },
+ "conf/aaai/FangC23": {
+  "citations": 101,
+  "arxiv": "",
+  "openalex": [
+   "W4382469137"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
  "conf/aaai/FangFW26": {
   "citations": 25,
   "arxiv": "2605.26501",
@@ -150,6 +266,16 @@
   ],
   "matched": "doi+title",
   "fetched": "2026-12-02"
+ },
+ "conf/aaai/Gomez26": {
+  "citations": 0,
+  "arxiv": "",
+  "openalex": [
+   "W7128684880",
+   "W7137960693"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
  },
  "conf/aaai/GongRLWC0D025": {
   "citations": 603,
@@ -169,6 +295,17 @@
   ],
   "matched": "doi+title",
   "fetched": "2026-12-02"
+ },
+ "conf/aaai/GuoWSZHGZ26": {
+  "citations": 3,
+  "arxiv": "2407.15389",
+  "openalex": [
+   "W4402857028",
+   "W7128682290",
+   "W7138238878"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
  },
  "conf/aaai/HaoLFCFWSYGLN26": {
   "citations": 0,
@@ -208,6 +345,25 @@
   ],
   "matched": "doi+title",
   "fetched": "2026-12-02"
+ },
+ "conf/aaai/HongCCAK24": {
+  "citations": 6,
+  "arxiv": "",
+  "openalex": [
+   "W4393156629"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/aaai/HuYJH26": {
+  "citations": 0,
+  "arxiv": "",
+  "openalex": [
+   "W7128696225",
+   "W7138410539"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
  },
  "conf/aaai/Huang0ZZXAWLP25": {
   "citations": 42,
@@ -336,6 +492,15 @@
   "matched": "doi+title",
   "fetched": "2026-12-02"
  },
+ "conf/aaai/Li000XZX25": {
+  "citations": 8,
+  "arxiv": "",
+  "openalex": [
+   "W4409347519"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
  "conf/aaai/Li0LC025": {
   "citations": 0,
   "arxiv": "",
@@ -344,6 +509,15 @@
   ],
   "matched": "doi+title",
   "fetched": "2026-12-02"
+ },
+ "conf/aaai/LiC0RFC24": {
+  "citations": 5,
+  "arxiv": "",
+  "openalex": [
+   "W4393153142"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
  },
  "conf/aaai/LiHYS26": {
   "citations": 1,
@@ -395,6 +569,15 @@
   "matched": "doi+title",
   "fetched": "2026-12-02"
  },
+ "conf/aaai/Liu0LJ025": {
+  "citations": 7,
+  "arxiv": "",
+  "openalex": [
+   "W4409363683"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
  "conf/aaai/LiuCH26": {
   "citations": 10,
   "arxiv": "",
@@ -404,6 +587,15 @@
   ],
   "matched": "doi+title",
   "fetched": "2026-12-02"
+ },
+ "conf/aaai/LiuJLZ26": {
+  "citations": 0,
+  "arxiv": "",
+  "openalex": [
+   "W7139029719"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
  },
  "conf/aaai/LiuJXQC26": {
   "citations": 13,
@@ -436,6 +628,33 @@
   "matched": "doi+title",
   "fetched": "2026-12-02"
  },
+ "conf/aaai/LuZW25": {
+  "citations": 0,
+  "arxiv": "",
+  "openalex": [
+   "W4409363965"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/aaai/LuoSWYFL26": {
+  "citations": 4,
+  "arxiv": "",
+  "openalex": [
+   "W7138334862"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/aaai/LyuHWLWL023": {
+  "citations": 162,
+  "arxiv": "",
+  "openalex": [
+   "W4382237486"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
  "conf/aaai/MaWC024": {
   "citations": 62,
   "arxiv": "",
@@ -445,6 +664,16 @@
   "matched": "doi+title",
   "fetched": "2026-12-02"
  },
+ "conf/aaai/ManWC26": {
+  "citations": 1,
+  "arxiv": "",
+  "openalex": [
+   "W7128713741",
+   "W7137923316"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
  "conf/aaai/McMahanW0X24": {
   "citations": 34,
   "arxiv": "",
@@ -453,6 +682,17 @@
   ],
   "matched": "doi+title",
   "fetched": "2026-12-02"
+ },
+ "conf/aaai/MengHCHZ26": {
+  "citations": 1,
+  "arxiv": "2511.10423",
+  "openalex": [
+   "W4416378721",
+   "W7128718520",
+   "W7138377818"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
  },
  "conf/aaai/MiZZHZYP24": {
   "citations": 6,
@@ -484,6 +724,15 @@
   "matched": "doi+title",
   "fetched": "2026-12-02"
  },
+ "conf/aaai/PalGSKSG20": {
+  "citations": 201,
+  "arxiv": "",
+  "openalex": [
+   "W2997146418"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
  "conf/aaai/Panaitescu-Liess25": {
   "citations": 23,
   "arxiv": "",
@@ -492,6 +741,15 @@
   ],
   "matched": "doi+title",
   "fetched": "2026-12-02"
+ },
+ "conf/aaai/PeiL0YXS25": {
+  "citations": 12,
+  "arxiv": "",
+  "openalex": [
+   "W4409346822"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
  },
  "conf/aaai/PengZLC25": {
   "citations": 6,
@@ -511,6 +769,17 @@
   ],
   "matched": "doi+title",
   "fetched": "2026-12-02"
+ },
+ "conf/aaai/PodhajskiDBDPM26": {
+  "citations": 3,
+  "arxiv": "2511.07170",
+  "openalex": [
+   "W4416237206",
+   "W7128697588",
+   "W7137898293"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
  },
  "conf/aaai/PrakashHPG22": {
   "citations": 19,
@@ -532,6 +801,15 @@
   "matched": "doi+title",
   "fetched": "2026-12-02"
  },
+ "conf/aaai/QiW024": {
+  "citations": 40,
+  "arxiv": "",
+  "openalex": [
+   "W4393157395"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
  "conf/aaai/RashidLKWM25": {
   "citations": 19,
   "arxiv": "",
@@ -540,6 +818,24 @@
   ],
   "matched": "doi+title",
   "fetched": "2026-12-02"
+ },
+ "conf/aaai/RosenthalEP023": {
+  "citations": 46,
+  "arxiv": "",
+  "openalex": [
+   "W4382317858"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/aaai/ScheligaMS23": {
+  "citations": 31,
+  "arxiv": "",
+  "openalex": [
+   "W4382203360"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
  },
  "conf/aaai/ShenQMX26": {
   "citations": 11,
@@ -558,6 +854,26 @@
   ],
   "matched": "doi+title",
   "fetched": "2026-12-02"
+ },
+ "conf/aaai/ShengBWLF26": {
+  "citations": 2,
+  "arxiv": "",
+  "openalex": [
+   "W7128728104",
+   "W7138440965"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/aaai/ShiWHWZY26": {
+  "citations": 2,
+  "arxiv": "",
+  "openalex": [
+   "W7128691639",
+   "W7137810336"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
  },
  "conf/aaai/ShihPLCCC25": {
   "citations": 7,
@@ -628,6 +944,15 @@
   "matched": "doi+title",
   "fetched": "2026-12-02"
  },
+ "conf/aaai/WangS0HZ025": {
+  "citations": 13,
+  "arxiv": "",
+  "openalex": [
+   "W4409365300"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
  "conf/aaai/WangSMMCPGL26": {
   "citations": 17,
   "arxiv": "2508.01062",
@@ -697,6 +1022,25 @@
   "matched": "doi+title",
   "fetched": "2026-12-02"
  },
+ "conf/aaai/XueHQGZLZYZ26": {
+  "citations": 4,
+  "arxiv": "",
+  "openalex": [
+   "W7128710692",
+   "W7138354150"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/aaai/XueSYLCD26": {
+  "citations": 3,
+  "arxiv": "",
+  "openalex": [
+   "W7138916420"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
  "conf/aaai/YanZZLZQWZ26": {
   "citations": 27,
   "arxiv": "",
@@ -705,6 +1049,16 @@
   ],
   "matched": "doi+title",
   "fetched": "2026-12-02"
+ },
+ "conf/aaai/YangHDBZ26": {
+  "citations": 3,
+  "arxiv": "",
+  "openalex": [
+   "W7137832763",
+   "W7137955108"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
  },
  "conf/aaai/YangYZBWSLPHQ26": {
   "citations": 4,
@@ -727,6 +1081,15 @@
   "matched": "doi+title",
   "fetched": "2026-12-02"
  },
+ "conf/aaai/YeHWTXCLFWZ26": {
+  "citations": 2,
+  "arxiv": "",
+  "openalex": [
+   "W7138324570"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
  "conf/aaai/YeLWWYHY26": {
   "citations": 4,
   "arxiv": "",
@@ -735,6 +1098,15 @@
   ],
   "matched": "doi+title",
   "fetched": "2026-12-02"
+ },
+ "conf/aaai/YeLZT24": {
+  "citations": 27,
+  "arxiv": "",
+  "openalex": [
+   "W4393161151"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
  },
  "conf/aaai/YuCDZT024": {
   "citations": 27,
@@ -764,6 +1136,33 @@
   "matched": "doi+title",
   "fetched": "2026-12-02"
  },
+ "conf/aaai/YuZZPW24": {
+  "citations": 28,
+  "arxiv": "",
+  "openalex": [
+   "W4393152891"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/aaai/YuanCH00Y24": {
+  "citations": 24,
+  "arxiv": "",
+  "openalex": [
+   "W4393147903"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/aaai/YuanCZ0YZ23": {
+  "citations": 80,
+  "arxiv": "",
+  "openalex": [
+   "W4382450048"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
  "conf/aaai/YuanJC0LZ25": {
   "citations": 59,
   "arxiv": "",
@@ -773,6 +1172,24 @@
   "matched": "doi+title",
   "fetched": "2026-12-02"
  },
+ "conf/aaai/ZawadAC00BT021": {
+  "citations": 72,
+  "arxiv": "",
+  "openalex": [
+   "W3173670432"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/aaai/ZhangH24": {
+  "citations": 7,
+  "arxiv": "",
+  "openalex": [
+   "W4393158710"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
  "conf/aaai/ZhangLGZZX26": {
   "citations": 1,
   "arxiv": "",
@@ -781,6 +1198,24 @@
   ],
   "matched": "doi+title",
   "fetched": "2026-12-02"
+ },
+ "conf/aaai/ZhangLLMLJ20": {
+  "citations": 182,
+  "arxiv": "",
+  "openalex": [
+   "W2997451752"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/aaai/ZhangWLVY26": {
+  "citations": 3,
+  "arxiv": "",
+  "openalex": [
+   "W7138157516"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
  },
  "conf/aaai/ZhangWMLJL26": {
   "citations": 19,
@@ -800,6 +1235,15 @@
   "matched": "doi+title",
   "fetched": "2026-12-02"
  },
+ "conf/aaai/ZhangZWL00025": {
+  "citations": 11,
+  "arxiv": "",
+  "openalex": [
+   "W4409366200"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
  "conf/aaai/ZhaoHSL26": {
   "citations": 3,
   "arxiv": "2511.14386",
@@ -810,6 +1254,25 @@
   ],
   "matched": "doi+title",
   "fetched": "2026-12-02"
+ },
+ "conf/aaai/ZhaoPWYX025": {
+  "citations": 6,
+  "arxiv": "",
+  "openalex": [
+   "W4409362999"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/aaai/ZhaoSLHF26": {
+  "citations": 0,
+  "arxiv": "",
+  "openalex": [
+   "W7128726105",
+   "W7138433405"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
  },
  "conf/aaai/ZhaoXLWLZ025": {
   "citations": 23,
@@ -857,6 +1320,15 @@
   ],
   "matched": "doi+title",
   "fetched": "2026-12-02"
+ },
+ "conf/aaai/ZongCSBKC24": {
+  "citations": 18,
+  "arxiv": "",
+  "openalex": [
+   "W4393147763"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
  },
  "conf/acl/0001LSL25": {
   "citations": 12,
@@ -914,6 +1386,24 @@
   "matched": "doi+title",
   "fetched": "2026-12-02"
  },
+ "conf/acl/0002LB24": {
+  "citations": 69,
+  "arxiv": "",
+  "openalex": [
+   "W4402671794"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/acl/0002XB25": {
+  "citations": 38,
+  "arxiv": "",
+  "openalex": [
+   "W4412945170"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
  "conf/acl/0003GLFH0CYYS24": {
   "citations": 79,
   "arxiv": "",
@@ -968,6 +1458,15 @@
   ],
   "matched": "doi+title",
   "fetched": "2026-12-02"
+ },
+ "conf/acl/AhnYKK25": {
+  "citations": 3,
+  "arxiv": "",
+  "openalex": [
+   "W4412889942"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
  },
  "conf/acl/AnLZXZLXDJ26": {
   "citations": 15,
@@ -1105,6 +1604,16 @@
   ],
   "matched": "doi+title",
   "fetched": "2026-12-02"
+ },
+ "conf/acl/DeguchiCS26": {
+  "citations": 2,
+  "arxiv": "",
+  "openalex": [
+   "W7166884509",
+   "W7168920278"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
  },
  "conf/acl/DuttaDMDCK26": {
   "citations": 4,
@@ -1299,6 +1808,15 @@
   "matched": "doi+title",
   "fetched": "2026-12-02"
  },
+ "conf/acl/HuangTHLL24": {
+  "citations": 59,
+  "arxiv": "",
+  "openalex": [
+   "W4402671971"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
  "conf/acl/HuangWBWLWNWQ26": {
   "citations": 2,
   "arxiv": "",
@@ -1427,6 +1945,15 @@
   "matched": "doi+title",
   "fetched": "2026-12-02"
  },
+ "conf/acl/LiLCX0023": {
+  "citations": 78,
+  "arxiv": "",
+  "openalex": [
+   "W4385571453"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
  "conf/acl/LiLZCLLJ25": {
   "citations": 4,
   "arxiv": "",
@@ -1445,6 +1972,16 @@
   ],
   "matched": "doi+title",
   "fetched": "2026-12-02"
+ },
+ "conf/acl/LiWCW26": {
+  "citations": 4,
+  "arxiv": "",
+  "openalex": [
+   "W7166862012",
+   "W7168371491"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
  },
  "conf/acl/LiWHCX0C25": {
   "citations": 11,
@@ -1611,6 +2148,15 @@
   "matched": "doi+title",
   "fetched": "2026-12-02"
  },
+ "conf/acl/NaC023": {
+  "citations": 43,
+  "arxiv": "",
+  "openalex": [
+   "W4385570534"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
  "conf/acl/NingZHWCLF26": {
   "citations": 4,
   "arxiv": "",
@@ -1726,6 +2272,15 @@
   ],
   "matched": "doi+title",
   "fetched": "2026-12-02"
+ },
+ "conf/acl/SunCTF0Z023": {
+  "citations": 62,
+  "arxiv": "",
+  "openalex": [
+   "W4385564894"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
  },
  "conf/acl/TangYLLD26": {
   "citations": 10,
@@ -2126,6 +2681,15 @@
   "matched": "doi+title",
   "fetched": "2026-12-02"
  },
+ "conf/ccs/0001MMBS22": {
+  "citations": 492,
+  "arxiv": "",
+  "openalex": [
+   "W4308410483"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
  "conf/ccs/0002Y0BC24": {
   "citations": 260,
   "arxiv": "",
@@ -2144,6 +2708,15 @@
   "matched": "doi+title",
   "fetched": "2026-12-02"
  },
+ "conf/ccs/ArazziCNP23": {
+  "citations": 25,
+  "arxiv": "",
+  "openalex": [
+   "W4388857413"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
  "conf/ccs/BaZL0WQ0024": {
   "citations": 54,
   "arxiv": "",
@@ -2152,6 +2725,15 @@
   ],
   "matched": "doi+title",
   "fetched": "2026-12-02"
+ },
+ "conf/ccs/BalutaSHTS22": {
+  "citations": 38,
+  "arxiv": "",
+  "openalex": [
+   "W4296544621"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
  },
  "conf/ccs/BeguelinWTRPOKB20": {
   "citations": 169,
@@ -2225,6 +2807,15 @@
   "matched": "doi+title",
   "fetched": "2026-12-02"
  },
+ "conf/ccs/DingLSZZ24": {
+  "citations": 13,
+  "arxiv": "",
+  "openalex": [
+   "W4403747099"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
  "conf/ccs/DingXSDF25": {
   "citations": 27,
   "arxiv": "",
@@ -2233,6 +2824,24 @@
   ],
   "matched": "doi+title",
   "fetched": "2026-12-02"
+ },
+ "conf/ccs/FengMWCMAB24": {
+  "citations": 23,
+  "arxiv": "",
+  "openalex": [
+   "W4405182932"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/ccs/GanjuWYGB18": {
+  "citations": 676,
+  "arxiv": "",
+  "openalex": [
+   "W2897830718"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
  },
  "conf/ccs/GaoMD0G25": {
   "citations": 16,
@@ -2243,6 +2852,24 @@
   "matched": "doi+title",
   "fetched": "2026-12-02"
  },
+ "conf/ccs/HaoCLLZWM024": {
+  "citations": 11,
+  "arxiv": "",
+  "openalex": [
+   "W4405184271"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/ccs/HeLWYWHZ24": {
+  "citations": 37,
+  "arxiv": "",
+  "openalex": [
+   "W4405181985"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
  "conf/ccs/HeV23": {
   "citations": 431,
   "arxiv": "",
@@ -2251,6 +2878,34 @@
   ],
   "matched": "doi+title",
   "fetched": "2026-12-02"
+ },
+ "conf/ccs/HitajAP17": {
+  "citations": 1977,
+  "arxiv": "1702.07464",
+  "openalex": [
+   "W2591882872",
+   "W2951368041"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/ccs/HuXLHX21": {
+  "citations": 34,
+  "arxiv": "",
+  "openalex": [
+   "W3213204049"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/ccs/Jayaraman022": {
+  "citations": 127,
+  "arxiv": "",
+  "openalex": [
+   "W4308644392"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
  },
  "conf/ccs/JiangZG23": {
   "citations": 177,
@@ -2270,6 +2925,15 @@
   "matched": "doi+title",
   "fetched": "2026-12-02"
  },
+ "conf/ccs/LachnitK25": {
+  "citations": 5,
+  "arxiv": "",
+  "openalex": [
+   "W4416549554"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
  "conf/ccs/LeeFWC25": {
   "citations": 12,
   "arxiv": "",
@@ -2278,6 +2942,25 @@
   ],
   "matched": "doi+title",
   "fetched": "2026-12-02"
+ },
+ "conf/ccs/Li0WHYZF024": {
+  "citations": 41,
+  "arxiv": "",
+  "openalex": [
+   "W4405181420"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/ccs/LiLHY0022": {
+  "citations": 54,
+  "arxiv": "",
+  "openalex": [
+   "W4308361270",
+   "W7139946686"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
  },
  "conf/ccs/LiWW025": {
   "citations": 13,
@@ -2288,6 +2971,26 @@
   "matched": "doi+title",
   "fetched": "2026-12-02"
  },
+ "conf/ccs/LiZ21": {
+  "citations": 402,
+  "arxiv": "",
+  "openalex": [
+   "W3214437258"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/ccs/Liu00022": {
+  "citations": 198,
+  "arxiv": "2208.14933",
+  "openalex": [
+   "W4308410741",
+   "W4320341246",
+   "W7139962066"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
  "conf/ccs/LiuDML024": {
   "citations": 117,
   "arxiv": "",
@@ -2297,6 +3000,24 @@
   "matched": "doi+title",
   "fetched": "2026-12-02"
  },
+ "conf/ccs/LiuJ0G22": {
+  "citations": 74,
+  "arxiv": "",
+  "openalex": [
+   "W4308391439"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/ccs/LiuJQG21": {
+  "citations": 142,
+  "arxiv": "",
+  "openalex": [
+   "W3212600502"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
  "conf/ccs/LiuW0024": {
   "citations": 38,
   "arxiv": "",
@@ -2305,6 +3026,15 @@
   ],
   "matched": "doi+title",
   "fetched": "2026-12-02"
+ },
+ "conf/ccs/LiuYCHLW24": {
+  "citations": 23,
+  "arxiv": "",
+  "openalex": [
+   "W4405182415"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
  },
  "conf/ccs/LouH000TL025": {
   "citations": 6,
@@ -2342,6 +3072,15 @@
   "matched": "doi+title",
   "fetched": "2026-12-02"
  },
+ "conf/ccs/Naghibijouybari18": {
+  "citations": 187,
+  "arxiv": "",
+  "openalex": [
+   "W2891810898"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
  "conf/ccs/NasehKIH23": {
   "citations": 41,
   "arxiv": "",
@@ -2359,6 +3098,24 @@
   ],
   "matched": "doi+title",
   "fetched": "2026-12-02"
+ },
+ "conf/ccs/PasquiniAB21": {
+  "citations": 289,
+  "arxiv": "",
+  "openalex": [
+   "W3111351313"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/ccs/PasquiniFA22": {
+  "citations": 195,
+  "arxiv": "",
+  "openalex": [
+   "W3212079419"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
  },
  "conf/ccs/QuSH0Z023": {
   "citations": 310,
@@ -2400,6 +3157,42 @@
   "matched": "doi+title",
   "fetched": "2026-12-02"
  },
+ "conf/ccs/SongSM19": {
+  "citations": 351,
+  "arxiv": "",
+  "openalex": [
+   "W2946363484"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/ccs/WangW22": {
+  "citations": 74,
+  "arxiv": "",
+  "openalex": [
+   "W4308642595"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/ccs/WangYDL24": {
+  "citations": 5,
+  "arxiv": "",
+  "openalex": [
+   "W4405182604"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/ccs/WangZCBKY25": {
+  "citations": 21,
+  "arxiv": "",
+  "openalex": [
+   "W4415311347"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
  "conf/ccs/WenL0Z24": {
   "citations": 96,
   "arxiv": "",
@@ -2419,6 +3212,24 @@
   "matched": "doi+title",
   "fetched": "2026-12-02"
  },
+ "conf/ccs/YangLJHW24": {
+  "citations": 44,
+  "arxiv": "",
+  "openalex": [
+   "W4405170795"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/ccs/YangZCL19": {
+  "citations": 360,
+  "arxiv": "",
+  "openalex": [
+   "W2985580374"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
  "conf/ccs/YeSQ25": {
   "citations": 8,
   "arxiv": "",
@@ -2427,6 +3238,24 @@
   ],
   "matched": "doi+title",
   "fetched": "2026-12-02"
+ },
+ "conf/ccs/ZhangRWRCHZ21": {
+  "citations": 143,
+  "arxiv": "",
+  "openalex": [
+   "W3211930400"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/ccs/ZhangYZYD24": {
+  "citations": 5,
+  "arxiv": "",
+  "openalex": [
+   "W4405182554"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
  },
  "conf/ccs/ZhuMXLYXSQ23": {
   "citations": 37,
@@ -2445,6 +3274,15 @@
   ],
   "matched": "doi+title",
   "fetched": "2026-12-02"
+ },
+ "conf/ccs/ZhuZ0W24": {
+  "citations": 16,
+  "arxiv": "",
+  "openalex": [
+   "W4405181963"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
  },
  "conf/cvpr/0002F0C0024": {
   "citations": 105,
@@ -2481,6 +3319,15 @@
   ],
   "matched": "title",
   "fetched": "2026-12-02"
+ },
+ "conf/cvpr/BaiGMX0024": {
+  "citations": 116,
+  "arxiv": "",
+  "openalex": [
+   "W4402774109"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
  },
  "conf/cvpr/CaoWLX26": {
   "citations": 0,
@@ -2572,6 +3419,33 @@
   "matched": "doi+title",
   "fetched": "2026-12-02"
  },
+ "conf/cvpr/GanMW025": {
+  "citations": 15,
+  "arxiv": "",
+  "openalex": [
+   "W4413144956"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/cvpr/GrossoJPPP22": {
+  "citations": 44,
+  "arxiv": "",
+  "openalex": [
+   "W4221153500"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/cvpr/HanCLK23": {
+  "citations": 71,
+  "arxiv": "",
+  "openalex": [
+   "W4386076307"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
  "conf/cvpr/HanZCL0L25": {
   "citations": 19,
   "arxiv": "",
@@ -2589,6 +3463,24 @@
   ],
   "matched": "doi+title",
   "fetched": "2026-12-02"
+ },
+ "conf/cvpr/HatamizadehYR0K22": {
+  "citations": 134,
+  "arxiv": "",
+  "openalex": [
+   "W4312705808"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/cvpr/HeHFQZY26": {
+  "citations": 0,
+  "arxiv": "",
+  "openalex": [
+   "W7241819898"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
  },
  "conf/cvpr/HeHLHCYJXZ26": {
   "citations": 8,
@@ -2653,6 +3545,33 @@
   "matched": "doi+title",
   "fetched": "2026-12-02"
  },
+ "conf/cvpr/JiaMZZZCZYMSZ26": {
+  "citations": 1,
+  "arxiv": "2512.00075",
+  "openalex": [
+   "W4416982483"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
+ "conf/cvpr/KahlaCJJ22": {
+  "citations": 119,
+  "arxiv": "",
+  "openalex": [
+   "W4312307529"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/cvpr/Kariyappa0Q21": {
+  "citations": 261,
+  "arxiv": "",
+  "openalex": [
+   "W3023663521"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
  "conf/cvpr/KongGLL20": {
   "citations": 216,
   "arxiv": "",
@@ -2661,6 +3580,15 @@
   ],
   "matched": "doi+title",
   "fetched": "2026-12-02"
+ },
+ "conf/cvpr/Li0L022": {
+  "citations": 221,
+  "arxiv": "",
+  "openalex": [
+   "W4312809802"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
  },
  "conf/cvpr/LiLS26": {
   "citations": 4,
@@ -2707,6 +3635,33 @@
   "matched": "title",
   "fetched": "2026-12-02"
  },
+ "conf/cvpr/LiYLL26": {
+  "citations": 0,
+  "arxiv": "",
+  "openalex": [
+   "W7241778670"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
+ "conf/cvpr/LiZ0CHY0YM25": {
+  "citations": 16,
+  "arxiv": "",
+  "openalex": [
+   "W4413157660"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/cvpr/LiZZZ25": {
+  "citations": 19,
+  "arxiv": "",
+  "openalex": [
+   "W4413146478"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
  "conf/cvpr/LiangLPDLZCT25": {
   "citations": 124,
   "arxiv": "",
@@ -2715,6 +3670,15 @@
   ],
   "matched": "doi+title",
   "fetched": "2026-12-02"
+ },
+ "conf/cvpr/LiangZLWCC24": {
+  "citations": 200,
+  "arxiv": "",
+  "openalex": [
+   "W4402754214"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
  },
  "conf/cvpr/LiaoCZHXDHD26": {
   "citations": 8,
@@ -2815,6 +3779,15 @@
   "matched": "title",
   "fetched": "2026-12-02"
  },
+ "conf/cvpr/NguyenCAC23": {
+  "citations": 128,
+  "arxiv": "",
+  "openalex": [
+   "W4386076651"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
  "conf/cvpr/NguyenHHC26": {
   "citations": 4,
   "arxiv": "2508.04097",
@@ -2832,6 +3805,15 @@
   ],
   "matched": "title",
   "fetched": "2026-12-02"
+ },
+ "conf/cvpr/OrekondySF19": {
+  "citations": 854,
+  "arxiv": "",
+  "openalex": [
+   "W2905209730"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
  },
  "conf/cvpr/PiYHXZR26": {
   "citations": 0,
@@ -2851,6 +3833,51 @@
   "matched": "doi+title",
   "fetched": "2026-12-02"
  },
+ "conf/cvpr/QiWHWZWQWH26": {
+  "citations": 1,
+  "arxiv": "2605.27020",
+  "openalex": [
+   "W7162545004"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
+ "conf/cvpr/RaoQM26": {
+  "citations": 5,
+  "arxiv": "2511.20592",
+  "openalex": [
+   "W7106855287"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
+ "conf/cvpr/RenHLFBL26": {
+  "citations": 3,
+  "arxiv": "2511.15316",
+  "openalex": [
+   "W7106399157"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
+ "conf/cvpr/RezaeiL21": {
+  "citations": 155,
+  "arxiv": "",
+  "openalex": [
+   "W3170237968"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/cvpr/SamiSRKG25": {
+  "citations": 18,
+  "arxiv": "",
+  "openalex": [
+   "W4413157707"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
  "conf/cvpr/SamiraHES25": {
   "citations": 6,
   "arxiv": "",
@@ -2860,6 +3887,15 @@
   "matched": "doi+title",
   "fetched": "2026-12-02"
  },
+ "conf/cvpr/SanyalAB22": {
+  "citations": 160,
+  "arxiv": "",
+  "openalex": [
+   "W4312343407"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
  "conf/cvpr/SatoYCWC24": {
   "citations": 16,
   "arxiv": "",
@@ -2868,6 +3904,24 @@
   ],
   "matched": "doi+title",
   "fetched": "2026-12-02"
+ },
+ "conf/cvpr/ShaHY0023": {
+  "citations": 57,
+  "arxiv": "",
+  "openalex": [
+   "W4386072376"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/cvpr/ShamshadLN26": {
+  "citations": 5,
+  "arxiv": "2601.08832",
+  "openalex": [
+   "W7124173318"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
  },
  "conf/cvpr/SomepalliSGGG23": {
   "citations": 727,
@@ -2886,6 +3940,33 @@
   ],
   "matched": "doi+title",
   "fetched": "2026-12-02"
+ },
+ "conf/cvpr/TakahashiLL23": {
+  "citations": 33,
+  "arxiv": "",
+  "openalex": [
+   "W4386066428"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/cvpr/TianSSX023": {
+  "citations": 14,
+  "arxiv": "",
+  "openalex": [
+   "W4386075834"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/cvpr/TruongMWP21": {
+  "citations": 314,
+  "arxiv": "",
+  "openalex": [
+   "W3109310454"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
  },
  "conf/cvpr/TuRMLYDCU20": {
   "citations": 356,
@@ -2914,6 +3995,15 @@
   "matched": "title",
   "fetched": "2026-12-02"
  },
+ "conf/cvpr/WangLLLN26": {
+  "citations": 0,
+  "arxiv": "",
+  "openalex": [
+   "W7241889982"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
  "conf/cvpr/WangQLLZQLS26": {
   "citations": 14,
   "arxiv": "2512.06674",
@@ -2932,6 +4022,15 @@
   "matched": "doi+title",
   "fetched": "2026-12-02"
  },
+ "conf/cvpr/WangWXHZLXL25": {
+  "citations": 14,
+  "arxiv": "",
+  "openalex": [
+   "W4413147853"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
  "conf/cvpr/WuCWFZWH26": {
   "citations": 0,
   "arxiv": "",
@@ -2940,6 +4039,15 @@
   ],
   "matched": "title",
   "fetched": "2026-12-02"
+ },
+ "conf/cvpr/WuHLZWSG24": {
+  "citations": 10,
+  "arxiv": "",
+  "openalex": [
+   "W4402727685"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
  },
  "conf/cvpr/XiangZZWHN26": {
   "citations": 10,
@@ -2959,6 +4067,15 @@
   "matched": "doi+title",
   "fetched": "2026-12-02"
  },
+ "conf/cvpr/XieFG25": {
+  "citations": 84,
+  "arxiv": "",
+  "openalex": [
+   "W4413146189"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
  "conf/cvpr/XiongLLJF26": {
   "citations": 4,
   "arxiv": "2610.19717",
@@ -2977,6 +4094,33 @@
   "matched": "doi+title",
   "fetched": "2026-12-02"
  },
+ "conf/cvpr/XuLLLW024": {
+  "citations": 47,
+  "arxiv": "",
+  "openalex": [
+   "W4402716231"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/cvpr/XuWHQZ025": {
+  "citations": 7,
+  "arxiv": "",
+  "openalex": [
+   "W4413158183"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/cvpr/XuYYLWHZL24": {
+  "citations": 52,
+  "arxiv": "",
+  "openalex": [
+   "W4402753937"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
  "conf/cvpr/Yang0WHX024": {
   "citations": 308,
   "arxiv": "",
@@ -2994,6 +4138,15 @@
   ],
   "matched": "doi+title",
   "fetched": "2026-12-02"
+ },
+ "conf/cvpr/YinMVAKM21": {
+  "citations": 784,
+  "arxiv": "",
+  "openalex": [
+   "W3175192640"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
  },
  "conf/cvpr/YuHWLWZ25": {
   "citations": 14,
@@ -3022,6 +4175,24 @@
   "matched": "title",
   "fetched": "2026-12-02"
  },
+ "conf/cvpr/ZhangJP0LS20": {
+  "citations": 746,
+  "arxiv": "",
+  "openalex": [
+   "W3035616549"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/cvpr/ZhangSZWZL26": {
+  "citations": 0,
+  "arxiv": "",
+  "openalex": [
+   "W7241768944"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
  "conf/cvpr/ZhangYMLYCSY25": {
   "citations": 134,
   "arxiv": "",
@@ -3030,6 +4201,15 @@
   ],
   "matched": "doi+title",
   "fetched": "2026-12-02"
+ },
+ "conf/cvpr/ZhaoDLPX024": {
+  "citations": 17,
+  "arxiv": "",
+  "openalex": [
+   "W4402727543"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
  },
  "conf/cvpr/ZhaoDQWXH26": {
   "citations": 0,
@@ -3040,6 +4220,15 @@
   "matched": "title",
   "fetched": "2026-12-02"
  },
+ "conf/cvpr/ZhaoDSB24": {
+  "citations": 13,
+  "arxiv": "",
+  "openalex": [
+   "W4402727678"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
  "conf/cvpr/ZhaoDXWZD0024": {
   "citations": 63,
   "arxiv": "",
@@ -3048,6 +4237,15 @@
   ],
   "matched": "doi+title",
   "fetched": "2026-12-02"
+ },
+ "conf/cvpr/ZhaoESEAB23": {
+  "citations": 23,
+  "arxiv": "",
+  "openalex": [
+   "W4386057705"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
  },
  "conf/cvpr/ZhengHCSCZTQR26": {
   "citations": 3,
@@ -3085,6 +4283,177 @@
   "matched": "doi+title",
   "fetched": "2026-12-02"
  },
+ "conf/cvpr/ZhuLGYF025": {
+  "citations": 62,
+  "arxiv": "",
+  "openalex": [
+   "W4413158052"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/dac/ChangJK23": {
+  "citations": 6,
+  "arxiv": "",
+  "openalex": [
+   "W4386764745"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/dac/Hernandez-CanoC21": {
+  "citations": 36,
+  "arxiv": "",
+  "openalex": [
+   "W3213820542"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/dac/HuaZS18": {
+  "citations": 341,
+  "arxiv": "",
+  "openalex": [
+   "W2809523935"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/dac/JapaMOG25": {
+  "citations": 4,
+  "arxiv": "",
+  "openalex": [
+   "W4414197031"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/dac/KiourtiWJL20": {
+  "citations": 141,
+  "arxiv": "",
+  "openalex": [
+   "W3092005433"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/dac/LiuCZL20": {
+  "citations": 69,
+  "arxiv": "",
+  "openalex": [
+   "W3092516112"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/dac/LuoGFX21": {
+  "citations": 63,
+  "arxiv": "",
+  "openalex": [
+   "W3161295708"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/dac/RostamiSMWCLRS26": {
+  "citations": 1,
+  "arxiv": "",
+  "openalex": [
+   "W7164934150"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/dac/WangWLWHLC26": {
+  "citations": 1,
+  "arxiv": "",
+  "openalex": [
+   "W7135066453"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/dac/WuWFZ26": {
+  "citations": 0,
+  "arxiv": "",
+  "openalex": [
+   "W7225424196"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/dac/XiaoDST024": {
+  "citations": 6,
+  "arxiv": "",
+  "openalex": [
+   "W4404133567"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/dac/XiaoGAF25": {
+  "citations": 0,
+  "arxiv": "",
+  "openalex": [
+   "W4414197979"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/dac/XuLLLGW20": {
+  "citations": 6,
+  "arxiv": "",
+  "openalex": [
+   "W3092447531"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/dac/XuXLSZW022": {
+  "citations": 7,
+  "arxiv": "",
+  "openalex": [
+   "W4293025163"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/dac/Zhang0S00YW24": {
+  "citations": 19,
+  "arxiv": "",
+  "openalex": [
+   "W4404133325"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/dac/ZhangYZSZGWC25": {
+  "citations": 3,
+  "arxiv": "",
+  "openalex": [
+   "W4414198982"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/eccv/BaiGGXLL22": {
+  "citations": 52,
+  "arxiv": "",
+  "openalex": [
+   "W4312351352"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/eccv/CaiZLY24": {
+  "citations": 5,
+  "arxiv": "",
+  "openalex": [
+   "W4404563241"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
  "conf/eccv/CaoXAXP22": {
   "citations": 129,
   "arxiv": "",
@@ -3102,6 +4471,15 @@
   ],
   "matched": "doi+title",
   "fetched": "2026-12-02"
+ },
+ "conf/eccv/ChenYD24": {
+  "citations": 2,
+  "arxiv": "",
+  "openalex": [
+   "W4403866475"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
  },
  "conf/eccv/ChengLCTCLZ22": {
   "citations": 161,
@@ -3147,6 +4525,33 @@
   ],
   "matched": "doi+title",
   "fetched": "2026-12-02"
+ },
+ "conf/eccv/HaoHNC24": {
+  "citations": 13,
+  "arxiv": "",
+  "openalex": [
+   "W4403939366"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/eccv/HeLGZ22": {
+  "citations": 27,
+  "arxiv": "",
+  "openalex": [
+   "W4313187550"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/eccv/HeRSF20": {
+  "citations": 74,
+  "arxiv": "",
+  "openalex": [
+   "W3110470025"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
  },
  "conf/eccv/LeeCSJS26": {
   "citations": 7,
@@ -3194,6 +4599,15 @@
   "matched": "doi+title",
   "fetched": "2026-12-02"
  },
+ "conf/eccv/LiuZWLGW24": {
+  "citations": 10,
+  "arxiv": "",
+  "openalex": [
+   "W4403705848"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
  "conf/eccv/LyuPMLC24": {
   "citations": 94,
   "arxiv": "",
@@ -3211,6 +4625,15 @@
   ],
   "matched": "doi+title",
   "fetched": "2026-12-02"
+ },
+ "conf/eccv/NasypanyiCOKR26": {
+  "citations": 1,
+  "arxiv": "",
+  "openalex": [
+   "W7166857420"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
  },
  "conf/eccv/PandeyMS26": {
   "citations": 0,
@@ -3230,6 +4653,15 @@
   "matched": "doi+title",
   "fetched": "2026-12-02"
  },
+ "conf/eccv/QiuFYCQX24": {
+  "citations": 51,
+  "arxiv": "",
+  "openalex": [
+   "W4404624490"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
  "conf/eccv/SchmalfussSB22": {
   "citations": 28,
   "arxiv": "",
@@ -3238,6 +4670,15 @@
   ],
   "matched": "doi+title",
   "fetched": "2026-12-02"
+ },
+ "conf/eccv/ShanZZC26": {
+  "citations": 0,
+  "arxiv": "",
+  "openalex": [
+   "W7212009423"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
  },
  "conf/eccv/SongLPS26": {
   "citations": 1,
@@ -3266,6 +4707,15 @@
   "matched": "doi+title",
   "fetched": "2026-12-02"
  },
+ "conf/eccv/WangCLZCMLJ26": {
+  "citations": 0,
+  "arxiv": "",
+  "openalex": [
+   "W7211991965"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
  "conf/eccv/WangH26": {
   "citations": 2,
   "arxiv": "",
@@ -3275,6 +4725,15 @@
   "matched": "doi+title",
   "fetched": "2026-12-02"
  },
+ "conf/eccv/WangLLWWHJ22": {
+  "citations": 53,
+  "arxiv": "",
+  "openalex": [
+   "W4287186155"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
  "conf/eccv/WasedaYSST26": {
   "citations": 6,
   "arxiv": "",
@@ -3283,6 +4742,15 @@
   ],
   "matched": "doi+title",
   "fetched": "2026-12-02"
+ },
+ "conf/eccv/WuMWXDQXX24": {
+  "citations": 3,
+  "arxiv": "",
+  "openalex": [
+   "W4403889550"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
  },
  "conf/eccv/XiangQRL26": {
   "citations": 2,
@@ -3337,6 +4805,15 @@
   ],
   "matched": "doi+title",
   "fetched": "2026-12-02"
+ },
+ "conf/eccv/ZhaoMXBD26": {
+  "citations": 0,
+  "arxiv": "",
+  "openalex": [
+   "W7165734627"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
  },
  "conf/eccv/ZhuOAKKLPK26": {
   "citations": 0,
@@ -3464,6 +4941,15 @@
   "matched": "doi+title",
   "fetched": "2026-12-02"
  },
+ "conf/emnlp/ChoiKL22": {
+  "citations": 19,
+  "arxiv": "",
+  "openalex": [
+   "W4385572932"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
  "conf/emnlp/ChuS0024": {
   "citations": 28,
   "arxiv": "",
@@ -3483,6 +4969,15 @@
   ],
   "matched": "doi+title",
   "fetched": "2026-12-02"
+ },
+ "conf/emnlp/DaiLLZ23": {
+  "citations": 12,
+  "arxiv": "",
+  "openalex": [
+   "W4389520339"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
  },
  "conf/emnlp/DeepakMHY25": {
   "citations": 8,
@@ -3750,6 +5245,16 @@
   "matched": "title",
   "fetched": "2026-12-02"
  },
+ "conf/emnlp/LiK25": {
+  "citations": 17,
+  "arxiv": "",
+  "openalex": [
+   "W4416035593",
+   "W7106787144"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
  "conf/emnlp/LiWWN23": {
   "citations": 45,
   "arxiv": "",
@@ -3758,6 +5263,15 @@
   ],
   "matched": "doi+title",
   "fetched": "2026-12-02"
+ },
+ "conf/emnlp/LiXD24": {
+  "citations": 10,
+  "arxiv": "",
+  "openalex": [
+   "W4404784376"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
  },
  "conf/emnlp/LiYYTWWLLFP26": {
   "citations": 1,
@@ -3844,6 +5358,15 @@
   ],
   "matched": "doi+title",
   "fetched": "2026-12-02"
+ },
+ "conf/emnlp/MireshghallahGU22": {
+  "citations": 322,
+  "arxiv": "",
+  "openalex": [
+   "W4385573947"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
  },
  "conf/emnlp/MireshghallahU022": {
   "citations": 222,
@@ -4087,6 +5610,15 @@
   "matched": "doi+title",
   "fetched": "2026-12-02"
  },
+ "conf/emnlp/XieH21": {
+  "citations": 14,
+  "arxiv": "",
+  "openalex": [
+   "W3214043361"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
  "conf/emnlp/XieWHZGP0D24": {
   "citations": 100,
   "arxiv": "",
@@ -4124,6 +5656,15 @@
   ],
   "matched": "title",
   "fetched": "2026-12-02"
+ },
+ "conf/emnlp/YooK22": {
+  "citations": 35,
+  "arxiv": "",
+  "openalex": [
+   "W4385573125"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
  },
  "conf/emnlp/YuLLWGMH24": {
   "citations": 89,
@@ -4247,6 +5788,15 @@
   "matched": "doi+title",
   "fetched": "2026-12-02"
  },
+ "conf/emnlp/ZhengLZJ26": {
+  "citations": 0,
+  "arxiv": "",
+  "openalex": [
+   "W7224394112"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
  "conf/emnlp/ZhouZEZ24": {
   "citations": 30,
   "arxiv": "",
@@ -4273,6 +5823,60 @@
   ],
   "matched": "doi+title",
   "fetched": "2026-12-02"
+ },
+ "conf/iccv/ChenFZK21": {
+  "citations": 127,
+  "arxiv": "",
+  "openalex": [
+   "W3202359271"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/iccv/ChenKJQ21": {
+  "citations": 187,
+  "arxiv": "",
+  "openalex": [
+   "W3193874094"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/iccv/Dong000LLZX23": {
+  "citations": 52,
+  "arxiv": "",
+  "openalex": [
+   "W4390872667"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/iccv/FangCWWX23": {
+  "citations": 87,
+  "arxiv": "",
+  "openalex": [
+   "W4390871834"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/iccv/FangKYCLWXX25": {
+  "citations": 76,
+  "arxiv": "",
+  "openalex": [
+   "W4399554878"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/iccv/HanZLWXRZWHZ25": {
+  "citations": 7,
+  "arxiv": "",
+  "openalex": [
+   "W7160114809"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
  },
  "conf/iccv/HongSLW25": {
   "citations": 3,
@@ -4310,6 +5914,15 @@
   "matched": "doi+title",
   "fetched": "2026-12-02"
  },
+ "conf/iccv/Ko0WJ23": {
+  "citations": 78,
+  "arxiv": "",
+  "openalex": [
+   "W4390872063"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
  "conf/iccv/LePNDT023": {
   "citations": 296,
   "arxiv": "",
@@ -4318,6 +5931,15 @@
   ],
   "matched": "doi+title",
   "fetched": "2026-12-02"
+ },
+ "conf/iccv/LiLZ25": {
+  "citations": 8,
+  "arxiv": "",
+  "openalex": [
+   "W7160181316"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
  },
  "conf/iccv/LiWJF21": {
   "citations": 94,
@@ -4346,6 +5968,15 @@
   "matched": "doi+title",
   "fetched": "2026-12-02"
  },
+ "conf/iccv/LiuOC25": {
+  "citations": 12,
+  "arxiv": "",
+  "openalex": [
+   "W7160206936"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
  "conf/iccv/LiuRHZW25": {
   "citations": 18,
   "arxiv": "",
@@ -4363,6 +5994,15 @@
   ],
   "matched": "doi+title",
   "fetched": "2026-12-02"
+ },
+ "conf/iccv/LuWWGGZ23": {
+  "citations": 206,
+  "arxiv": "",
+  "openalex": [
+   "W4390889737"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
  },
  "conf/iccv/LyuLLX25": {
   "citations": 12,
@@ -4382,6 +6022,33 @@
   "matched": "doi+title",
   "fetched": "2026-12-02"
  },
+ "conf/iccv/MaLZDLWJC25": {
+  "citations": 15,
+  "arxiv": "",
+  "openalex": [
+   "W7160142753"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/iccv/MoLFF25": {
+  "citations": 9,
+  "arxiv": "",
+  "openalex": [
+   "W4416877080"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/iccv/Otroshi-Shahreza23": {
+  "citations": 28,
+  "arxiv": "",
+  "openalex": [
+   "W4390872348"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
  "conf/iccv/QraitemTSP25": {
   "citations": 15,
   "arxiv": "",
@@ -4391,6 +6058,15 @@
   "matched": "doi+title",
   "fetched": "2026-12-02"
  },
+ "conf/iccv/RakinHF19": {
+  "citations": 457,
+  "arxiv": "",
+  "openalex": [
+   "W2981860227"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
  "conf/iccv/RanjanJGB19": {
   "citations": 102,
   "arxiv": "",
@@ -4399,6 +6075,25 @@
   ],
   "matched": "doi+title",
   "fetched": "2026-12-02"
+ },
+ "conf/iccv/ShafranPH21": {
+  "citations": 33,
+  "arxiv": "2102.07762",
+  "openalex": [
+   "W3195107405",
+   "W3202642878"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/iccv/ShanZLZYC25": {
+  "citations": 14,
+  "arxiv": "",
+  "openalex": [
+   "W4404987568"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
  },
  "conf/iccv/StruppekHK23": {
   "citations": 132,
@@ -4445,6 +6140,15 @@
   "matched": "doi+title",
   "fetched": "2026-12-02"
  },
+ "conf/iccv/WangTWM25": {
+  "citations": 2,
+  "arxiv": "",
+  "openalex": [
+   "W7160087371"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
  "conf/iccv/WangZOCTWW25": {
   "citations": 14,
   "arxiv": "",
@@ -4463,6 +6167,15 @@
   "matched": "doi+title",
   "fetched": "2026-12-02"
  },
+ "conf/iccv/XiaoYHZHLLJ25": {
+  "citations": 9,
+  "arxiv": "",
+  "openalex": [
+   "W7160157575"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
  "conf/iccv/XuCQZWMZW25": {
   "citations": 9,
   "arxiv": "",
@@ -4472,6 +6185,24 @@
   "matched": "doi+title",
   "fetched": "2026-12-02"
  },
+ "conf/iccv/YangCDH25": {
+  "citations": 6,
+  "arxiv": "",
+  "openalex": [
+   "W4414691593"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/iccv/YangYWZSHWWG25": {
+  "citations": 8,
+  "arxiv": "",
+  "openalex": [
+   "W7160028136"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
  "conf/iccv/YehCSYC21": {
   "citations": 46,
   "arxiv": "",
@@ -4480,6 +6211,15 @@
   ],
   "matched": "doi+title",
   "fetched": "2026-12-02"
+ },
+ "conf/iccv/ZhangZSXLZL23": {
+  "citations": 26,
+  "arxiv": "",
+  "openalex": [
+   "W4390872039"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
  },
  "conf/iccv/ZhaoDWCKRTCXW25": {
   "citations": 84,
@@ -4498,6 +6238,51 @@
   ],
   "matched": "doi+title",
   "fetched": "2026-12-02"
+ },
+ "conf/iccv/ZhaoQCH25": {
+  "citations": 9,
+  "arxiv": "",
+  "openalex": [
+   "W4416241090"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/iccv/ZhaoZXL21": {
+  "citations": 152,
+  "arxiv": "",
+  "openalex": [
+   "W3158047668"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/icde/LuoWXO21": {
+  "citations": 354,
+  "arxiv": "",
+  "openalex": [
+   "W3094542121"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/icde/RongYZYCH22": {
+  "citations": 121,
+  "arxiv": "",
+  "openalex": [
+   "W4226021524"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/icde/Zhang0RZ0S24": {
+  "citations": 14,
+  "arxiv": "",
+  "openalex": [
+   "W4400909900"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
  },
  "conf/iclr/0001FWS25": {
   "citations": 155,
@@ -4526,6 +6311,15 @@
   "matched": "title",
   "fetched": "2026-12-02"
  },
+ "conf/iclr/00090G0024": {
+  "citations": 19,
+  "arxiv": "",
+  "openalex": [
+   "W7236517141"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
  "conf/iclr/0010C0L0LZ024": {
   "citations": 45,
   "arxiv": "2304.14614",
@@ -4543,6 +6337,15 @@
   ],
   "matched": "title",
   "fetched": "2026-12-02"
+ },
+ "conf/iclr/AbascalBOUSJ26": {
+  "citations": 0,
+  "arxiv": "2506.16460",
+  "openalex": [
+   "W4417538330"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
  },
  "conf/iclr/AddepalliVSS025": {
   "citations": 19,
@@ -4607,6 +6410,24 @@
   "matched": "title",
   "fetched": "2026-12-02"
  },
+ "conf/iclr/BalunovicDSV22": {
+  "citations": 62,
+  "arxiv": "2111.04706",
+  "openalex": [
+   "W3214186668"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
+ "conf/iclr/BeethamKMS23": {
+  "citations": 34,
+  "arxiv": "2309.10058",
+  "openalex": [
+   "W4386907087"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
  "conf/iclr/BeyerSSG26": {
   "citations": 15,
   "arxiv": "2507.04446",
@@ -4652,6 +6473,15 @@
   "matched": "title",
   "fetched": "2026-12-02"
  },
+ "conf/iclr/CebereBP25": {
+  "citations": 28,
+  "arxiv": "2405.14457",
+  "openalex": [
+   "W4398810030"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
  "conf/iclr/ChangJL26": {
   "citations": 43,
   "arxiv": "2509.22830",
@@ -4660,6 +6490,15 @@
   ],
   "matched": "title",
   "fetched": "2026-12-02"
+ },
+ "conf/iclr/ChaudhariSOU24": {
+  "citations": 13,
+  "arxiv": "2310.03838",
+  "openalex": [
+   "W4391013670"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
  },
  "conf/iclr/ChenLKZPYL26": {
   "citations": 7,
@@ -4706,6 +6545,15 @@
   "matched": "title",
   "fetched": "2026-12-02"
  },
+ "conf/iclr/ChuGFGG23": {
+  "citations": 5,
+  "arxiv": "",
+  "openalex": [
+   "W7239571190"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
  "conf/iclr/CuiLWMELH26": {
   "citations": 10,
   "arxiv": "2602.01025",
@@ -4741,6 +6589,15 @@
   ],
   "matched": "title",
   "fetched": "2026-12-02"
+ },
+ "conf/iclr/DrenchevaPBDV25": {
+  "citations": 6,
+  "arxiv": "2503.01838",
+  "openalex": [
+   "W4415086046"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
  },
  "conf/iclr/EgashiraSGVV26": {
   "citations": 10,
@@ -4778,6 +6635,15 @@
   "matched": "title",
   "fetched": "2026-12-02"
  },
+ "conf/iclr/FowlGCGG22": {
+  "citations": 194,
+  "arxiv": "2110.13057",
+  "openalex": [
+   "W3208177752"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
  "conf/iclr/FowlGRWCGG23": {
   "citations": 84,
   "arxiv": "2201.12675",
@@ -4804,6 +6670,15 @@
   ],
   "matched": "title",
   "fetched": "2026-12-02"
+ },
+ "conf/iclr/GanevNDDWASC26": {
+  "citations": 9,
+  "arxiv": "2510.15083",
+  "openalex": [
+   "W4415868126"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
  },
  "conf/iclr/GermanASSE26": {
   "citations": 5,
@@ -4877,6 +6752,15 @@
   "matched": "title",
   "fetched": "2026-12-02"
  },
+ "conf/iclr/HuJGG25": {
+  "citations": 45,
+  "arxiv": "2403.15365",
+  "openalex": [
+   "W4393214190"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
  "conf/iclr/HuangGXL024": {
   "citations": 646,
   "arxiv": "2310.06987",
@@ -4913,6 +6797,24 @@
   "matched": "title",
   "fetched": "2026-12-02"
  },
+ "conf/iclr/JeonKHSY25": {
+  "citations": 20,
+  "arxiv": "2503.10081",
+  "openalex": [
+   "W4415098808"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
+ "conf/iclr/JeonKHSY26": {
+  "citations": 1,
+  "arxiv": "2602.22689",
+  "openalex": [
+   "W7131890878"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
  "conf/iclr/JeongJKLL26": {
   "citations": 6,
   "arxiv": "2606.05609",
@@ -4939,6 +6841,15 @@
   ],
   "matched": "title",
   "fetched": "2026-12-02"
+ },
+ "conf/iclr/JiangLB0LLYZ025": {
+  "citations": 14,
+  "arxiv": "",
+  "openalex": [
+   "W7236527332"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
  },
  "conf/iclr/JiangZFMWWHD26": {
   "citations": 9,
@@ -4976,6 +6887,15 @@
   "matched": "title",
   "fetched": "2026-12-02"
  },
+ "conf/iclr/KarimireddyHJ22": {
+  "citations": 211,
+  "arxiv": "2006.09365",
+  "openalex": [
+   "W3206318545"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
  "conf/iclr/KaunismaaHKGSJ26": {
   "citations": 6,
   "arxiv": "2601.13528",
@@ -4993,6 +6913,24 @@
   ],
   "matched": "title",
   "fetched": "2026-12-02"
+ },
+ "conf/iclr/KhanCA26": {
+  "citations": 3,
+  "arxiv": "2506.22506",
+  "openalex": [
+   "W4416501535"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
+ "conf/iclr/KimAARK26": {
+  "citations": 6,
+  "arxiv": "2310.00488",
+  "openalex": [
+   "W4387323518"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
  },
  "conf/iclr/KimLKKK26": {
   "citations": 4,
@@ -5021,6 +6959,15 @@
   "matched": "title",
   "fetched": "2026-12-02"
  },
+ "conf/iclr/KrishnaTPPI20": {
+  "citations": 259,
+  "arxiv": "1910.12366",
+  "openalex": [
+   "W2981828710"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
  "conf/iclr/LeeKCD0HKGBMJ25": {
   "citations": 93,
   "arxiv": "2405.18540",
@@ -5048,6 +6995,15 @@
   "matched": "title",
   "fetched": "2026-12-02"
  },
+ "conf/iclr/LiL023": {
+  "citations": 1,
+  "arxiv": "",
+  "openalex": [
+   "W7239500332"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
  "conf/iclr/LiLCZLW0024": {
   "citations": 191,
   "arxiv": "2403.13355",
@@ -5056,6 +7012,15 @@
   ],
   "matched": "title",
   "fetched": "2026-12-02"
+ },
+ "conf/iclr/LiS0GZXSW22": {
+  "citations": 202,
+  "arxiv": "2102.08504",
+  "openalex": [
+   "W3130421912"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
  },
  "conf/iclr/LiangSZLESHM24": {
   "citations": 22,
@@ -5156,6 +7121,15 @@
   "matched": "title",
   "fetched": "2026-12-02"
  },
+ "conf/iclr/LiuSCZWSB25": {
+  "citations": 69,
+  "arxiv": "2410.05470",
+  "openalex": [
+   "W4403346284"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
  "conf/iclr/LiuXCX24": {
   "citations": 1701,
   "arxiv": "2310.04451",
@@ -5173,6 +7147,24 @@
   ],
   "matched": "title",
   "fetched": "2026-12-02"
+ },
+ "conf/iclr/LooHLAR24": {
+  "citations": 26,
+  "arxiv": "2302.01428",
+  "openalex": [
+   "W4319323310"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
+ "conf/iclr/LukasDFK24": {
+  "citations": 66,
+  "arxiv": "2309.16952",
+  "openalex": [
+   "W4387293737"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
  },
  "conf/iclr/LuoLZLHZZGMXX26": {
   "citations": 45,
@@ -5192,6 +7184,33 @@
   "matched": "title",
   "fetched": "2026-12-02"
  },
+ "conf/iclr/Ma0CLG023": {
+  "citations": 4,
+  "arxiv": "",
+  "openalex": [
+   "W7239601855"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
+ "conf/iclr/MaLXNB26": {
+  "citations": 3,
+  "arxiv": "",
+  "openalex": [
+   "W7236511592"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
+ "conf/iclr/MaddockSS23": {
+  "citations": 40,
+  "arxiv": "2210.02912",
+  "openalex": [
+   "W4303649096"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
  "conf/iclr/MarekRHWBBD26": {
   "citations": 8,
   "arxiv": "2606.09401",
@@ -5201,6 +7220,15 @@
   ],
   "matched": "title",
   "fetched": "2026-12-02"
+ },
+ "conf/iclr/MorrisZCSR24": {
+  "citations": 119,
+  "arxiv": "2311.13647",
+  "openalex": [
+   "W4389072033"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
  },
  "conf/iclr/NasrRCHJCICTL25": {
   "citations": 143,
@@ -5301,6 +7329,15 @@
   "matched": "title",
   "fetched": "2026-12-02"
  },
+ "conf/iclr/PradhanJZH26": {
+  "citations": 2,
+  "arxiv": "2511.21804",
+  "openalex": [
+   "W4416940365"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
  "conf/iclr/PramanikMJJ26": {
   "citations": 3,
   "arxiv": "2604.10326",
@@ -5373,6 +7410,15 @@
   "matched": "title",
   "fetched": "2026-12-02"
  },
+ "conf/iclr/RefaelSLS26": {
+  "citations": 1,
+  "arxiv": "2509.21296",
+  "openalex": [
+   "W4414791344"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
  "conf/iclr/RossiMBD26": {
   "citations": 3,
   "arxiv": "2606.24408",
@@ -5382,6 +7428,24 @@
   ],
   "matched": "title",
   "fetched": "2026-12-02"
+ },
+ "conf/iclr/RouxZP25": {
+  "citations": 7,
+  "arxiv": "2402.12265",
+  "openalex": [
+   "W4391988209"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
+ "conf/iclr/SaberiSRKC0F24": {
+  "citations": 138,
+  "arxiv": "2310.00076",
+  "openalex": [
+   "W4387323183"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
  },
  "conf/iclr/SchaefferVBCEDB25": {
   "citations": 58,
@@ -5500,6 +7564,15 @@
   "matched": "title",
   "fetched": "2026-12-02"
  },
+ "conf/iclr/TsaiHXLC0CYH24": {
+  "citations": 304,
+  "arxiv": "2310.10012",
+  "openalex": [
+   "W4387724493"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
  "conf/iclr/UesatoKSERADHK19": {
   "citations": 97,
   "arxiv": "1812.01647",
@@ -5517,6 +7590,16 @@
   ],
   "matched": "title",
   "fetched": "2026-12-02"
+ },
+ "conf/iclr/WahdanyJDB26": {
+  "citations": 0,
+  "arxiv": "2603.00811",
+  "openalex": [
+   "W7133342927",
+   "W7154961091"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
  },
  "conf/iclr/WanMFW26": {
   "citations": 4,
@@ -5554,6 +7637,15 @@
   "matched": "title",
   "fetched": "2026-12-02"
  },
+ "conf/iclr/WangL024": {
+  "citations": 10,
+  "arxiv": "2402.03124",
+  "openalex": [
+   "W4391622587"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
  "conf/iclr/WangTWMCMWRHPM26": {
   "citations": 202,
   "arxiv": "2506.19823",
@@ -5562,6 +7654,15 @@
   ],
   "matched": "title",
   "fetched": "2026-12-02"
+ },
+ "conf/iclr/WatsonGCS22": {
+  "citations": 209,
+  "arxiv": "2111.08440",
+  "openalex": [
+   "W3211926155"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
  },
  "conf/iclr/WeiGKWZFKGNJ26": {
   "citations": 18,
@@ -5580,6 +7681,15 @@
   ],
   "matched": "title",
   "fetched": "2026-12-02"
+ },
+ "conf/iclr/WenBKBGGG23": {
+  "citations": 54,
+  "arxiv": "2210.10750",
+  "openalex": [
+   "W4319992083"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
  },
  "conf/iclr/WenQCLLLWYJXLLL26": {
   "citations": 45,
@@ -5616,6 +7726,15 @@
   ],
   "matched": "title",
   "fetched": "2026-12-02"
+ },
+ "conf/iclr/XieHCL20": {
+  "citations": 1079,
+  "arxiv": "",
+  "openalex": [
+   "W2995164118"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
  },
  "conf/iclr/XuKLC0ZK24": {
   "citations": 213,
@@ -5661,6 +7780,15 @@
   ],
   "matched": "title",
   "fetched": "2026-12-02"
+ },
+ "conf/iclr/YaoLXL24": {
+  "citations": 7,
+  "arxiv": "2408.04310",
+  "openalex": [
+   "W4403966610"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
  },
  "conf/iclr/YaoZZ26": {
   "citations": 1,
@@ -5770,6 +7898,15 @@
   "matched": "title",
   "fetched": "2026-12-02"
  },
+ "conf/iclr/ZhengLW25": {
+  "citations": 51,
+  "arxiv": "2310.04687",
+  "openalex": [
+   "W4387559283"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
  "conf/iclr/ZhouY0X0WLFL25": {
   "citations": 115,
   "arxiv": "2410.13708",
@@ -5778,6 +7915,24 @@
   ],
   "matched": "title",
   "fetched": "2026-12-02"
+ },
+ "conf/iclr/ZhuB21": {
+  "citations": 159,
+  "arxiv": "2010.07733",
+  "openalex": [
+   "W3092828187"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
+ "conf/iclr/ZhuangY0H0024": {
+  "citations": 63,
+  "arxiv": "2308.04466",
+  "openalex": [
+   "W4385749738"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
  },
  "conf/iclr/ZongSWLY26": {
   "citations": 47,
@@ -5824,6 +7979,25 @@
   "matched": "title",
   "fetched": "2026-12-02"
  },
+ "conf/icml/0001Z0L0025": {
+  "citations": 8,
+  "arxiv": "",
+  "openalex": [
+   "W7238651790"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
+ "conf/icml/0002HL0HBZ23": {
+  "citations": 79,
+  "arxiv": "2209.15266",
+  "openalex": [
+   "W4300979933",
+   "W7139927220"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
  "conf/icml/0002WHX21": {
   "citations": 50,
   "arxiv": "",
@@ -5841,6 +8015,15 @@
   ],
   "matched": "title",
   "fetched": "2026-12-02"
+ },
+ "conf/icml/0002YB23": {
+  "citations": 13,
+  "arxiv": "2306.00127",
+  "openalex": [
+   "W4379251792"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
  },
  "conf/icml/0006HJH25": {
   "citations": 13,
@@ -5869,6 +8052,15 @@
   "matched": "title",
   "fetched": "2026-12-02"
  },
+ "conf/icml/AnDRAXDZMWGH24": {
+  "citations": 179,
+  "arxiv": "2401.08573",
+  "openalex": [
+   "W4390963137"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
  "conf/icml/BaileyO0E24": {
   "citations": 267,
   "arxiv": "2309.00236",
@@ -5877,6 +8069,25 @@
   ],
   "matched": "title",
   "fetched": "2026-12-02"
+ },
+ "conf/icml/BhagojiCMC19": {
+  "citations": 1788,
+  "arxiv": "1811.12470",
+  "openalex": [
+   "W2903356604",
+   "W2963422767"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
+ "conf/icml/BielikV20": {
+  "citations": 122,
+  "arxiv": "",
+  "openalex": [
+   "W3034846000"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
  },
  "conf/icml/BoreikoPVHG25": {
   "citations": 21,
@@ -5914,6 +8125,15 @@
   "matched": "title",
   "fetched": "2026-12-02"
  },
+ "conf/icml/ChenV24": {
+  "citations": 11,
+  "arxiv": "2405.00955",
+  "openalex": [
+   "W4396650940"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
  "conf/icml/ChinJHCC24": {
   "citations": 228,
   "arxiv": "2309.06135",
@@ -5922,6 +8142,24 @@
   ],
   "matched": "title",
   "fetched": "2026-12-02"
+ },
+ "conf/icml/Choquette-ChooT21": {
+  "citations": 714,
+  "arxiv": "2007.14321",
+  "openalex": [
+   "W3046102592"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
+ "conf/icml/DaiL23": {
+  "citations": 57,
+  "arxiv": "2304.12961",
+  "openalex": [
+   "W4367061094"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
  },
  "conf/icml/DiaaAL25": {
   "citations": 31,
@@ -5959,6 +8197,33 @@
   "matched": "title",
   "fetched": "2026-12-02"
  },
+ "conf/icml/DziedzicDKGP22": {
+  "citations": 38,
+  "arxiv": "2205.07890",
+  "openalex": [
+   "W4280654419"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
+ "conf/icml/FarhadkhaniGHV22": {
+  "citations": 32,
+  "arxiv": "2202.08578",
+  "openalex": [
+   "W4221140101"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
+ "conf/icml/FengT24": {
+  "citations": 48,
+  "arxiv": "2404.00473",
+  "openalex": [
+   "W4393903223"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
  "conf/icml/FuS0C0B25": {
   "citations": 9,
   "arxiv": "",
@@ -5987,6 +8252,15 @@
   "matched": "title",
   "fetched": "2026-12-02"
  },
+ "conf/icml/GuoSS23": {
+  "citations": 9,
+  "arxiv": "2210.13662",
+  "openalex": [
+   "W4307415497"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
  "conf/icml/GuoYZQ024": {
   "citations": 259,
   "arxiv": "2402.08679",
@@ -6004,6 +8278,24 @@
   ],
   "matched": "title",
   "fetched": "2026-12-02"
+ },
+ "conf/icml/HemoZYHVKES25": {
+  "citations": 1,
+  "arxiv": "",
+  "openalex": [
+   "W7238684772"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
+ "conf/icml/HuangELM025": {
+  "citations": 47,
+  "arxiv": "2505.05528",
+  "openalex": [
+   "W4417084373"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
  },
  "conf/icml/JenkoMHVV25": {
   "citations": 25,
@@ -6031,6 +8323,33 @@
   ],
   "matched": "title",
   "fetched": "2026-12-02"
+ },
+ "conf/icml/KariyappaGM0SQL23": {
+  "citations": 48,
+  "arxiv": "2209.05578",
+  "openalex": [
+   "W4297821042"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
+ "conf/icml/LamW0RM21": {
+  "citations": 90,
+  "arxiv": "2106.06089",
+  "openalex": [
+   "W3167815342"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
+ "conf/icml/LeiCC25": {
+  "citations": 8,
+  "arxiv": "2509.11724",
+  "openalex": [
+   "W4415088883"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
  },
  "conf/icml/Li0HZ25": {
   "citations": 23,
@@ -6068,6 +8387,24 @@
   "matched": "title",
   "fetched": "2026-12-02"
  },
+ "conf/icml/MahloujifarMM19": {
+  "citations": 23,
+  "arxiv": "",
+  "openalex": [
+   "W3217759167"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
+ "conf/icml/MarchandLMTP23": {
+  "citations": 8,
+  "arxiv": "2306.07644",
+  "openalex": [
+   "W4380714646"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
  "conf/icml/MazeikaPYZ0MSLB24": {
   "citations": 2257,
   "arxiv": "2402.04249",
@@ -6076,6 +8413,24 @@
   ],
   "matched": "title",
   "fetched": "2026-12-02"
+ },
+ "conf/icml/MhamdiGR18": {
+  "citations": 715,
+  "arxiv": "1802.07927",
+  "openalex": [
+   "W2788816110"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
+ "conf/icml/MriniCB24": {
+  "citations": 20,
+  "arxiv": "2402.10001",
+  "openalex": [
+   "W4391901141"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
  },
  "conf/icml/NikolicS0T25": {
   "citations": 36,
@@ -6167,6 +8522,15 @@
   "matched": "title",
   "fetched": "2026-12-02"
  },
+ "conf/icml/SablayrollesDSO19": {
+  "citations": 539,
+  "arxiv": "1908.11229",
+  "openalex": [
+   "W2945237470"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
  "conf/icml/SadasivanSSKCF24": {
   "citations": 123,
   "arxiv": "2402.15570",
@@ -6184,6 +8548,24 @@
   ],
   "matched": "title",
   "fetched": "2026-12-02"
+ },
+ "conf/icml/ShenXYY25": {
+  "citations": 1,
+  "arxiv": "2506.15201",
+  "openalex": [
+   "W4414681952"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
+ "conf/icml/StruppekHCAK22": {
+  "citations": 99,
+  "arxiv": "2201.12179",
+  "openalex": [
+   "W4221158723"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
  },
  "conf/icml/Tang0AK024": {
   "citations": 27,
@@ -6257,6 +8639,15 @@
   "matched": "title",
   "fetched": "2026-12-02"
  },
+ "conf/icml/WenGFGG22": {
+  "citations": 134,
+  "arxiv": "2202.00580",
+  "openalex": [
+   "W4221149140"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
  "conf/icml/WolfWALS24": {
   "citations": 366,
   "arxiv": "2304.11082",
@@ -6320,6 +8711,15 @@
   "matched": "title",
   "fetched": "2026-12-02"
  },
+ "conf/icml/ZarifzadehLS24": {
+  "citations": 157,
+  "arxiv": "2312.03262",
+  "openalex": [
+   "W4389471066"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
  "conf/icml/ZengCCCC025": {
   "citations": 17,
   "arxiv": "2410.21471",
@@ -6347,6 +8747,15 @@
   "matched": "title",
   "fetched": "2026-12-02"
  },
+ "conf/icml/ZhangPSYMMR022": {
+  "citations": 294,
+  "arxiv": "2206.10341",
+  "openalex": [
+   "W4283311307"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
  "conf/icml/ZhaoYPD00W25": {
   "citations": 196,
   "arxiv": "2401.17256",
@@ -6356,6 +8765,15 @@
   "matched": "title",
   "fetched": "2026-12-02"
  },
+ "conf/icml/ZhouZLYYH23": {
+  "citations": 34,
+  "arxiv": "2306.09104",
+  "openalex": [
+   "W4380994311"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
  "conf/icml/ZhuangNF24": {
   "citations": 2,
   "arxiv": "2405.07004",
@@ -6364,6 +8782,15 @@
   ],
   "matched": "title",
   "fetched": "2026-12-02"
+ },
+ "conf/icml/ZhuangWNF25": {
+  "citations": 1,
+  "arxiv": "2506.05867",
+  "openalex": [
+   "W4417097450"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
  },
  "conf/icml/ZongYCZH24": {
   "citations": 59,
@@ -6483,6 +8910,15 @@
   "matched": "doi+title",
   "fetched": "2026-12-02"
  },
+ "conf/icse/HuangSY25": {
+  "citations": 12,
+  "arxiv": "",
+  "openalex": [
+   "W4411552501"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
  "conf/icse/LiW0L0WG024": {
   "citations": 73,
   "arxiv": "",
@@ -6509,6 +8945,33 @@
   ],
   "matched": "doi+title",
   "fetched": "2026-12-02"
+ },
+ "conf/icse/RenZLDZG24": {
+  "citations": 29,
+  "arxiv": "",
+  "openalex": [
+   "W4391558440"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/icse/WuZWCZKL23": {
+  "citations": 12,
+  "arxiv": "",
+  "openalex": [
+   "W4384345715"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/icse/YangSH022": {
+  "citations": 279,
+  "arxiv": "",
+  "openalex": [
+   "W4220722393"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
  },
  "conf/icse/ZhouL00SL025": {
   "citations": 20,
@@ -6537,6 +9000,24 @@
   "matched": "title",
   "fetched": "2026-12-02"
  },
+ "conf/ijcai/ChenXZZDGCWH25": {
+  "citations": 3,
+  "arxiv": "",
+  "openalex": [
+   "W4414359500"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/ijcai/ChiZ0QB0CWH24": {
+  "citations": 23,
+  "arxiv": "",
+  "openalex": [
+   "W4401024888"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
  "conf/ijcai/FuWLLDH025": {
   "citations": 1,
   "arxiv": "",
@@ -6555,6 +9036,15 @@
   "matched": "title",
   "fetched": "2026-12-02"
  },
+ "conf/ijcai/GongCYMW21": {
+  "citations": 70,
+  "arxiv": "",
+  "openalex": [
+   "W3190229640"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
  "conf/ijcai/GuoLZW25": {
   "citations": 8,
   "arxiv": "",
@@ -6563,6 +9053,15 @@
   ],
   "matched": "doi+title",
   "fetched": "2026-12-02"
+ },
+ "conf/ijcai/HintersdorfSK22": {
+  "citations": 22,
+  "arxiv": "",
+  "openalex": [
+   "W4225369406"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
  },
  "conf/ijcai/HuangLLWC26": {
   "citations": 10,
@@ -6582,6 +9081,24 @@
   "matched": "doi+title",
   "fetched": "2026-12-02"
  },
+ "conf/ijcai/LeeH024": {
+  "citations": 6,
+  "arxiv": "",
+  "openalex": [
+   "W4401024750"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
+ "conf/ijcai/LiWNHXZW24": {
+  "citations": 38,
+  "arxiv": "",
+  "openalex": [
+   "W4401023895"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
  "conf/ijcai/LiWSJ25": {
   "citations": 3,
   "arxiv": "",
@@ -6599,6 +9116,15 @@
   ],
   "matched": "doi+title",
   "fetched": "2026-12-02"
+ },
+ "conf/ijcai/Liu025": {
+  "citations": 1,
+  "arxiv": "",
+  "openalex": [
+   "W4414359223"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
  },
  "conf/ijcai/LiuDFHJGQT26": {
   "citations": 0,
@@ -6618,6 +9144,33 @@
   "matched": "doi+title",
   "fetched": "2026-12-02"
  },
+ "conf/ijcai/MathurRG26": {
+  "citations": 0,
+  "arxiv": "",
+  "openalex": [
+   "W7162689126"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/ijcai/Meerza024": {
+  "citations": 12,
+  "arxiv": "",
+  "openalex": [
+   "W4401024118"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
+ "conf/ijcai/PanZZAKK25": {
+  "citations": 1,
+  "arxiv": "",
+  "openalex": [
+   "W4414359649"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
  "conf/ijcai/PuLHCZ0QY25": {
   "citations": 17,
   "arxiv": "",
@@ -6636,6 +9189,24 @@
   "matched": "doi+title",
   "fetched": "2026-12-02"
  },
+ "conf/ijcai/RongHC22": {
+  "citations": 78,
+  "arxiv": "",
+  "openalex": [
+   "W4224942092"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/ijcai/Sui00LNL025": {
+  "citations": 3,
+  "arxiv": "",
+  "openalex": [
+   "W4414359255"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
  "conf/ijcai/TanWJZLZ26": {
   "citations": 0,
   "arxiv": "",
@@ -6644,6 +9215,15 @@
   ],
   "matched": "doi+title",
   "fetched": "2026-12-02"
+ },
+ "conf/ijcai/TianZ0Z0024": {
+  "citations": 10,
+  "arxiv": "",
+  "openalex": [
+   "W4401024548"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
  },
  "conf/ijcai/WanZS22": {
   "citations": 13,
@@ -6680,6 +9260,51 @@
   ],
   "matched": "doi+title",
   "fetched": "2026-12-02"
+ },
+ "conf/ijcai/WangYWSGSLF25": {
+  "citations": 8,
+  "arxiv": "",
+  "openalex": [
+   "W4414360025"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/ijcai/YangCLZDDD25": {
+  "citations": 3,
+  "arxiv": "",
+  "openalex": [
+   "W4414360213"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/ijcai/ZhangYZHCLL23": {
+  "citations": 41,
+  "arxiv": "",
+  "openalex": [
+   "W4385768086"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/ijcai/ZhangZ00YL24": {
+  "citations": 8,
+  "arxiv": "",
+  "openalex": [
+   "W4401024108"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
+ "conf/ijcai/ZhengCZW0C25": {
+  "citations": 5,
+  "arxiv": "",
+  "openalex": [
+   "W4414360462"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
  },
  "conf/iros/AbdelfattahY0W21": {
   "citations": 70,
@@ -6808,6 +9433,15 @@
   "matched": "doi+title",
   "fetched": "2026-12-02"
  },
+ "conf/kbse/LiZP0L24": {
+  "citations": 16,
+  "arxiv": "",
+  "openalex": [
+   "W4403536356"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
  "conf/kbse/ShenDZY25": {
   "citations": 8,
   "arxiv": "",
@@ -6826,6 +9460,15 @@
   "matched": "doi+title",
   "fetched": "2026-12-02"
  },
+ "conf/kbse/TianCJ23": {
+  "citations": 71,
+  "arxiv": "",
+  "openalex": [
+   "W4388483038"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
  "conf/kbse/WangWJLCWSLMZ25": {
   "citations": 5,
   "arxiv": "2601.20615",
@@ -6836,6 +9479,15 @@
   "matched": "doi+title",
   "fetched": "2026-12-02"
  },
+ "conf/kbse/WangYHL25": {
+  "citations": 3,
+  "arxiv": "",
+  "openalex": [
+   "W7125955600"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
  "conf/kbse/ZhangZGZS0024": {
   "citations": 25,
   "arxiv": "",
@@ -6844,6 +9496,287 @@
   ],
   "matched": "doi+title",
   "fetched": "2026-12-02"
+ },
+ "conf/kdd/00570Y24": {
+  "citations": 12,
+  "arxiv": "",
+  "openalex": [
+   "W4399836929"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/kdd/ChenYLZSLWDW26": {
+  "citations": 14,
+  "arxiv": "",
+  "openalex": [
+   "W4417301603"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/kdd/HanB0JJ0WWXYZZZ24": {
+  "citations": 85,
+  "arxiv": "",
+  "openalex": [
+   "W4401863166"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/kdd/HossainTPVKNSCJ26": {
+  "citations": 10,
+  "arxiv": "",
+  "openalex": [
+   "W7163678819"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/kdd/HuaiSCYZ20": {
+  "citations": 39,
+  "arxiv": "",
+  "openalex": [
+   "W3080580959"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/kdd/KummerMSGK24": {
+  "citations": 10,
+  "arxiv": "",
+  "openalex": [
+   "W4401863326"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/kdd/LinDXJ0W25": {
+  "citations": 17,
+  "arxiv": "",
+  "openalex": [
+   "W4409150055"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/kdd/LiuCCS26": {
+  "citations": 9,
+  "arxiv": "",
+  "openalex": [
+   "W4400163141"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/kdd/LiuGJ0D21": {
+  "citations": 20,
+  "arxiv": "",
+  "openalex": [
+   "W3168614584"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/kdd/LiuZDLY26": {
+  "citations": 3,
+  "arxiv": "",
+  "openalex": [
+   "W7172030722"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/kdd/MaFLD26": {
+  "citations": 1,
+  "arxiv": "",
+  "openalex": [
+   "W4415135932"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/kdd/NingWFLXCH24": {
+  "citations": 83,
+  "arxiv": "",
+  "openalex": [
+   "W4401863692"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/kdd/QiSMHRDHADZZW26": {
+  "citations": 9,
+  "arxiv": "",
+  "openalex": [
+   "W7164388511"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/kdd/Qian26": {
+  "citations": 7,
+  "arxiv": "",
+  "openalex": [
+   "W7162790142"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/kdd/QinYCLDC23": {
+  "citations": 53,
+  "arxiv": "",
+  "openalex": [
+   "W4385567869"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/kdd/ShangLWLSWZ26": {
+  "citations": 5,
+  "arxiv": "",
+  "openalex": [
+   "W7165142990"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/kdd/ShiYXCZDFWWJ26": {
+  "citations": 1,
+  "arxiv": "",
+  "openalex": [
+   "W7196982478"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/kdd/SuZZHYY26": {
+  "citations": 1,
+  "arxiv": "",
+  "openalex": [
+   "W7197001416"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/kdd/SunWSLYZLC26": {
+  "citations": 0,
+  "arxiv": "",
+  "openalex": [
+   "W7196952984"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/kdd/TuP0ZSYW0L25": {
+  "citations": 12,
+  "arxiv": "",
+  "openalex": [
+   "W4412876840"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/kdd/WangH0RCLRR22": {
+  "citations": 40,
+  "arxiv": "",
+  "openalex": [
+   "W4283650725"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/kdd/WuWQH022": {
+  "citations": 91,
+  "arxiv": "",
+  "openalex": [
+   "W4290944580"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/kdd/XuWM26": {
+  "citations": 1,
+  "arxiv": "",
+  "openalex": [
+   "W7196953419"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/kdd/XuYYFKCWXW26": {
+  "citations": 3,
+  "arxiv": "2606.09909",
+  "openalex": [
+   "W7164192069",
+   "W7196957833"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/kdd/YiWZYTS023": {
+  "citations": 47,
+  "arxiv": "",
+  "openalex": [
+   "W4385567698"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/kdd/YiX0KS0W25": {
+  "citations": 671,
+  "arxiv": "",
+  "openalex": [
+   "W4409150456"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/kdd/YuMZ0MP00L00W25": {
+  "citations": 265,
+  "arxiv": "",
+  "openalex": [
+   "W4412877234"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/kdd/ZhangSST25": {
+  "citations": 10,
+  "arxiv": "",
+  "openalex": [
+   "W4412877166"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/kdd/ZhaoLDG0D25": {
+  "citations": 65,
+  "arxiv": "",
+  "openalex": [
+   "W4412877189"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/kdd/ZhengW0DL025": {
+  "citations": 15,
+  "arxiv": "2503.08708",
+  "openalex": [
+   "W4412875486",
+   "W4416030403"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/kdd/ZhouLPXZYWJWWWD26": {
+  "citations": 5,
+  "arxiv": "",
+  "openalex": [
+   "W4416959612"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
  },
  "conf/naacl/AnZD25": {
   "citations": 93,
@@ -6863,6 +9796,15 @@
   ],
   "matched": "doi+title",
   "fetched": "2026-12-02"
+ },
+ "conf/naacl/HeLSX21": {
+  "citations": 131,
+  "arxiv": "",
+  "openalex": [
+   "W3171397222"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
  },
  "conf/naacl/HuangPW25": {
   "citations": 12,
@@ -6992,6 +9934,42 @@
   "matched": "doi+title",
   "fetched": "2026-12-02"
  },
+ "conf/ndss/0001P25": {
+  "citations": 25,
+  "arxiv": "",
+  "openalex": [
+   "W4408750188"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
+ "conf/ndss/0002KH25": {
+  "citations": 3,
+  "arxiv": "",
+  "openalex": [
+   "W4408750040"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
+ "conf/ndss/0003LWJXO25": {
+  "citations": 32,
+  "arxiv": "",
+  "openalex": [
+   "W4408750153"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
+ "conf/ndss/AmitLM24": {
+  "citations": 16,
+  "arxiv": "",
+  "openalex": [
+   "W4391725245"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
  "conf/ndss/BernsteinBASM26": {
   "citations": 12,
   "arxiv": "",
@@ -7003,6 +9981,24 @@
   "matched": "title",
   "fetched": "2026-12-02"
  },
+ "conf/ndss/ChenLYHL025": {
+  "citations": 14,
+  "arxiv": "",
+  "openalex": [
+   "W4408749975"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
+ "conf/ndss/ChenZS24": {
+  "citations": 30,
+  "arxiv": "",
+  "openalex": [
+   "W4386840050"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
  "conf/ndss/DengLLWZLW0L24": {
   "citations": 666,
   "arxiv": "",
@@ -7011,6 +10007,15 @@
   ],
   "matched": "title",
   "fetched": "2026-12-02"
+ },
+ "conf/ndss/DuLCZYXRL26": {
+  "citations": 10,
+  "arxiv": "",
+  "openalex": [
+   "W7161025361"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
  },
  "conf/ndss/GongR0C0025": {
   "citations": 44,
@@ -7030,6 +10035,15 @@
   "matched": "title",
   "fetched": "2026-12-02"
  },
+ "conf/ndss/HuiYYBGC21": {
+  "citations": 165,
+  "arxiv": "",
+  "openalex": [
+   "W3138758728"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
  "conf/ndss/JiaLZL0022": {
   "citations": 104,
   "arxiv": "",
@@ -7038,6 +10052,15 @@
   ],
   "matched": "title",
   "fetched": "2026-12-02"
+ },
+ "conf/ndss/KraussKDK24": {
+  "citations": 47,
+  "arxiv": "",
+  "openalex": [
+   "W4391725340"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
  },
  "conf/ndss/LiCLJT26": {
   "citations": 12,
@@ -7066,6 +10089,15 @@
   "matched": "title",
   "fetched": "2026-12-02"
  },
+ "conf/ndss/LuanTLDSC26": {
+  "citations": 1,
+  "arxiv": "",
+  "openalex": [
+   "W7161049849"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
  "conf/ndss/LuoSZZHZLQ26": {
   "citations": 45,
   "arxiv": "",
@@ -7074,6 +10106,15 @@
   ],
   "matched": "title",
   "fetched": "2026-12-02"
+ },
+ "conf/ndss/LuzonAWKDM26": {
+  "citations": 6,
+  "arxiv": "",
+  "openalex": [
+   "W4404985339"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
  },
  "conf/ndss/PanLLTFXCR26": {
   "citations": 1,
@@ -7093,6 +10134,24 @@
   "matched": "title",
   "fetched": "2026-12-02"
  },
+ "conf/ndss/ParkKDCK26": {
+  "citations": 0,
+  "arxiv": "",
+  "openalex": [
+   "W7161055228"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
+ "conf/ndss/Salem0HBF019": {
+  "citations": 1338,
+  "arxiv": "",
+  "openalex": [
+   "W2807096445"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
  "conf/ndss/SatoHSSYC24": {
   "citations": 65,
   "arxiv": "",
@@ -7110,6 +10169,24 @@
   ],
   "matched": "title",
   "fetched": "2026-12-02"
+ },
+ "conf/ndss/ShejwalkarH21": {
+  "citations": 905,
+  "arxiv": "",
+  "openalex": [
+   "W3138153888"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
+ "conf/ndss/Shi00Z00L25": {
+  "citations": 40,
+  "arxiv": "",
+  "openalex": [
+   "W4408750008"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
  },
  "conf/ndss/ShiYTZGS26": {
   "citations": 253,
@@ -7183,6 +10260,24 @@
   "matched": "title",
   "fetched": "2026-12-02"
  },
+ "conf/ndss/YaoLGHP25": {
+  "citations": 7,
+  "arxiv": "",
+  "openalex": [
+   "W4408750187"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
+ "conf/ndss/YuYZTHJ20": {
+  "citations": 220,
+  "arxiv": "",
+  "openalex": [
+   "W3007318395"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
  "conf/ndss/ZhangCLYZSZ26": {
   "citations": 0,
   "arxiv": "",
@@ -7219,6 +10314,33 @@
   ],
   "matched": "title",
   "fetched": "2026-12-02"
+ },
+ "conf/ndss/ZhouGFCD0X023": {
+  "citations": 48,
+  "arxiv": "",
+  "openalex": [
+   "W4324007185"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
+ "conf/ndss/ZhuPLZ025": {
+  "citations": 8,
+  "arxiv": "",
+  "openalex": [
+   "W4408749853"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
+ "conf/nips/00010S0022": {
+  "citations": 46,
+  "arxiv": "",
+  "openalex": [
+   "W7133217587"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
  },
  "conf/nips/0001CX0LBH20": {
   "citations": 496,
@@ -7275,6 +10397,24 @@
   "matched": "title",
   "fetched": "2026-12-02"
  },
+ "conf/nips/BalunovicD0V22": {
+  "citations": 121,
+  "arxiv": "",
+  "openalex": [
+   "W7133192748"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
+ "conf/nips/BaruchBG19": {
+  "citations": 921,
+  "arxiv": "1902.06156",
+  "openalex": [
+   "W2970204870"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
  "conf/nips/BasaniZ25": {
   "citations": 26,
   "arxiv": "",
@@ -7283,6 +10423,24 @@
   ],
   "matched": "title",
   "fetched": "2026-12-02"
+ },
+ "conf/nips/BertranT0KM023": {
+  "citations": 110,
+  "arxiv": "",
+  "openalex": [
+   "W7133190121"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
+ "conf/nips/BertranTKM0W24": {
+  "citations": 55,
+  "arxiv": "",
+  "openalex": [
+   "W4415796054"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
  },
  "conf/nips/BidermanPSSAPR23": {
   "citations": 339,
@@ -7301,6 +10459,15 @@
   ],
   "matched": "title",
   "fetched": "2026-12-02"
+ },
+ "conf/nips/CaoL0JLC23": {
+  "citations": 55,
+  "arxiv": "",
+  "openalex": [
+   "W7133198866"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
  },
  "conf/nips/CaoMGD25": {
   "citations": 12,
@@ -7392,6 +10559,33 @@
   "matched": "title",
   "fetched": "2026-12-02"
  },
+ "conf/nips/DehdashtianMSBB25": {
+  "citations": 2,
+  "arxiv": "",
+  "openalex": [
+   "W4414697949"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
+ "conf/nips/DimitrovBMV24": {
+  "citations": 36,
+  "arxiv": "",
+  "openalex": [
+   "W4415795963"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
+ "conf/nips/DongSBCQWR25": {
+  "citations": 6,
+  "arxiv": "",
+  "openalex": [
+   "W7197028016"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
  "conf/nips/DongXHLTLLX25": {
   "citations": 267,
   "arxiv": "",
@@ -7400,6 +10594,24 @@
   ],
   "matched": "title",
   "fetched": "2026-12-02"
+ },
+ "conf/nips/DragunsGMW24": {
+  "citations": 10,
+  "arxiv": "",
+  "openalex": [
+   "W4415797515"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
+ "conf/nips/FoersterMSH24": {
+  "citations": 20,
+  "arxiv": "",
+  "openalex": [
+   "W4415798569"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
  },
  "conf/nips/GanMY24": {
   "citations": 7,
@@ -7410,6 +10622,15 @@
   "matched": "title",
   "fetched": "2026-12-02"
  },
+ "conf/nips/GeipingBD020": {
+  "citations": 2184,
+  "arxiv": "2003.14053",
+  "openalex": [
+   "W3014541599"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
  "conf/nips/GuoJNK25": {
   "citations": 32,
   "arxiv": "",
@@ -7418,6 +10639,15 @@
   ],
   "matched": "title",
   "fetched": "2026-12-02"
+ },
+ "conf/nips/GuptaHZGLC22": {
+  "citations": 147,
+  "arxiv": "",
+  "openalex": [
+   "W7133200591"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
  },
  "conf/nips/HayaseBCTN24": {
   "citations": 105,
@@ -7436,6 +10666,15 @@
   ],
   "matched": "title",
   "fetched": "2026-12-02"
+ },
+ "conf/nips/HayesO18": {
+  "citations": 62,
+  "arxiv": "1901.02402",
+  "openalex": [
+   "W2903800384"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
  },
  "conf/nips/HayesSCJKNAMSMM25": {
   "citations": 52,
@@ -7457,6 +10696,15 @@
   "matched": "title",
   "fetched": "2026-12-02"
  },
+ "conf/nips/HuangGSLA21": {
+  "citations": 469,
+  "arxiv": "2112.00059",
+  "openalex": [
+   "W3213758553"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
  "conf/nips/HuangYCW25": {
   "citations": 9,
   "arxiv": "",
@@ -7475,6 +10723,15 @@
   "matched": "title",
   "fetched": "2026-12-02"
  },
+ "conf/nips/JagielskiNLCCT23": {
+  "citations": 64,
+  "arxiv": "",
+  "openalex": [
+   "W7133228119"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
  "conf/nips/JainLOJ0SD24": {
   "citations": 78,
   "arxiv": "",
@@ -7483,6 +10740,24 @@
   ],
   "matched": "title",
   "fetched": "2026-12-02"
+ },
+ "conf/nips/JeonKLOO21": {
+  "citations": 194,
+  "arxiv": "2110.14962",
+  "openalex": [
+   "W3208946110"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
+ "conf/nips/JiaFG25": {
+  "citations": 5,
+  "arxiv": "",
+  "openalex": [
+   "W4387928613"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
  },
  "conf/nips/JiaGQPDHLLLL25": {
   "citations": 64,
@@ -7538,6 +10813,24 @@
   "matched": "title",
   "fetched": "2026-12-02"
  },
+ "conf/nips/KarmakarB23": {
+  "citations": 17,
+  "arxiv": "",
+  "openalex": [
+   "W7133233672"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
+ "conf/nips/KhounaFV25": {
+  "citations": 6,
+  "arxiv": "",
+  "openalex": [
+   "W4407373602"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
  "conf/nips/KimYLGYO23": {
   "citations": 396,
   "arxiv": "",
@@ -7565,6 +10858,24 @@
   "matched": "title",
   "fetched": "2026-12-02"
  },
+ "conf/nips/LassilaONA25": {
+  "citations": 6,
+  "arxiv": "",
+  "openalex": [
+   "W4414856061"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
+ "conf/nips/LeemannPK23": {
+  "citations": 36,
+  "arxiv": "",
+  "openalex": [
+   "W7133245301"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
  "conf/nips/LiCZZZ24": {
   "citations": 53,
   "arxiv": "",
@@ -7583,6 +10894,15 @@
   "matched": "title",
   "fetched": "2026-12-02"
  },
+ "conf/nips/LiSZ22": {
+  "citations": 67,
+  "arxiv": "",
+  "openalex": [
+   "W7133242533"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
  "conf/nips/LiWCTAC24": {
   "citations": 68,
   "arxiv": "",
@@ -7600,6 +10920,15 @@
   ],
   "matched": "title",
   "fetched": "2026-12-02"
+ },
+ "conf/nips/LiYLWHYX23": {
+  "citations": 35,
+  "arxiv": "",
+  "openalex": [
+   "W7133184579"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
  },
  "conf/nips/LiYW25": {
   "citations": 24,
@@ -7673,6 +11002,16 @@
   "matched": "title",
   "fetched": "2026-12-02"
  },
+ "conf/nips/LiuLXZXMLY25": {
+  "citations": 0,
+  "arxiv": "2604.16499",
+  "openalex": [
+   "W7155074914",
+   "W7196932642"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
  "conf/nips/LiuLZTZLTL25": {
   "citations": 23,
   "arxiv": "",
@@ -7699,6 +11038,15 @@
   ],
   "matched": "title",
   "fetched": "2026-12-02"
+ },
+ "conf/nips/LuKGPBHC25": {
+  "citations": 30,
+  "arxiv": "",
+  "openalex": [
+   "W4415035375"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
  },
  "conf/nips/MaPGW024": {
   "citations": 28,
@@ -7745,6 +11093,33 @@
   "matched": "title",
   "fetched": "2026-12-02"
  },
+ "conf/nips/NazirFMRS25": {
+  "citations": 17,
+  "arxiv": "",
+  "openalex": [
+   "W4417095596"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
+ "conf/nips/NguyenCAC23": {
+  "citations": 56,
+  "arxiv": "",
+  "openalex": [
+   "W7133229867"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
+ "conf/nips/NguyenNTDW23": {
+  "citations": 117,
+  "arxiv": "",
+  "openalex": [
+   "W7133216649"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
  "conf/nips/ObadinmaZ25": {
   "citations": 7,
   "arxiv": "",
@@ -7772,6 +11147,15 @@
   "matched": "title",
   "fetched": "2026-12-02"
  },
+ "conf/nips/Peng0LLZ24": {
+  "citations": 17,
+  "arxiv": "",
+  "openalex": [
+   "W4415798205"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
  "conf/nips/PengCHC24": {
   "citations": 122,
   "arxiv": "",
@@ -7780,6 +11164,34 @@
   ],
   "matched": "title",
   "fetched": "2026-12-02"
+ },
+ "conf/nips/PengHYLLZ25": {
+  "citations": 7,
+  "arxiv": "",
+  "openalex": [
+   "W7196929231"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
+ "conf/nips/PengRMH24": {
+  "citations": 24,
+  "arxiv": "",
+  "openalex": [
+   "W4415797080"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
+ "conf/nips/PetrovDBMV24": {
+  "citations": 57,
+  "arxiv": "2405.15586",
+  "openalex": [
+   "W4399062508",
+   "W4415796333"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
  },
  "conf/nips/QiuWZZYY25": {
   "citations": 7,
@@ -7853,6 +11265,15 @@
   "matched": "title",
   "fetched": "2026-12-02"
  },
+ "conf/nips/SoucekRFJELTM25": {
+  "citations": 18,
+  "arxiv": "",
+  "openalex": [
+   "W4416620065"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
  "conf/nips/SuKU24": {
   "citations": 54,
   "arxiv": "",
@@ -7880,6 +11301,24 @@
   "matched": "title",
   "fetched": "2026-12-02"
  },
+ "conf/nips/TanMJB22": {
+  "citations": 24,
+  "arxiv": "",
+  "openalex": [
+   "W7133201380"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
+ "conf/nips/TobabenIJHH25": {
+  "citations": 13,
+  "arxiv": "",
+  "openalex": [
+   "W7196943067"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
  "conf/nips/WanH0G24": {
   "citations": 27,
   "arxiv": "",
@@ -7888,6 +11327,33 @@
   ],
   "matched": "title",
   "fetched": "2026-12-02"
+ },
+ "conf/nips/WangFLKZM21": {
+  "citations": 125,
+  "arxiv": "2201.10787",
+  "openalex": [
+   "W3212332209"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
+ "conf/nips/WangSQYHXZ25": {
+  "citations": 5,
+  "arxiv": "",
+  "openalex": [
+   "W7196985232"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
+ "conf/nips/WangSRVASLP20": {
+  "citations": 787,
+  "arxiv": "2007.05084",
+  "openalex": [
+   "W3041107652"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
  },
  "conf/nips/WangWGLZ25": {
   "citations": 14,
@@ -7925,6 +11391,15 @@
   "matched": "title",
   "fetched": "2026-12-02"
  },
+ "conf/nips/WuFZPLW24": {
+  "citations": 9,
+  "arxiv": "",
+  "openalex": [
+   "W4415796358"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
  "conf/nips/WuHLCZHWW25": {
   "citations": 18,
   "arxiv": "",
@@ -7942,6 +11417,15 @@
   ],
   "matched": "title",
   "fetched": "2026-12-02"
+ },
+ "conf/nips/Xiao00ZFS22": {
+  "citations": 25,
+  "arxiv": "",
+  "openalex": [
+   "W7133185851"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
  },
  "conf/nips/XieCGZZX25": {
   "citations": 1,
@@ -8024,6 +11508,15 @@
   "matched": "title",
   "fetched": "2026-12-02"
  },
+ "conf/nips/YaoZCGHZ25": {
+  "citations": 8,
+  "arxiv": "",
+  "openalex": [
+   "W4415937588"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
  "conf/nips/YinYYWHWHQ25": {
   "citations": 5,
   "arxiv": "2511.01952",
@@ -8052,6 +11545,25 @@
   "matched": "title",
   "fetched": "2026-12-02"
  },
+ "conf/nips/ZhangHDMZ23": {
+  "citations": 26,
+  "arxiv": "2309.13016",
+  "openalex": [
+   "W4387031758",
+   "W7133241552"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
+ "conf/nips/ZhangJCLW23": {
+  "citations": 166,
+  "arxiv": "",
+  "openalex": [
+   "W7133229619"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
  "conf/nips/ZhaoPDYLCL23": {
   "citations": 602,
   "arxiv": "",
@@ -8060,6 +11572,15 @@
   ],
   "matched": "title",
   "fetched": "2026-12-02"
+ },
+ "conf/nips/ZhaoZSVGKVWL24": {
+  "citations": 324,
+  "arxiv": "",
+  "openalex": [
+   "W4415798628"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
  },
  "conf/nips/ZhengPDLJL24": {
   "citations": 117,
@@ -8115,6 +11636,16 @@
   "matched": "title",
   "fetched": "2026-12-02"
  },
+ "conf/nips/ZhuLH19": {
+  "citations": 2325,
+  "arxiv": "1906.08935",
+  "openalex": [
+   "W2953304078",
+   "W2970408908"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
  "conf/rss/0002ZML0C24": {
   "citations": 45,
   "arxiv": "",
@@ -8132,6 +11663,168 @@
   ],
   "matched": "doi+title",
   "fetched": "2026-12-02"
+ },
+ "conf/sensys/HuangYSMZ26": {
+  "citations": 12,
+  "arxiv": "",
+  "openalex": [
+   "W7160597674"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/sensys/KhanSHA22": {
+  "citations": 27,
+  "arxiv": "",
+  "openalex": [
+   "W4317928046"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/sensys/LiuLMBLX024": {
+  "citations": 5,
+  "arxiv": "",
+  "openalex": [
+   "W4404034587"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/sensys/ZhangZLMHSQ22": {
+  "citations": 62,
+  "arxiv": "",
+  "openalex": [
+   "W4317927978"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/sensys/ZhaoWW25": {
+  "citations": 4,
+  "arxiv": "",
+  "openalex": [
+   "W4410068097"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/sensys/ZhuMHHSQ21": {
+  "citations": 83,
+  "arxiv": "",
+  "openalex": [
+   "W3214186465"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/sigecom/GafniT22": {
+  "citations": 4,
+  "arxiv": "",
+  "openalex": [
+   "W4285090642"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/sigir/JiaoWY25": {
+  "citations": 54,
+  "arxiv": "",
+  "openalex": [
+   "W4412376959"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/sigir/SongLZGRFC26": {
+  "citations": 5,
+  "arxiv": "",
+  "openalex": [
+   "W7168400551"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/sigir/SuC0LSWZ24": {
+  "citations": 14,
+  "arxiv": "",
+  "openalex": [
+   "W4400528616"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/sigir/TragoudarasALGE25": {
+  "citations": 9,
+  "arxiv": "",
+  "openalex": [
+   "W4412396487"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/sigir/YinWKZ26": {
+  "citations": 3,
+  "arxiv": "",
+  "openalex": [
+   "W7168337946"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/sigir/YuanNHCY23": {
+  "citations": 84,
+  "arxiv": "",
+  "openalex": [
+   "W4384655830"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/sigir/ZhangHB24": {
+  "citations": 73,
+  "arxiv": "",
+  "openalex": [
+   "W4400524868"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/sigir/ZhaoCYWCY26": {
+  "citations": 1,
+  "arxiv": "",
+  "openalex": [
+   "W7167887354"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/sigir/ZhengQ00SY24": {
+  "citations": 22,
+  "arxiv": "",
+  "openalex": [
+   "W4400528087"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/sigsoft/Du0WW023": {
+  "citations": 38,
+  "arxiv": "",
+  "openalex": [
+   "W4389158416"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/sigsoft/WanZ0SX00S22": {
+  "citations": 104,
+  "arxiv": "",
+  "openalex": [
+   "W4308627220"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
  },
  "conf/sp/0001S0Z25": {
   "citations": 24,
@@ -8170,6 +11863,33 @@
   "matched": "doi+title",
   "fetched": "2026-12-02"
  },
+ "conf/sp/AghakhaniDMFKKVEZS24": {
+  "citations": 132,
+  "arxiv": "",
+  "openalex": [
+   "W4402263672"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/sp/BalleCH22": {
+  "citations": 268,
+  "arxiv": "",
+  "openalex": [
+   "W3211753216"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/sp/CaiCZY24": {
+  "citations": 23,
+  "arxiv": "",
+  "openalex": [
+   "W4402264217"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
  "conf/sp/CaoWXYFYCLL21": {
   "citations": 419,
   "arxiv": "",
@@ -8178,6 +11898,24 @@
   ],
   "matched": "doi+title",
   "fetched": "2026-12-02"
+ },
+ "conf/sp/CarliniCN0TT22": {
+  "citations": 1643,
+  "arxiv": "",
+  "openalex": [
+   "W4288057780"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/sp/ChenGGDX23": {
+  "citations": 41,
+  "arxiv": "",
+  "openalex": [
+   "W4385080307"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
  },
  "conf/sp/ChenJCQZZDSJ26": {
   "citations": 1,
@@ -8197,6 +11935,15 @@
   "matched": "doi+title",
   "fetched": "2026-12-02"
  },
+ "conf/sp/ChoudharyKS24": {
+  "citations": 15,
+  "arxiv": "",
+  "openalex": [
+   "W4402264026"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
  "conf/sp/DengCLLWCLJF26": {
   "citations": 4,
   "arxiv": "",
@@ -8215,6 +11962,24 @@
   "matched": "doi+title",
   "fetched": "2026-12-02"
  },
+ "conf/sp/GanevC25": {
+  "citations": 57,
+  "arxiv": "",
+  "openalex": [
+   "W4411337368"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/sp/GaoQZWMAXFN24": {
+  "citations": 75,
+  "arxiv": "",
+  "openalex": [
+   "W4402263668"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
  "conf/sp/GongYBHSLSXHLW24": {
   "citations": 56,
   "arxiv": "",
@@ -8223,6 +11988,24 @@
   ],
   "matched": "doi+title",
   "fetched": "2026-12-02"
+ },
+ "conf/sp/GongZZVZPW26": {
+  "citations": 0,
+  "arxiv": "",
+  "openalex": [
+   "W7166874241"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/sp/GongyeLXF24": {
+  "citations": 39,
+  "arxiv": "",
+  "openalex": [
+   "W4402288667"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
  },
  "conf/sp/HanDM00ZW025": {
   "citations": 7,
@@ -8242,6 +12025,24 @@
   "matched": "doi+title",
   "fetched": "2026-12-02"
  },
+ "conf/sp/HuWDX24": {
+  "citations": 106,
+  "arxiv": "",
+  "openalex": [
+   "W4402265414"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/sp/JiangHSSH26": {
+  "citations": 1,
+  "arxiv": "",
+  "openalex": [
+   "W7166801788"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
  "conf/sp/JinJCYYX23": {
   "citations": 137,
   "arxiv": "",
@@ -8250,6 +12051,15 @@
   ],
   "matched": "doi+title",
   "fetched": "2026-12-02"
+ },
+ "conf/sp/KassisH25": {
+  "citations": 65,
+  "arxiv": "",
+  "openalex": [
+   "W4411337494"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
  },
  "conf/sp/KayaLPZKV26": {
   "citations": 22,
@@ -8296,6 +12106,24 @@
   "matched": "doi+title",
   "fetched": "2026-12-02"
  },
+ "conf/sp/LiYHLWFS23": {
+  "citations": 131,
+  "arxiv": "",
+  "openalex": [
+   "W4385187226"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/sp/LinYDQZLS26": {
+  "citations": 17,
+  "arxiv": "",
+  "openalex": [
+   "W7166835044"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
  "conf/sp/LiuEX26": {
   "citations": 2,
   "arxiv": "",
@@ -8314,6 +12142,15 @@
   "matched": "doi+title",
   "fetched": "2026-12-02"
  },
+ "conf/sp/LiuWYZ24": {
+  "citations": 89,
+  "arxiv": "",
+  "openalex": [
+   "W4402264327"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
  "conf/sp/LukasSSTWB23": {
   "citations": 589,
   "arxiv": "",
@@ -8322,6 +12159,25 @@
   ],
   "matched": "doi+title",
   "fetched": "2026-12-02"
+ },
+ "conf/sp/MahloujifarGC22": {
+  "citations": 127,
+  "arxiv": "2101.11073",
+  "openalex": [
+   "W3122816307",
+   "W3129104284"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/sp/MelisSCS19": {
+  "citations": 2496,
+  "arxiv": "",
+  "openalex": [
+   "W2898291644"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
  },
  "conf/sp/MengWGJZ24": {
   "citations": 36,
@@ -8341,6 +12197,24 @@
   "matched": "doi+title",
   "fetched": "2026-12-02"
  },
+ "conf/sp/NaseriHC24": {
+  "citations": 74,
+  "arxiv": "",
+  "openalex": [
+   "W4402264407"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/sp/NasrSH19": {
+  "citations": 2649,
+  "arxiv": "",
+  "openalex": [
+   "W2930926105"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
  "conf/sp/OhLPKK24": {
   "citations": 74,
   "arxiv": "",
@@ -8349,6 +12223,25 @@
   ],
   "matched": "doi+title",
   "fetched": "2026-12-02"
+ },
+ "conf/sp/RakinCYF22": {
+  "citations": 213,
+  "arxiv": "",
+  "openalex": [
+   "W3213793813"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/sp/RezaeiSL23": {
+  "citations": 28,
+  "arxiv": "2105.05381",
+  "openalex": [
+   "W3202860343",
+   "W4385679801"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
  },
  "conf/sp/ShanDPWZZ24": {
   "citations": 285,
@@ -8359,6 +12252,34 @@
   "matched": "doi+title",
   "fetched": "2026-12-02"
  },
+ "conf/sp/ShejwalkarHKR22": {
+  "citations": 467,
+  "arxiv": "",
+  "openalex": [
+   "W4288057793"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/sp/ShenHH022": {
+  "citations": 139,
+  "arxiv": "",
+  "openalex": [
+   "W4221155126"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/sp/ShokriSSS17": {
+  "citations": 8104,
+  "arxiv": "1610.05820",
+  "openalex": [
+   "W2535690855",
+   "W2949777041"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
  "conf/sp/SunDSWL26": {
   "citations": 0,
   "arxiv": "",
@@ -8367,6 +12288,61 @@
   ],
   "matched": "doi+title",
   "fetched": "2026-12-02"
+ },
+ "conf/sp/Tan0S0025": {
+  "citations": 13,
+  "arxiv": "",
+  "openalex": [
+   "W4411337278",
+   "W7135220995"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/sp/VoMBKN25": {
+  "citations": 5,
+  "arxiv": "",
+  "openalex": [
+   "W4411337956"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/sp/WangDZQLFWL24": {
+  "citations": 109,
+  "arxiv": "",
+  "openalex": [
+   "W4402288734"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/sp/WangG18": {
+  "citations": 638,
+  "arxiv": "",
+  "openalex": [
+   "W2963844355"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/sp/WangZ0T025": {
+  "citations": 12,
+  "arxiv": "",
+  "openalex": [
+   "W4411337377"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/sp/X23": {
+  "citations": 29,
+  "arxiv": "",
+  "openalex": [
+   "W4385080321"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
  },
  "conf/sp/XuHHHHLZZZSGW26": {
   "citations": 10,
@@ -8386,6 +12362,15 @@
   "matched": "doi+title",
   "fetched": "2026-12-02"
  },
+ "conf/sp/YuanLDCWZ025": {
+  "citations": 37,
+  "arxiv": "",
+  "openalex": [
+   "W4411337344"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
  "conf/sp/ZhangSTCZ24": {
   "citations": 49,
   "arxiv": "",
@@ -8394,6 +12379,15 @@
   ],
   "matched": "doi+title",
   "fetched": "2026-12-02"
+ },
+ "conf/sp/ZhaoSEEAB24": {
+  "citations": 117,
+  "arxiv": "",
+  "openalex": [
+   "W4402264897"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
  },
  "conf/sp/ZhuXNG26": {
   "citations": 8,
@@ -8404,6 +12398,15 @@
   "matched": "doi+title",
   "fetched": "2026-12-02"
  },
+ "conf/uss/0001000L025": {
+  "citations": 8,
+  "arxiv": "2512.15460",
+  "openalex": [
+   "W7117362225"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
  "conf/uss/000100S025": {
   "citations": 15,
   "arxiv": "2310.16613",
@@ -8412,6 +12415,15 @@
   ],
   "matched": "title",
   "fetched": "2026-12-02"
+ },
+ "conf/uss/0001B0F020": {
+  "citations": 278,
+  "arxiv": "",
+  "openalex": [
+   "W2926319231"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
  },
  "conf/uss/0001L000025": {
   "citations": 13,
@@ -8431,6 +12443,42 @@
   "matched": "title",
   "fetched": "2026-12-02"
  },
+ "conf/uss/0001TO21": {
+  "citations": 118,
+  "arxiv": "2006.07267",
+  "openalex": [
+   "W3180014707"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
+ "conf/uss/0002L0025": {
+  "citations": 10,
+  "arxiv": "2506.07888",
+  "openalex": [
+   "W4417136254"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
+ "conf/uss/0003W0025": {
+  "citations": 9,
+  "arxiv": "2506.08435",
+  "openalex": [
+   "W4417256413"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
+ "conf/uss/00920W00F025": {
+  "citations": 20,
+  "arxiv": "",
+  "openalex": [
+   "W7165531011"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
  "conf/uss/AkkusA000ZS25": {
   "citations": 29,
   "arxiv": "2409.11423",
@@ -8440,6 +12488,24 @@
   ],
   "matched": "title",
   "fetched": "2026-12-02"
+ },
+ "conf/uss/AmgainLCBS26": {
+  "citations": 0,
+  "arxiv": "2510.19145",
+  "openalex": [
+   "W4416246480"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
+ "conf/uss/AnnamalaiGR24": {
+  "citations": 42,
+  "arxiv": "2301.10053",
+  "openalex": [
+   "W4318145946"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
  },
  "conf/uss/CaoLZWLLN26": {
   "citations": 3,
@@ -8469,6 +12535,15 @@
   "matched": "title",
   "fetched": "2026-12-02"
  },
+ "conf/uss/ChandrasekaranC20": {
+  "citations": 112,
+  "arxiv": "1811.02054",
+  "openalex": [
+   "W2918814112"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
  "conf/uss/ChangBLY26": {
   "citations": 45,
   "arxiv": "2601.07072",
@@ -8496,6 +12571,16 @@
   "matched": "title",
   "fetched": "2026-12-02"
  },
+ "conf/uss/DengLMSWXHWX26": {
+  "citations": 0,
+  "arxiv": "",
+  "openalex": [
+   "W7115679038",
+   "W7124168307"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
  "conf/uss/Dong00C0Z25": {
   "citations": 26,
   "arxiv": "2507.16372",
@@ -8505,6 +12590,24 @@
   "matched": "title",
   "fetched": "2026-12-02"
  },
+ "conf/uss/DuCXRL26": {
+  "citations": 5,
+  "arxiv": "2509.06796",
+  "openalex": [
+   "W4415057072"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
+ "conf/uss/DuH0000025": {
+  "citations": 45,
+  "arxiv": "2404.05403",
+  "openalex": [
+   "W4394642568"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
  "conf/uss/FairozeGLW26": {
   "citations": 10,
   "arxiv": "2510.01529",
@@ -8513,6 +12616,15 @@
   ],
   "matched": "title",
   "fetched": "2026-12-02"
+ },
+ "conf/uss/FangCJG20": {
+  "citations": 1595,
+  "arxiv": "1911.11815",
+  "openalex": [
+   "W2990614164"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
  },
  "conf/uss/GongC0CY00L25": {
   "citations": 22,
@@ -8541,6 +12653,15 @@
   "matched": "title",
   "fetched": "2026-12-02"
  },
+ "conf/uss/HeJ0G021": {
+  "citations": 87,
+  "arxiv": "2005.02131",
+  "openalex": [
+   "W3022536969"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
  "conf/uss/HeLLB0LQ0025": {
   "citations": 78,
   "arxiv": "2502.18943",
@@ -8558,6 +12679,16 @@
   ],
   "matched": "title",
   "fetched": "2026-12-02"
+ },
+ "conf/uss/HongFKGD19": {
+  "citations": 356,
+  "arxiv": "1906.01017",
+  "openalex": [
+   "W2948811271",
+   "W2964923388"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
  },
  "conf/uss/HuJLZLC26": {
   "citations": 6,
@@ -8597,6 +12728,15 @@
   "matched": "title",
   "fetched": "2026-12-02"
  },
+ "conf/uss/KabirCM25": {
+  "citations": 3,
+  "arxiv": "2504.04033",
+  "openalex": [
+   "W4415981201"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
  "conf/uss/KaranjaiLMXS26": {
   "citations": 5,
   "arxiv": "2607.14493",
@@ -8614,6 +12754,25 @@
   ],
   "matched": "title",
   "fetched": "2026-12-02"
+ },
+ "conf/uss/LeinoF20": {
+  "citations": 335,
+  "arxiv": "1906.11798",
+  "openalex": [
+   "W3048775464"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
+ "conf/uss/LiGHKF26": {
+  "citations": 4,
+  "arxiv": "2507.16872",
+  "openalex": [
+   "W4414877180",
+   "W7115941312"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
  },
  "conf/uss/LiYWXLWRC26": {
   "citations": 3,
@@ -8633,6 +12792,24 @@
   "matched": "title",
   "fetched": "2026-12-02"
  },
+ "conf/uss/LinJ25": {
+  "citations": 5,
+  "arxiv": "2506.10502",
+  "openalex": [
+   "W4417351576"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
+ "conf/uss/LinQS25": {
+  "citations": 53,
+  "arxiv": "2507.08166",
+  "openalex": [
+   "W6910580098"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
  "conf/uss/LingHGMZFLZZ26": {
   "citations": 3,
   "arxiv": "2603.13847",
@@ -8641,6 +12818,25 @@
   ],
   "matched": "title",
   "fetched": "2026-12-02"
+ },
+ "conf/uss/LiuCKAMC0024": {
+  "citations": 20,
+  "arxiv": "2407.19216",
+  "openalex": [
+   "W4401201535"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
+ "conf/uss/LiuCLWHWW26": {
+  "citations": 0,
+  "arxiv": "2608.00543",
+  "openalex": [
+   "W7162502133",
+   "W7172431658"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
  },
  "conf/uss/LiuCZDLNZ26": {
   "citations": 117,
@@ -8715,6 +12911,15 @@
   "matched": "title",
   "fetched": "2026-12-02"
  },
+ "conf/uss/LyuH0LZXL024": {
+  "citations": 37,
+  "arxiv": "2406.06207",
+  "openalex": [
+   "W4399554149"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
  "conf/uss/MeeusJRM24": {
   "citations": 103,
   "arxiv": "2310.15007",
@@ -8723,6 +12928,24 @@
   ],
   "matched": "title",
   "fetched": "2026-12-02"
+ },
+ "conf/uss/MehnazDKLB22": {
+  "citations": 113,
+  "arxiv": "2201.09370",
+  "openalex": [
+   "W4221141038"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
+ "conf/uss/NaderlouiYW0WL025": {
+  "citations": 12,
+  "arxiv": "2506.13009",
+  "openalex": [
+   "W4415125319"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
  },
  "conf/uss/NasehRBH25": {
   "citations": 21,
@@ -8752,6 +12975,15 @@
   "matched": "title",
   "fetched": "2026-12-02"
  },
+ "conf/uss/PanZYZY22": {
+  "citations": 29,
+  "arxiv": "2010.13356",
+  "openalex": [
+   "W4287632157"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
  "conf/uss/QiuLHGGZDZSW26": {
   "citations": 0,
   "arxiv": "2606.12263",
@@ -8760,6 +12992,24 @@
   ],
   "matched": "title",
   "fetched": "2026-12-02"
+ },
+ "conf/uss/QuiringMR19": {
+  "citations": 131,
+  "arxiv": "1905.12386",
+  "openalex": [
+   "W2947227164"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
+ "conf/uss/RakinLXF21": {
+  "citations": 65,
+  "arxiv": "2011.03006",
+  "openalex": [
+   "W3196326467"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
  },
  "conf/uss/RaoZLCNGLX26": {
   "citations": 10,
@@ -8927,6 +13177,24 @@
   "matched": "title",
   "fetched": "2026-12-02"
  },
+ "conf/uss/XuJNJ0P24": {
+  "citations": 15,
+  "arxiv": "2405.20975",
+  "openalex": [
+   "W4399317909"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
+ "conf/uss/YanFT20": {
+  "citations": 150,
+  "arxiv": "1808.04761",
+  "openalex": [
+   "W2887712657"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
  "conf/uss/YanWDHLKH24": {
   "citations": 83,
   "arxiv": "2406.06822",
@@ -8954,6 +13222,15 @@
   "matched": "title",
   "fetched": "2026-12-02"
  },
+ "conf/uss/YaoRF20": {
+  "citations": 237,
+  "arxiv": "2003.13746",
+  "openalex": [
+   "W3014592693"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
  "conf/uss/YaoZLLCCGL26": {
   "citations": 9,
   "arxiv": "2601.15678",
@@ -8962,6 +13239,24 @@
   ],
   "matched": "title",
   "fetched": "2026-12-02"
+ },
+ "conf/uss/Yuan022": {
+  "citations": 80,
+  "arxiv": "2202.03335",
+  "openalex": [
+   "W4221154610"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
+ "conf/uss/YueJWBD23": {
+  "citations": 69,
+  "arxiv": "2206.04055",
+  "openalex": [
+   "W4281609047"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
  },
  "conf/uss/Zhang00JZ0S024": {
   "citations": 127,
@@ -8973,6 +13268,15 @@
   "matched": "title",
   "fetched": "2026-12-02"
  },
+ "conf/uss/Zhang0TZ0024": {
+  "citations": 12,
+  "arxiv": "2210.11049",
+  "openalex": [
+   "W4320472493"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
  "conf/uss/ZhangJTJGCS26": {
   "citations": 13,
   "arxiv": "2605.28999",
@@ -8982,6 +13286,15 @@
   "matched": "title",
   "fetched": "2026-12-02"
  },
+ "conf/uss/ZhangWZY26": {
+  "citations": 5,
+  "arxiv": "2607.19957",
+  "openalex": [
+   "W7170171180"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
  "conf/uss/ZhaoLLHJFWLZDZT26": {
   "citations": 12,
   "arxiv": "2504.20376",
@@ -8990,6 +13303,15 @@
   ],
   "matched": "title",
   "fetched": "2026-12-02"
+ },
+ "conf/uss/ZhuCZL21": {
+  "citations": 114,
+  "arxiv": "2006.12784",
+  "openalex": [
+   "W3036001318"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
  },
  "conf/uss/ZhuDTLL26": {
   "citations": 0,
@@ -9009,6 +13331,366 @@
   "matched": "title",
   "fetched": "2026-12-02"
  },
+ "conf/www/0002WFLC23": {
+  "citations": 40,
+  "arxiv": "",
+  "openalex": [
+   "W4367046860"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/www/ChenHWWZLLZY26": {
+  "citations": 11,
+  "arxiv": "",
+  "openalex": [
+   "W7156218136"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/www/ChenLDLXFJ26": {
+  "citations": 4,
+  "arxiv": "",
+  "openalex": [
+   "W7156146153"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/www/ChenQHLWZQL26": {
+  "citations": 8,
+  "arxiv": "",
+  "openalex": [
+   "W7152666821"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/www/ChenZSDWW26": {
+  "citations": 2,
+  "arxiv": "",
+  "openalex": [
+   "W7155845500"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/www/FanGLZZLLW26": {
+  "citations": 2,
+  "arxiv": "",
+  "openalex": [
+   "W4415269786"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/www/FangWG25": {
+  "citations": 32,
+  "arxiv": "",
+  "openalex": [
+   "W4409657530"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/www/GuZLWLH24": {
+  "citations": 30,
+  "arxiv": "",
+  "openalex": [
+   "W4396723350"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/www/HeHTWMG26": {
+  "citations": 0,
+  "arxiv": "",
+  "openalex": [
+   "W7152740565"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/www/HuLWXWLLQ23": {
+  "citations": 34,
+  "arxiv": "",
+  "openalex": [
+   "W4367046960"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/www/HuSLTZ26": {
+  "citations": 3,
+  "arxiv": "",
+  "openalex": [
+   "W7152487437"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/www/JiangLHZXWTFW26": {
+  "citations": 5,
+  "arxiv": "",
+  "openalex": [
+   "W7152414343"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/www/JinLYCY0024": {
+  "citations": 8,
+  "arxiv": "",
+  "openalex": [
+   "W4396723177"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/www/LiLZLYZW26": {
+  "citations": 0,
+  "arxiv": "",
+  "openalex": [
+   "W7156175793"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/www/LiSW025": {
+  "citations": 6,
+  "arxiv": "",
+  "openalex": [
+   "W4409657411"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/www/LiuHTZLC26": {
+  "citations": 3,
+  "arxiv": "",
+  "openalex": [
+   "W7152606027"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/www/LiuNDF26": {
+  "citations": 8,
+  "arxiv": "2606.02643",
+  "openalex": [
+   "W7163330396"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
+ "conf/www/LiuZ025": {
+  "citations": 59,
+  "arxiv": "",
+  "openalex": [
+   "W4409670775"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/www/LongCY0NY24": {
+  "citations": 23,
+  "arxiv": "",
+  "openalex": [
+   "W4396736341"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/www/RenC0S0TL25": {
+  "citations": 19,
+  "arxiv": "",
+  "openalex": [
+   "W4409657193"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/www/Sun0SN022": {
+  "citations": 127,
+  "arxiv": "",
+  "openalex": [
+   "W3210860486"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/www/WangZL26": {
+  "citations": 6,
+  "arxiv": "",
+  "openalex": [
+   "W7156196330"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/www/WuLH26": {
+  "citations": 1,
+  "arxiv": "",
+  "openalex": [
+   "W7155798780"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/www/XueWYMQT025": {
+  "citations": 21,
+  "arxiv": "",
+  "openalex": [
+   "W4409657133"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/www/YanGLMWB25": {
+  "citations": 19,
+  "arxiv": "",
+  "openalex": [
+   "W4409657420"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/www/YanHLSQLCS26": {
+  "citations": 6,
+  "arxiv": "",
+  "openalex": [
+   "W4416063105"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/www/YanLGLZYW26": {
+  "citations": 4,
+  "arxiv": "",
+  "openalex": [
+   "W4414807521"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/www/YangHLWYXZY26": {
+  "citations": 15,
+  "arxiv": "2503.23804",
+  "openalex": [
+   "W4417536055"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
+ "conf/www/YinXFG24": {
+  "citations": 56,
+  "arxiv": "",
+  "openalex": [
+   "W4396757545"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/www/YinZZLYCH23": {
+  "citations": 33,
+  "arxiv": "",
+  "openalex": [
+   "W4367047229"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/www/YuanYNCHY23": {
+  "citations": 113,
+  "arxiv": "",
+  "openalex": [
+   "W4367047069"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/www/Zhang000Z25": {
+  "citations": 13,
+  "arxiv": "",
+  "openalex": [
+   "W4409657002"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/www/ZhangBCMSWNXWL23": {
+  "citations": 50,
+  "arxiv": "",
+  "openalex": [
+   "W4367046777"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/www/ZhangGLQCW024": {
+  "citations": 4,
+  "arxiv": "",
+  "openalex": [
+   "W4396723569"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/www/ZhaoDZCRCCS26": {
+  "citations": 1,
+  "arxiv": "",
+  "openalex": [
+   "W7152693487"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/www/Zhou0MHGD24": {
+  "citations": 16,
+  "arxiv": "",
+  "openalex": [
+   "W4396758616"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "conf/www/ZhuZZZJ26": {
+  "citations": 1,
+  "arxiv": "",
+  "openalex": [
+   "W7152638246"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "journals/pacmmod/LinZLLZYCT25": {
+  "citations": 24,
+  "arxiv": "",
+  "openalex": [
+   "W7109089714"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "journals/pacmse/ChenZZHLLR26": {
+  "citations": 2,
+  "arxiv": "",
+  "openalex": [
+   "W7166661539"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "journals/pacmse/DuWWWJ25": {
+  "citations": 9,
+  "arxiv": "",
+  "openalex": [
+   "W4411450124"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
  "journals/pacmse/HuangJGSHWL26": {
   "citations": 3,
   "arxiv": "",
@@ -9027,6 +13709,15 @@
   "matched": "doi+title",
   "fetched": "2026-12-02"
  },
+ "journals/pacmse/UhmKPK26": {
+  "citations": 4,
+  "arxiv": "",
+  "openalex": [
+   "W7166726172"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
  "journals/pacmse/YuanLSHZ26": {
   "citations": 2,
   "arxiv": "",
@@ -9035,6 +13726,24 @@
   ],
   "matched": "doi+title",
   "fetched": "2026-12-02"
+ },
+ "journals/pvldb/Kato0Y23": {
+  "citations": 40,
+  "arxiv": "",
+  "openalex": [
+   "W4385653209"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
+ },
+ "journals/pvldb/LiHXTXHYWHWLHS24": {
+  "citations": 159,
+  "arxiv": "",
+  "openalex": [
+   "W4402042869"
+  ],
+  "matched": "doi+title",
+  "fetched": "2026-12-03"
  },
  "openalex/W4389667665": {
   "citations": 46,
@@ -9134,6 +13843,33 @@
   ],
   "matched": "title",
   "fetched": "2026-12-02"
+ },
+ "openreview/1mfOSEBuju": {
+  "citations": 0,
+  "arxiv": "2602.15919",
+  "openalex": [
+   "W7130539716"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
+ "openreview/2UoBybbzoM": {
+  "citations": 2,
+  "arxiv": "",
+  "openalex": [
+   "W7238647068"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
+ "openreview/2jiZgfYwnk": {
+  "citations": 0,
+  "arxiv": "2610.23287",
+  "openalex": [
+   "W7222945670"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
  },
  "openreview/2pQJ37HKk3": {
   "citations": 1,
@@ -9261,6 +13997,15 @@
   "matched": "title",
   "fetched": "2026-12-02"
  },
+ "openreview/80h2jS8emw": {
+  "citations": 3,
+  "arxiv": "2604.05595",
+  "openalex": [
+   "W7151937481"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
  "openreview/A2KdZrSSZl": {
   "citations": 0,
   "arxiv": "",
@@ -9306,6 +14051,15 @@
   "matched": "title",
   "fetched": "2026-12-02"
  },
+ "openreview/BSxSIzUPSZ": {
+  "citations": 4,
+  "arxiv": "2506.06488",
+  "openalex": [
+   "W4417118537"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
  "openreview/Bb0pQqsiad": {
   "citations": 62,
   "arxiv": "2602.16901",
@@ -9314,6 +14068,15 @@
   ],
   "matched": "title",
   "fetched": "2026-12-02"
+ },
+ "openreview/Bg2k6Fsw2a": {
+  "citations": 0,
+  "arxiv": "2602.02147",
+  "openalex": [
+   "W7127309085"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
  },
  "openreview/BxdDYMEfcZ": {
   "citations": 177,
@@ -9423,6 +14186,15 @@
   "matched": "title",
   "fetched": "2026-12-02"
  },
+ "openreview/GEqsnXK3NN": {
+  "citations": 1,
+  "arxiv": "",
+  "openalex": [
+   "W7238557649"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
  "openreview/GHEVNpALF0": {
   "citations": 1,
   "arxiv": "2601.06641",
@@ -9459,6 +14231,15 @@
   "matched": "title",
   "fetched": "2026-12-02"
  },
+ "openreview/HYZ3ooGuew": {
+  "citations": 1,
+  "arxiv": "",
+  "openalex": [
+   "W7238689197"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
  "openreview/IlJeOnKW0K": {
   "citations": 19,
   "arxiv": "2512.01353",
@@ -9485,6 +14266,15 @@
   ],
   "matched": "title",
   "fetched": "2026-12-02"
+ },
+ "openreview/JaiESGVAVn": {
+  "citations": 1,
+  "arxiv": "2606.24000",
+  "openalex": [
+   "W7165809156"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
  },
  "openreview/Jk4Gr2aX9Y": {
   "citations": 6,
@@ -9557,6 +14347,15 @@
   ],
   "matched": "title",
   "fetched": "2026-12-02"
+ },
+ "openreview/Lshe1pbyOy": {
+  "citations": 0,
+  "arxiv": "2610.22871",
+  "openalex": [
+   "W7222928893"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
  },
  "openreview/MC5rKHKnzX": {
   "citations": 0,
@@ -9711,6 +14510,15 @@
   "matched": "title",
   "fetched": "2026-12-02"
  },
+ "openreview/RNDJpm1kUW": {
+  "citations": 0,
+  "arxiv": "",
+  "openalex": [
+   "W7238570032"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
  "openreview/RSZvGiSW4c": {
   "citations": 4,
   "arxiv": "2606.18697",
@@ -9737,6 +14545,15 @@
   ],
   "matched": "title",
   "fetched": "2026-12-02"
+ },
+ "openreview/RzrYEYn0Uz": {
+  "citations": 0,
+  "arxiv": "",
+  "openalex": [
+   "W7125593967"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
  },
  "openreview/SNNm5MJ9dg": {
   "citations": 9,
@@ -9819,6 +14636,15 @@
   "matched": "title",
   "fetched": "2026-12-02"
  },
+ "openreview/X3wIJK1gmP": {
+  "citations": 0,
+  "arxiv": "",
+  "openalex": [
+   "W7238652159"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
  "openreview/XgCyH9OZ5J": {
   "citations": 4,
   "arxiv": "2606.14210",
@@ -9864,6 +14690,15 @@
   "matched": "title",
   "fetched": "2026-12-02"
  },
+ "openreview/agDGdEJ983": {
+  "citations": 0,
+  "arxiv": "2605.00935",
+  "openalex": [
+   "W7160291811"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
  "openreview/bZlqpkQW7o": {
   "citations": 27,
   "arxiv": "2604.25891",
@@ -9882,6 +14717,15 @@
   "matched": "title",
   "fetched": "2026-12-02"
  },
+ "openreview/beAxdz8rqD": {
+  "citations": 0,
+  "arxiv": "2609.30258",
+  "openalex": [
+   "W7214285199"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
  "openreview/btN3w8aJfo": {
   "citations": 1,
   "arxiv": "2602.04898",
@@ -9899,6 +14743,15 @@
   ],
   "matched": "title",
   "fetched": "2026-12-02"
+ },
+ "openreview/cEP6vewR7h": {
+  "citations": 1,
+  "arxiv": "2510.19773",
+  "openalex": [
+   "W4416248531"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
  },
  "openreview/dKuZvfswsY": {
   "citations": 0,
@@ -10081,6 +14934,15 @@
   "matched": "title",
   "fetched": "2026-12-02"
  },
+ "openreview/lqDgPjh2zT": {
+  "citations": 0,
+  "arxiv": "2605.10407",
+  "openalex": [
+   "W7160966664"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
+ },
  "openreview/n6smFKXQWg": {
   "citations": 6,
   "arxiv": "2605.08876",
@@ -10098,6 +14960,15 @@
   ],
   "matched": "title",
   "fetched": "2026-12-02"
+ },
+ "openreview/oF1m3duFCZ": {
+  "citations": 0,
+  "arxiv": "",
+  "openalex": [
+   "W7238580698"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
  },
  "openreview/oGkR8QUVmY": {
   "citations": 0,
@@ -10125,6 +14996,15 @@
   ],
   "matched": "title",
   "fetched": "2026-12-02"
+ },
+ "openreview/p3Cgr7EgTZ": {
+  "citations": 0,
+  "arxiv": "",
+  "openalex": [
+   "W7238547914"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
  },
  "openreview/pIEAacruEN": {
   "citations": 2,
@@ -10188,6 +15068,15 @@
   ],
   "matched": "title",
   "fetched": "2026-12-02"
+ },
+ "openreview/rm2zTbl2zd": {
+  "citations": 2,
+  "arxiv": "2602.16596",
+  "openalex": [
+   "W7130544671"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
  },
  "openreview/rvBGmzcpoU": {
   "citations": 2,
@@ -10404,6 +15293,15 @@
   ],
   "matched": "title",
   "fetched": "2026-12-02"
+ },
+ "researchr/icse2026/9d5ccadb-dd3f-464e-a991-50a668ba6036": {
+  "citations": 1,
+  "arxiv": "",
+  "openalex": [
+   "W7212313089"
+  ],
+  "matched": "title",
+  "fetched": "2026-12-03"
  },
  "researchr/icse2026/f0c53d33-4203-4b00-954e-f5cfa939503c": {
   "citations": 5,

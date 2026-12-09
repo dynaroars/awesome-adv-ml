@@ -5,7 +5,7 @@ import sys
 import time
 
 import fetch_citations as fc
-from common import RAW, TOPICS, WORK, all_papers, norm_title, read_csv, read_json, write_json
+from common import RAW, TOPICS, WORK, iter_papers, norm_title, read_csv, read_json, write_json
 
 ABSTRACTS = WORK / "abstracts.json"
 
@@ -29,14 +29,19 @@ def schedules():
 
 
 def main():
-    ap = argparse.ArgumentParser(description="Abstracts of prefilter hits for labelling: conference schedules, then OpenAlex by DOI, then OpenAlex by title (run as zsh -ic so that OPENALEX_API_KEY is set).")
-    ap.add_argument("--keys", help="file with one paper key a line (default: rows of topics.csv that are yes or undecided)")
-    ap.add_argument("--refresh", action="store_true", help="look again for papers with no abstract found")
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--keys")
+    ap.add_argument("--refresh", action="store_true")
     args = ap.parse_args()
-    keys = ({l.strip() for l in open(args.keys) if l.strip()} if args.keys
-            else {r["key"] for r in read_csv(TOPICS) if r["decision"] in ("yes", "")})
-    papers = [p for p in all_papers() if p["key"] in keys]
-    got = read_json(ABSTRACTS, {})
+    rows = read_csv(TOPICS)
+    undec = {r["key"] for r in rows if not r["decision"]}
+    keys = {l.strip() for l in open(args.keys) if l.strip()} if args.keys else undec
+    got = {k: v for k, v in read_json(ABSTRACTS, {}).items() if k in undec or k in keys}
+    if not keys:
+        write_json(ABSTRACTS, got, compact=True)
+        print("0 undecided papers", file=sys.stderr)
+        return
+    papers = [p for p in iter_papers() if p["key"] in keys]
     sch = schedules()
     for p in papers:
         a = sch.get((p["venue"], norm_title(p["title"])))
@@ -63,9 +68,9 @@ def main():
         got[p["key"]] = {"abstract": a, "source": "openalex title" if a else ""}
         if n % 100 == 0:
             print(f"  {n}/{len(todo)} title searches", file=sys.stderr)
-            write_json(ABSTRACTS, got)
+            write_json(ABSTRACTS, got, compact=True)
         time.sleep(0.12)
-    write_json(ABSTRACTS, got)
+    write_json(ABSTRACTS, got, compact=True)
     print(f"{sum(1 for p in papers if got.get(p['key'], {}).get('abstract'))}/{len(papers)} papers with an abstract",
           file=sys.stderr)
 

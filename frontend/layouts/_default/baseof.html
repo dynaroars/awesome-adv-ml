@@ -1,3 +1,4 @@
+{{- $p := cond .IsHome "home" (cond (eq .Layout "papers") "papers" (cond (eq .Layout "candidates") "candidates" (cond (eq .Layout "graph") "graph" (cond .IsSection .Section (cond (ne (.Params.key | default "") "") (printf "%s-single" .Section) "page"))))) -}}
 <!DOCTYPE html>
 <html lang="en" data-theme="dark">
 <head>
@@ -7,7 +8,7 @@
 	<link rel="icon" href="{{ "favicon.svg" | relURL }}" type="image/svg+xml">
 	<script>try { var t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
 	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
-	<link rel="stylesheet" type="text/css" href="{{ "style.css" | relURL }}?v={{ readFile "static/style.css" | md5 | truncate 10 "" }}">
+	<link rel="stylesheet" type="text/css" href="{{ "style.css" | relURL }}?v={{ partialCached "hash.html" "static/style.css" "style.css" }}">
 	{{- $desc := partial "description.html" . }}
 	<meta name="description" content="{{ $desc }}">
 	<link rel="canonical" href="{{ .Permalink }}">
@@ -19,10 +20,10 @@
 	<meta name="twitter:card" content="summary">
 	<meta name="robots" content="{{ if site.Params.local }}noindex, nofollow{{ else }}index, follow{{ end }}">
 </head>
-<body>
+<body data-page="{{ $p }}"{{ with .Params.key }} data-key="{{ . }}"{{ end }} data-base="{{ "" | relURL }}" data-json="{{ "data.json" | relURL }}?v={{ partialCached "hash.html" "static/data.json" "data.json" }}"{{ if site.Params.local }} data-local="1"{{ end }}>
 <nav>
-	<span class="lang">{{ partial "area-chips.html" . }}<button class="theme" type="button" title="Switch light and dark mode" aria-label="Switch light and dark mode">🌙</button></span>
-	<a class="site" href="{{ "" | relLangURL }}"><img class="site-logo" src="{{ "favicon.svg" | relURL }}" alt="" width="22" height="22">{{ site.Title }}</a>
+	<span class="lang">{{ partialCached "area-chips.html" . }}<button class="theme" type="button" title="Switch light and dark mode" aria-label="Switch light and dark mode">🌙</button></span>
+	<a class="site" href="{{ "" | relURL }}"><img class="site-logo" src="{{ "favicon.svg" | relURL }}" alt="" width="22" height="22">{{ site.Title }}</a>
 	<span class="links">
 	{{- range site.Menus.main }}
 	{{- if not (in (site.Params.hidden | default slice) .Identifier) }}
@@ -46,10 +47,10 @@
 </article>
 </main>
 <footer>
-	{{ with (index hugo.Data site.Language.Lang).meta }}Data from <a href="https://dblp.org">dblp</a> (CC0), {{ .first_year }}&ndash;{{ .last_year }}, built {{ .generated_date }}.{{ end }}
-	<a href="{{ "about/" | relLangURL }}">Sources and rules</a> &middot; <a href="https://github.com/{{ site.Params.repository }}">Code and data</a>
+	{{ with hugo.Data.meta }}Data from <a href="https://dblp.org">dblp</a> (CC0), <span data-years>{{ .first_year }}&ndash;{{ .last_year }}</span>, built {{ .generated_date }}.{{ end }}
+	<a href="{{ "about/" | relURL }}">Sources and rules</a> &middot; <a href="https://github.com/{{ site.Params.repository }}">Code and data</a>
 </footer>
-<script src="{{ "site.js" | relURL }}?v={{ readFile "static/site.js" | md5 | truncate 10 "" }}" defer></script>
+<script src="{{ "site.js" | relURL }}?v={{ partialCached "hash.html" "static/site.js" "site.js" }}" defer></script>
 {{- with site.Params.goatcounter }}{{ if not site.Params.local }}
 <script data-goatcounter="https://{{ . }}.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 {{- end }}{{ end }}

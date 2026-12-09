@@ -1,3 +1,4 @@
+import argparse
 import gzip
 import json
 import re
@@ -7,8 +8,7 @@ from common import FRONTEND, JSON_DIR, RAW, VENUE_NAME, VIRTUAL_SITES, norm_name
 from fetch_dblp import fetch
 
 OUT = JSON_DIR / "site_affiliations.json"
-FIRST_SITE_YEAR = 2020  # the conference sites publish these lists from 2020
-# A department or school with no university named ("Department of Computer Science") says nothing on its own.
+FIRST_SITE_YEAR = 2020
 UNIT = re.compile(r"^\s*(?:the\s+)?(?:(?:machine learning )?department|school|faculty|division|college of)\b", re.I)
 
 
@@ -17,15 +17,17 @@ def generic(inst):
         and not re.search(r"\b[A-Z]{3,}\b", inst)
 
 
-def site_lists(years, missing=None):
-    """(venue, title) -> the authors with the institution each printed, from the ICML/NeurIPS/ICLR sites; the
-    (venue, year) pairs whose list could not be read are added to missing."""
+def site_lists(years, missing=None, net=False):
     out = {}
     for venue, site in VIRTUAL_SITES.items():
         for year in years:
             path = RAW / f"virtual/{venue}-{year}.json.gz"
-            data = gzip.decompress(path.read_bytes()) if path.exists() else fetch(
-                f"{site}/static/virtual/data/{venue}-{year}-orals-posters.json", f"virtual/{venue}-{year}.json")
+            if path.exists():
+                data = gzip.decompress(path.read_bytes())
+            elif net:
+                data = fetch(f"{site}/static/virtual/data/{venue}-{year}-orals-posters.json", f"virtual/{venue}-{year}.json")
+            else:
+                data = None
             if not data or not data.lstrip().startswith(b"{"):
                 if missing is not None:
                     missing.add((venue, year))
@@ -43,15 +45,19 @@ def same_person(a, b):
 
 
 def main():
-    """Each listed researcher's institution as printed on their most recent ICML/NeurIPS/ICLR paper's conference
-    page (as vn-ai-ranking reads affiliations): used when the roster and their OpenReview profile have none."""
-    papers = read_json(FRONTEND / "data" / "all" / "papers.json", [])
-    if not papers:  # a fresh clone: the site data is not built yet, keep the committed file
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--fetch", action="store_true")
+    args = ap.parse_args()
+    papers = read_json(FRONTEND / "data" / "papers.json", [])
+    if not papers:
         print(f"no built papers yet, {OUT.name} kept as it is", file=sys.stderr)
         return
     years = sorted({p["year"] for p in papers if p["venue"] in VIRTUAL_SITES and p["year"] >= FIRST_SITE_YEAR})
     missing = set()
-    lists = site_lists(years, missing)
+    lists = site_lists(years, missing, args.fetch)
+    if not lists:
+        print(f"no raw virtual lists, {OUT.name} kept as it is", file=sys.stderr)
+        return
     found = {}
     for p in sorted(papers, key=lambda p: p["date"]):
         printed = lists.get((p["venue"], norm_title(p["title"])))
@@ -61,11 +67,11 @@ def main():
             if not a["slug"]:
                 continue
             inst = next((i for n, i in printed if i and same_person(n, a["name"]) and not generic(i)), "")
-            if inst:  # later papers overwrite earlier ones: the most recent wins
+            if inst:
                 found[a["slug"]] = {"institution": inst, "year": p["year"], "venue": p["venue_name"],
                                     "paper": p["id"]}
     key_of = {VENUE_NAME[v]: v for v in VIRTUAL_SITES}
-    for slug, e in read_json(OUT, {}).items():  # keep what a list we could not read had given
+    for slug, e in read_json(OUT, {}).items():
         if (key_of.get(e["venue"]), e["year"]) in missing and (slug not in found or found[slug]["year"] <= e["year"]):
             found[slug] = e
     write_json(OUT, dict(sorted(found.items())))

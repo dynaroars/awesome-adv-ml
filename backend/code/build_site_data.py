@@ -4,35 +4,35 @@ import datetime
 import json
 import math
 import re
+import shutil
 import sys
 
 import charts
 import dates
 import graph
-from common import (name_pids, coauthor_names, shares_coauthor, COUNTRY_NAME, country_of, CSV_DIR, RESEARCHR_COVERAGE, ROBOTICS_COVERAGE, FORMAL_OF, FIRST_YEAR_OF, TOPIC_LIST, TOPIC_NAME, TOPIC_AREA, VARIANTS, all_papers, display_title, conference_month, TRACK_MIN, LABEL_MIN, slugify, dblp_name, VIRTUAL_COVERAGE, AREA_KEYS, JSON_DIR, assign_ids, held, AREA_NAME, AREAS, CANDIDATES, FIELD_OF, FIELDS, FRONTEND, GROUPS_CSV, LAST_YEAR,
-                    HIDDEN, PEOPLE_JSON, ROSTER, SCORED_FIELDS, TOPICS, VENUE_KEYS, VENUE_NAME, VENUES, WORK, YEARS,
-                    norm_name, read_csv, read_json, split_list, write_json)
+from common import (AREA_KEYS, AREA_NAME, AREAS, CANDIDATES, COUNTRY_NAME, CSV_DIR, FIELD_OF, FIELDS, FIRST_YEAR_OF,
+                    FORMAL_OF, FRONTEND, GROUP_PAGES, GROUPS_CSV, HIDDEN, JSON_DIR, LABEL_MIN, LAST_YEAR, PAGE_FIRST,
+                    PEOPLE_JSON, RESEARCHER_PAGES, RESEARCHR_COVERAGE, ROBOTICS_COVERAGE, ROSTER, SCORED_FIELDS,
+                    TOPIC_AREA, TOPIC_LIST, TOPIC_NAME, TOPICS, TRACK_MIN, TRACKED_CSV, VENUE_KEYS, VENUE_NAME, VENUES,
+                    VIRTUAL_COVERAGE, WORK, YEARS, assign_ids, conference_month, country_of, dblp_name, display_title,
+                    held, load_attack_data, norm_name, read_csv, read_json, shares_coauthor, slugify, split_list,
+                    write_json)
 
-CONTENT = FRONTEND / "generated" / "all"
-DATA = FRONTEND / "data" / "all"
+CONTENT = FRONTEND / "generated"
+DATA = FRONTEND / "data"
 SEL = list(AREA_KEYS)
 GROUP = {}
 TOPICS_SEL = list(TOPIC_LIST)
+FIELD_NAME = {f["key"]: f["name"] for f in FIELDS}
+HUES = 8
+SHAPES = ["circle", "square", "diamond", "triangle"]
+ALIASES = set()
+APPROVED_PHOTOS = None
 
 
 def is_formal(p):
     f = FORMAL_OF[p["area"]]
     return p["topic"] == f or f in p["tags"]
-
-
-ROOT = [""]
-
-
-def multi():
-    return len(SEL) > 1
-FIELD_NAME = {f["key"]: f["name"] for f in FIELDS}
-HUES = 8
-SHAPES = ["circle", "square", "diamond", "triangle"]
 
 
 def assign_marks(out, groups, papers):
@@ -78,8 +78,6 @@ def load_topics(warnings):
         if TOPIC_AREA.get(r["topic"]) != r["area"]:
             warn(warnings, f"topics.csv: {r['key']} has no valid {r['area']} topic ({r['topic']!r})")
             continue
-        if r["area"] not in SEL:
-            continue
         tags = []
         for t in split_list(r["tags"]):
             t = FORMAL_OF[r["area"]] if t == "formal" else t
@@ -95,11 +93,11 @@ def paper_url(p):
     return f"https://doi.org/{p['doi']}" if p.get("doi") else f"https://dblp.org/rec/{p['key']}"
 
 
-def load_people(warnings):
+def load_people(warnings, shared):
     dblp = read_json(PEOPLE_JSON, {})
     groups = {g["slug"]: {**g, "name": re.sub(r"\s*\([^()]*\)$", "", g["name"])} for g in read_csv(GROUPS_CSV)}
     people, by_pid, by_name = [], {}, {}
-    shared = name_pids()
+    ALIASES.clear()
     for r in read_csv(ROSTER):
         if r["approved"] != "yes":
             continue
@@ -118,30 +116,22 @@ def load_people(warnings):
             by_name[norm_name(name)] = r["slug"]
             ALIASES.add(norm_name(name))
         people.append(r)
-    return people, groups, by_pid, by_name
+    return people, groups, by_pid, by_name, dblp
 
 
-ALIASES = set()
-CO = {}
-
-
-def attack_papers(topics, by_pid, by_name):
-    if not CO:
-        CO.update(coauthor_names())
+def match_papers(raw_papers, topics, by_pid, by_name, co, cites, ax):
     pids = collections.defaultdict(list)
     for k, v in by_pid.items():
         pids[v].append(k)
-    cites = read_json(JSON_DIR / "citations.json", {})
-    ax = read_json(JSON_DIR / "arxiv_titles.json", {})
     out = []
-    for p in all_papers():
+    for p in raw_papers:
         t = topics.get(p["key"])
         if not t:
             continue
         authors = []
         for a in p["authors"]:
             slug = by_pid.get(a["pid"]) if a.get("pid") else by_name.get(norm_name(a["name"]))
-            if slug and not a.get("pid") and norm_name(a["name"]) not in ALIASES and not shares_coauthor(pids[slug], p, a, CO):
+            if slug and not a.get("pid") and norm_name(a["name"]) not in ALIASES and not shares_coauthor(pids[slug], p, a, co):
                 slug = None
             authors.append({"name": a["name"], "slug": slug or "", "inst": a.get("inst") or []})
         out.append({**p, **t, "authors": authors, "url": p.get("url") or paper_url(p),
@@ -194,7 +184,8 @@ def paper_entry(p, names):
             "arxiv": p["arxiv"], "source": p["source"], "unofficial": bool(p.get("unofficial")), "issue": p.get("issue", ""),
             "area": p["area"], "area_name": AREA_NAME[p["area"]],
             "topic": p["topic"], "topic_name": TOPIC_NAME[p["topic"]], "tags": [{"key": t, "name": TOPIC_NAME[t]} for t in p["tags"]],
-            "authors": [{"name": names.get(a["slug"], a["name"]), "slug": a["slug"], "group": GROUP.get(a["slug"], "")} for a in p["authors"]], "pres": p.get("pres", "")}
+            "authors": [{"name": names.get(a["slug"], a["name"]), "slug": a["slug"], "group": GROUP.get(a["slug"], "")} for a in p["authors"]], "pres": p.get("pres", ""),
+            "where": [{k: w[k] for k in ("at", "city", "flag", "kind", "pos", "room", "when", "zone")} for w in p.get("where", [])]}
 
 
 def aw(ps):
@@ -269,7 +260,7 @@ def build_researchers(people, groups, papers, dblp_people):
             "formal_last": {a: sum(1 for p in mine if len(p["authors"]) > 1 and p["authors"][-1]["slug"] == r["slug"]
                                    and p["area"] == a and is_formal(p)) for a in SEL},
             "coauthors": [{"slug": s, "name": names[s], "papers": n} for s, n in co.most_common()],
-            "paper_list": [paper_entry(p, names) for p in mine],
+            "_mine": mine,
         })
     inherit_institutions(out)
     for r in out:
@@ -414,9 +405,11 @@ def inherit_institutions(researchers):
 
 
 def photo_of(slug):
-    approved = {r["key"] for r in read_csv(CSV_DIR / "images.csv") if r["kind"] == "person"}
+    global APPROVED_PHOTOS
+    if APPROVED_PHOTOS is None:
+        APPROVED_PHOTOS = {r["key"] for r in read_csv(CSV_DIR / "images.csv") if r["kind"] == "person"}
     f = FRONTEND / "static" / "img" / "people" / f"{slug}.jpg"
-    return f"img/people/{slug}.jpg" if slug in approved and f.exists() else ""
+    return f"img/people/{slug}.jpg" if slug in APPROVED_PHOTOS and f.exists() else ""
 
 
 def logo_of(slug):
@@ -472,9 +465,7 @@ def build_groups(groups, researchers, papers, names):
                                  "papers": r["papers"], "score": r["score"]} for r in members],
                     "institutions": list(dict.fromkeys(r["institution_name"] for r in members if r["institution_name"])),
                     **counts(mine), "score_fields": sf, "score": geomean(sf.values()),
-                    "logo": logo_of(slug), "chart": year_chart(f"{g['name']}: attack papers per year by field", mine, 342),
-                    "pie": topic_pie(g["name"], mine, "../../"),
-                    "paper_list": [paper_entry(p, names) for p in mine]})
+                    "logo": logo_of(slug), "_mine": mine})
     out = [g for g in out if g["members"]]
     aw_rank(out)
     out.sort(key=lambda g: (-g["recent_papers"], -g["recent_score"], -g["score"], -g["papers"], g["name"]))
@@ -509,7 +500,7 @@ def formal_top(items, area, n=30):
     return sorted((i for i in items if f(i)["n"]), key=ky)[:n]
 
 
-def build_topics(papers, researchers, groups, names):
+def build_topics(papers, researchers, groups, names, p_ix):
     out = []
     for a in TOPICS_SEL:
         formal = a["key"] in FORMAL_OF.values()
@@ -524,11 +515,11 @@ def build_topics(papers, researchers, groups, names):
                                      "group": r["group"], "group_name": r["group_name"]} for r in pick(researchers)],
                     "group_pie": group_pie(a, mine + tagged if formal else mine, groups),
                     "groups": [{"slug": g["slug"], "name": g["name"], "papers": n(g)} for g in pick(groups)],
-                    "paper_list": [paper_entry(p, names) for p in mine + tagged]})
+                    "paper_idx": [p_ix[p["key"]] for p in mine + tagged]})
     return out
 
 
-def build_venues(papers, researchers, coverage, names):
+def build_venues(papers, researchers, coverage, names, p_ix):
     out = []
     for v in VENUES:
         mine = [p for p in papers if p["venue"] == v["key"]]
@@ -542,24 +533,12 @@ def build_venues(papers, researchers, coverage, names):
                     "not_held": [y for y in YEARS if not held(v["key"], y)],
                     "researchers": [{"slug": r["slug"], "name": r["name"], "group": r["group"], "papers": r["venues"].get(v["key"], 0)}
                                     for r in top(researchers, lambda r: r["venues"].get(v["key"], 0))],
-                    "paper_list": [paper_entry(p, names) for p in mine]})
+                    "paper_idx": [p_ix[p["key"]] for p in mine]})
     return out
-
-
-def add_panels(venues):
-    for f in FIELDS:
-        mine = [v for v in venues if v["field"] == f["key"]]
-        top = charts.tidy_top(max([n for v in mine for n in v["years"].values()] + [1]))
-        for v in mine:
-            v["panel"] = charts.venue_panel(v["name"], f["key"], YEARS, v["years"], v["all_years"], v["missing"],
-                                            v["not_held"], top)
-            v["panel_top"] = top
 
 
 SMALL = 20
 PAT = {"ml": " pat-hash", "ai": " pat-stripe"}
-
-
 ALL = []
 
 
@@ -600,33 +579,20 @@ def year_chart(label, papers, h=180):
 
 
 def topic_pie(name, papers, up):
-    if multi():
-        return charts.pie(f"{name}: attack papers per area", [(a, AREA_NAME[a], sum(1 for p in papers if p["area"] == a)) for a in SEL],
-                          link=up + ROOT[0] + "{key}/")
-    return charts.pie(f"{name}: attack papers per primary topic",
-                      [(t["key"], t["name"], sum(1 for p in papers if p["topic"] == t["key"])) for t in TOPICS_SEL], link=up + "topics/{key}/")
+    return charts.pie(f"{name}: attack papers per area", [(a, AREA_NAME[a], sum(1 for p in papers if p["area"] == a)) for a in SEL],
+                      link="?areas={key}")
 
 
 def topic_trends(papers):
     years = [y for y in YEARS if y <= LAST_YEAR]
-    if multi():
-        series = [(f"hue{AREA_KEYS.index(a) + 1} solid", AREA_NAME[a], [sum(1 for p in papers if p["year"] == y and p["area"] == a) for y in years], a)
-                  for a in SEL]
-        return charts.multi_lines("attack papers per year by area", years, series)
-    count = {a["key"]: [sum(1 for p in papers if p["year"] == y and (p["topic"] == a["key"] or a["key"] in p["tags"]))
-                        for y in years] for a in TOPICS_SEL}
-    ranked = sorted(TOPICS_SEL, key=lambda a: -sum(count[a["key"]]))
-    series = [(f"hue{a['line'][0]} {a['line'][1]}", a["name"], count[a["key"]], a["key"]) for a in ranked]
-    return charts.multi_lines("attack papers per year by topic", years, series)
+    series = [(f"hue{AREA_KEYS.index(a) + 1} solid", AREA_NAME[a], [sum(1 for p in papers if p["year"] == y and p["area"] == a) for y in years], a)
+              for a in SEL]
+    return charts.multi_lines("attack papers per year by area", years, series)
 
 
 def overview(papers):
-    if multi():
-        pie = charts.pie("attack papers per area", [(a, AREA_NAME[a], sum(1 for p in papers if p["area"] == a)) for a in SEL],
-                         link=ROOT[0] + "{key}/")
-    else:
-        pie = charts.pie("attack papers per primary topic",
-                         [(t["key"], t["name"], sum(1 for p in papers if p["topic"] == t["key"])) for t in TOPICS_SEL], link="topics/{key}/")
+    pie = charts.pie("attack papers per area", [(a, AREA_NAME[a], sum(1 for p in papers if p["area"] == a)) for a in SEL],
+                     link="?areas={key}")
     return {"years": charts.stacked_columns("attack papers per year by field", YEARS, field_series(papers), plot_h=342),
             "topics": pie, "topic_trends": topic_trends(papers)}
 
@@ -661,40 +627,171 @@ def candidates(shown, hidden, count):
     return rows
 
 
-def main():
-    ap = argparse.ArgumentParser(description="Write the site data (frontend/data/<variant>) and page stubs (frontend/generated/<variant>) from the hand-kept tables, one variant per area selection (all, llm, drl), in parallel.")
-    ap.add_argument("--variant", choices=list(VARIANTS), help="build only this variant (default: all variants, one process each)")
-    args = ap.parse_args()
-    if not args.variant:
-        import subprocess
-        procs = [(v, subprocess.Popen([sys.executable, __file__, "--variant", v])) for v in VARIANTS]
-        bad = [v for v, pr in procs if pr.wait()]
-        if bad:
-            sys.exit(f"variant build failed: {', '.join(bad)}")
-        return
-    build(args.variant)
+def with_pages(rows, n, extra):
+    by = lambda *ks: sorted((r for r in rows if r.get("papers")), key=lambda r: tuple(-(r.get(k) or 0) for k in ks))
+    keep = {r["slug"] for r in by("five_score", "score", "papers")[:n]}
+    keep |= {r["slug"] for r in by("recent_papers", "recent_score")[:PAGE_FIRST] if r.get("recent_papers")}
+    keep |= {r["slug"] for r in rows if r["slug"] in extra}
+    return keep
 
 
-def build(variant):
-    global CONTENT, DATA
-    SEL[:] = VARIANTS[variant]
-    ROOT[0] = "" if variant == "all" else "../"
-    TOPICS_SEL[:] = [t for t in TOPIC_LIST if t["area"] in SEL]
-    DATA = FRONTEND / "data" / variant
-    CONTENT = FRONTEND / "generated" / variant
+def area_pages(researchers, group_list, papers, pinned):
+    gp = with_pages(group_list, GROUP_PAGES, set())
+    rp = with_pages(researchers, RESEARCHER_PAGES, pinned)
+    by_g = collections.defaultdict(list)
+    for r in researchers:
+        by_g[r["group"]].append(r["slug"])
+    for a in AREA_KEYS:
+        ap = [p for p in papers if p["area"] == a]
+        if not ap:
+            continue
+        r_rows = []
+        by_s = collections.defaultdict(list)
+        for p in ap:
+            for s in p["slugs"]:
+                by_s[s].append(p)
+        for r in researchers:
+            m = by_s.get(r["slug"])
+            if not m:
+                continue
+            f = [p for p in m if p["five"]]
+            rc = [p for p in m if p["recent"]]
+            r_rows.append({"slug": r["slug"], "papers": len(m), "score": round(sum(score_fields(m, {r["slug"]}).values()), 3),
+                           "five_score": round(sum(score_fields(f, {r["slug"]}).values()), 3),
+                           "recent_papers": len(rc), "recent_score": round(sum(score_fields(rc, {r["slug"]}).values()), 3)})
+        rp |= with_pages(r_rows, RESEARCHER_PAGES, pinned)
+        g_rows = []
+        for g in group_list:
+            ids = set(by_g[g["slug"]])
+            m = [p for p in ap if ids & set(p["slugs"])]
+            if not m:
+                continue
+            f = [p for p in m if p["five"]]
+            rc = [p for p in m if p["recent"]]
+            g_rows.append({"slug": g["slug"], "papers": len(m), "score": geomean(score_fields(m, ids).values()),
+                           "five_score": geomean(score_fields(f, ids).values()),
+                           "recent_papers": len(rc), "recent_score": geomean(score_fields(rc, ids).values())})
+        gp |= with_pages(g_rows, GROUP_PAGES, set())
+    for g in group_list:
+        g["page"] = g["slug"] in gp
+    for r in researchers:
+        r["page"] = r["slug"] in rp
+    return gp, rp
+
+
+def who_tip(r, loc):
+    inst = r["institution_local_name"] if loc else r["institution_name"]
+    cc = r["country_local"] if loc else r["country"]
+    via = r.get("institution_local_via") if loc else r.get("institution_via")
+    s = r["group_name"]
+    if inst:
+        s += f" · {inst}{'*' if via else ''}"
+    if cc:
+        s += f" · {COUNTRY_NAME.get(cc, cc)}"
+    return s
+
+
+def write_client_bundle(researchers, group_list, groups_raw, papers, venues, pinned):
+    r_ix = {r["slug"]: i for i, r in enumerate(researchers)}
+    g_ix = {g["slug"]: i for i, g in enumerate(group_list)}
+    v_ix = {v["key"]: i for i, v in enumerate(VENUES)}
+    t_ix = {t["key"]: i for i, t in enumerate(TOPIC_LIST)}
+    a_ix = {a: i for i, a in enumerate(AREA_KEYS)}
+    f_ix = {f["key"]: i for i, f in enumerate(FIELDS)}
+    pr_c = {"": 0, "oral": 1, "spotlight": 2, "highlight": 3}
+    used_cc = set()
+    gs_out = []
+    for g in group_list:
+        for cc in (g["country"], g["institution_country"]):
+            if cc:
+                used_cc.add(cc)
+        gr = groups_raw.get(g["slug"], {})
+        gs_out.append([g["slug"], g["name"], g["label"], g["institution"], g["institution_country"], g["country"],
+                       g["topic"] or g["description"], g["logo"], 1 if gr.get("legend") == "yes" else 0,
+                       1 if g["page"] else 0, gr.get("institution", "")])
+    rs_out = []
+    for r in researchers:
+        for cc in (r["country"], r["country_local"]):
+            if cc:
+                used_cc.add(cc)
+        pub = (r["institution_name"], r["country"], r.get("institution_via", ""), r["group_label"], r["institution_short"])
+        loc = (r["institution_local_name"], r["country_local"], r.get("institution_local_via", ""), r["group_label_local"], r["institution_local_short"])
+        rs_out.append([r["slug"], r["name"], g_ix.get(r["group"], -1), *pub, 1 if r["page"] else 0,
+                       1 if r["slug"] in pinned else 0, list(loc) if loc != pub else 0])
+    ps_out = []
+    for p in papers:
+        aus = [r_ix[a["slug"]] if a["slug"] in r_ix else a["name"] for a in p["authors"]]
+        wh = [{k: w[k] for k in ("at", "city", "flag", "kind", "pos", "room", "when", "zone")} for w in p.get("where", [])]
+        ps_out.append([p["id"], p["date"], v_ix[p["venue"]], p["year"], t_ix[p["topic"]],
+                       [t_ix[x] for x in p["tags"]], display_title(p["title"]), p["url"], p["citations"],
+                       p["arxiv"], 1 if p.get("unofficial") else 0, pr_c.get(p.get("pres", ""), 0),
+                       1 if p["recent"] else 0, 1 if p["five"] else 0, aus, wh or 0])
+    vm = {v["key"]: v for v in venues}
+    meta = {
+        "areas": [{"k": a["key"], "n": a["name"], "fn": a["full_name"], "fy": a["first_year"], "f": a["formal"], "w": a["what"]} for a in AREAS],
+        "topics": [{"k": t["key"], "n": t["name"], "a": a_ix[t["area"]], "d": t["description"], "l": list(t["line"])} for t in TOPIC_LIST],
+        "fields": [{"k": f["key"], "n": f["name"], "fn": f["full_name"], "vs": [v_ix[v] for v in f["venues"]]} for f in FIELDS],
+        "venues": [{"k": v["key"], "n": v["name"], "fn": v["full_name"], "fi": f_ix[FIELD_OF[v["key"]]],
+                    "ay": vm[v["key"]]["all_years"], "ms": vm[v["key"]]["missing"], "nh": vm[v["key"]]["not_held"]} for v in VENUES],
+        "ly": LAST_YEAR, "rf": RECENT_FROM[:7], "ff": FIVE_FROM[:7], "tm": TRACK_MIN, "lm": LABEL_MIN,
+        "gp": GROUP_PAGES, "rp": RESEARCHER_PAGES, "pf": PAGE_FIRST, "hi": HIDDEN,
+        "cn": {k: COUNTRY_NAME[k] for k in sorted(used_cc) if k in COUNTRY_NAME},
+    }
+    write_json(FRONTEND / "static" / "data.json", {"m": meta, "g": gs_out, "r": rs_out, "p": ps_out}, compact=True)
+
+
+NEURIPS_2026_TOTALS = {"Sydney": 5303, "Atlanta": 1523, "Paris": 1067}
+
+
+def build_digest(papers, p_ix, venues):
+    vm = {v["key"]: v for v in venues}
+    tot = vm.get("neurips", {}).get("all_years", {}).get("2026", 0)
+    mine = [p for p in papers if p["venue"] == "neurips" and p["year"] == 2026]
+    by_c = {}
+    for p in mine:
+        w = (p.get("where") or [{}])[0]
+        c = w.get("city") or "Other"
+        by_c.setdefault(c, {"city": c, "flag": w.get("flag", ""), "total": NEURIPS_2026_TOTALS.get(c, 0), "items": []})["items"].append((w.get("at", "~"), p["title"].lower(), p_ix[p["key"]]))
+    cities = [{"city": g["city"], "flag": g["flag"], "total": g["total"], "paper_idx": [i for _, _, i in sorted(g["items"])]}
+              for g in sorted(by_c.values(), key=lambda x: (-len(x["items"]), x["city"]))]
+    ac = collections.Counter(p["area"] for p in mine)
+    parts = [f"{ac[a]} {AREA_NAME[a]}" for a in AREA_KEYS if ac[a]]
+    aw_n = sum(1 for p in mine if p.get("pres"))
+    intro = f"NeurIPS 2026: {', '.join(parts)}." + (f" Includes {aw_n} oral/spotlight paper{'s' if aw_n != 1 else ''}." if aw_n else "")
+    logo = "img/venues/neurips.svg" if (FRONTEND / "static" / "img" / "venues" / "neurips.svg").exists() else ""
+    return {"month": "2026-12", "year": 2026, "label": "December 2026", "venue": "neurips", "venue_name": VENUE_NAME["neurips"],
+            "logo": logo, "total": tot, "count": len(mine), "intro": intro, "cities": cities}
+
+
+def clean_stale():
+    for d in (DATA, CONTENT):
+        if d.exists():
+            for sub in d.iterdir():
+                if sub.is_dir() and sub.name not in ("conferences", "digest", "groups", "researchers", "topics"):
+                    shutil.rmtree(sub)
+    for f in WORK.glob("build_report_*.txt"):
+        f.unlink()
+
+
+def build():
+    clean_stale()
     warnings = []
     topics = load_topics(warnings)
-    people, groups, by_pid, by_name = load_people(warnings)
-    first = attack_papers(topics, by_pid, by_name)
+    raw_papers, shared, co = load_attack_data(set(topics))
+    people, groups, by_pid, by_name, dblp_people = load_people(warnings, shared)
+    cites = read_json(JSON_DIR / "citations.json", {})
+    ax = read_json(JSON_DIR / "arxiv_titles.json", {})
+    first = match_papers(raw_papers, topics, by_pid, by_name, co, cites, ax)
     count = collections.Counter(s for p in first for s in p["slugs"])
     fo = {s for p in first if is_formal(p) for s in p["slugs"]}
-    tracked = {r["group"] for r in people if count[r["slug"]] >= TRACK_MIN}
-    shown = {r["slug"] for r in people if count[r["slug"]] >= TRACK_MIN or r["slug"] in fo or (count[r["slug"]] and r["group"] in tracked)}
+    pinned = {r["slug"] for r in read_csv(TRACKED_CSV)} if TRACKED_CSV.exists() else set()
+    tracked = {r["group"] for r in people if count[r["slug"]] >= TRACK_MIN or (count[r["slug"]] and r["slug"] in pinned)}
+    shown = {r["slug"] for r in people if count[r["slug"]] >= TRACK_MIN or r["slug"] in fo or (count[r["slug"]] and (r["group"] in tracked or r["slug"] in pinned))}
     hidden = [r for r in people if r["slug"] not in shown]
     people = [r for r in people if r["slug"] in shown]
     by_pid = {k: v for k, v in by_pid.items() if v in shown}
     by_name = {k: v for k, v in by_name.items() if v in shown}
-    papers = attack_papers(topics, by_pid, by_name)
+    papers = match_papers(raw_papers, topics, by_pid, by_name, co, cites, ax)
     YEARS[:] = list(range(min(FIRST_YEAR_OF[a] for a in SEL), max([LAST_YEAR, *(p["year"] for p in papers)]) + 1))
     for p in papers:
         for slug in p["by_name"]:
@@ -702,7 +799,6 @@ def build(variant):
     missing = set(topics) - {p["key"] for p in papers}
     if missing:
         warn(warnings, f"{len(missing)} papers in topics.csv are not in the fetched lists: {sorted(missing)[:5]}")
-    dblp_people = read_json(PEOPLE_JSON, {})
     coverage = read_json(WORK / "coverage.json", {})
     from_sites = read_json(VIRTUAL_COVERAGE, {})
     for extra in (RESEARCHR_COVERAGE, ROBOTICS_COVERAGE):
@@ -718,9 +814,10 @@ def build(variant):
     for p in papers:
         d = acc.get(p["key"]) or f"{p['date']}-01"
         p["recent"], p["five"] = d >= RECENT_FROM, d >= FIVE_FROM
-    pr = dates.presentations(papers)
+    pr, ss = dates.presentations(papers), dates.sessions(papers)
     for p in papers:
         p["pres"] = pr.get(dates.ident(p["venue"], p["year"], p["title"]), "")
+        p["where"] = ss.get(dates.ident(p["venue"], p["year"], p["title"]), [])
     researchers, names = build_researchers(people, groups, papers, dblp_people)
     group_list = build_groups(groups, researchers, papers, names)
     GROUP.clear()
@@ -729,51 +826,101 @@ def build(variant):
     mark = {g["slug"]: {k: g[k] for k in ("color", "hue", "shape", "filled")} for g in group_list}
     for r in researchers:
         r.update(mark.get(r["group"], {"color": "other", "hue": 0, "shape": "circle", "filled": False}))
-    topics_out = build_topics(papers, researchers, group_list, names)
-    venues = build_venues(papers, researchers, coverage, names)
-    add_panels(venues)
+    p_ix = {p["key"]: i for i, p in enumerate(papers)}
+    topics_out = build_topics(papers, researchers, group_list, names, p_ix)
+    venues = build_venues(papers, researchers, coverage, names, p_ix)
     gaps = [{"venue": VENUE_NAME[v["key"]], "years": v["missing"]} for v in venues if v["missing"]]
+    researchers = [r for r in researchers if r["papers"]]
+    gpage, rpage = area_pages(researchers, group_list, papers, pinned)
     meta = {"generated_date": datetime.date.today().isoformat(), "first_year": YEARS[0], "last_year": YEARS[-1],
             "years": YEARS, "venues": [{"key": v["key"], "name": v["name"]} for v in VENUES],
             "fields": [{**f, "names": f["names"]} for f in FIELDS], "scored_fields": SCORED_FIELDS,
-            "variant": variant, "areas": [{k: a[k] for k in ("key", "name", "full_name", "first_year", "what", "formal")} for a in AREAS if a["key"] in SEL],
+            "areas": [{k: a[k] for k in ("key", "name", "full_name", "first_year", "what", "formal")} for a in AREAS],
             "all_areas": [{"key": a["key"], "name": a["name"], "full_name": a["full_name"]} for a in AREAS],
             "topics": [{"key": t["key"], "name": t["name"], "area": t["area"]} for t in TOPICS_SEL],
             "area_papers": {a: sum(1 for p in papers if p["area"] == a) for a in SEL},
-            "label_min": LABEL_MIN, "countries": COUNTRY_NAME, "recent_year": RECENT_YEAR, "recent_from": RECENT_FROM[:7], "five_from": FIVE_FROM[:7], "papers": len(papers), "tracked_papers": sum(1 for p in papers if p["slugs"]),
-            "researchers": sum(1 for r in researchers if r["papers"]), "groups": len(group_list), "gaps": gaps,
+            "label_min": LABEL_MIN, "countries": COUNTRY_NAME, "recent_year": RECENT_YEAR,
+            "recent_from": RECENT_FROM[:7], "five_from": FIVE_FROM[:7],
+            "papers": len(papers), "tracked_papers": sum(1 for p in papers if p["slugs"]),
+            "researchers": len(researchers), "groups": len(group_list), "gaps": gaps,
             "from_sites": [{"venue": VENUE_NAME[v], "year": int(y), "site": c["tocs"][0]}
-                           for v, ys in from_sites.items() for y, c in ys.items()
-                           if coverage[v][y] is c]}
-    researchers = [r for r in researchers if r["papers"]]
-    write_json(DATA / "meta.json", meta)
-    write_json(DATA / "researchers.json", researchers)
-    write_json(DATA / "groups.json", group_list)
-    write_json(DATA / "topics.json", topics_out)
-    write_json(DATA / "venues.json", venues)
+                           for v, ys in from_sites.items() for y, c in ys.items() if coverage[v][y] is c],
+            "gpage": {s: 1 for s in sorted(gpage)}, "rpage": {s: 1 for s in sorted(rpage)},
+            "rgroup": {r["slug"]: r["group"] for r in researchers}}
+    r_list_ks = ("slug", "name", "group", "group_name", "group_label", "group_label_local", "institution_name",
+                 "institution_local_name", "institution_via", "institution_local_via", "country", "country_local",
+                 "fields", "papers", "score", "recent_papers", "recent_score", "five_papers", "five_score",
+                 "citations", "awards", "oral", "spotlight", "highlight", "award_rank", "recent_rank", "member_rank",
+                 "color", "hue", "shape", "filled", "page")
+    r_lean = [{k: r[k] for k in r_list_ks if k in r} for r in researchers]
+    r_pages = {}
+    for r in researchers:
+        if r["page"]:
+            rp = {k: v for k, v in r.items() if k not in ("_mine", "formal_of", "formal_last", "score_fields", "years", "areas")}
+            rp["topics"] = {k: v for k, v in r["topics"].items() if v}
+            rp["paper_idx"] = [p_ix[p["key"]] for p in r["_mine"]]
+            r_pages[r["slug"]] = rp
+    g_list_ks = ("slug", "name", "label", "institution", "institution_country", "topic", "description", "logo",
+                 "members", "fields", "papers", "score", "recent_papers", "recent_score", "five_papers", "five_score",
+                 "citations", "awards", "oral", "spotlight", "highlight", "award_rank", "color", "hue", "shape", "filled", "page")
+    g_lean = [{k: g[k] for k in g_list_ks if k in g} for g in group_list]
+    g_pages = {}
+    for g in group_list:
+        if g["page"]:
+            gp = {k: v for k, v in g.items() if k not in ("_mine", "formal_of", "score_fields", "recent_score_fields", "years", "areas")}
+            gp["topics"] = {k: v for k, v in g["topics"].items() if v}
+            gp["chart"] = year_chart(f"{g['name']}: attack papers per year by field", g["_mine"], 342)
+            gp["pie"] = topic_pie(g["name"], g["_mine"], "../../")
+            gp["paper_idx"] = [p_ix[p["key"]] for p in g["_mine"]]
+            g_pages[g["slug"]] = gp
+    t_lean = [{k: t[k] for k in ("key", "area", "area_name", "name", "description", "groups", "total")} for t in topics_out]
+    t_pages = {t["key"]: {k: v for k, v in t.items() if k not in ("formal_of", "years", "areas", "fields", "venues", "topics")} for t in topics_out}
+    v_lean = [{k: v[k] for k in ("key", "name", "full_name", "field", "field_name", "years", "papers", "all_papers", "share", "missing", "not_held")} for v in venues]
+    v_pages = {v["key"]: {k: v[k] for k in ("key", "name", "full_name", "field_name", "papers", "all_papers", "share", "years", "all_years", "missing", "not_held", "researchers", "paper_idx")} for v in venues}
+    r_map = {r["slug"]: r for r in r_lean}
+    who = {r["slug"]: [who_tip(r, False), who_tip(r, True)] for r in researchers}
     entries = [{**paper_entry(p, names), "tracked": bool(p["slugs"])} for p in papers]
-    write_json(DATA / "papers.json", entries)
-    write_json(DATA / "overview.json", {**overview(papers), "fields": field_charts(papers, venues)})
-    if variant == "all":
-        write_json(JSON_DIR / "coauthors.json", graph.coauthors(researchers, people, papers))
+    write_json(DATA / "meta.json", meta, compact=True)
+    write_json(DATA / "researchers.json", r_lean, compact=True)
+    write_json(DATA / "researcher_map.json", r_map, compact=True)
+    write_json(DATA / "researcher_pages.json", r_pages, compact=True)
+    write_json(DATA / "groups.json", g_lean, compact=True)
+    write_json(DATA / "group_pages.json", g_pages, compact=True)
+    write_json(DATA / "topics.json", t_lean, compact=True)
+    write_json(DATA / "topic_pages.json", t_pages, compact=True)
+    write_json(DATA / "venues.json", v_lean, compact=True)
+    write_json(DATA / "venue_pages.json", v_pages, compact=True)
+    write_json(DATA / "who.json", who, compact=True)
+    write_json(DATA / "papers.json", entries, compact=True)
+    write_json(DATA / "overview.json", {**overview(papers), "fields": field_charts(papers, venues)}, compact=True)
+    write_json(DATA / "digest.json", build_digest(papers, p_ix, venues), compact=True)
+    write_json(JSON_DIR / "coauthors.json", graph.coauthors(researchers, people, papers))
     if "collaboration" in HIDDEN:
-        write_json(DATA / "graph.json", {})
+        write_json(DATA / "graph.json", {}, compact=True)
     else:
-        now = [{**r, "papers": r["recent_papers"]} for r in researchers if r["recent_papers"]]
-        fv = [{**r, "papers": r["five_papers"]} for r in researchers if r["five_papers"]]
-        write_json(DATA / "graph.json", {"all": graph.layout(researchers, group_list, papers),
-                                         "recent": graph.layout(now, group_list, [p for p in papers if p["recent"]]),
-                                         "five": graph.layout(fv, group_list, [p for p in papers if p["five"]]),
-                                         "recent_year": RECENT_YEAR})
-    write_json(DATA / "candidates.json", candidates({r["slug"] for r in researchers}, hidden, count))
-    write_stubs("researchers", [] if "researchers" in HIDDEN else [(r["slug"], r["name"]) for r in researchers])
-    write_stubs("groups", [(g["slug"], g["name"]) for g in group_list])
+        rg = meta["rgroup"]
+        now_g = [{**g, "papers": g["recent_papers"]} for g in group_list if g["recent_papers"]]
+        fv_g = [{**g, "papers": g["five_papers"]} for g in group_list if g["five_papers"]]
+        write_json(DATA / "graph.json", {"all": graph.layout(group_list, papers, rg),
+                                         "recent": graph.layout(now_g, [p for p in papers if p["recent"]], rg),
+                                         "five": graph.layout(fv_g, [p for p in papers if p["five"]], rg),
+                                         "recent_year": RECENT_YEAR}, compact=True)
+    write_json(DATA / "candidates.json", candidates({r["slug"] for r in researchers}, hidden, count), compact=True)
+    write_client_bundle(researchers, group_list, groups, papers, venues, pinned)
+    write_stubs("researchers", [] if "researchers" in HIDDEN else [(r["slug"], r["name"]) for r in researchers if r["page"]])
+    write_stubs("groups", [(g["slug"], g["name"]) for g in group_list if g["page"]])
     write_stubs("topics", [(t["key"], t["name"]) for t in TOPICS_SEL])
     write_stubs("conferences", [(v["key"], v["name"]) for v in VENUES])
+    write_stubs("digest", [("2026-12", "December 2026")])
     WORK.mkdir(parents=True, exist_ok=True)
-    (WORK / f"build_report_{variant}.txt").write_text("\n".join(warnings) + "\n", encoding="utf-8")
-    print(f"[{variant}] {len(papers)} attack papers, {meta['tracked_papers']} with a listed researcher, {len(researchers)} researchers, "
-          f"{len(group_list)} groups, {len(warnings)} warnings", file=sys.stderr)
+    (WORK / "build_report.txt").write_text("\n".join(warnings) + "\n", encoding="utf-8")
+    print(f"{len(papers)} attack papers, {meta['tracked_papers']} tracked, {len(researchers)} researchers ({len(r_pages)} pages), "
+          f"{len(group_list)} groups ({len(g_pages)} pages), {len(warnings)} warnings", file=sys.stderr)
+
+
+def main():
+    argparse.ArgumentParser().parse_args()
+    build()
 
 
 if __name__ == "__main__":

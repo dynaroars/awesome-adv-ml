@@ -153,7 +153,27 @@ def hit_fl(title, listed_author=False):
         return "gradient"
     return ""
 
-HITS = {"llm": hit, "vlm": hit_vlm, "drl": hit_drl, "t2i": hit_t2i, "pai": hit_pai, "fl": hit_fl}
+
+# Scope change of 2026-12-03 (CLIP -> vlm, code models -> llm, privacy attacks on any model -> fl, hardware -> hw).
+SCOPE_ATT = re.compile(r"attack|adversar|backdoor|trojan|poison|jailbreak|steal|extract|inversion|membership|inference attack|leak|evasion|perturb|fool|hijack|exploit|threat|vulnerab|manipulat|tamper|spoof|fault|flip|evade|red[- ]team", re.I)
+SCOPE = {
+ "vlm": re.compile(r"\bclip\b|vision[- ]language pre-?train|\bvlp\b|image[- ]text|text[- ]image (?:retriev|match)|multimodal (?:contrastive|encoder|pre-?train)|cross-modal retriev|vision-language (?:encoder|model)s? .*(?:pre-?train|contrastive)|zero-shot classif|\bblip\b|\balign\b model", re.I),
+ "llm": re.compile(r"\bcode\b|program (?:repair|synthesis|comprehension)|source[- ]code|code (?:model|search|completion|summari|generation|clone)|neural code|binary code|clone detect|vulnerability detect|authorship attribution of (?:source|code)|pre-?trained models? of code|codebert|copilot|code llm", re.I),
+ "fl": re.compile(r"membership|embedding inversion|\binversion\b|model inversion|inversion attack|attribute inference|property inference|data reconstruction|reconstruction attack|reconstruct(?:ing)? (?:training|private)|training[- ]data extraction|data extraction|model (?:stealing|extraction)|steal(?:ing)?\b|extraction attack|functionality|knockoff|privacy (?:attack|leak|risk|threat|audit|vulnerab)|leak(?:age|s)? (?:of )?(?:private|training|sensitive)|link stealing|label[- ]only|dataset inference|de-?anonymi|re-?identif|memoriz|auditing (?:differential|dp|private)|differential privacy .*(?:attack|audit)|unlearning .*(?:attack|leak|privacy)|privacy .*unlearning", re.I),
+ "hw": re.compile(r"bit[- ]?flip|rowhammer|row hammer|fault (?:injection|attack)|fault[- ]injection|side[- ]channel|power (?:analysis|side)|electromagnetic|\bem\b (?:side|leak)|timing (?:attack|side|leak)|cache (?:attack|side|timing)|hardware (?:trojan|attack|backdoor|fault|security)|accelerator|\bfpga\b|\bgpu\b.*(?:attack|leak|side)|dvfs|voltage|laser (?:fault|inject)|clock glitch|memory (?:fault|error)|\bdram\b|\btee\b|enclave|trustzone|weight (?:attack|perturbation)|parameter (?:attack|corrupt)|soft error|physical (?:side|leak)|\bpower\b|current sensor|thermal|on-chip|\bchip\b|hardware|circuit|memory|\bcache\b|microarchitectur|processor|\bcpu\b|sensor-based", re.I),
+}
+
+
+def scope_hit(area, title):
+    return "scope" if SCOPE[area].search(title) and SCOPE_ATT.search(title) else ""
+
+
+def hit_hw(title, listed_author=False):
+    return scope_hit("hw", title)
+
+
+HITS = {"llm": lambda t, a=False: hit(t, a) or scope_hit("llm", t), "vlm": lambda t, a=False: hit_vlm(t, a) or scope_hit("vlm", t),
+        "drl": hit_drl, "t2i": hit_t2i, "pai": hit_pai, "fl": lambda t, a=False: hit_fl(t, a) or scope_hit("fl", t), "hw": hit_hw}
 
 
 def listed(p, pids, names):
@@ -167,15 +187,15 @@ def main():
     args = ap.parse_args()
     rows = read_csv(TOPICS)
     known = {r["key"] for r in rows}
-    yes = collections.Counter(a["pid"] for p in all_papers() if p["key"] in {r["key"] for r in rows if r["decision"] == "yes"}
-                              for a in p["authors"] if a["pid"])
+    papers = all_papers()
+    yes_keys = {r["key"] for r in rows if r["decision"] == "yes"}
+    yes = collections.Counter(a["pid"] for p in papers if p["key"] in yes_keys for a in p["authors"] if a["pid"])
     roster = [r for r in read_csv(ROSTER) if r["approved"] == "yes"
               and sum(yes[x] for x in split_list(r["dblp_pids"])) >= TRACK_MIN]
     pids = {pid for r in roster for pid in split_list(r["dblp_pids"])}
     names = {n for r in roster for n in [r["name"], *split_list(r["aliases"])]}
     counts, added, touched = collections.Counter(), [], set()
-    decided = {(r["venue"], norm_title(r["title"])): r for r in rows if r["decision"]}
-    papers = all_papers()
+    decided = {(r["venue"], norm_title(r["title"])): r for r in rows if r["decision"] and r["title"]}
     live = {p["key"] for p in papers}
     for p in papers:
         old = decided.get((p["venue"], norm_title(p["title"])))
@@ -210,7 +230,7 @@ def main():
     print(f"{len(added)} new candidates, {len(touched)} rows newly screened for another area, {len(rows)} already in topics.csv", file=sys.stderr)
     if not args.dry_run:
         rows.extend(added)
-        rows.sort(key=lambda r: (r["venue"], int(r["year"]), r["title"].lower()))
+        rows.sort(key=lambda r: (r["venue"], int(r["year"]), r["title"].lower(), r["key"]))
         write_csv(TOPICS, TOPIC_FIELDS, rows)
 
 

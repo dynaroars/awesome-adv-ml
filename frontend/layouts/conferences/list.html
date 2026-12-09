@@ -1,8 +1,9 @@
 {{ define "main" -}}
+{{- $m := hugo.Data.meta }}
 {{ .Content }}
-{{- $shown := where (index hugo.Data site.Language.Lang).venues "papers" "gt" 0 }}
-<div class="field-grid">
-{{- range (index hugo.Data site.Language.Lang).overview.fields }}
+{{- $shown := where hugo.Data.venues "papers" "gt" 0 }}
+<div class="field-grid" id="field-grid">
+{{- range hugo.Data.overview.fields }}
 <figure>
 <figcaption><strong>{{ .name }}</strong> <span class="note">{{ .short }} &middot; {{ .papers }} papers</span></figcaption>
 {{ .chart | safeHTML }}
@@ -20,7 +21,7 @@
 	<tr>
 		<th class="l">Field</th>
 		<th class="l">Conference</th>
-		{{- range (index hugo.Data site.Language.Lang).meta.years }}<th data-extra>{{ . }}</th>{{ end }}
+		{{- range $m.years }}<th data-extra>{{ . }}</th>{{ end }}
 		<th class="good">Attack papers</th>
 		<th title="All main-track papers in dblp for these years">All papers</th>
 		<th title="attack papers as a share of all papers">Share</th>
@@ -33,10 +34,10 @@
 	{{- $ft := dict }}{{ range $shown }}{{ $ft = merge $ft (dict .field (add (index $ft .field | default 0) .papers)) }}{{ end }}
 	{{- $rs := slice }}{{ range $shown }}{{ $rs = $rs | append (dict "v" . "k" (printf "%06d-%s-%06d-%s" (sub 999999 (index $ft .field)) .field (sub 999999 .papers) .key)) }}{{ end }}
 	{{- range sort $rs "k" }}{{ $v := .v }}{{ with $v }}
-	<tr data-k="{{ index $cs .key | default .key }}">
+	<tr data-k="{{ index $cs .key | default .key }}" data-v="{{ .key }}">
 		<td class="l">{{ .field_name }}</td>
-		<td class="l"><a href="{{ printf "conferences/%s/" .key | relLangURL }}" title="{{ .full_name }}">{{ .name }}</a></td>
-		{{- range (index hugo.Data site.Language.Lang).meta.years }}{{ $y := string . }}{{ if in $v.not_held . }}<td class="na" title="Not held this year"></td>{{ else if in $v.missing . }}<td class="na">&ndash;</td>{{ else }}{{ partial "num.html" (index $v.years $y) }}{{ end }}{{ end }}
+		<td class="l"><a href="{{ printf "conferences/%s/" .key | relURL }}" title="{{ .full_name }}">{{ .name }}</a></td>
+		{{- range $m.years }}{{ $y := string . }}{{ if in $v.not_held . }}<td class="na" title="Not held this year"></td>{{ else if in $v.missing . }}<td class="na">&ndash;</td>{{ else }}{{ partial "num.html" (index $v.years $y) }}{{ end }}{{ end }}
 		<td class="total good">{{ .papers }}</td>
 		<td>{{ .all_papers }}</td>
 		<td>{{ printf "%.1f" .share }}%</td>

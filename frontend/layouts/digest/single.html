@@ -1,0 +1,31 @@
+{{ define "main" -}}
+{{- $d := hugo.Data.digest }}{{ $m := hugo.Data.meta }}{{ $ps := hugo.Data.papers }}
+<div id="digest-body">
+{{- $all := slice }}{{ range $d.cities }}{{ range .paper_idx }}{{ $all = $all | append (index $ps (int .)) }}{{ end }}{{ end }}
+{{- $aw := where $all "pres" "ne" "" }}
+{{- with $d.intro }}<p class="digest-intro" id="digest-intro">{{ . }}</p>{{ end }}
+<p id="digest-summary">{{ $d.count }} attack paper{{ if ne (int $d.count) 1 }}s{{ end }} in {{ $d.label }}, at <a href="{{ printf "conferences/%s/" $d.venue | relURL }}">{{ $d.venue_name }} {{ $d.year }}</a>.</p>
+<p class="table-tools"><span class="graph-view aw-view" role="group" aria-label="Papers shown" data-for="digest-lists"><button type="button" data-a="0" aria-pressed="true">All papers ({{ len $all }})</button><button type="button" data-a="1" aria-pressed="false" title="Papers the conference chose for an oral, a spotlight or a highlight">Oral, spotlight or highlight 🎉 ({{ len $aw }})</button></span></p>
+<div id="digest-lists">
+{{- range $d.cities }}
+<section class="digest-city" data-city="{{ .city }}">
+<h2 class="digest-venue">{{ with .flag }}{{ partial "flag.html" . }} {{ end }}{{ .city }}{{ with .flag }}, {{ index $m.countries . | default . }}{{ end }} <span class="note">{{ if .total }}{{ len .paper_idx }} / {{ lang.FormatNumber 0 .total }} {{ $d.venue_name }} {{ $d.year }} papers are attack papers, by poster session{{ else }}{{ len .paper_idx }} paper{{ if ne (len .paper_idx) 1 }}s{{ end }}, by poster session{{ end }}</span></h2>
+<ul class="papers digest">
+	{{- range .paper_idx }}{{ $p := index $ps (int .) }}
+	<li id="{{ $p.id }}"{{ if $p.pres }} data-aw{{ end }}>
+		<a class="tag-link" href="{{ printf "conferences/%s/" $p.venue | relURL }}"><span class="tag accepted">{{ $p.venue_name }} {{ $p.year }}</span></a>{{ with $p.pres }} <span class="tag other">{{ . }}</span> 🎉{{ end }}
+		<a class="tag-link" href="{{ printf "topics/%s/" $p.topic | relURL }}"><span class="tag other">{{ $p.topic_name }}</span></a>
+		{{- range $p.tags }}<a class="tag-link" href="{{ printf "topics/%s/" .key | relURL }}"><span class="tag own">{{ .name }}</span></a>{{ end }}
+		<a href="{{ $p.url }}">{{ partial "title.html" $p.title }}</a>{{ if $p.unofficial }} <span class="unofficial" title="Accepted according to an author's page; not yet in the conference's published list or dblp">unofficial</span>{{ end }}{{ with $p.arxiv }} <span class="note">(<a href="https://arxiv.org/abs/{{ . }}">arXiv</a>)</span>{{ end }}{{ if ne $p.citations nil }} <span class="note cites">&middot; {{ $p.citations }} citation{{ if ne (int $p.citations) 1 }}s{{ end }}</span>{{ end }}
+		<br><span class="authors">
+		{{- range $k, $a := $p.authors }}{{ if $k }}, {{ end }}{{ if $a.slug }}{{ partial "person.html" $a }}{{ else }}{{ $a.name }}{{ end }}{{ end }}</span>
+		{{- with $p.where }}<p class="digest-where">{{ range . }}<span>{{ with .flag }}{{ partial "flag.html" . }} {{ end }}<b>{{ .city }}</b> &middot; {{ .kind }}{{ with .pos }} {{ . }}{{ end }}{{ with .room }}, {{ . }}{{ end }} &middot; {{ .when }} ({{ .zone }})</span>{{ end }}</p>{{ end }}
+	</li>
+	{{- end }}
+</ul>
+</section>
+{{- end }}
+</div>
+<nav class="digest-nav"><a href="{{ "digest/" | relURL }}">&larr; All of {{ $d.year }}</a></nav>
+</div>
+{{- end }}

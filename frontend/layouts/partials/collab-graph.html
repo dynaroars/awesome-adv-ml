@@ -8,7 +8,7 @@
 	<text class="ew" data-a="{{ .a }}" data-b="{{ .b }}" x="{{ .wx }}" y="{{ add .wy 4 }}" text-anchor="middle">{{ .weight }}</text>
 	{{- end }}{{ end }}
 	{{- range $g.nodes }}
-	<a href="{{ .url | relLangURL }}" class="node hue{{ .hue }}{{ if not .filled }} hollow{{ end }}" data-id="{{ .id }}" data-name="{{ .name }}" data-group="{{ .group_slug }}" data-papers="{{ .papers }}" data-degree="{{ .degree }}" aria-label="{{ .name }} ({{ .group }}): {{ .papers }} attack papers, {{ .degree }} co-author{{ if ne (int .degree) 1 }}s{{ end }} on the list" data-color="{{ .color }}">
+	<a{{ with .url }} href="{{ . | relURL }}"{{ end }} class="node hue{{ .hue }}{{ if not .filled }} hollow{{ end }}" data-id="{{ .id }}" data-name="{{ .name }}" data-group="{{ .group_slug }}" data-papers="{{ .papers }}" data-degree="{{ .degree }}" aria-label="{{ .name }}: {{ .papers }} attack papers, {{ .degree }} collaborating group{{ if ne (int .degree) 1 }}s{{ end }}" data-color="{{ .color }}">
 		{{- if eq .shape "square" }}<rect class="shape" x="{{ .rx }}" y="{{ .ry }}" width="{{ .side }}" height="{{ .side }}"/>
 		{{- else if .points }}<polygon class="shape" points="{{ .points }}"/>
 		{{- else }}<circle class="shape" cx="{{ .x }}" cy="{{ .y }}" r="{{ .r }}"/>{{ end }}

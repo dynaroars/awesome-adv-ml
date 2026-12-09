@@ -22,11 +22,14 @@ data:
 	cd backend/code && $(PYTHON) find_candidates.py && $(PYTHON) site_affiliations.py && $(PYTHON) build_site_data.py
 
 run:
-	cd frontend && hugo serve --port 1515 --bind 127.0.0.1 --buildDrafts --noHTTPCache --disableFastRender
+	cd frontend && hugo serve --port 1515 --bind 127.0.0.1 --buildDrafts --noHTTPCache
 
 build:
 	rm -rf frontend/public
 	cd frontend && hugo
+
+prune:
+	cd backend/code && $(PYTHON) prune.py
 
 PAGES_REPO ?= dynaroars/awesome-adv-ml
 PAGES_REMOTE ?= $(shell git remote get-url origin)

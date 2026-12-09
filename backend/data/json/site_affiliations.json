@@ -14,8 +14,8 @@
  "aaron-roth": {
   "institution": "University of Pennsylvania",
   "year": 2024,
-  "venue": "ICML",
-  "paper": "tang2024membership"
+  "venue": "NeurIPS",
+  "paper": "lopez2024reconstruction"
  },
  "abbas-z-kouzani": {
   "institution": "Deakin University",
@@ -38,8 +38,8 @@
  "adam-dziedzic": {
   "institution": "CISPA &amp; SprintML",
   "year": 2026,
-  "venue": "ICLR",
-  "paper": "rossi2026natural"
+  "venue": "NeurIPS",
+  "paper": "wang2026auditing"
  },
  "adam-gleave": {
   "institution": "FAR AI",
@@ -113,6 +113,12 @@
   "venue": "NeurIPS",
   "paper": "springer2026geometry"
  },
+ "alexander-amini": {
+  "institution": "MIT  &  Liquid AI",
+  "year": 2024,
+  "venue": "ICLR",
+  "paper": "loo2024understanding"
+ },
  "alexander-bastounis": {
   "institution": "University of Leicester",
   "year": 2024,
@@ -143,6 +149,18 @@
   "venue": "NeurIPS",
   "paper": "souly2026poisoning"
  },
+ "alexandre-graell-i-amat": {
+  "institution": "Chalmers University of Technology",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "paper": "lassila2025practical"
+ },
+ "alexandre-sablayrolles": {
+  "institution": "Facebook AI",
+  "year": 2023,
+  "venue": "ICML",
+  "paper": "guo2023analyzing"
+ },
  "alina-oprea": {
   "institution": "Northeastern University",
   "year": 2026,
@@ -172,6 +190,18 @@
   "year": 2020,
   "venue": "ICML",
   "paper": "rakhsha2020policy"
+ },
+ "amir-dizche": {
+  "institution": "SAS Institute Inc.",
+  "year": 2026,
+  "venue": "ICLR",
+  "paper": "ganev2026smote"
+ },
+ "amir-houmansadr": {
+  "institution": "University of Massachusetts Amherst",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "paper": "peng2024oslo"
  },
  "amnon-shashua": {
   "institution": "(The Hebrew University of Jerusalem, IL)",
@@ -208,6 +238,12 @@
   "year": 2025,
   "venue": "ICML",
   "paper": "duarte2025dis"
+ },
+ "andrea-agiollo": {
+  "institution": "Delft University of Technology",
+  "year": 2026,
+  "venue": "ICLR",
+  "paper": "kim2026membership"
  },
  "andrea-santilli": {
   "institution": "Sapienza University of Rome",
@@ -274,6 +310,18 @@
   "year": 2026,
   "venue": "NeurIPS",
   "paper": "betley2026weird"
+ },
+ "antoni-kowalczuk": {
+  "institution": "CISPA Helmholtz Center for Information Security",
+  "year": 2025,
+  "venue": "ICML",
+  "paper": "kowalczuk2025privacy"
+ },
+ "antti-honkela": {
+  "institution": "University of Helsinki",
+  "year": 2026,
+  "venue": "ICLR",
+  "paper": "pradhan2026beyond"
  },
  "aounon-kumar": {
   "institution": "University of Maryland, College Park",
@@ -359,17 +407,35 @@
   "venue": "NeurIPS",
   "paper": "schwarzschild2024rethinking"
  },
+ "awa-khouna": {
+  "institution": "Polytechnique Montréal",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "paper": "khouna2025counterfactuals"
+ },
  "bang-an": {
   "institution": "University of Maryland, College Park",
   "year": 2024,
   "venue": "ICML",
   "paper": "an2024waves"
  },
+ "bang-wu": {
+  "institution": "Monash University",
+  "year": 2023,
+  "venue": "ICML",
+  "paper": "zhang2023demystifying"
+ },
  "baoyuan-wu": {
   "institution": "The Chinese University of Hong Kong, Shenzhen",
   "year": 2026,
   "venue": "NeurIPS",
   "paper": "zhu2026stealth"
+ },
+ "bargav-jayaraman": {
+  "institution": "Oracle",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "paper": "sander2025rethinking"
  },
  "bartlomiej-marek": {
   "institution": "CISPA Helmholtz Center for Information Security",
@@ -437,6 +503,18 @@
   "venue": "ICML",
   "paper": "yang2026profiling"
  },
+ "blake-mason": {
+  "institution": "Amazon",
+  "year": 2022,
+  "venue": "NeurIPS",
+  "paper": "tan2022parameters"
+ },
+ "bo-an": {
+  "institution": "Nanyang Technological University",
+  "year": 2025,
+  "venue": "ICML",
+  "paper": "he2025closer"
+ },
  "bo-han": {
   "institution": "HKBU / RIKEN",
   "year": 2026,
@@ -473,6 +551,12 @@
   "venue": "ICML",
   "paper": "wei2026recover"
  },
+ "bolin-shen": {
+  "institution": "Florida State University",
+  "year": 2025,
+  "venue": "ICML",
+  "paper": "wang2025cega"
+ },
  "bradley-a-malin": {
   "institution": "Vanderbilt University Medical Center",
   "year": 2025,
@@ -502,6 +586,12 @@
   "year": 2026,
   "venue": "ICML",
   "paper": "liang2026realista"
+ },
+ "carlee-joe-wong": {
+  "institution": "Carnegie Mellon University",
+  "year": 2026,
+  "venue": "NeurIPS",
+  "paper": "askin2026examining"
  },
  "cen-chen": {
   "institution": "East China Normal University",
@@ -539,6 +629,12 @@
   "venue": "NeurIPS",
   "paper": "jia2025adversarial"
  },
+ "chao-shen": {
+  "institution": "Xi’an Jiaotong University",
+  "year": 2022,
+  "venue": "NeurIPS",
+  "paper": "chen2022amplifying"
+ },
  "chaowei-xiao": {
   "institution": "JHU/NVIDIA",
   "year": 2026,
@@ -563,11 +659,23 @@
   "venue": "ICML",
   "paper": "xu2025advagent"
  },
+ "chengfang-fang": {
+  "institution": "Huawei International",
+  "year": 2022,
+  "venue": "NeurIPS",
+  "paper": "xiao2022mexmi"
+ },
  "chengquan-guo": {
   "institution": "University of Chicago",
   "year": 2026,
   "venue": "ICLR",
   "paper": "guo2026redcodeagent"
+ },
+ "chenguang-wang": {
+  "institution": "UCSC",
+  "year": 2026,
+  "venue": "ICLR",
+  "paper": "siu2026repit"
  },
  "chengzhi-mao": {
   "institution": "Columbia University",
@@ -707,6 +815,12 @@
   "venue": "ICML",
   "paper": "kandpal2022deduplicating"
  },
+ "cong-wang-27711": {
+  "institution": "City University of Hong Kong",
+  "year": 2022,
+  "venue": "NeurIPS",
+  "paper": "chen2022amplifying"
+ },
  "dacheng-tao": {
   "institution": "Nanyang Technological University",
   "year": 2026,
@@ -760,6 +874,12 @@
   "year": 2025,
   "venue": "ICML",
   "paper": "pfister2025gandalf"
+ },
+ "daniela-rus": {
+  "institution": "MIT",
+  "year": 2024,
+  "venue": "ICLR",
+  "paper": "loo2024understanding"
  },
  "daniele-venturi": {
   "institution": "University of Rome \"La Sapienza\"",
@@ -881,6 +1001,12 @@
   "venue": "NeurIPS",
   "paper": "sutton2024stealth"
  },
+ "di-wang": {
+  "institution": "King Abdullah University of Science and Technology",
+  "year": 2024,
+  "venue": "ICLR",
+  "paper": "xu2024llm"
+ },
  "di-wu": {
   "institution": "University of Southern Queensland",
   "year": 2024,
@@ -905,6 +1031,12 @@
   "venue": "NeurIPS",
   "paper": "wang2020attack"
  },
+ "dimosthenis-karatzas": {
+  "institution": "Computer Vision Centre",
+  "year": 2026,
+  "venue": "NeurIPS",
+  "paper": "nguyen2026bayesian"
+ },
  "ding-zhao": {
   "institution": "Carnegie Mellon University",
   "year": 2023,
@@ -928,6 +1060,12 @@
   "year": 2026,
   "venue": "ICLR",
   "paper": "zhang2026searching"
+ },
+ "dominik-hintersdorf": {
+  "institution": "Technical University of Darmstadt",
+  "year": 2022,
+  "venue": "ICML",
+  "paper": "struppek2022plug"
  },
  "donato-crisostomi": {
   "institution": "University of Roma &quot;La Sapienza&quot;",
@@ -1073,6 +1211,12 @@
   "venue": "ICLR",
   "paper": "rathbun2026beware"
  },
+ "euodia-dodd": {
+  "institution": "Imperial College London &amp; MATS",
+  "year": 2026,
+  "venue": "NeurIPS",
+  "paper": "dodd2026estimating"
+ },
  "fabio-brau": {
   "institution": "University of Cagliari",
   "year": 2026,
@@ -1091,6 +1235,12 @@
   "venue": "NeurIPS",
   "paper": "li2026flowsteer"
  },
+ "fatima-m-anwar": {
+  "institution": "University of Massachusetts at Amherst",
+  "year": 2026,
+  "venue": "ICLR",
+  "paper": "khan2026sabre"
+ },
  "fazl-barez": {
   "institution": "University of Oxford / Martian",
   "year": 2025,
@@ -1108,6 +1258,18 @@
   "year": 2024,
   "venue": "ICLR",
   "paper": "kong2024efficient"
+ },
+ "feng-liu": {
+  "institution": "University of Melbourne",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "paper": "peng2025generative"
+ },
+ "fenglong-ma": {
+  "institution": "Pennsylvania State University",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "paper": "liu2025hqa"
  },
  "fengqing-jiang": {
   "institution": "University of Washington",
@@ -1128,10 +1290,10 @@
   "paper": "zhou2025autoredteamer"
  },
  "franziska-boenisch": {
-  "institution": "CISPA",
+  "institution": "CISPA Helmholtz Center for Information Security, Stuhlsatzenhaus 5, 66123 Saarbrücken, Germany",
   "year": 2026,
-  "venue": "ICLR",
-  "paper": "rossi2026natural"
+  "venue": "NeurIPS",
+  "paper": "wang2026auditing"
  },
  "frauke-kreuter": {
   "institution": "University of Maryland",
@@ -1217,6 +1379,12 @@
   "venue": "ICML",
   "paper": "sabbaghi2025adversarial"
  },
+ "georgi-ganev": {
+  "institution": "SAS &amp; UCL",
+  "year": 2026,
+  "venue": "ICLR",
+  "paper": "ganev2026smote"
+ },
  "giorgio-piras": {
   "institution": "University of Cagliari",
   "year": 2026,
@@ -1240,6 +1408,12 @@
   "year": 2024,
   "venue": "ICML",
   "paper": "zhang2024watermarks"
+ },
+ "gjergji-kasneci": {
+  "institution": "Technische Universität München",
+  "year": 2023,
+  "venue": "NeurIPS",
+  "paper": "leemann2023gaussian"
  },
  "gokhan-tur": {
   "institution": "Amazon Alexa AI",
@@ -1289,6 +1463,12 @@
   "venue": "ICLR",
   "paper": "sun2026mscr"
  },
+ "guangdong-bai": {
+  "institution": "City University of Hong Kong",
+  "year": 2026,
+  "venue": "ICLR",
+  "paper": "ma2026retrace"
+ },
  "guangnian-wan": {
   "institution": "National University of Singapore",
   "year": 2026,
@@ -1306,6 +1486,12 @@
   "year": 2025,
   "venue": "NeurIPS",
   "paper": "chen2025temporal"
+ },
+ "guanhua-fang": {
+  "institution": "Baidu Research",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "paper": "wu2024provable"
  },
  "guanlin-li": {
   "institution": "Nanyang Technological University",
@@ -1342,6 +1528,12 @@
   "year": 2026,
   "venue": "ICLR",
   "paper": "ball2026impossibility"
+ },
+ "guy-smorodinsky": {
+  "institution": "Ben Gurion University of the Negev",
+  "year": 2026,
+  "venue": "ICLR",
+  "paper": "refael2026no"
  },
  "hadi-askari": {
   "institution": "University of California, Davis",
@@ -1390,6 +1582,24 @@
   "year": 2026,
   "venue": "ICML",
   "paper": "liang2026realista"
+ },
+ "hamid-javadi": {
+  "institution": "Rice University",
+  "year": 2022,
+  "venue": "NeurIPS",
+  "paper": "tan2022parameters"
+ },
+ "han-liu-28998": {
+  "institution": "Dalian University of Technology",
+  "year": 2026,
+  "venue": "ICLR",
+  "paper": "xu2026tao"
+ },
+ "han-qiu": {
+  "institution": "Tsinghua University",
+  "year": 2024,
+  "venue": "ICLR",
+  "paper": "wu2024you"
  },
  "hanbo-huang": {
   "institution": "Shanghai Jiao Tong University",
@@ -1463,11 +1673,17 @@
   "venue": "NeurIPS",
   "paper": "liu2024beware"
  },
- "hao-wang-HaoWang22": {
+ "hao-wang-haowang22": {
   "institution": "Louisiana State University",
   "year": 2024,
   "venue": "ICLR",
   "paper": "zhuang2024backdoor"
+ },
+ "hao-yi-lei": {
+  "institution": "Nanjing University",
+  "year": 2026,
+  "venue": "ICML",
+  "paper": "lei2026statistical"
  },
  "haodong-zhao": {
   "institution": "Shanghaijiaotong University",
@@ -1529,11 +1745,23 @@
   "venue": "NeurIPS",
   "paper": "wang2020attack"
  },
+ "harsh-chaudhari": {
+  "institution": "Northeastern University",
+  "year": 2024,
+  "venue": "ICLR",
+  "paper": "chaudhari2024chameleon"
+ },
  "hartmut-bauermeister": {
   "institution": "University of Siegen",
   "year": 2020,
   "venue": "NeurIPS",
   "paper": "geiping2020inverting"
+ },
+ "he-zhang": {
+  "institution": "Monash University",
+  "year": 2023,
+  "venue": "ICML",
+  "paper": "zhang2023demystifying"
  },
  "hefei-mei": {
   "institution": "City University of Hong Kong",
@@ -1565,6 +1793,18 @@
   "venue": "NeurIPS",
   "paper": "hughes2025best"
  },
+ "hibiki-ito": {
+  "institution": "Kyoto University",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "paper": "tobaben2025impact"
+ },
+ "hong-yu": {
+  "institution": "Dalian University of Technology",
+  "year": 2026,
+  "venue": "ICLR",
+  "paper": "xu2026tao"
+ },
  "hongge-chen": {
   "institution": "Massachusetts Institute of Technology",
   "year": 2021,
@@ -1594,6 +1834,12 @@
   "year": 2026,
   "venue": "ICML",
   "paper": "yu2026medusa"
+ },
+ "hongxin-hu": {
+  "institution": "State University of New York, Buffalo",
+  "year": 2023,
+  "venue": "NeurIPS",
+  "paper": "li2023gan"
  },
  "hongxin-wei": {
   "institution": "Southern University of Science and Technology",
@@ -1713,7 +1959,7 @@
   "institution": "Imperial College London",
   "year": 2026,
   "venue": "NeurIPS",
-  "paper": "panfilov2026claudini"
+  "paper": "dodd2026estimating"
  },
  "ilia-shumailov": {
   "institution": "University of Cambridge",
@@ -1726,6 +1972,12 @@
   "year": 2024,
   "venue": "NeurIPS",
   "paper": "zhao2024invisible"
+ },
+ "itay-safran": {
+  "institution": "Ben-Gurion University of the Negev",
+  "year": 2026,
+  "venue": "ICLR",
+  "paper": "refael2026no"
  },
  "itay-yona": {
   "institution": "MentaLeap",
@@ -1769,6 +2021,12 @@
   "venue": "ICML",
   "paper": "halawi2024covert"
  },
+ "jaechul-roh": {
+  "institution": "University of Massachusetts Amherst",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "paper": "peng2024oslo"
+ },
  "jaiden-fairoze": {
   "institution": "Electrical Engineering &amp; Computer Science Department, University of California, Berkeley",
   "year": 2026,
@@ -1786,6 +2044,12 @@
   "year": 2025,
   "venue": "ICML",
   "paper": "pfister2025gandalf"
+ },
+ "jamal-atif": {
+  "institution": "Université Paris-Dauphine",
+  "year": 2026,
+  "venue": "NeurIPS",
+  "paper": "dorseuil2026assessing"
  },
  "james-chenhao-liang": {
   "institution": "Rochester Institute of Technology",
@@ -1805,11 +2069,23 @@
   "venue": "ICML",
   "paper": "barbero2026extracting"
  },
+ "jamie-morgenstern": {
+  "institution": "University of Washington",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "paper": "lopez2024reconstruction"
+ },
  "jan-betley": {
   "institution": "University of Warsaw",
   "year": 2026,
   "venue": "NeurIPS",
   "paper": "betley2026weird"
+ },
+ "jan-dubinski": {
+  "institution": "Warsaw University of Technology",
+  "year": 2025,
+  "venue": "ICML",
+  "paper": "kowalczuk2025privacy"
  },
  "janet-darling": {
   "institution": "Lakera AI",
@@ -1822,6 +2098,12 @@
   "year": 2026,
   "venue": "ICLR",
   "paper": "angell2026jailbreak"
+ },
+ "jasper-tan": {
+  "institution": "Rice University",
+  "year": 2022,
+  "venue": "NeurIPS",
+  "paper": "tan2022parameters"
  },
  "javier-rando": {
   "institution": "Anthropic",
@@ -1852,6 +2134,12 @@
   "year": 2026,
   "venue": "ICML",
   "paper": "guo2026cbv"
+ },
+ "jiacheng-li": {
+  "institution": "Purdue University",
+  "year": 2023,
+  "venue": "ICLR",
+  "paper": "li2023effective"
  },
  "jiacheng-liang": {
   "institution": "State University of New York at Stony Brook",
@@ -1949,6 +2237,12 @@
   "venue": "ICML",
   "paper": "dong2026safesearch"
  },
+ "jiaqi-li": {
+  "institution": "Dalian University of Technology",
+  "year": 2026,
+  "venue": "ICLR",
+  "paper": "xu2026tao"
+ },
  "jiaru-zhang": {
   "institution": "Purdue University",
   "year": 2025,
@@ -1960,6 +2254,12 @@
   "year": 2026,
   "venue": "ICLR",
   "paper": "tao2026information"
+ },
+ "jiawang-bai": {
+  "institution": "Tsinghua University, Tsinghua University",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "paper": "he2024everyday"
  },
  "jiawei-lian": {
   "institution": "Hong Kong Polytechnic University",
@@ -2056,6 +2356,12 @@
   "year": 2025,
   "venue": "ICLR",
   "paper": "jia2025improved"
+ },
+ "jing-dong": {
+  "institution": "Institute of automation, Chinese academy of science, Chinese Academy of Sciences",
+  "year": 2025,
+  "venue": "ICLR",
+  "paper": "jiang2025image"
  },
  "jing-jiang": {
   "institution": "Australian National University",
@@ -2165,6 +2471,12 @@
   "venue": "ICML",
   "paper": "wollschlager2025geometry"
  },
+ "johannes-o-royset": {
+  "institution": "University of Southern California",
+  "year": 2026,
+  "venue": "ICLR",
+  "paper": "kim2026membership"
+ },
  "john-abascal": {
   "institution": "Northeastern University",
   "year": 2026,
@@ -2176,6 +2488,12 @@
   "year": 2026,
   "venue": "ICLR",
   "paper": "kaunismaa2026eliciting"
+ },
+ "john-x-morris": {
+  "institution": "Cornell University",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "paper": "nazir2025better"
  },
  "jonas-geiping": {
   "institution": "ELLIS Institute &amp; MPI Intelligent Systems, Tübingen AI Center",
@@ -2207,6 +2525,30 @@
   "venue": "ICLR",
   "paper": "choi2025diffusionguard"
  },
+ "joonas-jalko": {
+  "institution": "University of Helsinki",
+  "year": 2026,
+  "venue": "ICLR",
+  "paper": "pradhan2026beyond"
+ },
+ "joonsung-jeon": {
+  "institution": "Korea Advanced Institute of Science &amp; Technology",
+  "year": 2026,
+  "venue": "ICLR",
+  "paper": "jeon2026no"
+ },
+ "jorge-silva": {
+  "institution": "SAS Institute Inc.",
+  "year": 2026,
+  "venue": "ICLR",
+  "paper": "ganev2026smote"
+ },
+ "juan-wang": {
+  "institution": "Wuhan University",
+  "year": 2023,
+  "venue": "NeurIPS",
+  "paper": "li2023gan"
+ },
  "julia-bazinska": {
   "institution": "Lakera AI",
   "year": 2026,
@@ -2224,6 +2566,18 @@
   "year": 2026,
   "venue": "NeurIPS",
   "paper": "even2026causal"
+ },
+ "julien-ferry": {
+  "institution": "École Polytechnique de Montréal, Université de Montréal",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "paper": "khouna2025counterfactuals"
+ },
+ "jun-cheng-chen": {
+  "institution": "Research Center for Information Technology Innovation, Academia Sinica",
+  "year": 2025,
+  "venue": "ICML",
+  "paper": "lei2025drag"
  },
  "jun-liu": {
   "institution": "Singapore University of Technology and Design",
@@ -2267,6 +2621,12 @@
   "venue": "ICML",
   "paper": "zhu2023surrogate"
  },
+ "junyuan-hong": {
+  "institution": "Michigan State University",
+  "year": 2023,
+  "venue": "NeurIPS",
+  "paper": "zhang2023understanding"
+ },
  "justin-yue": {
   "institution": "University of California, Riverside",
   "year": 2025,
@@ -2297,6 +2657,12 @@
   "venue": "ICLR",
   "paper": "zhang2025agent"
  },
+ "kai-xiao": {
+  "institution": "Massachusetts Institute of Technology",
+  "year": 2020,
+  "venue": "ICLR",
+  "paper": "weng2020toward"
+ },
  "kaidi-xu": {
   "institution": "Drexel University",
   "year": 2024,
@@ -2315,11 +2681,23 @@
   "venue": "ICLR",
   "paper": "chen2026membership"
  },
+ "kalpesh-krishna": {
+  "institution": "University of Massachusetts, Amherst",
+  "year": 2020,
+  "venue": "ICLR",
+  "paper": "krishna2020thieves"
+ },
  "kamalika-chaudhuri": {
   "institution": "FAIR, Meta and UCSD",
   "year": 2026,
   "venue": "NeurIPS",
   "paper": "fairoze2026inadvertent"
+ },
+ "kang-wei": {
+  "institution": "Southeast University",
+  "year": 2026,
+  "venue": "ICML",
+  "paper": "ma2026hidden"
  },
  "kanghua-mo": {
   "institution": "Guangzhou University",
@@ -2399,17 +2777,47 @@
   "venue": "ICLR",
   "paper": "lee2025learning"
  },
+ "keshigeyan-chandrasegaran": {
+  "institution": "Stanford University",
+  "year": 2023,
+  "venue": "NeurIPS",
+  "paper": "nguyen2023label"
+ },
  "kexun-zhang": {
   "institution": "Carnegie Mellon University",
   "year": 2024,
   "venue": "NeurIPS",
   "paper": "zhao2024invisible"
  },
+ "khac-hoang-ngo": {
+  "institution": "Linköping University",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "paper": "lassila2025practical"
+ },
+ "khanh-nguyen": {
+  "institution": "Universitat Autònoma de Barcelona",
+  "year": 2026,
+  "venue": "NeurIPS",
+  "paper": "nguyen2026bayesian"
+ },
+ "khoa-d-doan": {
+  "institution": "VinUniversity",
+  "year": 2023,
+  "venue": "NeurIPS",
+  "paper": "nguyen2023iba"
+ },
  "kimin-lee": {
   "institution": "KAIST, Config",
   "year": 2026,
   "venue": "ICML",
   "paper": "hahm2026alignment"
+ },
+ "kok-seng-wong": {
+  "institution": "VinUniversity",
+  "year": 2023,
+  "venue": "NeurIPS",
+  "paper": "nguyen2023iba"
  },
  "kostadin-cvejoski": {
   "institution": "JetBrains",
@@ -2422,6 +2830,12 @@
   "year": 2026,
   "venue": "ICLR",
   "paper": "kazdan2026no"
+ },
+ "kristian-kersting": {
+  "institution": "TU Darmstadt",
+  "year": 2022,
+  "venue": "ICML",
+  "paper": "struppek2022plug"
  },
  "kuheli-pratihar": {
   "institution": "Indian Institute of Technology Kharagpur",
@@ -2471,6 +2885,12 @@
   "venue": "NeurIPS",
   "paper": "lian2025semantic"
  },
+ "lei-feng": {
+  "institution": "Southeast University, China",
+  "year": 2025,
+  "venue": "ICML",
+  "paper": "he2025closer"
+ },
  "lei-li": {
   "institution": "Carnegie Mellon University",
   "year": 2025,
@@ -2500,6 +2920,18 @@
   "year": 2025,
   "venue": "NeurIPS",
   "paper": "wang2025advedm"
+ },
+ "li-bai": {
+  "institution": "Hong Kong Polytechnic University",
+  "year": 2026,
+  "venue": "ICML",
+  "paper": "zhang2026adversarial"
+ },
+ "li-hu": {
+  "institution": "Hong Kong Polytechnic University",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "paper": "mo2025attractive"
  },
  "liam-fowl": {
   "institution": "University of Maryland, College Park",
@@ -2657,6 +3089,12 @@
   "venue": "ICML",
   "paper": "korgul2026it"
  },
+ "lukas-struppek": {
+  "institution": "Technical University of Darmstadt",
+  "year": 2022,
+  "venue": "ICML",
+  "paper": "struppek2022plug"
+ },
  "lukas-wutschitz": {
   "institution": "Microsoft",
   "year": 2025,
@@ -2723,6 +3161,12 @@
   "venue": "ICML",
   "paper": "pfister2025gandalf"
  },
+ "marcus-lassila": {
+  "institution": "Chalmers University of Technology",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "paper": "lassila2025practical"
+ },
  "maria-irina-nicolae": {
   "institution": "Bosch Center for AI, Bosch Research",
   "year": 2024,
@@ -2730,10 +3174,10 @@
   "paper": "zhuang2024stealthy"
  },
  "mario-fritz": {
-  "institution": "CISPA Helmholtz Center for Information Security",
-  "year": 2024,
+  "institution": "CISPA Helmholtz Center for Infomation Security",
+  "year": 2025,
   "venue": "ICML",
-  "paper": "zhuang2024stealthy"
+  "paper": "zhuang2025stealix"
  },
  "mark-niklas-muller": {
   "institution": "LogicStar.ai",
@@ -2747,11 +3191,23 @@
   "venue": "ICLR",
   "paper": "gloaguen2026watch"
  },
+ "marlon-tobaben": {
+  "institution": "University of Helsinki &amp; CSC – IT Center for Science",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "paper": "tobaben2025impact"
+ },
  "martin-gubri": {
   "institution": "Parameter Lab",
   "year": 2023,
   "venue": "NeurIPS",
   "paper": "kim2023propile"
+ },
+ "martin-pawelczyk": {
+  "institution": "Harvard University",
+  "year": 2025,
+  "venue": "ICLR",
+  "paper": "pawelczyk2025machine"
  },
  "martin-t-vechev": {
   "institution": "Swiss Federal Institute of Technology",
@@ -2776,6 +3232,18 @@
   "year": 2026,
   "venue": "ICLR",
   "paper": "bazinska2026breaking"
+ },
+ "mathias-humbert": {
+  "institution": "Université de Lausanne",
+  "year": 2023,
+  "venue": "ICML",
+  "paper": "yang2023data"
+ },
+ "mathias-lechner": {
+  "institution": "Massachusetts Institute of Technology",
+  "year": 2024,
+  "venue": "ICLR",
+  "paper": "loo2024understanding"
  },
  "mathieu-even": {
   "institution": "INRIA",
@@ -2849,6 +3317,12 @@
   "venue": "ICLR",
   "paper": "drencheva2025grain"
  },
+ "maziar-sanjabi": {
+  "institution": "Meta AI",
+  "year": 2023,
+  "venue": "ICML",
+  "paper": "guo2023analyzing"
+ },
  "meenatchi-sundaram-muthu-selva-annamalai": {
   "institution": "University College London",
   "year": 2026,
@@ -2861,6 +3335,12 @@
   "venue": "ICLR",
   "paper": "saberi2024robustness"
  },
+ "mengda-yang": {
+  "institution": "Wuhan University",
+  "year": 2023,
+  "venue": "NeurIPS",
+  "paper": "li2023gan"
+ },
  "mengjie-wu": {
   "institution": "Wuhan University",
   "year": 2025,
@@ -2872,6 +3352,12 @@
   "year": 2023,
   "venue": "NeurIPS",
   "paper": "xue2023trojllm"
+ },
+ "mengyao-ma": {
+  "institution": "The University of Queensland",
+  "year": 2026,
+  "venue": "ICLR",
+  "paper": "ma2026retrace"
  },
  "mengzhou-xia": {
   "institution": "Princeton University",
@@ -2888,14 +3374,20 @@
  "michael-backes": {
   "institution": "CISPA Helmholtz Center for Information Security",
   "year": 2026,
-  "venue": "ICML",
-  "paper": "jiang2026sparse"
+  "venue": "NeurIPS",
+  "paper": "wang2026auditing"
  },
  "michael-d-dennis": {
   "institution": "UC Berkeley",
   "year": 2023,
   "venue": "ICML",
   "paper": "wang2023adversarial"
+ },
+ "michael-kearns": {
+  "institution": "University of Pennsylvania",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "paper": "lopez2024reconstruction"
  },
  "michael-moeller": {
   "institution": "University of Siegen",
@@ -2914,6 +3406,12 @@
   "year": 2026,
   "venue": "ICLR",
   "paper": "bailey2026obfuscated"
+ },
+ "milad-abdollahzadeh": {
+  "institution": "Singapore University of Technology and Design (SUTD)",
+  "year": 2023,
+  "venue": "NeurIPS",
+  "paper": "nguyen2023label"
  },
  "milad-nasr": {
   "institution": "OpenAI",
@@ -2969,6 +3467,12 @@
   "venue": "NeurIPS",
   "paper": "zhang2020robust"
  },
+ "mingyang-zhang": {
+  "institution": "Ant Group",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "paper": "wu2024provable"
+ },
  "mingyi-hong": {
   "institution": "University of Minnesota",
   "year": 2026,
@@ -2980,6 +3484,12 @@
   "year": 2025,
   "venue": "ICLR",
   "paper": "fan2025bad"
+ },
+ "mingyuan-zhou": {
+  "institution": "UT Austin and Microsoft",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "paper": "peng2025generative"
  },
  "minh-n-vu": {
   "institution": "Los Alamos National Laboratory",
@@ -2994,7 +3504,7 @@
   "paper": "lu2025when"
  },
  "minhui-xue": {
-  "institution": "Data61, CSIRO",
+  "institution": "CSIRO",
   "year": 2026,
   "venue": "NeurIPS",
   "paper": "zhang2026trace"
@@ -3029,6 +3539,12 @@
   "venue": "ICLR",
   "paper": "staab2024beyond"
  },
+ "mohammadreza-nazari": {
+  "institution": "SAS Institute Inc.",
+  "year": 2026,
+  "venue": "ICLR",
+  "paper": "ganev2026smote"
+ },
  "mohan-s-kankanhalli": {
   "institution": "National University of Singapore",
   "year": 2025,
@@ -3040,6 +3556,24 @@
   "year": 2024,
   "venue": "ICLR",
   "paper": "patil2024can"
+ },
+ "mohit-iyyer": {
+  "institution": "University of Massachusetts Amherst",
+  "year": 2020,
+  "venue": "ICLR",
+  "paper": "krishna2020thieves"
+ },
+ "moinuddin-k-qureshi": {
+  "institution": "Georgia Institute of Technology",
+  "year": 2023,
+  "venue": "ICML",
+  "paper": "kariyappa2023cocktail"
+ },
+ "momin-ahmad-khan": {
+  "institution": "University of Massachusetts at Amherst",
+  "year": 2026,
+  "venue": "ICLR",
+  "paper": "khan2026sabre"
  },
  "moussa-koulako-bala-doumbouya": {
   "institution": "Computer Science Department, Stanford University",
@@ -3113,6 +3647,12 @@
   "venue": "NeurIPS",
   "paper": "jia2025competitive"
  },
+ "nenghai-yu": {
+  "institution": "USTC",
+  "year": 2026,
+  "venue": "ICML",
+  "paper": "li2026state"
+ },
  "ngai-man-cheung": {
   "institution": "Singapore University of Technology and Design",
   "year": 2023,
@@ -3136,6 +3676,12 @@
   "year": 2025,
   "venue": "ICLR",
   "paper": "andriushchenko2025jailbreaking"
+ },
+ "nicolas-papernot": {
+  "institution": "University of Toronto and Vector Institute",
+  "year": 2025,
+  "venue": "ICLR",
+  "paper": "cebere2025tighter"
  },
  "nicolas-usunier": {
   "institution": "Facebook",
@@ -3215,11 +3761,23 @@
   "venue": "ICML",
   "paper": "wolf2024fundamental"
  },
+ "noel-loo": {
+  "institution": "MIT                                                                 Liquid AI",
+  "year": 2024,
+  "venue": "ICLR",
+  "paper": "loo2024understanding"
+ },
  "nouha-dziri": {
   "institution": "Allen Institute for AI",
   "year": 2026,
   "venue": "ICLR",
   "paper": "vijayvargiya2026openagentsafety"
+ },
+ "ofir-lindenbaum": {
+  "institution": "Bar-Ilan University",
+  "year": 2026,
+  "venue": "ICLR",
+  "paper": "refael2026no"
  },
  "oliver-j-sutton": {
   "institution": "King&#x27;s College London &amp; Synoptix",
@@ -3232,6 +3790,12 @@
   "year": 2026,
   "venue": "ICLR",
   "paper": "wang2026persona"
+ },
+ "olivier-cappe": {
+  "institution": "CNRS",
+  "year": 2026,
+  "venue": "NeurIPS",
+  "paper": "dorseuil2026assessing"
  },
  "omer-reingold": {
   "institution": "Stanford University",
@@ -3263,6 +3827,12 @@
   "venue": "NeurIPS",
   "paper": "betley2026weird"
  },
+ "pascal-berrang": {
+  "institution": "University of Birmingham",
+  "year": 2023,
+  "venue": "ICML",
+  "paper": "yang2023data"
+ },
  "patrick-d-mcdaniel": {
   "institution": "University of Wisconsin - Madison",
   "year": 2025,
@@ -3275,11 +3845,23 @@
   "venue": "ICLR",
   "paper": "panfilov2026capability"
  },
+ "paul-montague": {
+  "institution": "Defence Science and Technology Group, Australia",
+  "year": 2026,
+  "venue": "ICML",
+  "paper": "liu2026fox"
+ },
  "pei-li": {
   "institution": "Beijing University of Posts and Telecommunications",
   "year": 2026,
   "venue": "ICLR",
   "paper": "zhang2026mcp"
+ },
+ "peiran-dong": {
+  "institution": "Hong Kong Polytechnic University",
+  "year": 2025,
+  "venue": "ICLR",
+  "paper": "dong2025durable"
  },
  "peiru-yang": {
   "institution": "Tsinghua University",
@@ -3353,6 +3935,12 @@
   "venue": "NeurIPS",
   "paper": "ozisik2020security"
  },
+ "pingyi-hu": {
+  "institution": "The University of Adelaide",
+  "year": 2022,
+  "venue": "NeurIPS",
+  "paper": "hu2022m"
+ },
  "pinjia-he": {
   "institution": "The Chinese University of Hong Kong, Shenzhen",
   "year": 2026,
@@ -3365,11 +3953,29 @@
   "venue": "ICLR",
   "paper": "qi2025safety"
  },
+ "pratiksha-agrawal": {
+  "institution": "Microsoft",
+  "year": 2026,
+  "venue": "ICLR",
+  "paper": "kim2026membership"
+ },
+ "pratiksha-thaker": {
+  "institution": "Carnegie Mellon University",
+  "year": 2026,
+  "venue": "ICML",
+  "paper": "thaker2026membership"
+ },
  "pratyush-maini": {
   "institution": "Carnegie Mellon University/ DatologyAI",
   "year": 2024,
   "venue": "NeurIPS",
   "paper": "schwarzschild2024rethinking"
+ },
+ "punya-syon-pandey": {
+  "institution": "University of Toronto",
+  "year": 2026,
+  "venue": "ICLR",
+  "paper": "pandey2026socialharmbench"
  },
  "pushmeet-kohli": {
   "institution": "DeepMind",
@@ -3388,6 +3994,12 @@
   "year": 2024,
   "venue": "NeurIPS",
   "paper": "ma2024coljailbreak"
+ },
+ "qi-li-2688": {
+  "institution": "National University of Singapore",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "paper": "li2025vid"
  },
  "qi-liu": {
   "institution": "University of Hong Kong",
@@ -3443,6 +4055,12 @@
   "venue": "ICLR",
   "paper": "liu2026star"
  },
+ "qingni-shen": {
+  "institution": "Peking University",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "paper": "zhai2024membership"
+ },
  "qingqing-ye": {
   "institution": "The Hong Kong Polytechnic University",
   "year": 2026,
@@ -3472,6 +4090,12 @@
   "year": 2026,
   "venue": "ICLR",
   "paper": "zhan2026beat"
+ },
+ "qiying-pan": {
+  "institution": "Shanghai Jiaotong University",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "paper": "wu2024provable"
  },
  "quan-minh-nguyen": {
   "institution": "University of Florida",
@@ -3503,6 +4127,24 @@
   "venue": "ICLR",
   "paper": "schaeffer2025failures"
  },
+ "rajiv-khanna": {
+  "institution": "Purdue University",
+  "year": 2026,
+  "venue": "NeurIPS",
+  "paper": "kim2026tail"
+ },
+ "ralph-abbey": {
+  "institution": "SAS Institute Inc.",
+  "year": 2026,
+  "venue": "ICLR",
+  "paper": "ganev2026smote"
+ },
+ "ramin-m-hasani": {
+  "institution": "Liquid AI",
+  "year": 2024,
+  "venue": "ICLR",
+  "paper": "loo2024understanding"
+ },
  "ran-he": {
   "institution": "Institute of automation, Chinese academy of science, Chinese Academy of Sciences",
   "year": 2024,
@@ -3521,6 +4163,12 @@
   "venue": "ICML",
   "paper": "rakhsha2020policy"
  },
+ "rees-davison": {
+  "institution": "SAS Institute Inc.",
+  "year": 2026,
+  "venue": "ICLR",
+  "paper": "ganev2026smote"
+ },
  "rene-vidal": {
   "institution": "University of Pennsylvania &amp; Amazon",
   "year": 2026,
@@ -3532,6 +4180,12 @@
   "year": 2026,
   "venue": "ICLR",
   "paper": "tao2026information"
+ },
+ "richard-g-baraniuk": {
+  "institution": "Rice University",
+  "year": 2022,
+  "venue": "NeurIPS",
+  "paper": "tan2022parameters"
  },
  "richeng-jin": {
   "institution": "Zhejiang University",
@@ -3562,6 +4216,12 @@
   "year": 2026,
   "venue": "ICML",
   "paper": "wei2026trojan"
+ },
+ "roy-ka-wei-lee": {
+  "institution": "Singapore University of Technology and Design",
+  "year": 2025,
+  "venue": "ICML",
+  "paper": "he2025closer"
  },
  "ruhui-ma": {
   "institution": "Shanghai Jiao Tong University",
@@ -3623,6 +4283,12 @@
   "venue": "ICML",
   "paper": "liu2026attacking"
  },
+ "ruofan-wu": {
+  "institution": "Coupang",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "paper": "wu2024provable"
+ },
  "ruoming-jin": {
   "institution": "Kent State University",
   "year": 2026,
@@ -3634,6 +4300,12 @@
   "year": 2024,
   "venue": "ICLR",
   "paper": "qi2024fine"
+ },
+ "ruoxi-sun": {
+  "institution": "CSIRO's Data61",
+  "year": 2022,
+  "venue": "NeurIPS",
+  "paper": "hu2022m"
  },
  "ruqi-zhang": {
   "institution": "Purdue University",
@@ -3713,6 +4385,12 @@
   "venue": "NeurIPS",
   "paper": "fairoze2026inadvertent"
  },
+ "sanjay-kariyappa": {
+  "institution": "JP Morgan Chase",
+  "year": 2023,
+  "venue": "ICML",
+  "paper": "kariyappa2023cocktail"
+ },
  "sanmi-koyejo": {
   "institution": "Stanford; Virtue AI",
   "year": 2026,
@@ -3726,16 +4404,22 @@
   "paper": "pfister2025gandalf"
  },
  "santiago-zanella-beguelin": {
-  "institution": "Microsoft Research",
-  "year": 2025,
-  "venue": "ICML",
-  "paper": "meeus2025canary"
+  "institution": "Microsoft",
+  "year": 2026,
+  "venue": "ICLR",
+  "paper": "pradhan2026beyond"
  },
  "sarah-ball": {
   "institution": "LMU Munich",
   "year": 2026,
   "venue": "ICLR",
   "paper": "ball2026impossibility"
+ },
+ "sarah-monazam-erfani": {
+  "institution": "The University of Melbourne",
+  "year": 2026,
+  "venue": "ICLR",
+  "paper": "cui2026toward"
  },
  "saurabh-agarwal": {
   "institution": "UW-Madison",
@@ -3911,6 +4595,12 @@
   "venue": "NeurIPS",
   "paper": "liu2025t2v"
  },
+ "shirui-pan": {
+  "institution": "Griffith University",
+  "year": 2023,
+  "venue": "ICML",
+  "paper": "zhang2023demystifying"
+ },
  "shivam-bhardwaj": {
   "institution": "Fujitsu Research India Private Limited (FRIPL)",
   "year": 2025,
@@ -3953,6 +4643,12 @@
   "venue": "NeurIPS",
   "paper": "he2024everyday"
  },
+ "shuai-tang": {
+  "institution": "Jump Trading",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "paper": "lopez2024reconstruction"
+ },
  "shuai-wang": {
   "institution": "Hong Kong University of Science and Technology",
   "year": 2026,
@@ -3988,6 +4684,18 @@
   "year": 2026,
   "venue": "ICLR",
   "paper": "cao2026vpi"
+ },
+ "shuo-wang": {
+  "institution": "CSIRO",
+  "year": 2023,
+  "venue": "ICML",
+  "paper": "zhang2023demystifying"
+ },
+ "shuofeng-liu": {
+  "institution": "The University of Queensland",
+  "year": 2026,
+  "venue": "ICLR",
+  "paper": "ma2026retrace"
  },
  "sicheng-zhu": {
   "institution": "University of Maryland, College Park",
@@ -4043,6 +4751,12 @@
   "venue": "NeurIPS",
   "paper": "mangaokar2025what"
  },
+ "song-guo": {
+  "institution": "Department of Computer Science and Engineering, Hong Kong University of Science and Technology",
+  "year": 2025,
+  "venue": "ICLR",
+  "paper": "dong2025durable"
+ },
  "songlin-hu": {
   "institution": "Institute of Information Engeering, Chinese Academy of Sciences",
   "year": 2026,
@@ -4057,9 +4771,9 @@
  },
  "sooel-son": {
   "institution": "Korea Advanced Institute of Science and Technology",
-  "year": 2025,
+  "year": 2026,
   "venue": "ICLR",
-  "paper": "jeon2025advpaint"
+  "paper": "jeon2026no"
  },
  "souradip-chakraborty": {
   "institution": "University of Maryland, College Park",
@@ -4067,11 +4781,23 @@
   "venue": "ICLR",
   "paper": "liu2024rethinking"
  },
+ "sravanti-addepalli": {
+  "institution": "Google DeepMind",
+  "year": 2025,
+  "venue": "ICLR",
+  "paper": "addepalli2025does"
+ },
  "stephan-gunnemann": {
   "institution": "Technical University of Munich / Pruna AI",
   "year": 2026,
   "venue": "NeurIPS",
   "paper": "ludke2026diffusion"
+ },
+ "stephen-casper": {
+  "institution": "Massachusetts Institute of Technology",
+  "year": 2026,
+  "venue": "ICLR",
+  "paper": "bailey2026obfuscated"
  },
  "stephen-marcus-mcaleer": {
   "institution": "OpenAI",
@@ -4097,6 +4823,12 @@
   "venue": "ICML",
   "paper": "bailey2024image"
  },
+ "suhyeon-ha": {
+  "institution": "Korea Advanced Institute of Science and Technology",
+  "year": 2026,
+  "venue": "ICLR",
+  "paper": "jeon2026no"
+ },
  "suhyun-kim": {
   "institution": "Korea Institute of Science and Technology",
   "year": 2026,
@@ -4111,15 +4843,27 @@
  },
  "sung-eui-yoon": {
   "institution": "KAIST",
-  "year": 2025,
+  "year": 2026,
   "venue": "ICLR",
-  "paper": "jeon2025advpaint"
+  "paper": "jeon2026no"
  },
  "sung-ju-hwang": {
   "institution": "Korea Advanced Institute of Science and Technology",
   "year": 2025,
   "venue": "ICLR",
   "paper": "lee2025learning"
+ },
+ "surya-nepal": {
+  "institution": "CSIRO",
+  "year": 2026,
+  "venue": "ICLR",
+  "paper": "ma2026retrace"
+ },
+ "susmit-jha": {
+  "institution": "DARPA",
+  "year": 2026,
+  "venue": "ICLR",
+  "paper": "pramanik2026jailbreaking"
  },
  "takami-sato": {
   "institution": "Keio University",
@@ -4151,17 +4895,35 @@
   "venue": "NeurIPS",
   "paper": "cui2025safe"
  },
+ "tengfei-liu": {
+  "institution": "Ant Group",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "paper": "wu2024provable"
+ },
  "thibaud-gloaguen": {
   "institution": "ETHZ - ETH Zurich",
   "year": 2026,
   "venue": "ICLR",
   "paper": "gloaguen2026watch"
  },
+ "thibaut-vidal": {
+  "institution": "Polytechnique Montréal",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "paper": "khouna2025counterfactuals"
+ },
  "thong-bach": {
   "institution": "Deakin University",
   "year": 2026,
   "venue": "NeurIPS",
   "paper": "bach2026why"
+ },
+ "thuy-dung-nguyen": {
+  "institution": "Vanderbilt University",
+  "year": 2023,
+  "venue": "NeurIPS",
+  "paper": "nguyen2023iba"
  },
  "tianlong-chen": {
   "institution": "Assistant Professor - UNC Chapel Hill",
@@ -4222,6 +4984,12 @@
   "year": 2024,
   "venue": "ICML",
   "paper": "wei2024assessing"
+ },
+ "tobias-leemann": {
+  "institution": "University of Tübingen / TU Munich",
+  "year": 2023,
+  "venue": "NeurIPS",
+  "paper": "leemann2023gaussian"
  },
  "tom-goldstein": {
   "institution": "University of Maryland",
@@ -4295,6 +5063,12 @@
   "venue": "NeurIPS",
   "paper": "xiong2026steering"
  },
+ "tuan-nguyen": {
+  "institution": "Vanderbilt University",
+  "year": 2023,
+  "venue": "NeurIPS",
+  "paper": "nguyen2023iba"
+ },
  "tudor-cebere": {
   "institution": "INRIA",
   "year": 2026,
@@ -4351,9 +5125,9 @@
  },
  "virginia-smith": {
   "institution": "Carnegie Mellon University",
-  "year": 2025,
-  "venue": "ICLR",
-  "paper": "hu2025unlearning"
+  "year": 2026,
+  "venue": "ICML",
+  "paper": "thaker2026membership"
  },
  "vitaly-shmatikov": {
   "institution": "University of Texas at Austin",
@@ -4409,6 +5183,12 @@
   "venue": "ICLR",
   "paper": "lyu2025backdooring"
  },
+ "weiqiang-wang": {
+  "institution": "University of Southern California",
+  "year": 2026,
+  "venue": "ICLR",
+  "paper": "liu2026auto"
+ },
  "weitong-ruan": {
   "institution": "Amazon",
   "year": 2026,
@@ -4444,6 +5224,12 @@
   "year": 2026,
   "venue": "ICML",
   "paper": "li2026state"
+ },
+ "wenhan-dong": {
+  "institution": "The Hong Kong University of Science and Technology",
+  "year": 2026,
+  "venue": "ICLR",
+  "paper": "peng2026jalmbench"
  },
  "wenjie-qu": {
   "institution": "National University of Singapore",
@@ -4481,11 +5267,23 @@
   "venue": "ICLR",
   "paper": "yuan2024gpt"
  },
+ "wenzhe-yi": {
+  "institution": "Wuhan University",
+  "year": 2023,
+  "venue": "NeurIPS",
+  "paper": "li2023gan"
+ },
  "william-yang-wang": {
   "institution": "UCSB",
   "year": 2025,
   "venue": "ICML",
   "paper": "zhao2025weak"
+ },
+ "woo-jae-kim": {
+  "institution": "Korea Advanced Institute of Science and Technology",
+  "year": 2026,
+  "venue": "ICLR",
+  "paper": "jeon2026no"
  },
  "xander-davies": {
   "institution": "University of Oxford",
@@ -4517,6 +5315,12 @@
   "venue": "NeurIPS",
   "paper": "hu2024efficient"
  },
+ "xiang-zhang": {
+  "institution": "Pennsylvania State University",
+  "year": 2025,
+  "venue": "ICLR",
+  "paper": "wang2025humanizing"
+ },
  "xiang-zheng": {
   "institution": "City University of Hong Kong",
   "year": 2026,
@@ -4528,6 +5332,12 @@
   "year": 2024,
   "venue": "ICML",
   "paper": "gu2024agent"
+ },
+ "xiangyu-chang": {
+  "institution": "Xi&#x27;an Jiaotong University",
+  "year": 2025,
+  "venue": "ICLR",
+  "paper": "di2025proadvprompter"
  },
  "xiangyu-liu": {
   "institution": "University of Maryland, College Park",
@@ -4579,9 +5389,9 @@
  },
  "xiaodan-zhu": {
   "institution": "Queen&#x27;s University",
-  "year": 2026,
+  "year": 2025,
   "venue": "NeurIPS",
-  "paper": "obadinma2026adversarially"
+  "paper": "obadinma2025robustness"
  },
  "xiaodong-liu": {
   "institution": "Microsoft Research",
@@ -4600,6 +5410,12 @@
   "year": 2024,
   "venue": "NeurIPS",
   "paper": "yang2024watch"
+ },
+ "xiaohan-zhang": {
+  "institution": "Fudan University",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "paper": "qiu2025future"
  },
  "xiaohua-jia": {
   "institution": "City University of Hong Kong",
@@ -4643,6 +5459,12 @@
   "venue": "ICLR",
   "paper": "kong2024efficient"
  },
+ "xiaotong-zhang": {
+  "institution": "Dalian University of Technology",
+  "year": 2026,
+  "venue": "ICLR",
+  "paper": "xu2026tao"
+ },
  "xiaowen-cai": {
   "institution": "Huazhong University of Science and Technology",
   "year": 2026,
@@ -4660,6 +5482,12 @@
   "year": 2026,
   "venue": "ICLR",
   "paper": "wen2026devil"
+ },
+ "xiaoyang-xu": {
+  "institution": "Wuhan University",
+  "year": 2023,
+  "venue": "NeurIPS",
+  "paper": "li2023gan"
  },
  "xiaoye-qu": {
   "institution": "Shanghai Artificial Intelligence Laboratory",
@@ -4727,6 +5555,12 @@
   "venue": "NeurIPS",
   "paper": "zhai2026shadowfpt"
  },
+ "xingliang-yuan": {
+  "institution": "Monash University",
+  "year": 2023,
+  "venue": "ICML",
+  "paper": "zhang2023demystifying"
+ },
  "xingshuo-han": {
   "institution": "Nanyang Technological University",
   "year": 2026,
@@ -4745,6 +5579,12 @@
   "venue": "ICML",
   "paper": "yu2026medusa"
  },
+ "xinmin-wu": {
+  "institution": "SAS Institute Inc.",
+  "year": 2026,
+  "venue": "ICLR",
+  "paper": "ganev2026smote"
+ },
  "xinqi-lyu": {
   "institution": "The Hong Kong Polytechnic University",
   "year": 2026,
@@ -4762,6 +5602,12 @@
   "year": 2021,
   "venue": "ICML",
   "paper": "guo2021adversarial"
+ },
+ "xiong-peng": {
+  "institution": "HKBU",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "paper": "peng2025generative"
  },
  "xiukun-wei": {
   "institution": "The Ohio State University",
@@ -4931,17 +5777,35 @@
   "venue": "NeurIPS",
   "paper": "zhai2024membership"
  },
+ "yantao-lu": {
+  "institution": "Syracuse University",
+  "year": 2020,
+  "venue": "ICLR",
+  "paper": "jia2020fooling"
+ },
  "yanyun-wang": {
   "institution": "HKUST (GZ)",
   "year": 2026,
   "venue": "ICML",
   "paper": "wang2026acoustic"
  },
+ "yanzhou-li": {
+  "institution": "Nanyang Technological University",
+  "year": 2024,
+  "venue": "ICLR",
+  "paper": "li2024badedit"
+ },
  "yao-tong": {
   "institution": "School of Computing, National University of Singapore",
   "year": 2024,
   "venue": "ICML",
   "paper": "wang2024stronger"
+ },
+ "yao-wan": {
+  "institution": "Huazhong University of Science and Technology",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "paper": "liu2024pandora"
  },
  "yaodong-yang": {
   "institution": "Peking University",
@@ -4985,6 +5849,18 @@
   "venue": "ICML",
   "paper": "chen2026orchjail"
  },
+ "yaxin-liu": {
+  "institution": "Wuhan University",
+  "year": 2023,
+  "venue": "NeurIPS",
+  "paper": "li2023gan"
+ },
+ "yaxin-xiao": {
+  "institution": "The Hong Kong Polytechnic University",
+  "year": 2022,
+  "venue": "NeurIPS",
+  "paper": "xiao2022mexmi"
+ },
  "ye-wang": {
   "institution": "National University of Singapore",
   "year": 2024,
@@ -4996,6 +5872,12 @@
   "year": 2024,
   "venue": "ICLR",
   "paper": "yao2024constructing"
+ },
+ "yehonathan-refael": {
+  "institution": "Tel Aviv University",
+  "year": 2026,
+  "venue": "ICLR",
+  "paper": "refael2026no"
  },
  "yejin-choi": {
   "institution": "UW =&gt; Stanford / NVIDIA",
@@ -5026,6 +5908,12 @@
   "year": 2025,
   "venue": "NeurIPS",
   "paper": "lian2025semantic"
+ },
+ "yi-yang": {
+  "institution": "Zhejiang University",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "paper": "gan2024datastealing"
  },
  "yi-zeng": {
   "institution": "Virginia Tech | Virtue AI",
@@ -5110,6 +5998,12 @@
   "year": 2026,
   "venue": "ICLR",
   "paper": "chen2026ghostei"
+ },
+ "yingfei-sun": {
+  "institution": "University of Chinese Academy of Sciences",
+  "year": 2026,
+  "venue": "NeurIPS",
+  "paper": "yang2026narrative"
  },
  "yingjie-lao": {
   "institution": "Clemson University",
@@ -5231,6 +6125,12 @@
   "venue": "ICML",
   "paper": "li2026semantic"
  },
+ "young-in-kim": {
+  "institution": "Purdue University",
+  "year": 2026,
+  "venue": "NeurIPS",
+  "paper": "kim2026tail"
+ },
  "yu-gang-jiang": {
   "institution": "Fudan University",
   "year": 2026,
@@ -5260,6 +6160,12 @@
   "year": 2024,
   "venue": "NeurIPS",
   "paper": "gan2024datastealing"
+ },
+ "yuan-he": {
+  "institution": "University of Helsinki",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "paper": "tobaben2025impact"
  },
  "yuan-tian": {
   "institution": "University of Virginia",
@@ -5303,6 +6209,24 @@
   "venue": "ICLR",
   "paper": "cao2026vpi"
  },
+ "yue-zhao": {
+  "institution": "University of Southern California",
+  "year": 2026,
+  "venue": "ICLR",
+  "paper": "luo2026doxing"
+ },
+ "yuefeng-peng": {
+  "institution": "UMass Amherst",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "paper": "peng2024oslo"
+ },
+ "yueming-lyu": {
+  "institution": "Nanjing university",
+  "year": 2025,
+  "venue": "ICLR",
+  "paper": "jiang2025image"
+ },
  "yuepeng-hu": {
   "institution": "Duke University",
   "year": 2025,
@@ -5321,6 +6245,12 @@
   "venue": "ICLR",
   "paper": "cao2026vpi"
  },
+ "yufei-chen": {
+  "institution": "Xi&#x27;an Jiaotong University &amp; City University of Hong Kong",
+  "year": 2022,
+  "venue": "NeurIPS",
+  "paper": "chen2022amplifying"
+ },
  "yuguang-fang": {
   "institution": "City University of Hong Kong",
   "year": 2025,
@@ -5332,6 +6262,12 @@
   "year": 2026,
   "venue": "ICLR",
   "paper": "chen2026safety"
+ },
+ "yujin-huang": {
+  "institution": "University of Melbourne",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "paper": "wang2025data"
  },
  "yukun-jiang": {
   "institution": "CISPA Helmholtz Center for Information Security",
@@ -5350,6 +6286,12 @@
   "year": 2025,
   "venue": "ICML",
   "paper": "pfister2025gandalf"
+ },
+ "yun-shen": {
+  "institution": "NetApp",
+  "year": 2022,
+  "venue": "NeurIPS",
+  "paper": "chen2022amplifying"
  },
  "yunhan-jia": {
   "institution": "Bytedance",
@@ -5392,6 +6334,12 @@
   "year": 2026,
   "venue": "NeurIPS",
   "paper": "liu2026forced"
+ },
+ "yushun-dong": {
+  "institution": "Florida State University",
+  "year": 2025,
+  "venue": "ICML",
+  "paper": "wang2025cega"
  },
  "yutao-wu": {
   "institution": "Deakin University",
@@ -5445,7 +6393,7 @@
   "institution": "Imperial College London",
   "year": 2026,
   "venue": "NeurIPS",
-  "paper": "panfilov2026claudini"
+  "paper": "dodd2026estimating"
  },
  "zachary-c-lipton": {
   "institution": "Carnegie Mellon University / Abridge",
@@ -5501,6 +6449,12 @@
   "venue": "ICLR",
   "paper": "wen2026devil"
  },
+ "zhaoxiang-wang": {
+  "institution": "Fudan University",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "paper": "qiu2025future"
+ },
  "zhaoyu-chen": {
   "institution": "Tiktok",
   "year": 2026,
@@ -5524,6 +6478,12 @@
   "year": 2026,
   "venue": "ICLR",
   "paper": "luo2026doxing"
+ },
+ "zheng-li": {
+  "institution": "CISPA Helmholtz Center for Information Security",
+  "year": 2023,
+  "venue": "ICML",
+  "paper": "yang2023data"
  },
  "zhengming-zhang": {
   "institution": "Southeast University",
@@ -5597,11 +6557,35 @@
   "venue": "NeurIPS",
   "paper": "yao2026surrogate"
  },
+ "zhi-hao-tan": {
+  "institution": "Nanjing University",
+  "year": 2026,
+  "venue": "ICML",
+  "paper": "lei2026statistical"
+ },
+ "zhi-hua-zhou": {
+  "institution": "Nanjing University",
+  "year": 2026,
+  "venue": "ICML",
+  "paper": "lei2026statistical"
+ },
+ "zhi-xu": {
+  "institution": "Dalian University of Technology",
+  "year": 2026,
+  "venue": "ICLR",
+  "paper": "xu2026tao"
+ },
  "zhicong-huang": {
   "institution": "Ant Group",
   "year": 2026,
   "venue": "ICML",
   "paper": "li2026semantic"
+ },
+ "zhifang-zhang": {
+  "institution": "The University of Queensland",
+  "year": 2026,
+  "venue": "ICML",
+  "paper": "zhang2026tokenswap"
  },
  "zhiguo-yang": {
   "institution": "University of Science and Technology of China",
@@ -5621,6 +6605,12 @@
   "venue": "ICML",
   "paper": "fang2026sparse"
  },
+ "zhijing-jin": {
+  "institution": "UToronto &amp; MPI",
+  "year": 2026,
+  "venue": "ICLR",
+  "paper": "pandey2026socialharmbench"
+ },
  "zhili-feng": {
   "institution": "Carnegie Mellon University",
   "year": 2024,
@@ -5639,11 +6629,17 @@
   "venue": "NeurIPS",
   "paper": "li2025frustratingly"
  },
+ "zhishen-sun": {
+  "institution": "Xi&#x27;an Jiaotong University",
+  "year": 2026,
+  "venue": "ICLR",
+  "paper": "sun2026mscr"
+ },
  "zhixiong-zhuang": {
   "institution": "Bosch Center for AI, CISPA",
-  "year": 2024,
+  "year": 2025,
   "venue": "ICML",
-  "paper": "zhuang2024stealthy"
+  "paper": "zhuang2025stealix"
  },
  "zhixuan-chu": {
   "institution": "Zhejiang University",
@@ -5675,6 +6671,12 @@
   "venue": "ICML",
   "paper": "liu2026attacking"
  },
+ "zhun-wang": {
+  "institution": "University of California, Berkeley",
+  "year": 2025,
+  "venue": "ICLR",
+  "paper": "xu2025mmdt"
+ },
  "zhuohang-li": {
   "institution": "Vanderbilt University",
   "year": 2025,
@@ -5699,6 +6701,18 @@
   "venue": "ICML",
   "paper": "wang2026acoustic"
  },
+ "ziang-li": {
+  "institution": "Wuhan University",
+  "year": 2023,
+  "venue": "NeurIPS",
+  "paper": "li2023gan"
+ },
+ "ziang-xu": {
+  "institution": "randomly select my name",
+  "year": 2026,
+  "venue": "NeurIPS",
+  "paper": "zhang2026speech"
+ },
  "zichen-tang": {
   "institution": "The Hong Kong University of Science and Technology",
   "year": 2026,
@@ -5710,6 +6724,12 @@
   "year": 2026,
   "venue": "ICLR",
   "paper": "peng2026jalmbench"
+ },
+ "zihan-wang": {
+  "institution": "University of Adelaide",
+  "year": 2022,
+  "venue": "NeurIPS",
+  "paper": "hu2022m"
  },
  "zihao-su": {
   "institution": "University of California, Santa Barbara",
@@ -5728,6 +6748,12 @@
   "year": 2025,
   "venue": "NeurIPS",
   "paper": "wang2025advedm"
+ },
+ "ziqing-yang": {
+  "institution": "CISPA Helmholtz Center for Information Security",
+  "year": 2023,
+  "venue": "ICML",
+  "paper": "yang2023data"
  },
  "zirui-wang": {
   "institution": "City University of Hong Kong",

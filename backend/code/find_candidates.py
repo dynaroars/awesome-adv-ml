@@ -4,7 +4,7 @@ import datetime
 import re
 import sys
 
-from common import (FORMAL_OF, name_pids, coauthor_names, shares_coauthor, norm_name, CANDIDATES, GROUPS_CSV, PEOPLE_JSON, ROSTER, TOPICS, TRACK_MIN, VENUE_NAME, all_papers, read_csv,
+from common import (FORMAL_OF, load_attack_data, shares_coauthor, norm_name, CANDIDATES, GROUPS_CSV, PEOPLE_JSON, ROSTER, TOPICS, TRACK_MIN, VENUE_NAME, read_csv,
                     read_json, slugify, split_list, write_csv)
 
 HEAD_MIN = 2
@@ -18,22 +18,17 @@ FIELDS = ["status", "pid", "name", "group", "attack_papers", "last_author", "fir
 
 def attack_papers():
     t = {r["key"]: r for r in read_csv(TOPICS) if r["decision"] == "yes"}
-    out = [p for p in all_papers() if p["key"] in t]
+    ps, sh, co = load_attack_data(set(t))
+    out = [dict(p) for p in ps if p["key"] in t]
     for p in out:
         r = t[p["key"]]
         p["formal"] = r["topic"] == FORMAL_OF.get(r["area"]) or bool({"formal", FORMAL_OF.get(r["area"])} & set(split_list(r["tags"])))
-    return out
+    return out, sh, co
 
 
-def name_index():
-    return {n: next(iter(v)) for n, v in name_pids().items() if len(v) == 1}
-
-
-def author_stats(papers):
+def author_stats(papers, sh, co):
     stats = collections.defaultdict(lambda: {"papers": [], "last": 0, "first": 0, "name": ""})
-    site = any(not a["pid"] for p in papers for a in p["authors"])
-    ix = name_index() if site else {}
-    co = coauthor_names() if site else {}
+    ix = {n: next(iter(v)) for n, v in sh.items() if len(v) == 1}
     for p in papers:
         n = len(p["authors"])
         for k, a in enumerate(p["authors"]):
@@ -100,7 +95,7 @@ def promote_members(stats, roster):
     import re
     from build_site_data import institution_name
     from common import FRONTEND
-    shown = json.loads((FRONTEND / "data" / "all" / "researchers.json").read_text())
+    shown = json.loads((FRONTEND / "data" / "researchers.json").read_text())
     key = lambda s: re.sub(r"[^a-z]", "", institution_name(s).lower())  # noqa: E731
     group_insts = collections.defaultdict(set)
     for r in shown:
@@ -204,8 +199,8 @@ def main():
                     help="add 1-paper authors who co-wrote with exactly one tracked group, at a member's institution")
     ap.add_argument("--regroup", action="store_true", help="put every automatically added person in the group of the head (last author on 2+ papers) who leads most of their papers")
     args = ap.parse_args()
-    papers = attack_papers()
-    stats = author_stats(papers)
+    papers, sh, co = attack_papers()
+    stats = author_stats(papers, sh, co)
     roster = read_csv(ROSTER)
     if args.promote:
         groups = read_csv(GROUPS_CSV)

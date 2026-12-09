@@ -1,0 +1,18 @@
+{{ define "title" }}Page not found{{ end }}
+{{ define "main" -}}
+<p>This page could not be found. Return to <a href="{{ "" | relURL }}">{{ site.Title }}</a>.</p>
+<script>
+(function () {
+	var b = document.body.dataset.base || "/";
+	var p = location.pathname;
+	if (p.indexOf(b) === 0) p = p.slice(b.length);
+	var m = p.match(/^([a-z0-9-]+)(\/.*)?$/);
+	if (!m) return;
+	var ks = m[1].split("-"), ok = { llm: 1, vlm: 1, drl: 1, t2i: 1, pai: 1, fl: 1, hw: 1 };
+	if (ks.length && ks.every(function (k) { return ok[k]; })) {
+		var r = (m[2] || "/").replace(/^\//, "");
+		location.replace(b + r + "?areas=" + m[1] + location.hash);
+	}
+})();
+</script>
+{{- end }}

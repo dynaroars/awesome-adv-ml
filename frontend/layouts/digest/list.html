@@ -1,0 +1,11 @@
+{{ define "main" -}}
+{{- $d := hugo.Data.digest }}
+{{ .Content }}
+<nav class="digest-years" aria-label="Digest years"><span class="current" aria-current="page">{{ $d.year }}</span></nav>
+<section class="digest-month" id="m{{ $d.month }}">
+<h2><a href="{{ printf "digest/%s/" $d.month | relURL }}">{{ $d.label }}</a></h2>
+<p class="vchips"><a class="vchip" href="{{ printf "conferences/%s/" $d.venue | relURL }}">{{ with $d.logo }}<span class="vl"><img src="{{ . | relURL }}" alt="" loading="lazy"></span>{{ end }}{{ $d.venue_name }} {{ $d.year }} <span class="note" id="digest-vcount">{{ $d.count }}</span></a></p>
+{{- with $d.intro }}<p class="digest-intro" id="digest-intro">{{ . }}</p>{{ end }}
+<p><a id="digest-link" href="{{ printf "digest/%s/" $d.month | relURL }}">See the {{ $d.count }} paper{{ if ne (int $d.count) 1 }}s{{ end }} &rarr;</a></p>
+</section>
+{{- end }}

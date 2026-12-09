@@ -1,20 +1,22 @@
 {{ define "title" -}}
-{{ site.Params.title }} groups, {{ (index hugo.Data site.Language.Lang).meta.first_year }}&ndash;{{ (index hugo.Data site.Language.Lang).meta.last_year }}
+<span data-v="title">{{ site.Params.title }}</span> groups, <span data-years>{{ hugo.Data.meta.first_year }}&ndash;{{ hugo.Data.meta.last_year }}</span>
 {{- end }}
 {{ define "main" -}}
 {{ .Content }}
 {{ partial "groups-table.html" . }}
-{{ $aw := slice }}{{ range (index hugo.Data site.Language.Lang).groups }}{{ if and (gt (len .members) 1) (gt .awards 0) }}{{ $aw = $aw | append . }}{{ end }}{{ end }}
+<div id="award-groups-wrap">
+{{- $aw := slice }}{{ range hugo.Data.groups }}{{ if and (gt (len .members) 1) (gt .awards 0) }}{{ $aw = $aw | append . }}{{ end }}{{ end }}
 {{ partial "award-table.html" (dict "rows" (sort $aw "award_rank") "id" "award-groups" "groups" true) }}
-{{- with (index hugo.Data site.Language.Lang).overview }}
-<div class="fig-row">
-<figure>
+</div>
+{{- with hugo.Data.overview }}
+<div class="fig-row" id="overview-figs">
+<figure id="fig-years">
 {{ .years | safeHTML }}
-<figcaption>Attack papers per year across all {{ len (index hugo.Data site.Language.Lang).meta.venues }} conferences, broken down by field (includes all authors, not just listed researchers).</figcaption>
+<figcaption>Attack papers per year across all {{ len hugo.Data.meta.venues }} conferences, broken down by field (includes all authors, not just listed researchers).</figcaption>
 </figure>
-<figure>
+<figure id="fig-topics">
 {{ .topics | safeHTML }}
-<figcaption>All attack papers by {{ if gt (len (index hugo.Data site.Language.Lang).meta.areas) 1 }}area{{ else }}primary topic{{ end }}, largest first (clockwise from the top).</figcaption>
+<figcaption>All attack papers by area, largest first (clockwise from the top).</figcaption>
 </figure>
 </div>
 {{- end }}
